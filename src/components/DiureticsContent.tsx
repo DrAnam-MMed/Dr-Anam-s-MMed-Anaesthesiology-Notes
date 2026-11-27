@@ -69,7 +69,7 @@ export function DiureticsContent() {
         {/* Nephron Sites of Action Diagram */}
         <figure className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center">
           <img
-            src="/assets/aistudio/The_Primary_FRCA_Structured_Oral_Examination_Study_Guide_2_-_--_Kate_McCombe___Lara_Wijayasiri___Paul_Hatton_--_3__2025_--_CRC_P_78f96710.png"
+            src={`${import.meta.env.BASE_URL}assets/aistudio/The_Primary_FRCA_Structured_Oral_Examination_Study_Guide_2_-_--_Kate_McCombe___Lara_Wijayasiri___Paul_Hatton_--_3__2025_--_CRC_P_78f96710.png`}
             alt="Anatomical sites of action of diuretics along the nephron: proximal convoluted tubule, loop of Henle, distal convoluted tubule, and collecting duct"
             className="w-full max-w-2xl h-auto object-contain"
           />
