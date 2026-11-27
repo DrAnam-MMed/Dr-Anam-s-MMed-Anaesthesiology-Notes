@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { BookOpen, Mail } from 'lucide-react';
 import { BrandCrest } from './BrandMark';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface CountdownParts {
   days: number;
@@ -248,6 +249,10 @@ export function HeroSpotlight() {
               <Mail className="w-4 h-4 text-[#D59F0F]" />
               <span>Contact Me</span>
             </div>
+          </div>
+
+          <div className="mt-5 pointer-events-auto">
+            <PWAInstallButton variant="hero" />
           </div>
         </div>
       </div>
