@@ -181,7 +181,7 @@ export function HeroSpotlight() {
           <BrandCrest size="lg" className="mb-6" />
 
           <p className="text-xs sm:text-sm font-medium tracking-[0.2em] uppercase text-[#E5B83B] mb-4">
-            Master of Medicine · Anaesthesiology Tutorial
+            Master of Medicine · Anaesthesiology
           </p>
 
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-[#FFFFFF] leading-[1.12] max-w-3xl mb-5">
@@ -189,7 +189,7 @@ export function HeroSpotlight() {
           </h1>
 
           <p className="text-base sm:text-lg text-[#E6E2DA] max-w-2xl leading-relaxed mb-8 font-normal">
-            Notes, diagram, tips, mnemonic, pitfalls and past years questions
+            Notes, diagrams, tips, mnemonics, pitfalls and past years questions
           </p>
 
           {/* Centered Exam Countdowns */}

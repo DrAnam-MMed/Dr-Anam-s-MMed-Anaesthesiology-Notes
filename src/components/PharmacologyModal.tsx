@@ -1,5 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ChevronRight, Construction, FlaskConical, X } from 'lucide-react';
+import {
+  ChevronDown,
+  ChevronRight,
+  Construction,
+  FlaskConical,
+  PanelLeftClose,
+  PanelLeftOpen,
+  X,
+} from 'lucide-react';
 import { PHARMACOLOGY_SUBSECTIONS } from '../data/curriculum';
 import { AcidSecretionModulatorsContent } from './AcidSecretionModulatorsContent';
 import { AntidepressantsContent } from './AntidepressantsContent';
@@ -25,6 +33,7 @@ export function PharmacologyModal({
   const [activeId, setActiveId] = useState<string>(
     initialSubsectionId ?? PHARMACOLOGY_SUBSECTIONS[0].id
   );
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
 
@@ -121,49 +130,104 @@ export function PharmacologyModal({
           </button>
         </div>
 
-        {/* Body: Scrollable Subsection Index + Scrollable Full Notes Stream */}
+        {/* Body: Collapsible Subsection Index + Scrollable Full Notes Stream */}
         <div className="flex-1 min-h-0 flex flex-col lg:flex-row">
-          {/* Scrollable List of Subsections */}
+          {/* Collapsible List of Subsections */}
           <aside
             aria-label="Pharmacology subsections"
-            className="lg:w-72 shrink-0 border-b lg:border-b-0 lg:border-r border-[#D59F0F]/20 bg-[#F8F7F4]/70 dark:bg-[#171310]/70 overflow-y-auto max-h-48 lg:max-h-none p-3 sm:p-4"
+            className={`shrink-0 border-b lg:border-b-0 lg:border-r border-[#D59F0F]/20 bg-[#F8F7F4]/70 dark:bg-[#171310]/70 transition-all duration-200 flex flex-col ${
+              sidebarCollapsed
+                ? 'p-2.5 sm:px-4 lg:w-14 lg:p-3 lg:items-center'
+                : 'lg:w-72 max-h-52 lg:max-h-none overflow-hidden'
+            }`}
           >
-            <p className="px-3 pb-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#5C5852] dark:text-[#A39E93]">
-              Subsections
-            </p>
-            <nav className="space-y-1">
-              {PHARMACOLOGY_SUBSECTIONS.map((sub) => {
-                const isActive = activeId === sub.id;
-                return (
-                  <button
-                    key={sub.id}
-                    type="button"
-                    onClick={() => handleSelectSubsection(sub.id)}
-                    className={`w-full text-left px-3 py-2.5 rounded-lg flex items-center justify-between gap-2.5 transition-colors cursor-pointer ${
-                      isActive
-                        ? 'bg-[#D59F0F] text-[#0D0804] font-semibold'
-                        : 'text-[#231F20] dark:text-[#FFFFFF] hover:bg-[#FFFFFF] dark:hover:bg-[#231F20]'
+            <div
+              className={`shrink-0 flex items-center gap-2 ${
+                sidebarCollapsed
+                  ? 'justify-between lg:justify-center w-full'
+                  : 'justify-between px-4 pt-3 pb-2.5 sm:px-5 sm:pt-4 border-b border-[#D59F0F]/15'
+              }`}
+            >
+              {!sidebarCollapsed ? (
+                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#5C5852] dark:text-[#A39E93]">
+                  Subsections
+                </p>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setSidebarCollapsed(false)}
+                  className="lg:hidden flex items-center gap-2 min-w-0 text-left cursor-pointer"
+                >
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#D59F0F] shrink-0">
+                    Subsections
+                  </span>
+                  <span className="text-xs text-[#5C5852] dark:text-[#A39E93] truncate">
+                    · {PHARMACOLOGY_SUBSECTIONS.find((s) => s.id === activeId)?.number}{' '}
+                    {PHARMACOLOGY_SUBSECTIONS.find((s) => s.id === activeId)?.title}
+                  </span>
+                </button>
+              )}
+
+              <button
+                type="button"
+                onClick={() => setSidebarCollapsed((prev) => !prev)}
+                aria-expanded={!sidebarCollapsed}
+                aria-label={sidebarCollapsed ? 'Expand subsections menu' : 'Collapse subsections menu'}
+                title={sidebarCollapsed ? 'Show subsections menu' : 'Hide subsections menu'}
+                className="w-8 h-8 rounded-lg border border-[#D59F0F]/30 bg-[#FFFFFF] dark:bg-[#231F20] flex items-center justify-center text-[#5C5852] dark:text-[#A39E93] hover:text-[#D59F0F] hover:border-[#D59F0F] transition-colors cursor-pointer shrink-0"
+              >
+                <span className="hidden lg:inline-flex">
+                  {sidebarCollapsed ? (
+                    <PanelLeftOpen className="w-4 h-4" />
+                  ) : (
+                    <PanelLeftClose className="w-4 h-4" />
+                  )}
+                </span>
+                <span className="lg:hidden inline-flex">
+                  <ChevronDown
+                    className={`w-4 h-4 transition-transform duration-200 ${
+                      sidebarCollapsed ? '' : 'rotate-180'
                     }`}
-                  >
-                    <div className="min-w-0 flex items-baseline gap-2.5">
-                      <span
-                        className={`font-mono tabular-nums text-xs shrink-0 ${
-                          isActive ? 'text-[#0D0804]/80' : 'text-[#D59F0F]'
-                        }`}
-                      >
-                        {sub.number}
-                      </span>
-                      <span className="text-sm leading-snug">{sub.title}</span>
-                    </div>
-                    <ChevronRight
-                      className={`w-4 h-4 shrink-0 ${
-                        isActive ? 'text-[#0D0804]' : 'text-[#D59F0F]/70'
+                  />
+                </span>
+              </button>
+            </div>
+
+            {!sidebarCollapsed && (
+              <nav className="flex-1 min-h-0 overflow-y-auto space-y-1 p-3 sm:p-4 pt-2.5">
+                {PHARMACOLOGY_SUBSECTIONS.map((sub) => {
+                  const isActive = activeId === sub.id;
+                  return (
+                    <button
+                      key={sub.id}
+                      type="button"
+                      onClick={() => handleSelectSubsection(sub.id)}
+                      className={`w-full text-left px-3 py-2.5 rounded-lg flex items-center justify-between gap-2.5 transition-colors cursor-pointer ${
+                        isActive
+                          ? 'bg-[#D59F0F] text-[#0D0804] font-semibold'
+                          : 'text-[#231F20] dark:text-[#FFFFFF] hover:bg-[#FFFFFF] dark:hover:bg-[#231F20]'
                       }`}
-                    />
-                  </button>
-                );
-              })}
-            </nav>
+                    >
+                      <div className="min-w-0 flex items-baseline gap-2.5">
+                        <span
+                          className={`font-mono tabular-nums text-xs shrink-0 ${
+                            isActive ? 'text-[#0D0804]/80' : 'text-[#D59F0F]'
+                          }`}
+                        >
+                          {sub.number}
+                        </span>
+                        <span className="text-sm leading-snug">{sub.title}</span>
+                      </div>
+                      <ChevronRight
+                        className={`w-4 h-4 shrink-0 ${
+                          isActive ? 'text-[#0D0804]' : 'text-[#D59F0F]/70'
+                        }`}
+                      />
+                    </button>
+                  );
+                })}
+              </nav>
+            )}
           </aside>
 
           {/* Scrollable Subsection Content Stream */}
@@ -189,8 +253,12 @@ export function PharmacologyModal({
                   sub.id === 'pharm-asthma-treatment' ||
                   sub.id === 'pharm-diuretics' ||
                   sub.id === 'pharm-antithyroids'
-                    ? 'max-w-4xl'
-                    : 'space-y-6 max-w-3xl'
+                    ? sidebarCollapsed
+                      ? 'max-w-5xl mx-auto'
+                      : 'max-w-4xl'
+                    : sidebarCollapsed
+                      ? 'space-y-6 max-w-4xl mx-auto'
+                      : 'space-y-6 max-w-3xl'
                 }`}
               >
                 {sub.id === 'pharm-local-anaesthetics' ? (
