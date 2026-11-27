@@ -11,6 +11,7 @@ import {
 import { PHARMACOLOGY_SUBSECTIONS } from '../data/curriculum';
 import { AcidSecretionModulatorsContent } from './AcidSecretionModulatorsContent';
 import { AntidepressantsContent } from './AntidepressantsContent';
+import { AntiarrhythmicsContent } from './AntiarrhythmicsContent';
 import { AntiemeticsProkineticsContent } from './AntiemeticsProkineticsContent';
 import { AntihypertensivesContent } from './AntihypertensivesContent';
 import { AntithyroidsContent } from './AntithyroidsContent';
@@ -252,7 +253,8 @@ export function PharmacologyModal({
                   sub.id === 'pharm-acid-secretion-modulators' ||
                   sub.id === 'pharm-asthma-treatment' ||
                   sub.id === 'pharm-diuretics' ||
-                  sub.id === 'pharm-antithyroids'
+                  sub.id === 'pharm-antithyroids' ||
+                  sub.id === 'pharm-antiarrhythmics'
                     ? sidebarCollapsed
                       ? 'max-w-5xl mx-auto'
                       : 'max-w-4xl'
@@ -279,6 +281,8 @@ export function PharmacologyModal({
                   <DiureticsContent />
                 ) : sub.id === 'pharm-antithyroids' ? (
                   <AntithyroidsContent />
+                ) : sub.id === 'pharm-antiarrhythmics' ? (
+                  <AntiarrhythmicsContent />
                 ) : (
                   <div className="space-y-6">
                     <header className="space-y-2">

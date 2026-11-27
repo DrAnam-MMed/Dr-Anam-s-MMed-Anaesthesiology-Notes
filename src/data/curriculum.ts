@@ -1174,6 +1174,26 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
     clinicalPearl:
       'Never administer inorganic iodides before thioamides in active hyperthyroidism—iodide loading without prior TPO blockade fuels massive new thyroid hormone synthesis (Jod–Basedow effect).',
   },
+  {
+    id: 'pharm-antiarrhythmics',
+    number: '15',
+    title: 'Antiarrhythmics',
+    subtitle: 'Vaughan Williams classification, sodium/potassium/calcium channel blockers, adenosine, amiodarone, and digoxin',
+    summary:
+      'Antiarrhythmic agents modify cardiac action potential depolarisation, refractory periods, and conduction velocity across nodal and ventricular tissues to suppress supraventricular and ventricular dysrhythmias.',
+    keyPoints: [
+      {
+        heading: 'Vaughan Williams Classification Overview',
+        items: [
+          'Class I (Na+ channel blockers — Ia Quinidine/Procainamide, Ib Lidocaine, Ic Flecainide): Slow Phase 0 depolarisation and alter effective refractory period.',
+          'Class II (Beta-blockers — Esmolol, Metoprolol, Propranolol) & Class IV (Non-DHP CCBs — Verapamil, Diltiazem): Slow SA/AV nodal conduction.',
+          'Class III (K+ channel blockers — Amiodarone, Sotalol) & Miscellaneous (Adenosine, Digoxin, Magnesium): Prolong repolarisation or restore sinus rhythm.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Adenosine (6 mg rapid IV bolus followed by 12 mg if needed) transiently blocks AV nodal conduction via A1-receptor-mediated K+ efflux and is contraindicated in severe asthma or pre-excited atrial fibrillation (WPW).',
+  },
 ];
 
 export interface SearchableItem {
