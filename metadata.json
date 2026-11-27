@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Anam's Anaesthesiology Notes",
+  "description": "Master of Medicine in Anaesthesiology tutorial platform featuring precision-curated clinical notes, pharmacology profiles, equipment physics, and past years exam archives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

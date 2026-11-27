@@ -1,0 +1,680 @@
+Here is the complete, standalone HTML page (`diuretics.html`) built in the exact same luxury design language as your previous subsection pages, with **100% of your text preserved verbatim**.
+
+Save the code below as `diuretics.html` and open it in any web browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diuretics | Dr. Anam’s Anaesthesiology Notes</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '\\[', right: '\\]', display: true},
+        {left: '\\(', right: '\\)', display: false}
+      ]
+    });"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#D59F0F',
+              light: '#E5B83B',
+              muted: 'rgba(213, 159, 15, 0.25)',
+            },
+            obsidian: '#0D0804',
+            charcoal: '#231F20',
+            alabaster: '#F8F7F4',
+            slatewarm: {
+              dark: '#A39E93',
+              light: '#5C5852',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(213, 159, 15, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(213, 159, 15, 0.65);
+    }
+
+    /* Subtle Heritage Gold Pattern Divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(213, 159, 15, 0.45), transparent);
+    }
+
+    /* KaTeX dark mode polish */
+    .dark .katex {
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-charcoal dark:bg-obsidian dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-gold/30 selection:text-gold">
+
+  <!-- Sticky Glassmorphic Navigation Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-obsidian/85 border-b border-gold/25 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Left: Brand & Breadcrumb -->
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="#" class="flex items-center gap-2.5 group shrink-0">
+          <div class="w-9 h-9 rounded-full border border-gold/60 bg-charcoal flex items-center justify-center shadow-sm group-hover:border-gold transition">
+            <span class="font-serif text-gold font-bold text-sm">DA</span>
+          </div>
+          <span class="font-serif font-semibold text-base sm:text-lg tracking-tight text-charcoal dark:text-white">
+            Dr. Anam’s Notes
+          </span>
+        </a>
+        <span class="hidden md:inline text-gold/50">/</span>
+        <nav class="hidden md:flex items-center gap-2 text-xs uppercase tracking-widest font-medium text-slatewarm-light dark:text-slatewarm-dark truncate">
+          <a href="#" class="hover:text-gold transition">Pharmacology</a>
+          <span class="text-gold/50">/</span>
+          <span class="text-gold">Diuretics</span>
+        </nav>
+      </div>
+
+      <!-- Right: Theme Toggle -->
+      <div class="flex items-center gap-3">
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle Light and Dark Mode"
+          class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold/35 bg-alabaster dark:bg-charcoal text-xs font-medium text-charcoal dark:text-white hover:border-gold transition"
+        >
+          <span id="theme-icon" class="text-gold text-sm">☀️</span>
+          <span id="theme-label" class="hidden sm:inline">Light Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Page Header -->
+  <section class="relative overflow-hidden border-b border-gold/20 bg-alabaster dark:bg-charcoal/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/35 bg-gold/10 text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-4">
+        Pharmacology • Master of Medicine (Anaesthesiology)
+      </div>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-charcoal dark:text-white">
+        Diuretics
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slatewarm-light dark:text-slatewarm-dark max-w-2xl">
+        Anatomical &amp; Mechanistic Nephron Classification, Electrolyte Profiles, Master Comparison Matrix, and Exam Pitfalls.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content Grid -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10">
+
+      <!-- Sticky Sidebar Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-3">
+        <div class="sticky top-24 p-5 rounded-2xl border border-gold/20 bg-alabaster/70 dark:bg-charcoal/60">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-4">
+            On This Page
+          </p>
+          <nav class="space-y-2.5 text-sm">
+            <a href="#sec-1" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">1. Definition of Diuretics</a>
+            <a href="#sec-2" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">2. Systematic Classification</a>
+            <div class="pl-3 space-y-1.5 text-xs border-l border-gold/20">
+              <a href="#sec-2a" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">A. Carbonic Anhydrase Inhibitors</a>
+              <a href="#sec-2b" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">B. Osmotic Diuretics</a>
+              <a href="#sec-2c" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">C. Loop Diuretics</a>
+              <a href="#sec-2d" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">D. Thiazide Diuretics</a>
+              <a href="#sec-2e" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">E. Potassium-Sparing Diuretics</a>
+              <a href="#sec-2f" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">F. SGLT2 Inhibitors</a>
+            </div>
+            <a href="#sec-3" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">3. Master Comparison Matrix</a>
+            <a href="#sec-4" class="block text-gold font-medium hover:text-gold-light transition pt-1 border-t border-gold/15">4. Master Exam Pitfalls</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Article Body -->
+      <main class="lg:col-span-9 space-y-12 leading-relaxed text-[15.5px]">
+
+        <!-- SECTION 1 -->
+        <section id="sec-1" class="scroll-mt-24 space-y-5">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            1. Definition of Diuretics
+          </h2>
+          <ul class="list-disc pl-5 space-y-2.5">
+            <li>
+              <strong class="font-semibold text-charcoal dark:text-white">Diuretics</strong> are pharmacological agents that act directly on the renal tubular epithelium to <strong>increase the rate of urine formation and output</strong>.
+            </li>
+          </ul>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 2 -->
+        <section id="sec-2" class="scroll-mt-24 space-y-8">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            2. Systematic Classification of Diuretics
+          </h2>
+          <p>
+            The most rigorous way to classify diuretics is <strong>anatomically and mechanistically along the nephron</strong>:
+          </p>
+
+          <!-- ASCII Classification Tree -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                                 THE NEPHRON &amp; DIURETIC TARGETS
+                                                │
+   ┌───────────────────────┬────────────────────┼────────────────────┬───────────────────────┐
+   ▼                       ▼                    ▼                    ▼                       ▼
+PROXIMAL TUBULE     LOOP OF HENLE        EARLY DISTAL TUBULE   LATE DISTAL / COLLECTING   GLOMERULAR / LUMINAL
+(PCT)               (Thick Ascending)    (DCT)                 (Principal Cells)          (Whole Tubule)
+   │                       │                    │                    │                       │
+Carbonic Anhydrase  Loop Diuretics       Thiazide Diuretics    Potassium-Sparing          Osmotic Diuretics
+Inhibitors          (Inhibit NKCC2)      (Inhibit NCC)         Diuretics                  (Osmotic Water Draw)
+(e.g., Acetazolamide)(e.g., Furosemide,  (e.g., Bendroflumethi-├─ ENaC Blockers           (e.g., Mannitol)
+             Bumetanide) azide)      │  (Amiloride)  
+                                                               └─ Aldosterone Blockers
+                                                                  (Spironolactone)</pre>
+          </div>
+
+          <!-- Colt-K Mnemonic Box -->
+          <div class="p-4 sm:p-5 rounded-xl border border-gold/30 bg-alabaster dark:bg-charcoal/70 space-y-2">
+            <p class="font-semibold text-gold">Nephron Site Progression: The "Colt-K" Mnemonic:</p>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong>C</strong> – <strong>Carbonic Anhydrase Inhibitors</strong> \(\longrightarrow\) <strong>PCT</strong></li>
+              <li><strong>O</strong> – <strong>Osmotic Diuretics</strong> \(\longrightarrow\) <strong>PCT &amp; Descending Loop</strong></li>
+              <li><strong>L</strong> – <strong>Loop Diuretics</strong> \(\longrightarrow\) <strong>Thick Ascending Limb</strong></li>
+              <li><strong>T</strong> – <strong>Thiazides</strong> \(\longrightarrow\) <strong>Early DCT</strong></li>
+              <li><strong>K</strong> – <strong>K-Sparing (ENaC &amp; Aldosterone blockers)</strong> \(\longrightarrow\) <strong>Late DCT &amp; Collecting Duct</strong></li>
+            </ul>
+          </div>
+
+          <!-- 2A -->
+          <div id="sec-2a" class="scroll-mt-24 space-y-4 pt-2">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              A. Carbonic Anhydrase Inhibitors
+            </h3>
+            <ul class="list-disc pl-5 space-y-3">
+              <li><strong>Anatomical Site of Action:</strong> <strong>Proximal Convoluted Tubule (PCT)</strong> (brush border and cytoplasm of tubular epithelial cells).</li>
+              <li>
+                <strong>Mechanism of Action:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-2">
+                  <li>
+                    Reversibly and non-competitively inhibit the zinc-containing metalloenzyme <strong>carbonic anhydrase (CA)</strong>, which catalyses the reversible hydration of carbon dioxide:
+                    <div class="my-2 overflow-x-auto py-2 px-3 rounded-lg border border-gold/20 bg-alabaster dark:bg-charcoal/60 text-center">
+                      \[\text{CO}_2 + \text{H}_2\text{O} \xrightleftharpoons{\quad\text{CA}\quad} \text{H}_2\text{CO}_3 \xrightleftharpoons{\quad} \text{H}^+ + \text{HCO}_3^-\]
+                    </div>
+                  </li>
+                  <li>Inhibition of CA within the tubular lumen and cytoplasm halts the generation of intracellular <strong>\(\text{H}^+\) ions</strong>, depriving the apical \(\text{Na}^+/\text{H}^+\) antiporter (NHE3) of hydrogen ions to exchange for luminal sodium.</li>
+                  <li>As a consequence, <strong>bicarbonate (\(\text{HCO}_3^-\)) reabsorption is abolished</strong>, leading to renal loss of \(\text{HCO}_3^-\), \(\text{Na}^+\), and water.</li>
+                  <li><strong>Self-Limiting Efficacy:</strong> As systemic metabolic acidosis develops and filtered bicarbonate loads fall, the diuretic efficacy rapidly declines.</li>
+                </ul>
+              </li>
+              <li><strong>Example:</strong> <strong>Acetazolamide</strong> (oral and parenteral formulations).</li>
+              <li>
+                <strong>Side Effects:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Biochemical / Acid-Base:</strong> <strong>Hyperchloraemic normal-anion-gap metabolic acidosis</strong> (due to urinary bicarbonate wasting) accompanied by an <strong>alkaline urine</strong> (\(\text{pH } &gt; 7.5\text{–}8.0\)).</li>
+                  <li><strong>Electrolyte:</strong> <strong>Hypokalaemia</strong> (increased distal sodium delivery accelerates distal \(\text{Na}^+/\text{K}^+\) exchange).</li>
+                  <li><strong>Renal / Metabolic:</strong> Increased precipitation of calcium phosphate renal calculi (due to alkaline urine); drowsiness, paresthesias, and hypersensitivity reactions in sulfonamide-allergic individuals.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 2B -->
+          <div id="sec-2b" class="scroll-mt-24 space-y-4 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              B. Osmotic Diuretics
+            </h3>
+            <ul class="list-disc pl-5 space-y-3">
+              <li><strong>Anatomical Site of Action:</strong> Primarily the <strong>Proximal Convoluted Tubule (PCT)</strong> and the <strong>Thin Descending Limb of the Loop of Henle</strong> (water-permeable segments).</li>
+              <li>
+                <strong>Mechanism of Action:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Low-molecular-weight, pharmacologically inert polyhydric alcohol molecules that are <strong>freely filtered across the glomerulus and undergo essentially zero tubular reabsorption</strong>.</li>
+                  <li>Within the tubular lumen, they exert a powerful <strong>colligative osmotic force</strong> that opposes passive water reabsorption.</li>
+                  <li>By washing large volumes of fluid rapidly through the Loop of Henle, they dilute medullary hypertonicity and <strong>disrupt the renal counter-current multiplier mechanism</strong>, reducing passive water reabsorption from the medullary collecting ducts.</li>
+                </ul>
+              </li>
+              <li><strong>Example:</strong> <strong>Mannitol</strong> (administered as a 10% or 20% IV hypertonic solution).</li>
+              <li>
+                <strong>Side Effects:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Cardiovascular (The Biphasic Fluid Threat):</strong> Immediately upon IV infusion, hypertonic mannitol extracts water from the intracellular space into the vascular compartment, causing <strong>acute intravascular volume expansion and hypervolaemia</strong>. In patients with impaired left ventricular function or congestive cardiac failure, this can precipitate <strong>acute fulminant pulmonary oedema</strong>.</li>
+                  <li><strong>Electrolytic:</strong> Initial <strong>dilutional hyponatraemia</strong>, followed by severe <strong>hypernatraemia and dehydration</strong> once profound water-predominant diuresis ensues.</li>
+                  <li><strong>Renal Failure:</strong> If cumulative dosing drives plasma osmolality <strong>\(&gt; 320\text{ mOsm/kg}\)</strong>, mannitol can induce acute intrarenal vasoconstriction and <strong>osmotic nephrosis / acute kidney injury</strong>.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 2C -->
+          <div id="sec-2c" class="scroll-mt-24 space-y-4 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              C. Loop Diuretics (High-Ceiling Diuretics)
+            </h3>
+            <ul class="list-disc pl-5 space-y-3">
+              <li><strong>Anatomical Site of Action:</strong> <strong>Thick Ascending Limb (TAL) of the Loop of Henle</strong> (luminal surface).</li>
+              <li>
+                <strong>Mechanism of Action:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Act on the luminal side of the epithelial cell to reversibly bind and inhibit the <strong>\(\text{Na}^+\text{-K}^+\text{-2Cl}^-\) co-transporter (NKCC2 isoform)</strong>.</li>
+                  <li>Under normal physiology, the TAL reabsorbs <strong>20% to 25% of the filtered sodium load</strong>; blocking NKCC2 produces a massive, high-ceiling natriuresis.</li>
+                  <li><strong>Disruption of Medullary Interstitial Tonicity:</strong> Because the TAL is impermeable to water, solute transport by NKCC2 normally generates the hypertonic medullary gradient required for the <strong>counter-current multiplier system</strong>. Loop diuretics abolish this medullary hypertonicity, rendering the collecting duct incapable of concentrating urine even in the presence of maximal ADH (vasopressin).</li>
+                  <li><strong>Abolition of Lumen-Positive Transepithelial Potential:</strong> Potassium back-leak via apical ROMK channels normally generates an electrogenic <strong>lumen-positive potential difference (~+10 mV)</strong>, driving the paracellular reabsorption of divalent cations (\(\text{Ca}^{2+}\) and \(\text{Mg}^{2+}\)). NKCC2 blockade eliminates this positive potential, causing marked urinary excretion of calcium and magnesium.</li>
+                  <li><strong>Vascular Effect:</strong> Intravenous loop diuretics stimulate renal and systemic prostaglandin synthesis (\(\text{PGI}_2/\text{PGE}_2\)), causing <strong>acute systemic venodilation and reduced cardiac preload</strong> within 5 to 15 minutes, improving pulmonary oedema <strong>prior to the onset of diuresis</strong>.</li>
+                </ul>
+              </li>
+              <li><strong>Examples:</strong> <strong>Furosemide (Frusemide)</strong>, <strong>Bumetanide</strong>, <strong>Torsemide</strong>, <strong>Ethacrynic acid</strong> (phenoxyacetic acid derivative lacking a sulfonamide group, safe in severe sulfa allergy).</li>
+              <li>
+                <strong>Side Effects:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Biochemical / Electrolyte:</strong> <strong>Hypokalaemia, hyponatraemia, hypomagnesaemia, and hypocalcaemia</strong>. (Contrast with thiazides: <strong>loops cause hypocalcaemia</strong>).</li>
+                  <li><strong>Acid-Base:</strong> <strong>Hypochloraemic metabolic alkalosis</strong> (driven by distal \(\text{H}^+\) secretion and volume-contraction alkalosis).</li>
+                  <li><strong>Ototoxicity:</strong> Dose-dependent, sensorineural hearing loss, tinnitus, and vertigo caused by inhibition of the NKCC1 transporter isoform in the stria vascularis of the inner ear; risk increases with rapid IV injection (&gt;4 mg/min), high doses, renal failure, and co-administration with <strong>aminoglycosides</strong>.</li>
+                  <li><strong>Metabolic:</strong> <strong>Hyperuricaemia</strong> (competition with uric acid for proximal organic acid secretory transporters) which may precipitate gout, and mild hyperglycaemia.</li>
+                </ul>
+              </li>
+            </ul>
+
+            <!-- OH DANG Mnemonic Box -->
+            <div class="p-4 sm:p-5 rounded-xl border border-gold/30 bg-alabaster dark:bg-charcoal/70 space-y-2">
+              <p class="font-semibold text-gold">Loop Diuretic Toxicity: The "OH DANG" Mnemonic:</p>
+              <ul class="list-disc pl-5 space-y-1">
+                <li><strong>O</strong> – <strong>Ototoxicity</strong></li>
+                <li><strong>H</strong> – <strong>Hypokalaemia &amp; Hypocalcaemia</strong></li>
+                <li><strong>D</strong> – <strong>Dehydration / hypotension</strong></li>
+                <li><strong>A</strong> – <strong>Allergies</strong> (sulfa cross-reactivity)</li>
+                <li><strong>N</strong> – <strong>Nephritis</strong> (interstitial)</li>
+                <li><strong>G</strong> – <strong>Gout</strong> (hyperuricaemia)</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2D -->
+          <div id="sec-2d" class="scroll-mt-24 space-y-4 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              D. Thiazide and Thiazide-Like Diuretics
+            </h3>
+            <ul class="list-disc pl-5 space-y-3">
+              <li><strong>Anatomical Site of Action:</strong> <strong>Early Distal Convoluted Tubule (DCT)</strong>.</li>
+              <li>
+                <strong>Mechanism of Action:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Competitively inhibit the electroneutral <strong>\(\text{Na}^+\text{-Cl}^-\) co-transporter (NCC)</strong> located on the apical luminal membrane of DCT epithelial cells.</li>
+                  <li>Normally, the DCT reabsorbs <strong>5% to 8% of the filtered sodium load</strong>; thus, thiazides are classified as moderately potent diuretics.</li>
+                  <li><strong>Calcium Conservation:</strong> In stark contrast to loop diuretics, thiazides <strong>decrease renal calcium excretion, causing hypercalcaemia</strong>. Lowering intracellular sodium enhances basolateral \(3\text{Na}^+/\text{Ca}^{2+}\) exchange, accelerating passive apical calcium influx through TRPV5 channels.</li>
+                  <li><strong>Antihypertensive Action:</strong> Chronic blood pressure reduction is mediated not only by initial plasma volume contraction but by a sustained <strong>reduction in systemic vascular resistance (SVR)</strong> via direct vasodilation of vascular smooth muscle.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Examples:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                  <li><strong>True Thiazides (Benzothiadiazines):</strong> <strong>Bendroflumethiazide</strong>, <strong>Hydrochlorothiazide (HCTZ)</strong>, <strong>Chlorothiazide</strong>.</li>
+                  <li><strong>Thiazide-Like Diuretics:</strong> <strong>Metolazone</strong> (highly synergistic with loop diuretics in refractory oedema), <strong>Indapamide</strong>, <strong>Chlortalidone</strong>.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Side Effects:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Biochemical:</strong> Hypokalaemia, hyponatraemia, hypochloraemic metabolic alkalosis, and hypomagnesaemia.</li>
+                  <li><strong>Calcium Divergence:</strong> <strong>Hypercalcaemia</strong>.</li>
+                  <li><strong>Metabolic Disturbance:</strong> <strong>Hyperglycaemia</strong> (blunted insulin release from pancreatic beta cells due to hypokalaemia, coupled with enhanced glycogenolysis); <strong>hyperuricaemia and clinical gout</strong>; and <strong>dyslipidaemia</strong> (elevated plasma LDL cholesterol and triglycerides).</li>
+                  <li><strong>Miscellaneous:</strong> Erectile dysfunction / impotence, blood dyscrasias, photosensitivity, and acute pancreatitis.</li>
+                </ul>
+              </li>
+            </ul>
+
+            <!-- Hyper GLUC Mnemonic Box -->
+            <div class="p-4 sm:p-5 rounded-xl border border-gold/30 bg-alabaster dark:bg-charcoal/70 space-y-2">
+              <p class="font-semibold text-gold">Thiazide Metabolic Complications: The "Hyper GLUC" Mnemonic:</p>
+              <ul class="list-disc pl-5 space-y-1">
+                <li><strong>Hyper</strong> – <strong>Glycaemia</strong> (impaired insulin release)</li>
+                <li><strong>Hyper</strong> – <strong>Lipidaemia</strong> (elevated cholesterol &amp; triglycerides)</li>
+                <li><strong>Hyper</strong> – <strong>Uricaemia</strong> (precipitates gout)</li>
+                <li><strong>Hyper</strong> – <strong>Calcaemia</strong> (increased distal \(\text{Ca}^{2+}\) reabsorption)</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2E -->
+          <div id="sec-2e" class="scroll-mt-24 space-y-6 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              E. Potassium-Sparing Diuretics
+            </h3>
+            <p>
+              Divided into direct channel blockers and mineralocorticoid receptor antagonists:
+            </p>
+
+            <!-- 1. ENaC -->
+            <div class="space-y-2.5">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                1. Epithelial Sodium Channel (ENaC) Blockers
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Anatomical Site of Action:</strong> <strong>Late Distal Convoluted Tubule and Cortical Collecting Duct (CCD)</strong> (apical membrane of Principal Cells).</li>
+                <li>
+                  <strong>Mechanism of Action:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li>Directly and competitively plug the pore of the <strong>apical Epithelial Sodium Channel (ENaC)</strong>, independent of aldosterone presence.</li>
+                    <li>Normally, sodium entry through ENaC creates a <strong>lumen-negative transepithelial potential difference (-10 to -20 mV)</strong> that provides the primary electrical driving force for <strong>potassium (\(\text{K}^+\)) and hydrogen (\(\text{H}^+\)) excretion</strong> into the tubular lumen via apical ROMK channels and intercalated cells.</li>
+                    <li>ENaC blockade eliminates this lumen-negative voltage, inhibiting potassium and hydrogen excretion, while causing mild natriuresis.</li>
+                  </ul>
+                </li>
+                <li><strong>Examples:</strong> <strong>Amiloride</strong>, <strong>Triamterene</strong>.</li>
+                <li><strong>Side Effects:</strong> <strong>Hyperkalaemia</strong> (potentiated if administered with ACE inhibitors, ARBs, or NSAIDs) and <strong>hyperchloraemic metabolic acidosis</strong>.</li>
+              </ul>
+            </div>
+
+            <!-- 2. Aldosterone -->
+            <div class="space-y-2.5 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                2. Aldosterone Receptor Antagonists (Mineralocorticoid Receptor Antagonists - MRAs)
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Anatomical Site of Action:</strong> <strong>Late Distal Convoluted Tubule and Cortical Collecting Duct</strong> (cytosol and nucleus of Principal Cells).</li>
+                <li>
+                  <strong>Mechanism of Action:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li>Act as competitive antagonists at the <strong>intracellular cytosolic mineralocorticoid receptor (MR)</strong>.</li>
+                    <li>Normally, aldosterone diffuses across basolateral membranes, binds MR, translocates to the nucleus, and induces transcription of <strong>Aldosterone-Induced Proteins (AIPs)</strong> that upregulate apical ENaC expression and activate basolateral \(\text{Na}^+/\text{K}^+\) ATPase pumps.</li>
+                    <li>MR antagonists prevent AIP transcription, inhibiting sodium reabsorption and potassium secretion.</li>
+                    <li><strong>Delayed Onset:</strong> Because efficacy depends on nuclear genomic transcription and the degradation of pre-existing channel proteins, <strong>the clinical diuretic onset requires 24 to 72 hours (3–4 days to establish)</strong>.</li>
+                  </ul>
+                </li>
+                <li><strong>Examples:</strong> <strong>Spironolactone</strong> (steroid derivative; active metabolite canrenone), <strong>Eplerenone</strong> (selective MRA with low androgen-receptor affinity).</li>
+                <li>
+                  <strong>Side Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Hyperkalaemia</strong> and hyperchloraemic metabolic acidosis.</li>
+                    <li><strong>Endocrine Off-Target Actions (Spironolactone):</strong> Antagonism at peripheral androgen receptors and inhibition of steroidogenesis leads to <strong>painful gynaecomastia, testicular atrophy, impotence in males, and menstrual irregularities in females</strong>. (Eplerenone avoids these anti-androgenic effects).</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2F -->
+          <div id="sec-2f" class="scroll-mt-24 space-y-4 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              F. Sodium-Glucose Co-Transporter 2 (SGLT2) Inhibitors (Gliflozins)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2.5">
+              <li><strong>Anatomical Site of Action:</strong> Early S1/S2 segments of the <strong>Proximal Convoluted Tubule (PCT)</strong>.</li>
+              <li>
+                <strong>Mechanism of Action:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Competitively inhibit the high-capacity, low-affinity <strong>SGLT2 transporter</strong>, which is normally responsible for <strong>~90% of renal tubular glucose reabsorption</strong>.</li>
+                  <li>Inhibiting SGLT2 promotes daily urinary loss of <strong>50 to 80 grams of glucose</strong>, producing mild osmotic diuresis, natriuresis, and blood pressure reduction.</li>
+                </ul>
+              </li>
+              <li><strong>Examples:</strong> <strong>Dapagliflozin</strong>, <strong>Empagliflozin</strong>, <strong>Canagliflozin</strong>.</li>
+              <li><strong>Side Effects:</strong> Mycotic genital infections, volume depletion, and <strong>Euglycaemic Diabetic Ketoacidosis (EDKA)</strong> (a critical life-threatening perioperative risk triggered by fasting and surgical stress).</li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 3 -->
+        <section id="sec-3" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            3. Master Comparison Matrix of Diuretic Classes
+          </h2>
+
+          <div class="overflow-x-auto rounded-xl border border-gold/25">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-charcoal text-gold border-b border-gold/30">
+                  <th class="p-3.5 font-semibold">Diuretic Class</th>
+                  <th class="p-3.5 font-semibold">Prototype Drug</th>
+                  <th class="p-3.5 font-semibold">Anatomical Site of Action</th>
+                  <th class="p-3.5 font-semibold">Molecular Target / Transporter</th>
+                  <th class="p-3.5 font-semibold">Relative Efficacy</th>
+                  <th class="p-3.5 font-semibold">Effect on Urinary \(\text{K}^+\)</th>
+                  <th class="p-3.5 font-semibold">Effect on Urinary \(\text{Ca}^{2+}\)</th>
+                  <th class="p-3.5 font-semibold">Systemic Acid-Base Disturbance</th>
+                  <th class="p-3.5 font-semibold">Major Clinical Side Effects</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gold/15 bg-alabaster/50 dark:bg-charcoal/40">
+                <tr>
+                  <td class="p-3.5 font-semibold">Carbonic Anhydrase Inhibitor</td>
+                  <td class="p-3.5">Acetazolamide</td>
+                  <td class="p-3.5">Proximal Tubule (PCT)</td>
+                  <td class="p-3.5">Carbonic Anhydrase (CA II &amp; IV)</td>
+                  <td class="p-3.5">Low (2–3%)</td>
+                  <td class="p-3.5">\(\uparrow\) Loss</td>
+                  <td class="p-3.5">Variable</td>
+                  <td class="p-3.5">Hyperchloraemic Metabolic Acidosis</td>
+                  <td class="p-3.5">Drowsiness, urinary stones, sulfa allergy</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Osmotic Diuretic</td>
+                  <td class="p-3.5">Mannitol</td>
+                  <td class="p-3.5">PCT &amp; Descending Loop of Henle</td>
+                  <td class="p-3.5">Luminal Osmolality (Non-reabsorbed)</td>
+                  <td class="p-3.5">Moderate</td>
+                  <td class="p-3.5">\(\uparrow\) Loss</td>
+                  <td class="p-3.5">\(\uparrow\) Loss</td>
+                  <td class="p-3.5">Minimal</td>
+                  <td class="p-3.5">Initial pulmonary oedema / volume overload, osmotic nephrosis</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Loop Diuretic</td>
+                  <td class="p-3.5">Furosemide</td>
+                  <td class="p-3.5">Thick Ascending Limb (TAL)</td>
+                  <td class="p-3.5"><strong>NKCC2</strong> (\(\text{Na}^+\text{-K}^+\text{-2Cl}^-\) co-transporter)</td>
+                  <td class="p-3.5 font-semibold text-gold">High ("High-Ceiling", 20–25%)</td>
+                  <td class="p-3.5">\(\uparrow\uparrow\) Loss</td>
+                  <td class="p-3.5">\(\uparrow\) Loss (Hypocalcaemia)</td>
+                  <td class="p-3.5">Hypochloraemic Metabolic Alkalosis</td>
+                  <td class="p-3.5">Ototoxicity, hypokalaemia, gout, pre-diuretic preload drop</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Thiazide Diuretic</td>
+                  <td class="p-3.5">Bendroflumethiazide</td>
+                  <td class="p-3.5">Early Distal Tubule (DCT)</td>
+                  <td class="p-3.5"><strong>NCC</strong> (\(\text{Na}^+\text{-Cl}^-\) co-transporter)</td>
+                  <td class="p-3.5">Moderate (5–8%)</td>
+                  <td class="p-3.5">\(\uparrow\) Loss</td>
+                  <td class="p-3.5">\(\downarrow\) Loss (Hypercalcaemia)</td>
+                  <td class="p-3.5">Hypochloraemic Metabolic Alkalosis</td>
+                  <td class="p-3.5">Impaired glucose tolerance, hyperuricaemia / gout, hyponatraemia</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">ENaC Blocker</td>
+                  <td class="p-3.5">Amiloride</td>
+                  <td class="p-3.5">Late DCT &amp; Cortical Collecting Duct</td>
+                  <td class="p-3.5"><strong>ENaC</strong> (Epithelial Sodium Channel)</td>
+                  <td class="p-3.5">Weak (2–3%)</td>
+                  <td class="p-3.5">\(\downarrow\) Loss (K+ Sparing)</td>
+                  <td class="p-3.5">\(\downarrow\) Loss</td>
+                  <td class="p-3.5">Hyperchloraemic Metabolic Acidosis</td>
+                  <td class="p-3.5"><strong>Hyperkalaemia</strong> (lethal arrhythmias)</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Aldosterone Antagonist</td>
+                  <td class="p-3.5">Spironolactone</td>
+                  <td class="p-3.5">Late DCT &amp; Cortical Collecting Duct</td>
+                  <td class="p-3.5">Cytosolic Mineralocorticoid Receptor</td>
+                  <td class="p-3.5">Weak (1–2%)</td>
+                  <td class="p-3.5">\(\downarrow\) Loss (K+ Sparing)</td>
+                  <td class="p-3.5">\(\downarrow\) Loss</td>
+                  <td class="p-3.5">Hyperchloraemic Metabolic Acidosis</td>
+                  <td class="p-3.5">Hyperkalaemia, <strong>gynaecomastia / anti-androgenic effects</strong></td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">SGLT2 Inhibitor</td>
+                  <td class="p-3.5">Dapagliflozin</td>
+                  <td class="p-3.5">Proximal Tubule (S1/S2 PCT)</td>
+                  <td class="p-3.5">SGLT2 (\(\text{Na}^+\)-Glucose Co-transporter)</td>
+                  <td class="p-3.5">Mild</td>
+                  <td class="p-3.5">Minimal</td>
+                  <td class="p-3.5">Minimal</td>
+                  <td class="p-3.5">Euglycaemic Ketoacidosis</td>
+                  <td class="p-3.5">Genital mycotic infections, <strong>Euglycaemic DKA</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 4: MASTER EXAM PITFALLS -->
+        <section id="sec-4" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            4. Master Exam Pitfalls &amp; Examiner Tips Summary
+          </h2>
+
+          <!-- Pitfall 1 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 1: Claiming Osmotic Diuretics Act at the Glomerulus
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Fatal Mistake:</strong>, examiners explicitly noted: "A few candidates made mistake in stating osmotic diuretic site of action is at the glomerulus."</li>
+              <li><strong>The Absolute Truth:</strong> Mannitol is <strong>freely filtered across the glomerulus</strong>, but the glomerulus is an ultrafiltration barrier, not a site of water reabsorption. Mannitol's <strong>site of action is tubular: primarily the proximal convoluted tubule and descending limb of the loop of Henle</strong>, where it exerts its intraluminal osmotic pull against water reabsorption.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 2 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 2: Confusing Calcium Handling Between Loop and Thiazide Diuretics
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Candidates often state that all diuretics waste electrolytes equally, grouping loop diuretics and thiazides together as causing hypocalcaemia.</li>
+              <li>
+                <strong>The Full-Mark Distinction:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Loop Diuretics cause HYPOCALCAEMIA:</strong> NKCC2 inhibition abolishes the lumen-positive potential (~+10 mV), eliminating the electrical gradient required to push \(\text{Ca}^{2+}\) and \(\text{Mg}^{2+}\) paracellularly back into blood. (Hence, furosemide is used in treating symptomatic hypercalcaemia).</li>
+                  <li><strong>Thiazide Diuretics cause HYPERCALCAEMIA:</strong> NCC inhibition lowers intracellular sodium, stimulating basolateral \(\text{Na}^+/\text{Ca}^{2+}\) exchange and driving apical \(\text{Ca}^{2+}\) reabsorption.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 3 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 3: Failing to Name Specific Transporters and Co-Transporters
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Examiners' Feedback:</strong> Candidates lose easy marks by vaguely stating "inhibits sodium exchange".</li>
+              <li>
+                <strong>Precision Required:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Loop diuretics:</strong> Specify <strong>NKCC2</strong> (\(\text{Na}^+\text{-K}^+\text{-2Cl}^-\) co-transporter) in the <strong>thick ascending limb</strong>.</li>
+                  <li><strong>Thiazides:</strong> Specify <strong>NCC</strong> (electroneutral \(\text{Na}^+\text{-Cl}^-\) co-transporter) in the <strong>early distal convoluted tubule</strong>.</li>
+                  <li><strong>Amiloride:</strong> Specify <strong>ENaC</strong> (epithelial sodium channel) in the <strong>late DCT and collecting duct</strong>.</li>
+                  <li><strong>Spironolactone:</strong> Specify <strong>cytosolic mineralocorticoid receptor (MR)</strong>.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 4 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 4: Overlooking the Pre-Diuretic Vascular Action of Furosemide
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The High-Yield Clinical Concept:</strong> When intravenous furosemide is administered in acute cardiogenic pulmonary oedema, dyspnoea and pulmonary congestion improve within <strong>5 to 10 minutes</strong>—well before any measurable increase in urine output occurs. Candidates must explain that this is mediated by <strong>prostaglandin-dependent systemic and pulmonary venodilation</strong>, acutely reducing right- and left-ventricular preload.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 5 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 5: Misunderstanding Mannitol's Cardiovascular Dynamics
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Describing mannitol as immediately reducing total blood volume.</li>
+              <li><strong>The Truth:</strong> Mannitol is hypertonic. Its initial effect is to <strong>expand intravascular volume by drawing fluid from the intracellular and interstitial compartments</strong>. In a patient with congestive cardiac failure, this acute preload surge can precipitate catastrophic pulmonary oedema. Diuresis and volume contraction occur only secondarily after glomerular filtration.</li>
+            </ul>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Minimalist Academic Footer -->
+  <footer class="border-t border-gold/20 bg-alabaster dark:bg-charcoal/40 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slatewarm-light dark:text-slatewarm-dark">
+      <div class="font-serif text-sm text-charcoal dark:text-white">
+        Dr. Anam’s Anaesthesiology Notes
+      </div>
+      <p>Intended for postgraduate medical education and exam preparation.</p>
+      <p>© 2026 Dr. Anam’s Anaesthesiology Notes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Light / Dark Mode Script -->
+  <script>
+    const html = document.documentElement;
+    const toggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeLabel = document.getElementById('theme-label');
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        html.classList.remove('dark');
+        themeIcon.textContent = '🌙';
+        themeLabel.textContent = 'Dark Mode';
+      } else {
+        html.classList.add('dark');
+        themeIcon.textContent = '☀️';
+        themeLabel.textContent = 'Light Mode';
+      }
+      localStorage.setItem('dr-anam-theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('dr-anam-theme') || 'dark';
+    applyTheme(savedTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      const nextTheme = html.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(nextTheme);
+    });
+  </script>
+</body>
+</html>
+
+```

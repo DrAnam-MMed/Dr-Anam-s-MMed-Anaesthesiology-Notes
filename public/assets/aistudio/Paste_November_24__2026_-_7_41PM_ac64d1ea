@@ -1,0 +1,864 @@
+Here is a complete, standalone HTML page (`local-anaesthetics.html`) built in the exact luxury design language of **Dr. Anam’s Anaesthesiology Notes** (`#D59F0F` Gold, `#0D0804` Obsidian, `#231F20` Charcoal, `#FFFFFF` White), featuring a **Light/Dark Mode toggle**, a **sticky Table of Contents**, **KaTeX math rendering**, styled clinical callout boxes, and responsive medical tables—with **100% of your text preserved verbatim**.
+
+Save the code below as `local-anaesthetics.html` and open it in any web browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Anaesthetics | Dr. Anam’s Anaesthesiology Notes</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '\\[', right: '\\]', display: true},
+        {left: '\\(', right: '\\)', display: false}
+      ]
+    });"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#D59F0F',
+              light: '#E5B83B',
+              muted: 'rgba(213, 159, 15, 0.25)',
+            },
+            obsidian: '#0D0804',
+            charcoal: '#231F20',
+            alabaster: '#F8F7F4',
+            slatewarm: {
+              dark: '#A39E93',
+              light: '#5C5852',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(213, 159, 15, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(213, 159, 15, 0.65);
+    }
+
+    /* Subtle Heritage Gold Pattern Divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(213, 159, 15, 0.45), transparent);
+    }
+
+    /* KaTeX dark mode polish */
+    .dark .katex {
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-charcoal dark:bg-obsidian dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-gold/30 selection:text-gold">
+
+  <!-- Sticky Glassmorphic Navigation Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-obsidian/85 border-b border-gold/25 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Left: Brand & Breadcrumb -->
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="#" class="flex items-center gap-2.5 group shrink-0">
+          <div class="w-9 h-9 rounded-full border border-gold/60 bg-charcoal flex items-center justify-center shadow-sm group-hover:border-gold transition">
+            <span class="font-serif text-gold font-bold text-sm">DA</span>
+          </div>
+          <span class="font-serif font-semibold text-base sm:text-lg tracking-tight text-charcoal dark:text-white">
+            Dr. Anam’s Notes
+          </span>
+        </a>
+        <span class="hidden md:inline text-gold/50">/</span>
+        <nav class="hidden md:flex items-center gap-2 text-xs uppercase tracking-widest font-medium text-slatewarm-light dark:text-slatewarm-dark truncate">
+          <a href="#" class="hover:text-gold transition">Pharmacology</a>
+          <span class="text-gold/50">/</span>
+          <span class="text-gold">Local Anaesthetics</span>
+        </nav>
+      </div>
+
+      <!-- Right: Theme Toggle -->
+      <div class="flex items-center gap-3">
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle Light and Dark Mode"
+          class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold/35 bg-alabaster dark:bg-charcoal text-xs font-medium text-charcoal dark:text-white hover:border-gold transition"
+        >
+          <span id="theme-icon" class="text-gold text-sm">☀️</span>
+          <span id="theme-label" class="hidden sm:inline">Light Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Page Header -->
+  <section class="relative overflow-hidden border-b border-gold/20 bg-alabaster dark:bg-charcoal/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/35 bg-gold/10 text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-4">
+        Pharmacology • Master of Medicine (Anaesthesiology)
+      </div>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-charcoal dark:text-white">
+        Local Anaesthetics
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slatewarm-light dark:text-slatewarm-dark max-w-2xl">
+        Pharmacology, Structure-Activity Relationship, Mechanism of Action, Systemic Toxicity (LAST), and PK/PD Reference.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content Grid -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10">
+
+      <!-- Sticky Sidebar Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-3">
+        <div class="sticky top-24 p-5 rounded-2xl border border-gold/20 bg-alabaster/70 dark:bg-charcoal/60">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-4">
+            On This Page
+          </p>
+          <nav class="space-y-2.5 text-sm">
+            <a href="#sec-1" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">1. Definition</a>
+            <a href="#sec-2" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">2. Classification &amp; Differences</a>
+            <a href="#sec-3" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">3. Structure-Activity Relationship</a>
+            <a href="#sec-4" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">4. Mechanism of Action</a>
+            <a href="#sec-5" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">5. Factors Affecting Activity</a>
+            <a href="#sec-6" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">6. Systemic Toxicity (LAST)</a>
+            <a href="#sec-7" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">7. Master Comparison Table</a>
+            <a href="#sec-pitfalls" class="block text-gold font-medium hover:text-gold-light transition pt-1 border-t border-gold/15">💡 Master Exam Pitfalls</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Article Body -->
+      <main class="lg:col-span-9 space-y-12 leading-relaxed text-[15.5px]">
+
+        <!-- SECTION 1 -->
+        <section id="sec-1" class="scroll-mt-24 space-y-5">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            1. Definition
+          </h2>
+          <p>
+            A <strong class="font-semibold text-charcoal dark:text-white">local anaesthetic (LA)</strong> is a chemical agent that produces a <strong class="font-semibold text-charcoal dark:text-white">reversible loss of sensation and conduction blockade</strong> of nerve impulses along central or peripheral neural pathways in a circumscribed region of the body, <strong class="font-semibold text-charcoal dark:text-white">without loss of consciousness</strong> or permanent structural damage to the nerve fibres.
+          </p>
+          <div class="p-4 sm:p-5 rounded-xl border-l-4 border-gold bg-gold/10 dark:bg-gold/10 text-charcoal dark:text-white">
+            <p><strong class="text-gold">💡 Examiner Tip:</strong> When defining local anaesthetics in an exam, the words <strong>"reversible"</strong> and <strong>"without loss of consciousness"</strong> are non-negotiable. Omitting "reversible" loses immediate definition marks across all major Royal College and Master of Medicine examination boards.</p>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 2 -->
+        <section id="sec-2" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            2. Classification and Important Differences Between Groups
+          </h2>
+          <p>
+            Local anaesthetic molecules are classified based on the nature of their <strong>intermediate linkage chain</strong> into two distinct pharmacological classes: <strong>Amino-Esters</strong> and <strong>Amino-Amides</strong>.
+          </p>
+
+          <!-- ASCII Diagram -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                                  LOCAL ANAESTHETICS
+                                          │
+                  ┌───────────────────────┴───────────────────────┐
+                  ▼                                               ▼
+            AMINO-ESTERS                                    AMINO-AMIDES
+         (-COO- Ester link)                             (-NHCO- Amide link)
+                  │                                               │
+   ┌──────────────┼──────────────┐                 ┌──────────────┼──────────────┐
+   ▼              ▼              ▼                 ▼              ▼              ▼
+Procaine     Tetracaine       Cocaine          Lidocaine      Bupivacaine    Ropivacaine
+Chloroprocaine Benzocaine                      Prilocaine     Mepivacaine    Levobupivacaine</pre>
+          </div>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">
+            A. Fundamental Differences Between Amino-Esters and Amino-Amides
+          </h3>
+
+          <div class="overflow-x-auto rounded-xl border border-gold/25">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="bg-charcoal text-gold border-b border-gold/30">
+                  <th class="p-3.5 font-semibold">Feature</th>
+                  <th class="p-3.5 font-semibold">Amino-Esters</th>
+                  <th class="p-3.5 font-semibold">Amino-Amides</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gold/15 bg-alabaster/50 dark:bg-charcoal/40">
+                <tr>
+                  <td class="p-3.5 font-semibold">Chemical Linkage</td>
+                  <td class="p-3.5">Ester bond (\(-\text{COO}-\))</td>
+                  <td class="p-3.5">Amide bond (\(-\text{NHCO}-\))</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Stability in Solution</td>
+                  <td class="p-3.5">Unstable; short shelf-life; heat-sensitive (cannot be autoclaved)</td>
+                  <td class="p-3.5">Highly stable; shelf-life up to <strong>2 years</strong>; resistant to heat/autoclaving</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Metabolic Pathway</td>
+                  <td class="p-3.5">Rapid hydrolysis by <strong>plasma pseudocholinesterase (butyrylcholinesterase)</strong>; organ-independent</td>
+                  <td class="p-3.5">Slower <strong>hepatic microsomal CYP450</strong> degradation (N-dealkylation &amp; hydroxylation)</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Elimination Half-life</td>
+                  <td class="p-3.5"><strong>Very short</strong> (e.g., chloroprocaine \(t_{1/2} \approx 7\text{ mins}\))</td>
+                  <td class="p-3.5"><strong>Intermediate to long</strong> (e.g., lidocaine 90–120 mins; bupivacaine 160–210 mins)</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Allergenic Potential</td>
+                  <td class="p-3.5">Significantly higher; metabolised to <strong>para-aminobenzoic acid (PABA)</strong></td>
+                  <td class="p-3.5"><strong>Extremely rare</strong> (&lt;1%); reactions are usually due to preservatives (methylparaben)</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Systemic Toxicity Risk</td>
+                  <td class="p-3.5">Lower accumulation risk due to rapid plasma clearance</td>
+                  <td class="p-3.5">Higher risk of <strong>cumulative toxicity</strong> in hepatic failure or low cardiac output states</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-xl border border-gold/30 bg-alabaster dark:bg-charcoal/70 space-y-2">
+            <p class="font-semibold text-gold">🧠 Mnemonic for Identification:</p>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong>Amides</strong> have an <strong>"i"</strong> before the <strong>"caine"</strong> (e.g., Lidocaine, Bupivacaine, Ropivacaine, Prilocaine).</li>
+              <li><strong>Esters</strong> have <strong>no "i"</strong> before the <strong>"caine"</strong> (e.g., Procaine, Tetracaine, Chloroprocaine, Benzocaine, Cocaine). <em>(Exception: Amethocaine is an alternative name for tetracaine).</em></li>
+            </ul>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-xl border-l-4 border-gold bg-gold/10">
+            <p><strong class="text-gold">💡 High-Yield Caveat (Cocaine):</strong> Cocaine is an ester, but unlike other esters, it undergoes significant <strong>hepatic metabolism</strong> in addition to plasma esterase hydrolysis. Furthermore, it is the only local anaesthetic that is a <strong>pure vasoconstrictor</strong> due to its inhibition of neuronal uptake-1 of noradrenaline and dopamine.</p>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 3 -->
+        <section id="sec-3" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            3. Structure-Activity Relationship (SAR)
+          </h2>
+          <p>
+            The typical local anaesthetic molecule possesses an <strong>amphiphilic tripartite architecture</strong>:
+          </p>
+
+          <div class="overflow-x-auto py-3 px-4 rounded-xl border border-gold/20 bg-alabaster dark:bg-charcoal/60 text-center">
+            \[\mathbf{\text{Lipophilic Aromatic Ring}} \quad \boldsymbol{-} \quad \mathbf{\text{Intermediate Hydrocarbon Chain}} \quad \boldsymbol{-} \quad \mathbf{\text{Hydrophilic Tertiary Amine}}\]
+          </div>
+
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">  [ Aromatic Ring ] ────────── [ Intermediate Chain ] ────────── [ Tertiary Amine ]
+   (Lipophilic Head)           (-COO- or -NHCO- Link)            (Hydrophilic Tail)
+          │                               │                              │
+          ▼                               ▼                              ▼
+ Determines Potency &amp;           Determines Class &amp;              Determines Ionisation,
+ Membrane Penetration             Metabolic Pathway                pKa &amp; Na⁺ Channel Block</pre>
+          </div>
+
+          <ol class="list-decimal pl-5 space-y-4">
+            <li>
+              <strong>The Lipophilic Aromatic Ring:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                <li><strong>Function:</strong> Facilitates penetration through the lipid-rich perineurium and axonal phospholipid bilayer.</li>
+                <li><strong>Activity Influence:</strong> Governs lipid solubility and intrinsic potency. Adding alkyl groups (e.g., methyl or butyl groups) to the benzene ring increases lipid solubility and dramatically <strong>enhances anaesthetic potency</strong>.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>The Intermediate Hydrocarbon Chain:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                <li><strong>Function:</strong> Connects the aromatic and amine domains.</li>
+                <li><strong>Activity Influence:</strong> The bond type (ester vs. amide) determines the <strong>metabolic pathway, duration of action, and shelf stability</strong>. Lengthening the intermediate hydrocarbon chain increases lipid solubility, protein binding, and potency, but also <strong>increases intrinsic toxicity</strong>.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>The Hydrophilic Amine Group:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                <li><strong>Function:</strong> Usually a tertiary or secondary amine. It acts as a proton acceptor.</li>
+                <li><strong>Activity Influence:</strong> Determines whether the drug exists in a water-soluble (charged/cationic) or lipid-soluble (uncharged/base) form. It <strong>dictates the \(\text{p}K_a\)</strong> of the molecule, which fundamentally determines the <strong>speed of onset</strong>. Once inside the axon, this charged amine binds the inner receptor site of the \(\text{Na}^+\) channel.</li>
+              </ul>
+            </li>
+          </ol>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">
+            Stereoisomerism and Chirality (The Pipecoloxylidide Family)
+          </h3>
+          <ul class="list-disc pl-5 space-y-2.5">
+            <li>Mepivacaine, bupivacaine, and ropivacaine contain an asymmetric (chiral) carbon atom in their piperidine ring.</li>
+            <li>
+              <strong>Enantiomers:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Bupivacaine</strong> is conventionally prepared as a <strong>50:50 racemic mixture</strong> of \(R(+)\)- and \(S(-)\)-enantiomers.</li>
+                <li><strong>Levobupivacaine</strong> (pure \(S(-)\)-bupivacaine) and <strong>Ropivacaine</strong> (pure \(S(-)\)-enantiomer with a propyl instead of a butyl tail on the piperidine nitrogen) were synthesized to exploit stereoselectivity.</li>
+              </ul>
+            </li>
+            <li><strong>Clinical Consequence:</strong> The \(S(-)\)-enantiomers possess <strong>significantly lower cardiotoxicity and neurotoxicity</strong> because they dissociate more rapidly from cardiac \(\text{Na}^+\) channels and exhibit lower affinity for cardiac \(\text{K}^+\) and \(\text{Ca}^{2+}\) channels compared to their \(R(+)\)-counterparts.</li>
+          </ul>
+
+          <div class="p-4 sm:p-5 rounded-xl border-l-4 border-amber-500 bg-amber-500/10">
+            <p><strong class="text-amber-500">⚠️ Common Mistake:</strong> Stating that the piperidine ring is on the aromatic group. The piperidine ring is an integral part of the <strong>hydrophilic amine terminal</strong>.</p>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 4 -->
+        <section id="sec-4" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            4. Mechanism of Action
+          </h2>
+          <p>
+            Local anaesthetics prevent the generation and propagation of electrical impulses along excitable membranes by blocking <strong>voltage-gated sodium channels (\(\text{Na}_v\))</strong>.
+          </p>
+
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">Extracellular:       LA (Uncharged Base: B)  ⇄  (Charged Cation: BH⁺)
+                               │
+                       [Axonal Membrane] (Crossed ONLY by uncharged 'B')
+                               │
+Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
+                                                           │
+                                                           ▼
+                             [ Binds to Inner Receptor on Na⁺ Channel Pore ]
+                                                           │
+                                                           ▼
+                                  Inhibits Na⁺ influx → Slows Phase 0 Depolarisation
+                                     → Membrane threshold potential NOT reached
+                                            → NO ACTION POTENTIAL CONDUCTION</pre>
+          </div>
+
+          <ol class="list-decimal pl-5 space-y-3">
+            <li><strong>Diffusion and Intracellular Ionisation:</strong> Local anaesthetics are weak bases supplied as acidic hydrochloride salts (\(\text{pH } 3.5\text{–}6.5\)) to maintain aqueous solubility. Once injected into physiological tissue (\(\text{pH } 7.4\)), a fraction of the drug hydrolyses into the <strong>uncharged, lipophilic base form (B)</strong>.</li>
+            <li><strong>Trans-membrane Migration:</strong> <strong>Only the uncharged base (B) can cross the lipid bilayer</strong> of the epineurium and axonal membrane.</li>
+            <li><strong>Protonation at the Target:</strong> Once inside the relatively acidic axoplasm, the base re-equilibrates and accepts a hydrogen ion (\(\text{H}^+\)) to reform the <strong>cationic quaternary conjugate acid (\(\text{BH}^+\))</strong>.</li>
+            <li><strong>Receptor Blockade:</strong> It is the <strong>cationic species (\(\text{BH}^+\)) that binds with high affinity to a specific receptor on the intracellular mouth/pore</strong> of the \(\alpha\)-subunit of the \(\text{Na}_v\) channel.</li>
+            <li><strong>Failure of Action Potential:</strong> This binding physically occludes the channel pore, decreasing \(\text{Na}^+\) conductance, blunting the rate of Phase 0 depolarisation, and preventing the membrane potential from reaching its threshold firing level. Resting membrane potential and threshold potential remain unaffected.</li>
+          </ol>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">
+            A. Modulated Receptor Hypothesis &amp; Frequency-Dependent (Use-Dependent) Blockade
+          </h3>
+          <p>
+            Voltage-gated \(\text{Na}^+\) channels cycle through three distinct conformations: <strong>Resting (closed) \(\rightarrow\) Open (activated) \(\rightarrow\) Inactivated (refractory)</strong>.
+          </p>
+          <ul class="list-disc pl-5 space-y-2">
+            <li>Local anaesthetic molecules have the <strong>highest affinity for the channel in its open and inactivated states</strong>, and lowest affinity in the resting state.</li>
+            <li>Consequently, repetitive depolarization increases the frequency of channel opening, facilitating local anaesthetic access to the binding pocket. This is termed <strong>frequency-dependent (or use-dependent) block</strong>. Rapidly firing sensory pain fibres are blocked far more rapidly than quiescent fibres.</li>
+          </ul>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">
+            B. Alternative Theory: Membrane Expansion Hypothesis
+          </h3>
+          <p>
+            A small fraction of the lipophilic, uncharged base (B) dissolves directly into the hydrophobic core of the neuronal membrane, causing <strong>lateral expansion and mechanical distortion</strong> of the surrounding lipoprotein matrix, which indirectly compresses and inactivates the \(\text{Na}^+\) channel pore.
+          </p>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 5 -->
+        <section id="sec-5" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            5. Factors Affecting Local Anaesthetic Activity
+          </h2>
+          <p>
+            Examiners look for a structured breakdown into <strong>physicochemical properties</strong>, <strong>anatomical/patient factors</strong>, and <strong>pharmacological additives</strong>:
+          </p>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">A. Physicochemical Properties</h3>
+          <ol class="list-decimal pl-5 space-y-4">
+            <li>
+              <strong>\(\text{p}K_a\) (Determines Speed of Onset):</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li>\(\text{p}K_a\) is the pH at which 50% of the drug exists in the ionised form and 50% in the unionised base form.</li>
+                <li>Because all LAs are weak bases with \(\text{p}K_a > 7.4\), they are predominantly ionised at physiological pH.</li>
+                <li>The <strong>closer the \(\text{p}K_a\) is to physiological pH (7.4)</strong>, the higher the unionised fraction (B), and the <strong>faster the clinical onset</strong> (e.g., Mepivacaine \(\text{p}K_a\text{ }7.6 \rightarrow 39\%\) unionised \(\rightarrow\) rapid onset; Bupivacaine \(\text{p}K_a\text{ }8.1 \rightarrow 15\%\) unionised \(\rightarrow\) slower onset).</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Lipid Solubility (Determines Intrinsic Potency):</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li>Governed by the chemical substitutions on the aromatic ring and carbon chain.</li>
+                <li>Higher lipid solubility enables rapid partitioning across lipid membranes, directly correlating with <strong>greater potency</strong> (e.g., Bupivacaine is ~4 times more potent than Lidocaine).</li>
+                <li><strong>Bowman’s Principle Caveat:</strong> Although highly lipid-soluble drugs permeate membranes rapidly, they are administered clinically at lower concentrations due to high potency, which can reduce the concentration gradient and result in a paradoxically slower onset compared to high-concentration, less-potent agents.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Protein Binding (Determines Duration of Action):</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li>Local anaesthetics bind primarily to <strong>\(\alpha_1\)-acid glycoprotein (high affinity, low capacity)</strong> and <strong>albumin (low affinity, high capacity)</strong>.</li>
+                <li>Extensive plasma protein binding correlates directly with <strong>binding to tissue structural proteins</strong> at the nerve membrane, serving as a reservoir that prolongs the <strong>duration of action</strong> (e.g., Bupivacaine is 95% bound \(\rightarrow\) long-acting; Lidocaine is 70% bound \(\rightarrow\) intermediate).</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Intrinsic Vasoactivity:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li>Most local anaesthetics exhibit a <strong>biphasic vasoactive profile</strong>: mild vasoconstriction at very subtherapeutic doses, but <strong>potent vasodilation at clinical concentrations</strong> (Prilocaine &gt; Lidocaine &gt; Bupivacaine &gt; Ropivacaine). Vasodilation enhances vascular uptake away from the nerve, reducing block duration and increasing systemic toxicity.</li>
+                <li>Ropivacaine has mild intrinsic cutaneous vasoconstrictor properties. Cocaine is purely vasoconstrictive.</li>
+              </ul>
+            </li>
+          </ol>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">B. Physiological, Pathological, and Patient Factors</h3>
+          <ol class="list-decimal pl-5 space-y-4">
+            <li>
+              <strong>Tissue pH (Infection and Inflammation):</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li>Infected or inflamed tissues are acidotic (\(\text{pH } 5.0\text{–}6.0\)).</li>
+                <li>
+                  Per the Henderson-Hasselbalch equation:
+                  <div class="my-2 overflow-x-auto">\[\text{pH} - \text{p}K_a = \log\left(\frac{[\text{Base}]}{[\text{Cation}]}\right)\]</div>
+                </li>
+                <li>Lowering local pH drives the equilibrium towards the protonated cationic form (\(\text{BH}^+\)). With very few uncharged base molecules (B) available to traverse the axonal lipid membrane, <strong>local anaesthetics fail to work in infected tissues</strong>. Hyperaemia in inflamed tissue further increases systemic drug washout.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Nerve Fibre Susceptibility and Critical Length:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Differential block:</strong> Small, myelinated <strong>\(\text{B}\) preganglionic autonomic fibres</strong> are blocked first, followed by <strong>small myelinated \(\text{A}\delta\) (pain, temperature)</strong>, <strong>unmyelinated \(\text{C}\) fibres</strong>, and finally large motor <strong>\(\text{A}\alpha\)</strong> fibres.</li>
+                <li><strong>Critical Length Concept:</strong> In myelinated axons, action potentials propagate via saltatory conduction. Successful conduction blockade requires that a minimum of <strong>three consecutive nodes of Ranvier (approx. 8–10 mm)</strong> be completely submerged in a concentration exceeding the minimum blocking concentration (\(C_m\)).</li>
+              </ul>
+            </li>
+          </ol>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">C. Pharmacological Interventions and Additives</h3>
+          <ul class="list-disc pl-5 space-y-2.5">
+            <li><strong>Alkalinisation (Sodium Bicarbonate):</strong> Adding \(1\text{ mL}\) of 8.4% \(\text{NaHCO}_3\) to \(10\text{ mL}\) of local anaesthetic raises the pH, increasing the unionised base fraction. This <strong>speeds onset of action, increases block density, and reduces injection sting</strong>.</li>
+            <li><strong>Vasoconstrictor Additives (Adrenaline 1:200,000 / \(5,\mu\text{g/mL}\)):</strong> Counteracts drug-induced vasodilation, decreases systemic peak absorption (lowering LAST risk), and <strong>significantly extends duration of action</strong> for short/intermediate agents (e.g., Lidocaine duration doubles). It has less effect on highly protein-bound agents like bupivacaine or ropivacaine.</li>
+          </ul>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 6 -->
+        <section id="sec-6" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            6. Local Anaesthetic Systemic Toxicity (LAST)
+          </h2>
+          <p>
+            LAST is a life-threatening systemic complication occurring when plasma concentrations exceed toxic thresholds—typically secondary to <strong>inadvertent direct intravascular injection</strong> (~most common) or <strong>excessive tissue absorption</strong>.
+          </p>
+
+          <div class="space-y-3">
+            <p class="font-semibold">Rate of Systemic Vascular Absorption by Anatomical Site (Highest to Lowest):</p>
+            <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-4">
+<pre class="font-mono text-xs sm:text-sm text-gold-light">  [ Intravascular ] &gt; [ Intercostal ] &gt; [ Caudal ] &gt; [ Epidural ] &gt; [ Brachial Plexus ] &gt; [ Femoral / Sciatic ] &gt; [ Subcutaneous ]</pre>
+            </div>
+            <p class="text-sm">
+              (<strong class="text-gold">💡 Mnemonic:</strong> <strong>I-I-C-E-B-S</strong> \(\rightarrow\) <strong>I</strong>ntravascular, <strong>I</strong>ntercostal, <strong>C</strong>audal, <strong>E</strong>pidural, <strong>B</strong>rachial plexus, <strong>S</strong>ubcutaneous).
+            </p>
+          </div>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">
+            A. Clinical Presentation (Dose-Dependent and Biphasic)
+          </h3>
+          <div class="space-y-2">
+            <p class="font-semibold">Plasma Concentration Profile:</p>
+            <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">   Low [Plasma] ───────────────────────────────────────────────────► Massive [Plasma]
+   [ CNS Excitatory ]   ──►   [ CNS Depressive ]   ──►   [ Cardiovascular Collapse ]
+- Perioral tingling        - Unconsciousness          - Conduction blocks, PR/QRS widening
+- Metallic taste           - Coma                     - Hypotension, Ventricular Arrhythmias
+- Tinnitus, Tremors        - Apnoea                   - Asystole
+- Tonic-Clonic Seizures</pre>
+            </div>
+          </div>
+
+          <ol class="list-decimal pl-5 space-y-4">
+            <li>
+              <strong>Central Nervous System Toxicity (Biphasic):</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Excitatory Phase:</strong> Local anaesthetics rapidly cross the blood-brain barrier. At early toxic levels, they <strong>selectively block inhibitory interneurons in the cerebral cortex</strong>, leaving excitatory pathways unopposed. Manifests as <strong>perioral tingling, numbness of tongue, metallic taste, tinnitus, light-headedness, visual disturbances, tremors</strong>, progressing to <strong>tonic-clonic convulsions</strong>.</li>
+                <li><strong>Depressive Phase:</strong> As plasma concentrations rise further, both inhibitory and facilitatory neurons are depressed, causing <strong>loss of consciousness, coma, respiratory depression, and apnoea</strong>.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Cardiovascular System Toxicity (Triphasic):</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Initial Phase:</strong> Sympathetic excitation (tachycardia and hypertension).</li>
+                <li><strong>Intermediate Phase:</strong> Direct myocardial depression, reduced cardiac output, and peripheral vasodilation resulting in hypotension.</li>
+                <li><strong>Terminal Phase:</strong> Conduction abnormalities: <strong>prolonged PR interval, widening of the QRS complex, heart block, re-entrant ventricular tachycardias (VT), ventricular fibrillation (VF), and asystole</strong>.</li>
+              </ul>
+            </li>
+          </ol>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">
+            B. The CC/CNS Ratio
+          </h3>
+          <ul class="list-disc pl-5 space-y-3">
+            <li>
+              <strong>Definition:</strong> The <strong>Cardiovascular Collapse to Central Nervous System (CC/CNS) toxicity ratio</strong> is the ratio of the dose or plasma concentration required to cause cardiovascular collapse compared to that required to provoke tonic-clonic convulsions.
+              <div class="my-2 overflow-x-auto">\[\text{CC/CNS Ratio} = \frac{\text{Dose required for Cardiovascular Collapse}}{\text{Dose required to produce Seizures}}\]</div>
+            </li>
+            <li>
+              <strong>Clinical Significance:</strong> It represents the <strong>safety margin</strong> or "warning window" available to the clinician.
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Lidocaine (CC/CNS ratio \(\approx 7.1\)):</strong> A wide margin of safety. Seizures occur at \(10\text{–}15,\mu\text{g/mL}\), whereas lethal cardiovascular collapse occurs only at levels \(&gt;25,\mu\text{g/mL}\). Premonitory CNS symptoms allow prompt clinical intervention before cardiovascular catastrophe strikes.</li>
+                <li><strong>Bupivacaine (CC/CNS ratio \(\approx 2.0\text{ to }2.7\)):</strong> A narrow, dangerous margin of safety. Cardiovascular arrest can develop rapidly following the onset of seizures, or even present simultaneously without prior CNS warning signs.</li>
+                <li><strong>Ropivacaine (CC/CNS ratio \(\approx 5.0\)):</strong> Intermediate safety profile; far less cardiotoxic than bupivacaine.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Why is Bupivacaine so Lethally Cardiotoxic? ("Fast-in, Slow-out" Kinetics):</strong>
+              <ol class="list-decimal pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Kinetics of Channel Dissociation:</strong> Both lidocaine and bupivacaine block cardiac \(\text{Na}^+\) channels during systole. However, lidocaine dissociates rapidly during diastole ("fast-in, fast-out"), whereas bupivacaine <strong>dissociates 10 times more slowly ("fast-in, slow-out")</strong>. Blockade accumulates rapidly during normal heart rates, slowing Phase 0 depolarisation, prolonging conduction, and precipitating re-entrant ventricular dysrhythmias.</li>
+                <li><strong>Off-target Channel Blockade:</strong> Bupivacaine blocks cardiac <strong>\(L\text{-type } \text{Ca}^{2+}\) channels</strong> and voltage-gated <strong>\(\text{K}^+\) channels</strong>, exacerbating direct electromechanical dissociation.</li>
+                <li><strong>Metabolic Poisoning:</strong> Bupivacaine accumulates in cardiac mitochondria, directly <strong>inhibiting carnitine-acyltransferase and interrupting mitochondrial fatty acid oxidation</strong>, depleting myocardial ATP reserves.</li>
+              </ol>
+            </li>
+          </ul>
+
+          <div class="p-4 sm:p-5 rounded-xl border-l-4 border-amber-500 bg-amber-500/10">
+            <p><strong class="text-amber-500">⚠️ Factors Worsening Cardiotoxicity:</strong> <strong>Acidosis, hypercapnia, and hypoxaemia</strong> aggravate cardiotoxicity by causing <strong>ion-trapping</strong> of cationic drug inside cardiac myocytes, decreasing plasma protein binding (spiking free unbound drug), and hyperpolarizing/depolarizing thresholds to provoke arrhythmias.</p>
+          </div>
+
+          <h3 class="font-serif text-xl font-semibold text-gold pt-2">
+            C. Treatment of LAST (AAGBI / ASRA Protocol Guidelines)
+          </h3>
+          <p>Management requires an immediate, disciplined emergency approach:</p>
+          <ol class="list-decimal pl-5 space-y-4">
+            <li>
+              <strong>Immediate Measures:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                <li><strong>STOP the injection</strong> immediately.</li>
+                <li><strong>Call for emergency help</strong> and retrieve the <strong>LAST Rescue Kit (20% Lipid Emulsion)</strong>.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Airway and Breathing (ABC):</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                <li>Administer <strong>100% Oxygen</strong>; secure airway early via endotracheal intubation if unconscious.</li>
+                <li><strong>Prevent/correct acidosis and hypercapnia:</strong> Hyperventilate appropriately, as acidosis and hypercarbia exponentially increase the free fraction of local anaesthetic and worsen myocardial depression.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Seizure Management:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                <li>First-line: <strong>Benzodiazepines</strong> (Midazolam 1–2 mg IV).</li>
+                <li><strong>Crucial Exam Warning:</strong> Propofol is NOT a substitute for lipid emulsion. While it possesses anticonvulsant properties, large doses exacerbate cardiovascular collapse. If seizures are refractory, administer a neuromuscular blocker (e.g., Suxamethonium) to abolish muscular contractions and arrest metabolic acidosis.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Advanced Life Support (ALS) Modifications:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                <li>Initiate cardiopulmonary resuscitation (CPR). Resuscitation may require prolonged effort (&gt;1 hour).</li>
+                <li><strong>Reduce Adrenaline (Epinephrine) doses:</strong> Administer low boluses (\(10\text{ to }100,\mu\text{g}\) in adults; \(1,\mu\text{g/kg}\)). High doses impair lipid emulsion efficacy and exacerbate arrhythmias.</li>
+                <li><strong>Avoid Vasopressin.</strong></li>
+                <li><strong>Avoid Calcium Channel Blockers and \(\beta\)-blockers.</strong></li>
+                <li>For ventricular arrhythmias, <strong>Amiodarone</strong> is preferred; avoid class Ib agents (Lidocaine).</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Targeted Antidote: Intravenous Lipid Emulsion (ILE / Intralipid 20%):</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-2">
+                <li>
+                  <strong>Dosing Protocol:</strong>
+                  <ul class="list-disc pl-5 mt-1 space-y-1">
+                    <li><strong>Initial IV Bolus:</strong> \(1.5\text{ mL/kg}\) of 20% Lipid Emulsion over 1 minute (~100 mL for a 70 kg adult).</li>
+                    <li><strong>Continuous IV Infusion:</strong> \(0.25\text{ mL/kg/min}\) (or \(15\text{ mL/kg/hr}\); ~1000 mL/hr).</li>
+                    <li>If hemodynamic stability is not achieved after 5 minutes: Re-bolus up to twice more (maximum 3 boluses) and double the infusion rate to <strong>\(0.5\text{ mL/kg/min}\)</strong> (\(30\text{ mL/kg/hr}\)).</li>
+                    <li>Maximum recommended initial dose: <strong>\(10\text{ to }12\text{ mL/kg}\) over the first 30 minutes</strong>.</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Proposed Mechanisms of Action:</strong>
+                  <ol class="list-decimal pl-5 mt-1 space-y-1">
+                    <li><strong>Lipid Sink Theory:</strong> Creates an expanded intravascular lipid phase ("sink") that partitions and sequesters lipophilic local anaesthetics away from high-affinity target tissue receptors in the myocardium and brain.</li>
+                    <li><strong>Metabolic Effect:</strong> Overcomes bupivacaine's inhibition of carnitine-acyltransferase, providing a rich fatty acid substrate for direct myocardial energy generation.</li>
+                    <li><strong>Direct Inotropic / Channel Effect:</strong> Increases intracellular calcium in cardiac myocytes and promotes channel recovery.</li>
+                  </ol>
+                </li>
+                <li><strong>Monitoring:</strong> Check serum amylase/lipase for 48 hours post-resuscitation to monitor for <strong>acute pancreatitis</strong>.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Cardiopulmonary Bypass (CPB / ECMO):</strong> Contact perfusionists early if refractory to medical management.
+            </li>
+          </ol>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 7 -->
+        <section id="sec-7" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            7. Master Comparison Table of Local Anaesthetics (PK/PD)
+          </h2>
+
+          <div class="overflow-x-auto rounded-xl border border-gold/25">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm whitespace-nowrap">
+              <thead>
+                <tr class="bg-charcoal text-gold border-b border-gold/30">
+                  <th class="p-3 font-semibold">Drug</th>
+                  <th class="p-3 font-semibold">Class</th>
+                  <th class="p-3 font-semibold">\(\text{p}K_a\)</th>
+                  <th class="p-3 font-semibold">% Unionised at pH 7.4</th>
+                  <th class="p-3 font-semibold">Protein Binding (%)</th>
+                  <th class="p-3 font-semibold">Relative Lipid Solubility</th>
+                  <th class="p-3 font-semibold">Relative Potency</th>
+                  <th class="p-3 font-semibold">Onset of Action</th>
+                  <th class="p-3 font-semibold">Duration of Action</th>
+                  <th class="p-3 font-semibold">Max Safe Dose (mg/kg) [Plain / +Adrenaline]</th>
+                  <th class="p-3 font-semibold">Toxic Plasma Level (\(\mu\text{g/mL}\))</th>
+                  <th class="p-3 font-semibold">CC/CNS Ratio</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gold/15 bg-alabaster/50 dark:bg-charcoal/40 font-mono text-xs">
+                <tr>
+                  <td class="p-3 font-sans font-semibold">Procaine</td>
+                  <td class="p-3 font-sans">Ester</td>
+                  <td class="p-3">8.9</td>
+                  <td class="p-3">~3%</td>
+                  <td class="p-3">6%</td>
+                  <td class="p-3">0.6</td>
+                  <td class="p-3 font-sans">1 (Reference)</td>
+                  <td class="p-3 font-sans">Slow</td>
+                  <td class="p-3 font-sans">Short (30–60 min)</td>
+                  <td class="p-3">12 mg/kg</td>
+                  <td class="p-3">&gt;10</td>
+                  <td class="p-3 font-sans">High</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-sans font-semibold">2-Chloroprocaine</td>
+                  <td class="p-3 font-sans">Ester</td>
+                  <td class="p-3">8.7–8.9</td>
+                  <td class="p-3">~5%</td>
+                  <td class="p-3 font-sans">Minimal</td>
+                  <td class="p-3">35</td>
+                  <td class="p-3">4</td>
+                  <td class="p-3 font-sans">Very Rapid</td>
+                  <td class="p-3 font-sans">Ultra-short (30–45 min)</td>
+                  <td class="p-3">11 mg/kg (800 mg)</td>
+                  <td class="p-3">&gt;15</td>
+                  <td class="p-3 font-sans">High</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-sans font-semibold">Tetracaine (Amethocaine)</td>
+                  <td class="p-3 font-sans">Ester</td>
+                  <td class="p-3">8.5</td>
+                  <td class="p-3">7%</td>
+                  <td class="p-3">76%</td>
+                  <td class="p-3">80</td>
+                  <td class="p-3">16</td>
+                  <td class="p-3 font-sans">Slow</td>
+                  <td class="p-3 font-sans">Long (120–240 min)</td>
+                  <td class="p-3">1.5 mg/kg (100 mg)</td>
+                  <td class="p-3">&gt;2.5</td>
+                  <td class="p-3 font-sans">Low</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-sans font-semibold">Cocaine</td>
+                  <td class="p-3 font-sans">Ester</td>
+                  <td class="p-3">8.6</td>
+                  <td class="p-3">5%</td>
+                  <td class="p-3">95%</td>
+                  <td class="p-3">100</td>
+                  <td class="p-3 font-sans">Moderate</td>
+                  <td class="p-3 font-sans">Fast</td>
+                  <td class="p-3 font-sans">Short (30–60 min)</td>
+                  <td class="p-3">1.5–3 mg/kg (max 100–150 mg)</td>
+                  <td class="p-3">0.5–1.0</td>
+                  <td class="p-3 font-sans">N/A (Vasospastic)</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-sans font-semibold">Lidocaine</td>
+                  <td class="p-3 font-sans">Amide</td>
+                  <td class="p-3">7.9</td>
+                  <td class="p-3">25%</td>
+                  <td class="p-3">65–70%</td>
+                  <td class="p-3">150 (Heptane: 2.9)</td>
+                  <td class="p-3">1–2</td>
+                  <td class="p-3 font-sans">Rapid (1–3 min)</td>
+                  <td class="p-3 font-sans">Intermediate (60–120 min)</td>
+                  <td class="p-3">3 mg/kg / 7 mg/kg</td>
+                  <td class="p-3">&gt;5.0</td>
+                  <td class="p-3">7.1</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-sans font-semibold">Prilocaine</td>
+                  <td class="p-3 font-sans">Amide</td>
+                  <td class="p-3">7.7–7.9</td>
+                  <td class="p-3">33%</td>
+                  <td class="p-3">55%</td>
+                  <td class="p-3">50 (Heptane: 0.9)</td>
+                  <td class="p-3">1–2</td>
+                  <td class="p-3 font-sans">Rapid</td>
+                  <td class="p-3 font-sans">Intermediate (60–120 min)</td>
+                  <td class="p-3">6 mg/kg / 8–9 mg/kg (+Felypressin)</td>
+                  <td class="p-3">&gt;5.0</td>
+                  <td class="p-3 font-sans">High</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-sans font-semibold">Mepivacaine</td>
+                  <td class="p-3 font-sans">Amide</td>
+                  <td class="p-3">7.6</td>
+                  <td class="p-3">39%</td>
+                  <td class="p-3">77%</td>
+                  <td class="p-3">100</td>
+                  <td class="p-3">1–2</td>
+                  <td class="p-3 font-sans">Rapid</td>
+                  <td class="p-3 font-sans">Intermediate (90–180 min)</td>
+                  <td class="p-3">4 mg/kg / 7 mg/kg</td>
+                  <td class="p-3">&gt;5.0</td>
+                  <td class="p-3 font-sans">High</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-sans font-semibold">Bupivacaine</td>
+                  <td class="p-3 font-sans">Amide</td>
+                  <td class="p-3">8.1</td>
+                  <td class="p-3">15–17%</td>
+                  <td class="p-3">95%</td>
+                  <td class="p-3">1000 (Heptane: 27.5)</td>
+                  <td class="p-3">4–8</td>
+                  <td class="p-3 font-sans">Moderate/Slow</td>
+                  <td class="p-3 font-sans">Long (240–480 min)</td>
+                  <td class="p-3">2 mg/kg (max 175–200 mg)</td>
+                  <td class="p-3">&gt;1.5–2.0</td>
+                  <td class="p-3">~2.0</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-sans font-semibold">Levobupivacaine</td>
+                  <td class="p-3 font-sans">Amide</td>
+                  <td class="p-3">8.1</td>
+                  <td class="p-3">15–17%</td>
+                  <td class="p-3">&gt;97%</td>
+                  <td class="p-3 font-sans">High</td>
+                  <td class="p-3">4–8</td>
+                  <td class="p-3 font-sans">Moderate/Slow</td>
+                  <td class="p-3 font-sans">Long (240–480 min)</td>
+                  <td class="p-3">2 mg/kg (max 150 mg)</td>
+                  <td class="p-3">&gt;2.5</td>
+                  <td class="p-3">~3.5–4.0</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-sans font-semibold">Ropivacaine</td>
+                  <td class="p-3 font-sans">Amide</td>
+                  <td class="p-3">8.1</td>
+                  <td class="p-3">15–17%</td>
+                  <td class="p-3">94%</td>
+                  <td class="p-3">300</td>
+                  <td class="p-3">4–8</td>
+                  <td class="p-3 font-sans">Moderate/Slow</td>
+                  <td class="p-3 font-sans">Long (240–480 min)</td>
+                  <td class="p-3">3 mg/kg (max 200–250 mg)</td>
+                  <td class="p-3">&gt;4.0</td>
+                  <td class="p-3">~5.0</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- MASTER EXAM PITFALLS -->
+        <section id="sec-pitfalls" class="scroll-mt-24 rounded-2xl border border-gold/40 bg-gold/10 p-6 sm:p-8 space-y-5">
+          <h2 class="font-serif text-2xl font-bold text-gold">
+            💡 Master Exam Pitfalls and Tips Summary
+          </h2>
+          <ol class="list-decimal pl-5 space-y-5">
+            <li>
+              <strong>The Fetal Ion-Trapping Phenomenon:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Exam question:</strong> "Why do acidotic fetuses suffer higher local anaesthetic toxicity during labour epidural analgesia?"</li>
+                <li><strong>Answer:</strong> The uncharged base fraction crosses the placenta freely. When the fetus is acidemic (\(\text{pH } &lt; 7.20\)), the transplacental environment drives protonation into the charged cationic form (\(\text{BH}^+\)). The charged cation cannot traverse back across the placental barrier to the maternal circulation, becoming physically "trapped" within the fetus.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>The Prilocaine Methemoglobinaemia Mechanism:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Exam question:</strong> "How does prilocaine cause cyanosis unresponsive to oxygen, and what is its treatment?"</li>
+                <li><strong>Answer:</strong> Prilocaine is metabolised in the liver, lungs, and kidneys to <strong>ortho-toluidine (\(o\)-toluidine)</strong>. \(O\)-toluidine oxidises the iron in haemoglobin from the <strong>ferrous state (\(\text{Fe}^{2+}\)) to the ferric state (\(\text{Fe}^{3+}\))</strong>, forming <strong>methemoglobin</strong>. Methemoglobin cannot bind oxygen and shifts the oxyhaemoglobin curve to the left, impairing tissue oxygen delivery. Usually seen at doses \(&gt;600\text{ mg}\).</li>
+                <li><strong>Antidote:</strong> <strong>Methylene blue \(1\text{ to }2\text{ mg/kg}\) IV over 5 minutes</strong> (acts as an artificial electron acceptor reducing \(\text{Fe}^{3+}\) back to \(\text{Fe}^{2+}\)). Contraindicated in G6PD deficiency.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Drawing the Quantal Dose-Response / Therapeutic Index Curve:</strong>
+              <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li>Examiner reports repeatedly flag candidates who incorrectly label the y-axis as "percentage of response" instead of <strong>"percentage of population"</strong>. Remember that Therapeutic Index (\(TI = LD_{50}/ED_{50}\)) is derived strictly from quantal, population-based curves.</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Minimalist Academic Footer -->
+  <footer class="border-t border-gold/20 bg-alabaster dark:bg-charcoal/40 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slatewarm-light dark:text-slatewarm-dark">
+      <div class="font-serif text-sm text-charcoal dark:text-white">
+        Dr. Anam’s Anaesthesiology Notes
+      </div>
+      <p>Intended for postgraduate medical education and exam preparation.</p>
+      <p>© 2026 Dr. Anam’s Anaesthesiology Notes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Light / Dark Mode Script -->
+  <script>
+    const html = document.documentElement;
+    const toggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeLabel = document.getElementById('theme-label');
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        html.classList.remove('dark');
+        themeIcon.textContent = '🌙';
+        themeLabel.textContent = 'Dark Mode';
+      } else {
+        html.classList.add('dark');
+        themeIcon.textContent = '☀️';
+        themeLabel.textContent = 'Light Mode';
+      }
+      localStorage.setItem('dr-anam-theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('dr-anam-theme') || 'dark';
+    applyTheme(savedTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      const nextTheme = html.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(nextTheme);
+    });
+  </script>
+</body>
+</html>
+
+```

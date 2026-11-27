@@ -1,0 +1,575 @@
+Here is the complete, standalone HTML page (`gastric-acid-secretion-modulators.html`) built in the exact same luxury design language as your previous subsection pages, with **100% of your text preserved verbatim**.
+
+Save the code below as `gastric-acid-secretion-modulators.html` and open it in any web browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gastric Acid &amp; Secretion Modulator Drugs | Dr. Anam’s Anaesthesiology Notes</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '\\[', right: '\\]', display: true},
+        {left: '\\(', right: '\\)', display: false}
+      ]
+    });"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#D59F0F',
+              light: '#E5B83B',
+              muted: 'rgba(213, 159, 15, 0.25)',
+            },
+            obsidian: '#0D0804',
+            charcoal: '#231F20',
+            alabaster: '#F8F7F4',
+            slatewarm: {
+              dark: '#A39E93',
+              light: '#5C5852',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(213, 159, 15, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(213, 159, 15, 0.65);
+    }
+
+    /* Subtle Heritage Gold Pattern Divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(213, 159, 15, 0.45), transparent);
+    }
+
+    /* KaTeX dark mode polish */
+    .dark .katex {
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-charcoal dark:bg-obsidian dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-gold/30 selection:text-gold">
+
+  <!-- Sticky Glassmorphic Navigation Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-obsidian/85 border-b border-gold/25 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Left: Brand & Breadcrumb -->
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="#" class="flex items-center gap-2.5 group shrink-0">
+          <div class="w-9 h-9 rounded-full border border-gold/60 bg-charcoal flex items-center justify-center shadow-sm group-hover:border-gold transition">
+            <span class="font-serif text-gold font-bold text-sm">DA</span>
+          </div>
+          <span class="font-serif font-semibold text-base sm:text-lg tracking-tight text-charcoal dark:text-white">
+            Dr. Anam’s Notes
+          </span>
+        </a>
+        <span class="hidden md:inline text-gold/50">/</span>
+        <nav class="hidden md:flex items-center gap-2 text-xs uppercase tracking-widest font-medium text-slatewarm-light dark:text-slatewarm-dark truncate">
+          <a href="#" class="hover:text-gold transition">Pharmacology</a>
+          <span class="text-gold/50">/</span>
+          <span class="text-gold">Gastric Acid &amp; Secretion Modulators</span>
+        </nav>
+      </div>
+
+      <!-- Right: Theme Toggle -->
+      <div class="flex items-center gap-3">
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle Light and Dark Mode"
+          class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold/35 bg-alabaster dark:bg-charcoal text-xs font-medium text-charcoal dark:text-white hover:border-gold transition"
+        >
+          <span id="theme-icon" class="text-gold text-sm">☀️</span>
+          <span id="theme-label" class="hidden sm:inline">Light Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Page Header -->
+  <section class="relative overflow-hidden border-b border-gold/20 bg-alabaster dark:bg-charcoal/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/35 bg-gold/10 text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-4">
+        Pharmacology • Master of Medicine (Anaesthesiology)
+      </div>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-charcoal dark:text-white">
+        Gastric Acid &amp; Secretion Modulator Drugs
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slatewarm-light dark:text-slatewarm-dark max-w-2xl">
+        Antacids, \(H_2\)-Receptor Antagonists, Proton Pump Inhibitors, Mucosal Cytoprotectives, and Master Exam Pitfalls.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content Grid -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10">
+
+      <!-- Sticky Sidebar Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-3">
+        <div class="sticky top-24 p-5 rounded-2xl border border-gold/20 bg-alabaster/70 dark:bg-charcoal/60">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-4">
+            On This Page
+          </p>
+          <nav class="space-y-2.5 text-sm">
+            <a href="#sec-1" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">1. Definition</a>
+            <a href="#sec-2" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">2. Systematic Classification</a>
+            <div class="pl-3 space-y-1.5 text-xs border-l border-gold/20">
+              <a href="#sec-2a" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">A. Antacids</a>
+              <a href="#sec-2b" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">B. \(H_2\)-Receptor Antagonists</a>
+              <a href="#sec-2c" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">C. Proton Pump Inhibitors</a>
+              <a href="#sec-2d" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">D. Cytoprotective &amp; Prostaglandins</a>
+            </div>
+            <a href="#sec-3" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">3. Master Comparison Matrix</a>
+            <a href="#sec-4" class="block text-gold font-medium hover:text-gold-light transition pt-1 border-t border-gold/15">4. Master Exam Pitfalls</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Article Body -->
+      <main class="lg:col-span-9 space-y-12 leading-relaxed text-[15.5px]">
+
+        <!-- SECTION 1 -->
+        <section id="sec-1" class="scroll-mt-24 space-y-5">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            1. Definition
+          </h2>
+          <p>
+            <strong class="font-semibold text-charcoal dark:text-white">Gastric acid and secretion modulator drugs</strong> are pharmacological agents that alter the biochemical environment of the stomach by:
+          </p>
+          <ol class="list-decimal pl-5 space-y-2.5">
+            <li><strong>Directly chemically neutralising</strong> existing hydrochloric acid (\(\text{HCl}\)) within the gastric lumen, thereby elevating gastric pH.</li>
+            <li><strong>Actively inhibiting parietal cell acid secretion</strong> through receptor blockade or enzyme inactivation, reducing the volume, hydrogen ion (\(\text{H}^+\)) concentration, and pepsin content of gastric juice.</li>
+            <li><strong>Enhancing mucosal cytoprotection</strong> against acid-peptic digestion via local physical barriers or trophic prostaglandin pathways.</li>
+          </ol>
+          <div class="p-4 sm:p-5 rounded-xl border-l-4 border-gold bg-gold/10 text-charcoal dark:text-white">
+            <p><strong class="text-gold">💡 Examiner Tip for Postgraduates:</strong> Never define these agents purely by their clinical indications (e.g., "anti-ulcer medications"). Define them mechanistically based on whether they <strong>physicochemically buffer luminal \(\text{H}^+\)</strong> (antacids) or <strong>inhibit cellular secretagogue/pump pathways</strong> on the basolateral and apical membranes of the gastric parietal cell.</p>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 2 -->
+        <section id="sec-2" class="scroll-mt-24 space-y-8">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            2. Systematic Classification, Mechanisms, Examples &amp; Side Effects
+          </h2>
+
+          <!-- ASCII Classification Tree -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                  GASTRIC ACID &amp; SECRETION MODULATOR DRUGS
+                                     │
+         ┌───────────────────────────┼───────────────────────────┐
+         ▼                           ▼                           ▼
+      ANTACIDS               PARIETAL CELL ACID          CYTOPROTECTIVE &amp;
+ (Physicochemical Buffers)   SECRETION INHIBITORS        MUCOSAL DEFENCE
+         │                           │                           │
+   ┌─────┴─────┐               ┌─────┴─────┐               ┌─────┴─────┐
+   ▼           ▼               ▼           ▼               ▼           ▼
+Non-        Particulate     H₂-Receptor  Proton Pump    Sucralfate  Prostaglandin
+Particulate (Insoluble      Antagonists  Inhibitors     (Sulfated   Analogues
+(Soluble     Al/Mg/Ca)      (Competitive (Covalent      sucrose     (PGE₁:
+Citrate)    [Al(OH)₃,        G_s block)   H⁺/K⁺ block)   polymer)    Misoprostol)
+[0.3M Na    Mg(OH)₂]        [Ranitidine] [Omeprazole]
+Citrate]</pre>
+          </div>
+
+          <!-- 2A -->
+          <div id="sec-2a" class="scroll-mt-24 space-y-5 pt-2">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              A. Antacids (Direct Chemical Buffers)
+            </h3>
+            <p>
+              Antacids are weak, inorganic basic salts that do not require cellular receptors to exert their therapeutic effect. They undergo a stoichiometric <strong>neutralisation reaction with luminal hydrochloric acid</strong>, forming neutral salts, water, and in some formulations, carbon dioxide:
+            </p>
+
+            <div class="overflow-x-auto py-3 px-4 rounded-xl border border-gold/20 bg-alabaster dark:bg-charcoal/60 text-center">
+              \[\text{HCl} + \text{Base (Antacid)} \longrightarrow \text{Neutral Salt} + \text{H}_2\text{O} \quad (\pm\ \text{CO}_2)\]
+            </div>
+
+            <p>
+              They are broadly classified based on their aqueous solubility and particulate nature into <strong>Non-Particulate</strong> and <strong>Particulate</strong> antacids:
+            </p>
+
+            <!-- 1. Non-Particulate -->
+            <div class="space-y-2.5">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                1. Non-Particulate Antacids
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Mechanism of Action:</strong> Water-soluble organic or inorganic salts that dissolve completely into solution. Because they exist in liquid phase without suspended particles, they mix rapidly and uniformly with gastric contents, producing an <strong>immediate rise in intragastric pH (&lt;5 to 10 minutes)</strong>. However, because they are quickly emptied into the duodenum, their <strong>duration of action is very short</strong>.</li>
+                <li><strong>Examples:</strong> <strong>0.3 M Sodium Citrate (30 mL)</strong>, <strong>Sodium Bicarbonate</strong>.</li>
+                <li><strong>Clinical Use:</strong> Preoperative acid aspiration prophylaxis (administered immediately prior to induction for emergency Caesarean sections).</li>
+                <li>
+                  <strong>Side Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li>Unpleasant sour/metallic taste and transient nausea.</li>
+                    <li>Systemic absorption of large sodium loads can precipitate <strong>hypernatraemia, fluid overload, and systemic metabolic alkalosis</strong> if ingested in excess.</li>
+                    <li>Sodium bicarbonate releases gaseous \(\text{CO}_2\) upon reacting with acid, causing gastric distension and belching.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 2. Particulate -->
+            <div class="space-y-2.5 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                2. Particulate Antacids
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Mechanism of Action:</strong> Insoluble mineral salts and suspensions that dissolve slowly and progressively within the acidic gastric milieu. They provide a more prolonged buffering action than non-particulate agents but have a slower initial onset.</li>
+                <li><strong>Examples:</strong> <strong>Aluminium Hydroxide</strong>, <strong>Magnesium Hydroxide / Magnesium Trisilicate</strong>, <strong>Calcium Carbonate</strong>.</li>
+                <li>
+                  <strong>Side Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Lethal Foreign-Body Granulomatous Pneumonitis:</strong> If aspirated into the tracheobronchial tree, insoluble particulate suspensions induce catastrophic foreign-body granulomatous inflammation, alveolar consolidation, and chemical pneumonitis.</li>
+                    <li><strong>Altered Bowel Motility:</strong> <strong>Aluminium salts cause constipation</strong>, whereas <strong>magnesium salts provoke osmotic diarrhoea</strong>. Consequently, they are frequently co-formulated (e.g., co-magaldrox) to balance intestinal transit.</li>
+                    <li><strong>Drug Chelation Interactions:</strong> Polyvalent metallic cations (\(\text{Al}^{3+}, \text{Mg}^{2+}, \text{Ca}^{2+}\)) bind and form unabsorbable, insoluble chelation complexes with co-administered oral drugs, significantly reducing the systemic bioavailability of <strong>tetracyclines, fluoroquinolones, phenytoin, and digoxin</strong>. Patients must stagger dosing by at least 2 hours.</li>
+                    <li><strong>Systemic Accumulation in Renal Impairment:</strong> Aluminium accumulation leads to <strong>dialysis encephalopathy/neurotoxicity and microcytic anaemia</strong>; magnesium accumulation leads to <strong>hypermagnesaemia</strong> causing CNS depression, hyporeflexia, and cardiac arrest.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2B -->
+          <div id="sec-2b" class="scroll-mt-24 space-y-4 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              B. Histamine \(H_2\)-Receptor Antagonists (\(H_2\)RAs)
+            </h3>
+            <ul class="list-disc pl-5 space-y-3.5">
+              <li>
+                <strong>Mechanism of Action:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Selective, reversible, and competitive antagonists at <strong>histamine \(H_2\) receptors</strong> located on the basolateral membrane of gastric parietal cells.</li>
+                  <li>Blockade uncouples the stimulatory \(G_s\) protein, downregulates adenylyl cyclase, and <strong>decreases intracellular cyclic adenosine monophosphate (cAMP)</strong> and protein kinase A activation.</li>
+                  <li>Because histamine acts both directly and as an essential potentiating intermediate for gastrin and vagal acetylcholine, \(H_2\) blockade produces a substantial <strong>reduction in both the volume and hydrogen ion (\(\text{H}^+\)) concentration of gastric juice</strong>, as well as pepsin content.</li>
+                  <li><strong>Effect on Motility:</strong> \(H_2\) antagonists have <strong>zero effect on gastric emptying rates</strong>. Ranitidine has been reported to cause a dose-related increase in lower oesophageal sphincter tone.</li>
+                </ul>
+              </li>
+              <li><strong>Examples:</strong> <strong>Ranitidine</strong> (furan derivative), <strong>Famotidine</strong>, <strong>Nizatidine</strong>, <strong>Cimetidine</strong> (imidazole derivative).</li>
+              <li>
+                <strong>Side Effects:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Cardiovascular:</strong> Rapid intravenous administration can trigger <strong>sinus bradycardia, atrioventricular (AV) nodal conduction block, and transient hypotension</strong> via cardiac \(H_2\) receptor antagonism.</li>
+                  <li><strong>Cytochrome P450 Inhibition (Specifically Cimetidine):</strong> Cimetidine is a broad, potent inhibitor of hepatic CYP450 microsomal enzymes (CYP1A2, CYP2C9, CYP2D6, CYP3A4) and organic cation transporters (OCT2), significantly prolonging the half-life of warfarin, phenytoin, theophylline, and beta-blockers. It also possesses anti-androgenic effects, causing <strong>gynaecomastia and impotence</strong>. Ranitidine, famotidine, and nizatidine do not significantly inhibit CYP450 or display anti-androgenic properties.</li>
+                  <li><strong>Infective Risks:</strong> Hypochlorhydria increases bacterial colonisation of the upper GI tract, associated with an increased incidence of <strong>ventilator-associated pneumonia (VAP)</strong> in critically ill, ventilated patients.</li>
+                  <li><strong>Renal / Haematological:</strong> Dose reduction is required in renal failure; rarely causes reversible thrombocytopenia, leucopenia, or confusion.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 2C -->
+          <div id="sec-2c" class="scroll-mt-24 space-y-4 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              C. Proton Pump Inhibitors (PPIs)
+            </h3>
+            <ul class="list-disc pl-5 space-y-3.5">
+              <li>
+                <strong>Mechanism of Action:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Substituted benzimidazole weak-base prodrugs that are absorbed in the small intestine and diffuse into the secretory canaliculi of gastric parietal cells.</li>
+                  <li>In the canalicular acidic milieu (\(\text{pH } &lt; 2.0\)), the prodrug undergoes protonation and a molecular rearrangement into an active <strong>tetracyclic sulfenamide derivative</strong>.</li>
+                  <li>The reactive sulfenamide binds <strong>covalently and irreversibly to sulfhydryl (cysteine) groups on the luminal domain of the \(\text{H}^+/\text{K}^+\) ATPase enzyme ("proton pump")</strong>.</li>
+                  <li>Because the \(\text{H}^+/\text{K}^+\) ATPase is the <strong>final common pathway</strong> for hydrogen ion transport into the gastric lumen, PPIs achieve profound, non-competitive acid suppression, up to complete achlorhydria.</li>
+                  <li><strong>Pharmacokinetic-Pharmacodynamic Dissociation:</strong> Despite having an ultra-short plasma elimination half-life of <strong>0.5 to 1.5 hours</strong>, the clinical duration of acid suppression exceeds <strong>24 to 48 hours</strong>. Recovery of acid secretion requires de novo synthesis of new \(\text{H}^+/\text{K}^+\) ATPase pump proteins.</li>
+                </ul>
+              </li>
+              <li><strong>Examples:</strong> <strong>Omeprazole</strong> (racemic mixture of R- and S-enantiomers), <strong>Esomeprazole</strong> (enantiopure S-enantiomer), <strong>Pantoprazole</strong>, <strong>Lansoprazole</strong>, <strong>Rabeprazole</strong>.</li>
+              <li>
+                <strong>Side Effects:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>CYP2C19 Inhibition and the Clopidogrel Interaction:</strong> Omeprazole is a competitive inhibitor of <strong>CYP2C19</strong> (and to a lesser extent CYP3A4). Because the antiplatelet drug <strong>clopidogrel is an inactive prodrug requiring CYP2C19 bioactivation</strong>, co-administration of omeprazole attenuates clopidogrel's antiplatelet efficacy. Pantoprazole and esomeprazole have less CYP2C19 inhibitory potential and are preferred alternatives.</li>
+                  <li><strong>Infective Complications:</strong> By eliminating the gastric acid barrier, PPIs facilitate oropharyngeal and gastrointestinal bacterial overgrowth, increasing the risk of <strong>ventilator-associated pneumonia (VAP)</strong> in intensive care units and <strong><em>Clostridioides difficile</em> colitis</strong>.</li>
+                  <li><strong>Chronic Malabsorption:</strong> Prolonged hypochlorhydria impairs the dissolution and absorption of <strong>calcium</strong> (increasing susceptibility to bone fractures and osteoporosis), magnesium (hypomagnesaemia), and vitamin \(\text{B}_{12}\).</li>
+                  <li><strong>Altered Oral Drug Bioavailability:</strong> Elevation of gastric pH reduces the dissolution and absorption of poorly soluble weak bases (e.g., ketoconazole, itraconazole), but increases the bioavailability of acid-labile medications (e.g., didanosine).</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 2D -->
+          <div id="sec-2d" class="scroll-mt-24 space-y-4 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              D. Mucosal Cytoprotective &amp; Prostaglandin Analogues
+            </h3>
+            <ol class="list-decimal pl-5 space-y-4">
+              <li>
+                <strong>Sucralfate:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Mechanism of Action:</strong> A complex of sulfated sucrose and aluminium hydroxide. In an acidic environment (\(\text{pH } &lt; 4.0\)), it undergoes extensive cross-linking to produce a viscous, sticky paste that adheres selectively to positively charged proteinaceous exudates within ulcer craters. This forms a mechanical barrier that prevents back-diffusion of \(\text{H}^+\) ions and protects against pepsin and bile.</li>
+                  <li><strong>Adverse Effects:</strong> Constipation (due to aluminium release); binds co-administered oral drugs (fluoroquinolones, phenytoin). <strong>Crucial Exam Point:</strong> Requires an acidic environment for polymerisation; concurrent antacids or PPIs impair its action.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Prostaglandin Analogues (Misoprostol):</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Mechanism of Action:</strong> A synthetic analogue of <strong>prostaglandin \(\text{E}_1\) (\(\text{PGE}_1\))</strong>. Binds to prostaglandin EP receptors on parietal cells, stimulating \(G_i\) to inhibit adenylyl cyclase and basal/stimulated acid secretion. Simultaneously stimulates superficial mucosal epithelial cells to secrete mucus and bicarbonate while enhancing mucosal blood flow.</li>
+                  <li><strong>Side Effects:</strong> Dose-dependent abdominal cramping, diarrhoea, and <strong>potent uterotonic actions</strong>. Because it increases uterine smooth muscle tone and can precipitate miscarriage, it is strictly contraindicated in pregnancy.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 3 -->
+        <section id="sec-3" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            3. Master Comparison Matrix of Acid Modulators
+          </h2>
+
+          <div class="overflow-x-auto rounded-xl border border-gold/25">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-charcoal text-gold border-b border-gold/30">
+                  <th class="p-3.5 font-semibold">Drug Class</th>
+                  <th class="p-3.5 font-semibold">Prototype Drug</th>
+                  <th class="p-3.5 font-semibold">Molecular Target</th>
+                  <th class="p-3.5 font-semibold">Mechanism of Action</th>
+                  <th class="p-3.5 font-semibold">Speed of Onset</th>
+                  <th class="p-3.5 font-semibold">Duration of Action</th>
+                  <th class="p-3.5 font-semibold">Effect on Lower Oesophageal Sphincter</th>
+                  <th class="p-3.5 font-semibold">Effect on Gastric Emptying</th>
+                  <th class="p-3.5 font-semibold">Key Adverse Effects &amp; Interactions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gold/15 bg-alabaster/50 dark:bg-charcoal/40">
+                <tr>
+                  <td class="p-3.5 font-semibold">Non-Particulate Antacid</td>
+                  <td class="p-3.5">0.3 M Sodium Citrate (30 mL)</td>
+                  <td class="p-3.5">Luminal \(\text{HCl}\)</td>
+                  <td class="p-3.5">Direct stoichiometric buffering</td>
+                  <td class="p-3.5">Immediate (&lt;5–10 min)</td>
+                  <td class="p-3.5">Brief (&lt;30 min)</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">Unpleasant taste, systemic metabolic alkalosis if excessive</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Particulate Antacid</td>
+                  <td class="p-3.5">Magnesium Trisilicate / Al(OH)₃</td>
+                  <td class="p-3.5">Luminal \(\text{HCl}\)</td>
+                  <td class="p-3.5">Slow dissolution &amp; chemical neutralisation</td>
+                  <td class="p-3.5">Slower (15–30 min)</td>
+                  <td class="p-3.5">Moderate</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">Catastrophic granulomatous pneumonitis if aspirated; chelation interactions</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">\(H_2\)-Receptor Antagonist</td>
+                  <td class="p-3.5">Ranitidine (50 mg IV / 150 mg PO)</td>
+                  <td class="p-3.5">Parietal cell \(H_2\) receptor</td>
+                  <td class="p-3.5">Competitive antagonism; \(\downarrow\) cAMP &amp; volume</td>
+                  <td class="p-3.5">Intermediate (30–60 min)</td>
+                  <td class="p-3.5">6–8 hours</td>
+                  <td class="p-3.5">Reported dose-dependent increase</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">Bradycardia &amp; AV block on rapid IV; nosocomial VAP</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Proton Pump Inhibitor</td>
+                  <td class="p-3.5">Omeprazole (40 mg IV / 20 mg PO)</td>
+                  <td class="p-3.5">Parietal \(\text{H}^+/\text{K}^+\) ATPase</td>
+                  <td class="p-3.5">Irreversible, covalent disulfide bond</td>
+                  <td class="p-3.5">Delayed peak; cumulative</td>
+                  <td class="p-3.5">&gt;24–48 hours</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">CYP2C19 inhibition (blunts clopidogrel); VAP; C. diff; bone fractures</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Prostaglandin Analogue</td>
+                  <td class="p-3.5">Misoprostol</td>
+                  <td class="p-3.5">Parietal EP receptors</td>
+                  <td class="p-3.5">\(G_i\)-mediated \(\downarrow\) cAMP; mucosal cytoprotection</td>
+                  <td class="p-3.5">Rapid</td>
+                  <td class="p-3.5">3–6 hours</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">Diarrhoea, abdominal colic, <strong>uterine contraction / miscarriage</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 4: MASTER EXAM PITFALLS -->
+        <section id="sec-4" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            4. Master Exam Pitfalls, High-Yield Traps &amp; Examiner Tips Summary
+          </h2>
+          <p>
+            Examiner reports from the Primary Conjoint Examination (Specialty Committee in Anaesthesiology &amp; Intensive Care) emphasize specific recurring errors on gastric acid pharmacology:
+          </p>
+
+          <!-- Pitfall 1 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 1: Confusing Acid Aspiration Prophylaxis with Antiemetics (April 2014 &amp; October 2021 Reports)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> When an exam question asks to classify <strong>drugs commonly used for acid aspiration prophylaxis</strong>, candidates frequently write long descriptions of antiemetics like ondansetron, cyclizine, or droperidol.</li>
+              <li>
+                <strong>The Absolute Rule:</strong> Antiemetics do <strong>not</strong> decrease gastric volume or elevate pH. Acid aspiration prophylaxis consists strictly of three core classes:
+                <ol class="list-decimal pl-5 mt-1.5 space-y-1">
+                  <li><strong>Gastrointestinal stimulants / prokinetics:</strong> Metoclopramide.</li>
+                  <li><strong>Gastric acid secretion inhibitors:</strong> Ranitidine (\(H_2\) blocker) and Omeprazole (PPI).</li>
+                  <li><strong>Non-particulate antacids:</strong> 0.3 M Sodium Citrate (30 mL).</li>
+                </ol>
+              </li>
+              <li><strong>Examiners' Explicit Note:</strong> Erythromycin is a prokinetic, NOT an agent for acid aspiration prophylaxis.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 2 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 2: Recommending Particulate Antacids for Aspiration Prophylaxis (April 2014 &amp; October 2021 Reports)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Suggesting magnesium trisilicate or aluminium hydroxide for emergency obstetric rapid sequence induction.</li>
+              <li><strong>The Scientific Fact:</strong> Particulate antacids are <strong>contraindicated for acute aspiration prophylaxis</strong>. Inhaled particulate antacids cause lethal <strong>foreign-body granulomatous aspiration pneumonitis</strong> that rivals Mendelson's syndrome. Only <strong>non-particulate antacids (0.3 M Sodium Citrate)</strong> should be administered, and because of their short duration of action, they must be given <strong>less than 10 minutes prior to induction</strong>.</li>
+              <li><strong>Mechanism Error:</strong> Antacids do not form a "protective coating over the gastric mucosa"—that is the mechanism of <strong>sucralfate</strong>.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 3 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 3: Claiming Metoclopramide Alters Gastric Acidity or Volume (April 2014 &amp; April 2018 Reports)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Candidates often state that metoclopramide "neutralizes gastric acid," "reduces gastric acid secretion," or "acts as an antacid".</li>
+              <li><strong>The Absolute Truth:</strong> Metoclopramide has ZERO effect on gastric acid secretion, gastric volume secretion, or gastric pH. Its entire role in aspiration prophylaxis is purely mechanical: it <strong>increases lower oesophageal sphincter barrier pressure by ~17 mmHg</strong>, relaxes the pylorus, and coordinates forward gastroduodenal transit.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 4 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 4: The Pharmacokinetic-Pharmacodynamic Dissociation of PPIs (Basic PK/PD Sources)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Assuming that because omeprazole has an elimination half-life of ~1 hour, its dosing interval must be every 1 to 2 hours.</li>
+              <li><strong>The High-Yield Concept:</strong> The duration of action of a covalent, irreversible inhibitor is governed by <strong>biological turnover time (pharmacodynamics), not plasma elimination (pharmacokinetics)</strong>. Because the \(\text{H}^+/\text{K}^+\) ATPase turnover time exceeds 24 to 48 hours, <strong>once-daily administration</strong> maintains sustained acid suppression.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 5 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 5: Cardiovascular Toxicity of Rapid Intravenous \(H_2\) Blockers (April 2014 Report)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Omitting cardiovascular side effects for IV ranitidine.</li>
+              <li><strong>The Fact:</strong> Rapid intravenous bolus administration of \(H_2\) antagonists can trigger <strong>profound bradycardia, complete heart block, and cardiac arrest</strong> via blockade of \(H_2\) receptors in cardiac conduction tissue. It must be injected slowly or infused over 15 to 20 minutes.</li>
+            </ul>
+          </div>
+
+          <!-- High-Yield Mnemonic Box -->
+          <div class="rounded-2xl border border-gold/40 bg-gold/10 p-6 sm:p-8 space-y-3">
+            <ul class="list-disc pl-5 space-y-2">
+              <li>
+                <strong class="text-gold">Aspiration Prophylaxis Triad: The "AMP" Rule:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>A</strong> – <strong>Antacid</strong> (Non-particulate: 0.3 M Sodium Citrate 30 mL).</li>
+                  <li><strong>M</strong> – <strong>Motility stimulant / Prokinetic</strong> (Metoclopramide 10 mg IV).</li>
+                  <li><strong>P</strong> – <strong>Parietal cell acid inhibitor</strong> (Ranitidine 50 mg IV or Omeprazole 40 mg IV).</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Minimalist Academic Footer -->
+  <footer class="border-t border-gold/20 bg-alabaster dark:bg-charcoal/40 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slatewarm-light dark:text-slatewarm-dark">
+      <div class="font-serif text-sm text-charcoal dark:text-white">
+        Dr. Anam’s Anaesthesiology Notes
+      </div>
+      <p>Intended for postgraduate medical education and exam preparation.</p>
+      <p>© 2026 Dr. Anam’s Anaesthesiology Notes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Light / Dark Mode Script -->
+  <script>
+    const html = document.documentElement;
+    const toggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeLabel = document.getElementById('theme-label');
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        html.classList.remove('dark');
+        themeIcon.textContent = '🌙';
+        themeLabel.textContent = 'Dark Mode';
+      } else {
+        html.classList.add('dark');
+        themeIcon.textContent = '☀️';
+        themeLabel.textContent = 'Light Mode';
+      }
+      localStorage.setItem('dr-anam-theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('dr-anam-theme') || 'dark';
+    applyTheme(savedTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      const nextTheme = html.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(nextTheme);
+    });
+  </script>
+</body>
+</html>
+
+```

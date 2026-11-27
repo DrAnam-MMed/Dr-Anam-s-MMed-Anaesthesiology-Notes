@@ -1,0 +1,650 @@
+Here is the complete, standalone HTML page (`emesis-prokinetic-pharmacology.html`) built in the exact same luxury design language as your previous subsection pages, with **100% of your text preserved verbatim**.
+
+Save the code below as `emesis-prokinetic-pharmacology.html` and open it in any web browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emesis &amp; Prokinetic Pharmacology | Dr. Anam’s Anaesthesiology Notes</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '\\[', right: '\\]', display: true},
+        {left: '\\(', right: '\\)', display: false}
+      ]
+    });"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#D59F0F',
+              light: '#E5B83B',
+              muted: 'rgba(213, 159, 15, 0.25)',
+            },
+            obsidian: '#0D0804',
+            charcoal: '#231F20',
+            alabaster: '#F8F7F4',
+            slatewarm: {
+              dark: '#A39E93',
+              light: '#5C5852',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(213, 159, 15, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(213, 159, 15, 0.65);
+    }
+
+    /* Subtle Heritage Gold Pattern Divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(213, 159, 15, 0.45), transparent);
+    }
+
+    /* KaTeX dark mode polish */
+    .dark .katex {
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-charcoal dark:bg-obsidian dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-gold/30 selection:text-gold">
+
+  <!-- Sticky Glassmorphic Navigation Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-obsidian/85 border-b border-gold/25 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Left: Brand & Breadcrumb -->
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="#" class="flex items-center gap-2.5 group shrink-0">
+          <div class="w-9 h-9 rounded-full border border-gold/60 bg-charcoal flex items-center justify-center shadow-sm group-hover:border-gold transition">
+            <span class="font-serif text-gold font-bold text-sm">DA</span>
+          </div>
+          <span class="font-serif font-semibold text-base sm:text-lg tracking-tight text-charcoal dark:text-white">
+            Dr. Anam’s Notes
+          </span>
+        </a>
+        <span class="hidden md:inline text-gold/50">/</span>
+        <nav class="hidden md:flex items-center gap-2 text-xs uppercase tracking-widest font-medium text-slatewarm-light dark:text-slatewarm-dark truncate">
+          <a href="#" class="hover:text-gold transition">Pharmacology</a>
+          <span class="text-gold/50">/</span>
+          <span class="text-gold">Emesis &amp; Prokinetic Pharmacology</span>
+        </nav>
+      </div>
+
+      <!-- Right: Theme Toggle -->
+      <div class="flex items-center gap-3">
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle Light and Dark Mode"
+          class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold/35 bg-alabaster dark:bg-charcoal text-xs font-medium text-charcoal dark:text-white hover:border-gold transition"
+        >
+          <span id="theme-icon" class="text-gold text-sm">☀️</span>
+          <span id="theme-label" class="hidden sm:inline">Light Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Page Header -->
+  <section class="relative overflow-hidden border-b border-gold/20 bg-alabaster dark:bg-charcoal/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/35 bg-gold/10 text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-4">
+        Pharmacology • Master of Medicine (Anaesthesiology)
+      </div>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-charcoal dark:text-white">
+        Emesis &amp; Prokinetic Pharmacology
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slatewarm-light dark:text-slatewarm-dark max-w-2xl">
+        Antiemetic Agents, Gastrointestinal Prokinetics, Comparison Matrix, and Master Exam Pitfalls.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content Grid -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10">
+
+      <!-- Sticky Sidebar Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-3">
+        <div class="sticky top-24 p-5 rounded-2xl border border-gold/20 bg-alabaster/70 dark:bg-charcoal/60">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-4">
+            On This Page
+          </p>
+          <nav class="space-y-2.5 text-sm">
+            <a href="#sec-1" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">1. Definitions</a>
+            <a href="#sec-2" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">2. Systematic Classification</a>
+            <div class="pl-3 space-y-1.5 text-xs border-l border-gold/20">
+              <a href="#sec-2a" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">A. Antiemetic Agents</a>
+              <a href="#sec-2b" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">B. Gastrointestinal Prokinetics</a>
+            </div>
+            <a href="#sec-3" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">3. Master Comparison Matrix</a>
+            <a href="#sec-4" class="block text-gold font-medium hover:text-gold-light transition pt-1 border-t border-gold/15">4. Master Exam Pitfalls</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Article Body -->
+      <main class="lg:col-span-9 space-y-12 leading-relaxed text-[15.5px]">
+
+        <!-- SECTION 1 -->
+        <section id="sec-1" class="scroll-mt-24 space-y-5">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            1. Definitions
+          </h2>
+          <ul class="list-disc pl-5 space-y-3.5">
+            <li>
+              <strong class="font-semibold text-charcoal dark:text-white">Antiemetic Agents:</strong> Pharmacological compounds administered to prevent or alleviate nausea and vomiting by competitively antagonizing specific neurohumoral receptors situated within the <strong>vomiting centre (VC)</strong> in the lateral reticular formation of the medulla oblongata, the <strong>chemoreceptor trigger zone (CTZ)</strong> in the area postrema, the <strong>vestibular apparatus</strong>, or <strong>visceral gastrointestinal afferents</strong>.
+            </li>
+            <li>
+              <strong class="font-semibold text-charcoal dark:text-white">Prokinetic Agents:</strong> Pharmacological compounds that selectively <strong>enhance, coordinate, and accelerate propulsive gastrointestinal motility</strong>—specifically by increasing <strong>lower oesophageal sphincter (LOS) tone</strong>, enhancing <strong>gastric antral contractions</strong>, relaxing the <strong>pyloric sphincter</strong>, and coordinating gastroduodenal transit.
+            </li>
+          </ul>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 2 -->
+        <section id="sec-2" class="scroll-mt-24 space-y-8">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            2. Systematic Classification, Mechanisms of Action, Examples &amp; Adverse Effects
+          </h2>
+
+          <!-- ASCII Classification Tree -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                     EMESIS &amp; PROKINETIC PHARMACOLOGY
+                                     │
+         ┌───────────────────────────┴───────────────────────────┐
+         ▼                                                       ▼
+    ANTIEMETICS                                             PROKINETICS
+ (Receptor-Targeted DAMNS)                                       │
+         │                                                       ├──────────────────────────┐
+         ├───────────────────────┬───────────────────────┐       ▼                          ▼
+         ▼                       ▼                       ▼  D₂ Block / 5-HT₄ Agonism   Motilin Agonists
+  Dopamine (D₂)           5-HT₃ Receptor           Antihistamines/  (Metoclopramide,    (Erythromycin)
+   Antagonists             Antagonists             Antimuscarinics   Domperidone)
+(e.g., Droperidol,      (e.g., Ondansetron)       (e.g., Cyclizine,
+ Metoclopramide)                                    Hyoscine)</pre>
+          </div>
+
+          <!-- 2A -->
+          <div id="sec-2a" class="scroll-mt-24 space-y-6 pt-2">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              A. Antiemetic Agents
+            </h3>
+
+            <!-- DAMNS Mnemonic Box -->
+            <div class="p-4 sm:p-5 rounded-xl border border-gold/30 bg-alabaster dark:bg-charcoal/70 space-y-2">
+              <p class="font-semibold text-gold">Antiemetic Classes: The "DAMNS" Mnemonic:</p>
+              <ul class="list-disc pl-5 space-y-1.5">
+                <li><strong>D</strong> – <strong>Dopamine (\(D_2\)) Antagonists</strong> (Metoclopramide, Droperidol, Prochlorperazine).</li>
+                <li><strong>A</strong> – <strong>Antihistamines &amp; Anticholinergics</strong> (Cyclizine, Promethazine, Hyoscine).</li>
+                <li><strong>M</strong> – <strong>Miscellaneous Agents</strong> (Dexamethasone, Propofol, Cannabinoids).</li>
+                <li><strong>N</strong> – <strong>Neurokinin-1 (\(NK_1\)) Antagonists</strong> (Aprepitant, Fosaprepitant).</li>
+                <li><strong>S</strong> – <strong>Serotonin (\(5\text{-HT}_3\)) Antagonists</strong> (Ondansetron, Granisetron).</li>
+              </ul>
+            </div>
+
+            <p>
+              Antiemetics are classified by the receptor systems they target across the emetic reflex arc:
+            </p>
+
+            <!-- 1. Dopamine -->
+            <div class="space-y-3">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                1. Dopamine (\(D_2\)) Receptor Antagonists
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Mechanism of Action:</strong> Competitive antagonism of central <strong>dopamine \(D_2\) receptors in the CTZ</strong> (located in the area postrema on the floor of the fourth ventricle, functionally outside the blood-brain barrier), raising the threshold for vomiting and attenuating afferent visceral input to the solitary tract.</li>
+                <li>
+                  <strong>Subclasses &amp; Examples:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                    <li><strong>Substituted Benzamides:</strong> Metoclopramide.</li>
+                    <li><strong>Butyrophenones:</strong> Droperidol, Haloperidol.</li>
+                    <li><strong>Phenothiazines:</strong> Prochlorperazine (piperazine), Chlorpromazine (propylamine), Perphenazine.</li>
+                    <li><strong>Peripheral \(D_2\) Antagonists:</strong> Domperidone (does not readily cross the blood-brain barrier).</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Adverse Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Extrapyramidal Symptoms (EPS):</strong> Acute dystonia, akathisia, parkinsonism, and <strong>oculogyric crisis</strong> via striatal \(D_2\) blockade. Occurs disproportionately in <strong>females under 21 years of age, the elderly, with high doses, and in renal impairment</strong>.</li>
+                    <li><strong>Endocrine:</strong> Pituitary \(D_2\) antagonism disinhibits prolactin release, causing <strong>hyperprolactinaemia, galactorrhoea, gynaecomastia, and menstrual irregularities</strong>.</li>
+                    <li><strong>Cardiovascular:</strong> Dose-dependent <strong>QTc interval prolongation and Torsades de Pointes</strong> (butyrophenones); acute hypotension, conduction abnormalities, or severe bradycardia and cardiac arrest following <strong>rapid intravenous bolus injection</strong>.</li>
+                    <li><strong>Other:</strong> Neuroleptic malignant syndrome (NMS).</li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="mt-2 p-4 rounded-xl border border-gold/30 bg-alabaster dark:bg-charcoal/70 space-y-1.5">
+                    <p class="font-semibold text-gold">Extrapyramidal Spectrum of Metoclopramide: The "ADAPT" Mnemonic:</p>
+                    <ul class="list-disc pl-5 space-y-1">
+                      <li><strong>A</strong> – <strong>Acute Dystonia</strong> (torticollis, facial grimacing).</li>
+                      <li><strong>A</strong> – <strong>Akathisia</strong> (motor restlessness).</li>
+                      <li><strong>P</strong> – <strong>Parkinsonism</strong> (tremor, rigidity, bradykinesia).</li>
+                      <li><strong>T</strong> – <strong>Tardive dyskinesia / Twisting oculogyric crisis</strong>.</li>
+                    </ul>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 2. Serotonin -->
+            <div class="space-y-2.5 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                2. Serotonin (\(5\text{-HT}_3\)) Receptor Antagonists
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Mechanism of Action:</strong> Selective competitive antagonism of <strong>ligand-gated \(5\text{-HT}_3\) cation channels</strong> located <strong>peripherally on vagal afferent terminals</strong> in the gastrointestinal mucosa and <strong>centrally in the CTZ and nucleus tractus solitarius</strong>. Highly effective for chemotherapy-induced nausea and vomiting (CINV) and postoperative nausea and vomiting (PONV), but <strong>ineffective for motion sickness</strong>.</li>
+                <li><strong>Examples:</strong> Ondansetron, Granisetron, Tropisetron.</li>
+                <li>
+                  <strong>Adverse Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Neurological:</strong> <strong>Headache</strong> (most frequent, mediated by cranial vascular changes).</li>
+                    <li><strong>Gastrointestinal:</strong> <strong>Constipation</strong> due to increased large bowel transit time (has <strong>zero prokinetic action</strong> and does not alter gastric emptying).</li>
+                    <li><strong>Cardiovascular:</strong> Dose-dependent <strong>QTc prolongation</strong>, bradycardia, and dysrhythmias with rapid IV boluses.</li>
+                    <li><strong>Absence of EPS:</strong> Ondansetron <strong>does not cause sedation or extrapyramidal movement disorders</strong>.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 3. Histamine -->
+            <div class="space-y-2.5 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                3. Histamine (\(H_1\)) Receptor Antagonists
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Mechanism of Action:</strong> Competitive antagonism of <strong>\(H_1\) receptors</strong> and muscarinic (\(M_1\text{–}M_3\)) receptors within the vestibular nuclei, solitary tract, and CTZ, depressing labyrinthine excitability. Highly effective for <strong>motion sickness, vestibular vertigo, and opioid-induced nausea</strong>.</li>
+                <li><strong>Examples:</strong> Cyclizine, Promethazine, Diphenhydramine.</li>
+                <li>
+                  <strong>Adverse Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li>Marked sedation and somnolence.</li>
+                    <li>Anticholinergic symptoms: dry mouth, blurred vision, urinary retention.</li>
+                    <li><strong>Cardiovascular:</strong> <strong>Tachycardia</strong> and mild hypotension following IV injection.</li>
+                    <li><strong>Local:</strong> Severe <strong>pain on IV injection</strong> due to formulation acidity (pH 3.2).</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 4. Muscarinic -->
+            <div class="space-y-2.5 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                4. Muscarinic (\(M_1\)) Receptor Antagonists
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Mechanism of Action:</strong> Competitive antagonism of acetylcholine at <strong>central muscarinic (\(M_1\)) receptors</strong> in the vestibular apparatus and vomiting centre.</li>
+                <li><strong>Examples:</strong> Hyoscine hydrobromide (Scopolamine), Atropine.</li>
+                <li><strong>Adverse Effects:</strong> <strong>Central Anticholinergic Syndrome</strong> (confusion, agitation, hallucinations with tertiary amines that cross the BBB like hyoscine and atropine; absent with quaternary amines like glycopyrrolate), dry mouth, cycloplegia, urinary retention, and <strong>reduced lower oesophageal sphincter tone</strong>.</li>
+              </ul>
+            </div>
+
+            <!-- 5. Neurokinin-1 -->
+            <div class="space-y-2.5 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                5. Neurokinin-1 (\(NK_1\)) Receptor Antagonists
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Mechanism of Action:</strong> Crosses the blood-brain barrier to competitively block <strong>\(NK_1\) receptors</strong> in the dorsal vagal complex and area postrema, inhibiting the binding of <strong>Substance P</strong>.</li>
+                <li><strong>Examples:</strong> Aprepitant (oral), Fosaprepitant (IV prodrug).</li>
+                <li><strong>Adverse Effects:</strong> Hiccups, fatigue, dizziness, and <strong>CYP3A4 enzyme induction/inhibition interactions</strong>.</li>
+              </ul>
+            </div>
+
+            <!-- 6. Miscellaneous -->
+            <div class="space-y-2.5 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                6. Miscellaneous Antiemetic Agents
+              </h4>
+              <ul class="list-disc pl-5 space-y-2">
+                <li><strong>Corticosteroids (Dexamethasone):</strong> Central prostaglandin inhibition, anti-inflammatory activity, and reduction of blood-brain barrier permeability; highly synergistic when combined with ondansetron. Single IV bolus can cause transient perineal burning/dysaesthesia.</li>
+                <li><strong>Propofol:</strong> Sub-hypnotic doses (10–20 mg) directly suppress the CTZ and vagal firing.</li>
+                <li><strong>Cannabinoids (Nabilone):</strong> Acts at the vomiting centre and cannabinoid \(\text{CB}_1\) receptors; causes sedation, dizziness, dry mouth, and dysphoria.</li>
+                <li><strong>Benzodiazepines (Lorazepam):</strong> Modulates central pathways, preventing anticipatory nausea.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2B -->
+          <div id="sec-2b" class="scroll-mt-24 space-y-6 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              B. Gastrointestinal Prokinetic Agents
+            </h3>
+            <p>
+              Prokinetic drugs selectively coordinate and accelerate gastrointestinal propulsive transit.
+            </p>
+
+            <!-- 1. Dopamine & Serotonergic -->
+            <div class="space-y-3">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                1. Dopamine (\(D_2\)) Antagonists &amp; Serotonergic Modulators
+              </h4>
+              <ul class="list-disc pl-5 space-y-4">
+                <li>
+                  <strong>Metoclopramide:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Mechanism:</strong> Antagonizes <strong>peripheral \(D_2\) receptors</strong>, stimulates postganglionic <strong>cholinergic transmission</strong> (sensitizes muscarinic receptors and augments acetylcholine release at the myenteric plexus), acts as an <strong>agonist at \(5\text{-HT}_4\) receptors</strong>, and antagonizes <strong>\(5\text{-HT}_3\) receptors</strong>.</li>
+                    <li><strong>Motility Actions:</strong> Increases lower oesophageal sphincter tone by ~17 mmHg, relaxes the pyloric sphincter, enhances antral contractions, and accelerates gastroduodenal transit. It has <strong>zero effect on gastric acid secretion or gastric pH</strong>.</li>
+                    <li><strong>Adverse Effects:</strong> Extrapyramidal reactions (oculogyric crisis, dystonia), hyperprolactinaemia, hypotension and dysrhythmias on rapid IV injection, and <strong>inhibition of plasma pseudocholinesterase</strong> (prolonging suxamethonium apnea).</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Domperidone:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Mechanism:</strong> Peripheral \(D_2\) receptor antagonist; increases LOS tone and accelerates gastric emptying. Does not cross the BBB, minimizing central EPS.</li>
+                    <li><strong>Adverse Effects:</strong> Hyperprolactinaemia. <strong>Intravenous formulations were withdrawn worldwide</strong> due to serious ventricular dysrhythmias, QTc prolongation, and cardiac arrest.</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Cisapride:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Mechanism:</strong> \(5\text{-HT}_4\) receptor agonist stimulating acetylcholine release at the myenteric plexus.</li>
+                    <li><strong>Adverse Effects:</strong> <strong>Withdrawn from clinical practice</strong> due to cardiac \(I_{Kr}\) channel blockade causing <strong>QTc prolongation, VT, VF, and fatal Torsades de Pointes</strong>.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 2. Motilin -->
+            <div class="space-y-3 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                2. Motilin Receptor Agonists (Macrolides)
+              </h4>
+              <ul class="list-disc pl-5 space-y-2">
+                <li>
+                  <strong>Erythromycin:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Mechanism:</strong> Direct structural agonist at <strong>motilin receptors</strong> on smooth muscle cells and enteric neurons of the gastric antrum and proximal duodenum. Induces propagating contractions mimicking Phase III of the physiological <strong>Migrating Motor Complex (MMC)</strong>, accelerating gastric emptying.</li>
+                    <li><strong>Adverse Effects:</strong> Abdominal cramping, diarrhoea, down-regulation of motilin receptors with prolonged use, <strong>dose-dependent QTc prolongation</strong>, and <strong>potent inhibition of CYP3A4 and P-glycoprotein</strong>.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 3. AChE Inhibitors -->
+            <div class="space-y-3 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                3. Acetylcholinesterase (AChE) Inhibitors
+              </h4>
+              <ul class="list-disc pl-5 space-y-2">
+                <li>
+                  <strong>Neostigmine:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Mechanism:</strong> Reversibly inhibits acetylcholinesterase, accumulating acetylcholine at the enteric myenteric plexus to stimulate colonic and small bowel motility (used clinically for <strong>Ogilvie's syndrome / acute colonic pseudo-obstruction</strong>).</li>
+                    <li><strong>Adverse Effects:</strong> Muscarinic toxicity: severe sinus bradycardia, hypotension, bronchospasm, hypersalivation, and violent colonic cramps.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 3 -->
+        <section id="sec-3" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            3. Master Comparison Matrix (Antiemetics vs. Prokinetics)
+          </h2>
+
+          <div class="overflow-x-auto rounded-xl border border-gold/25">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-charcoal text-gold border-b border-gold/30">
+                  <th class="p-3.5 font-semibold">Drug Class</th>
+                  <th class="p-3.5 font-semibold">Prototype Agent</th>
+                  <th class="p-3.5 font-semibold">Primary Receptor / Target</th>
+                  <th class="p-3.5 font-semibold">Prokinetic Activity?</th>
+                  <th class="p-3.5 font-semibold">Lower Oesophageal Sphincter (LOS) Tone</th>
+                  <th class="p-3.5 font-semibold">Gastric Emptying Rate</th>
+                  <th class="p-3.5 font-semibold">Major Adverse Effects &amp; Exam Highlights</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gold/15 bg-alabaster/50 dark:bg-charcoal/40">
+                <tr>
+                  <td class="p-3.5 font-semibold">Benzamide</td>
+                  <td class="p-3.5">Metoclopramide</td>
+                  <td class="p-3.5">\(D_2\) block, \(5\text{-HT}_4\) agonism, \(5\text{-HT}_3\) block</td>
+                  <td class="p-3.5 font-semibold text-gold">YES (Marked)</td>
+                  <td class="p-3.5">Increases (~17 mmHg)</td>
+                  <td class="p-3.5">Accelerates emptying</td>
+                  <td class="p-3.5">Extrapyramidal symptoms (oculogyric crisis), hyperprolactinaemia</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Peripheral \(D_2\) Blocker</td>
+                  <td class="p-3.5">Domperidone</td>
+                  <td class="p-3.5">Peripheral \(D_2\) receptor block</td>
+                  <td class="p-3.5 font-semibold text-gold">YES (Moderate)</td>
+                  <td class="p-3.5">Increases tone</td>
+                  <td class="p-3.5">Accelerates emptying</td>
+                  <td class="p-3.5">Hyperprolactinaemia; <strong>IV banned</strong> due to lethal arrhythmias</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Serotonin Blocker</td>
+                  <td class="p-3.5">Ondansetron</td>
+                  <td class="p-3.5">\(5\text{-HT}_3\) receptor antagonist</td>
+                  <td class="p-3.5">NO (None)</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">No effect (causes constipation)</td>
+                  <td class="p-3.5">Headache, <strong>QTc prolongation</strong>; <strong>zero EPS</strong></td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Antihistamine</td>
+                  <td class="p-3.5">Cyclizine</td>
+                  <td class="p-3.5">\(H_1\) and \(M_1\text{–}M_3\) antagonist</td>
+                  <td class="p-3.5">NO</td>
+                  <td class="p-3.5">Increases tone</td>
+                  <td class="p-3.5">Minimal / delays transit</td>
+                  <td class="p-3.5">Sedation, anticholinergic effects, <strong>tachycardia</strong></td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Antimuscarinic</td>
+                  <td class="p-3.5">Hyoscine</td>
+                  <td class="p-3.5">Muscarinic (\(M_1\text{–}M_3\)) antagonist</td>
+                  <td class="p-3.5">NO (Inhibits)</td>
+                  <td class="p-3.5">Decreases tone</td>
+                  <td class="p-3.5">Profoundly delays emptying</td>
+                  <td class="p-3.5">Central anticholinergic syndrome, dry mouth</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">\(NK_1\) Blocker</td>
+                  <td class="p-3.5">Aprepitant</td>
+                  <td class="p-3.5">\(NK_1\) receptor (Substance P)</td>
+                  <td class="p-3.5">NO</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">No effect</td>
+                  <td class="p-3.5">Fatigue, hiccups, CYP3A4 interactions</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Macrolide</td>
+                  <td class="p-3.5">Erythromycin</td>
+                  <td class="p-3.5">Motilin receptor agonist</td>
+                  <td class="p-3.5 font-semibold text-gold">YES (Potent)</td>
+                  <td class="p-3.5">Minor / variable</td>
+                  <td class="p-3.5">Forcefully accelerates (MMC III)</td>
+                  <td class="p-3.5">Abdominal cramps, diarrhoea, QTc prolongation, <strong>CYP3A4 block</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 4: MASTER EXAM PITFALLS -->
+        <section id="sec-4" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            4. Master Exam Pitfalls, High-Yield Traps &amp; Examiner Tips Summary
+          </h2>
+          <p>
+            Examiner reports from primary and conjoint Master of Medicine / Specialty Committee in Anaesthesiology examinations repeatedly reveal major candidate errors across emesis and motility pharmacology:
+          </p>
+
+          <!-- Pitfall 1 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 1: Confusing Acid Aspiration Prophylaxis with Antiemesis (April 2014 Q5 &amp; Oct 2021 Reports)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Candidates frequently write long essays on antiemetic agents (e.g., ondansetron, cyclizine, droperidol) when asked to classify <strong>drugs commonly used for acid aspiration prophylaxis</strong>.</li>
+              <li>
+                <strong>The Truth:</strong> Antiemetics do <strong>not</strong> decrease gastric volume or increase pH. Aspiration prophylaxis is strictly composed of:
+                <ol class="list-decimal pl-5 mt-1.5 space-y-1">
+                  <li><strong>Gastrointestinal stimulants/prokinetics:</strong> Metoclopramide.</li>
+                  <li><strong>Gastric acid secretion inhibitors:</strong> Ranitidine (\(H_2\) blocker) and Omeprazole (PPI).</li>
+                  <li><strong>Non-particulate antacids:</strong> 0.3 M Sodium Citrate (30 mL).</li>
+                </ol>
+              </li>
+              <li><strong>Examiners' Explicit Note:</strong> Erythromycin is a prokinetic, NOT an agent for acid aspiration prophylaxis.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 2 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 2: Claiming Metoclopramide Alters Gastric Acidity or Volume (April 2014 &amp; April 2018 Reports)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Candidates regularly state that metoclopramide "neutralizes gastric acid," "reduces gastric acid secretion," or "acts as an antacid".</li>
+              <li><strong>The Absolute Truth:</strong> Metoclopramide has ZERO effect on gastric acid secretion, gastric volume secretion, or gastric pH. Its entire benefit in aspiration prophylaxis is mechanical: it <strong>increases lower oesophageal sphincter tone by ~17 mmHg</strong>, relaxes the pylorus, and accelerates the forward emptying of existing gastric contents into the duodenum.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 3 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 3: Failing to Systematically Compare Metoclopramide vs. Ondansetron (April 2026 Report)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Examiners' Feedback (April 2026 Paper):</strong> Candidates struggled when asked to <strong>compare and contrast the side effects of metoclopramide and ondansetron</strong>. Most candidates merely listed individual points rather than structuring similarities and differences.</li>
+              <li>
+                <strong>Key Distinctions Required for Full Marks:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Contrasting Extrapyramidal Symptoms:</strong> Metoclopramide crosses the blood-brain barrier and precipitates <strong>dystonias, akathisia, parkinsonism, and oculogyric crises</strong> via central striatal \(D_2\) blockade; ondansetron <strong>never causes extrapyramidal symptoms</strong>.</li>
+                  <li><strong>Contrasting Endocrine Actions:</strong> Metoclopramide blocks pituitary \(D_2\) receptors, causing <strong>hyperprolactinaemia, galactorrhoea, gynaecomastia, and menstrual irregularities</strong>; ondansetron is completely endocrine-neutral.</li>
+                  <li><strong>Contrasting Motility Actions:</strong> Metoclopramide is a <strong>prokinetic accelerating gastric emptying</strong>; ondansetron <strong>delays colonic transit and causes constipation</strong>.</li>
+                  <li><strong>Contrasting Neurological Features:</strong> Ondansetron characteristically causes <strong>headaches</strong>; metoclopramide causes <strong>sedation, drowsiness, or motor agitation</strong>.</li>
+                  <li><strong>Shared Cardiovascular Toxicity:</strong> Both drugs can provoke cardiac arrhythmias—ondansetron causes <strong>dose-dependent QTc prolongation and Torsades de Pointes</strong>; rapid IV metoclopramide causes <strong>hypotension, acute heart block, severe bradycardia, or cardiac arrest</strong>.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 4 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 4: Misattributing Receptors and Anatomical Sites (October 2015 Report)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Candidates frequently confuse <strong>\(D_1\) with \(D_2\)</strong>, <strong>\(H_1\) with \(H_2\)</strong>, or describe ondansetron as an "antihistamine" or "dopamine blocker".</li>
+              <li>
+                <strong>Rules for the Viva:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Emesis is mediated by \(D_2\), NOT \(D_1\).</li>
+                  <li>Antiemetic antihistamines act at \(H_1\), NOT \(H_2\) (\(H_2\) receptors are on gastric parietal cells and cardiac myocytes).</li>
+                  <li>Ondansetron is strictly a \(5\text{-HT}_3\) antagonist.</li>
+                  <li>Always state that the <strong>CTZ lies in the area postrema on the floor of the fourth ventricle outside the blood-brain barrier</strong>, while the <strong>vomiting centre is located in the lateral reticular formation of the medulla</strong>.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 5 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 5: Ineffective Settings for Ondansetron (April 2015 Report)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Recommending ondansetron for motion sickness or vestibular vertigo.</li>
+              <li><strong>The Truth:</strong> \(5\text{-HT}_3\) receptors are <strong>not involved in vestibular-labyrinthine pathways</strong>. Ondansetron is <strong>completely ineffective for motion sickness</strong>. Motion sickness is driven by \(H_1\) and \(M_1\) receptors; therefore, <strong>cyclizine, promethazine, or hyoscine</strong> are the drugs of choice.</li>
+            </ul>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Minimalist Academic Footer -->
+  <footer class="border-t border-gold/20 bg-alabaster dark:bg-charcoal/40 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slatewarm-light dark:text-slatewarm-dark">
+      <div class="font-serif text-sm text-charcoal dark:text-white">
+        Dr. Anam’s Anaesthesiology Notes
+      </div>
+      <p>Intended for postgraduate medical education and exam preparation.</p>
+      <p>© 2026 Dr. Anam’s Anaesthesiology Notes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Light / Dark Mode Script -->
+  <script>
+    const html = document.documentElement;
+    const toggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeLabel = document.getElementById('theme-label');
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        html.classList.remove('dark');
+        themeIcon.textContent = '🌙';
+        themeLabel.textContent = 'Dark Mode';
+      } else {
+        html.classList.add('dark');
+        themeIcon.textContent = '☀️';
+        themeLabel.textContent = 'Light Mode';
+      }
+      localStorage.setItem('dr-anam-theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('dr-anam-theme') || 'dark';
+    applyTheme(savedTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      const nextTheme = html.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(nextTheme);
+    });
+  </script>
+</body>
+</html>
+
+```

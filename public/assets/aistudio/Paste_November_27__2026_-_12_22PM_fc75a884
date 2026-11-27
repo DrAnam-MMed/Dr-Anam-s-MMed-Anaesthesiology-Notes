@@ -1,0 +1,674 @@
+Here is the complete, standalone HTML page (`anti-asthma-drugs.html`) built in the exact same luxury design language as your previous subsection pages, with **100% of your text preserved verbatim**.
+
+Save the code below as `anti-asthma-drugs.html` and open it in any web browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anti-Asthma Drugs | Dr. Anam’s Anaesthesiology Notes</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '\\[', right: '\\]', display: true},
+        {left: '\\(', right: '\\)', display: false}
+      ]
+    });"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#D59F0F',
+              light: '#E5B83B',
+              muted: 'rgba(213, 159, 15, 0.25)',
+            },
+            obsidian: '#0D0804',
+            charcoal: '#231F20',
+            alabaster: '#F8F7F4',
+            slatewarm: {
+              dark: '#A39E93',
+              light: '#5C5852',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(213, 159, 15, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(213, 159, 15, 0.65);
+    }
+
+    /* Subtle Heritage Gold Pattern Divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(213, 159, 15, 0.45), transparent);
+    }
+
+    /* KaTeX dark mode polish */
+    .dark .katex {
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-charcoal dark:bg-obsidian dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-gold/30 selection:text-gold">
+
+  <!-- Sticky Glassmorphic Navigation Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-obsidian/85 border-b border-gold/25 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Left: Brand & Breadcrumb -->
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="#" class="flex items-center gap-2.5 group shrink-0">
+          <div class="w-9 h-9 rounded-full border border-gold/60 bg-charcoal flex items-center justify-center shadow-sm group-hover:border-gold transition">
+            <span class="font-serif text-gold font-bold text-sm">DA</span>
+          </div>
+          <span class="font-serif font-semibold text-base sm:text-lg tracking-tight text-charcoal dark:text-white">
+            Dr. Anam’s Notes
+          </span>
+        </a>
+        <span class="hidden md:inline text-gold/50">/</span>
+        <nav class="hidden md:flex items-center gap-2 text-xs uppercase tracking-widest font-medium text-slatewarm-light dark:text-slatewarm-dark truncate">
+          <a href="#" class="hover:text-gold transition">Pharmacology</a>
+          <span class="text-gold/50">/</span>
+          <span class="text-gold">Anti-Asthma Drugs</span>
+        </nav>
+      </div>
+
+      <!-- Right: Theme Toggle -->
+      <div class="flex items-center gap-3">
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle Light and Dark Mode"
+          class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold/35 bg-alabaster dark:bg-charcoal text-xs font-medium text-charcoal dark:text-white hover:border-gold transition"
+        >
+          <span id="theme-icon" class="text-gold text-sm">☀️</span>
+          <span id="theme-label" class="hidden sm:inline">Light Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Page Header -->
+  <section class="relative overflow-hidden border-b border-gold/20 bg-alabaster dark:bg-charcoal/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/35 bg-gold/10 text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-4">
+        Pharmacology • Master of Medicine (Anaesthesiology)
+      </div>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-charcoal dark:text-white">
+        Anti-Asthma Drugs
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slatewarm-light dark:text-slatewarm-dark max-w-2xl">
+        Bronchodilators, Anti-Inflammatory Controllers, Rapid Recall Mnemonics, Comparison Matrix, and Master Exam Pitfalls.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content Grid -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10">
+
+      <!-- Sticky Sidebar Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-3">
+        <div class="sticky top-24 p-5 rounded-2xl border border-gold/20 bg-alabaster/70 dark:bg-charcoal/60">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-4">
+            On This Page
+          </p>
+          <nav class="space-y-2.5 text-sm">
+            <a href="#sec-1" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">1. Definition</a>
+            <a href="#sec-2" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">2. Systematic Classification</a>
+            <div class="pl-3 space-y-1.5 text-xs border-l border-gold/20">
+              <a href="#sec-2a" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">A. Bronchodilators ("Relievers")</a>
+              <a href="#sec-2b" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">B. Anti-Inflammatory ("Controllers")</a>
+            </div>
+            <a href="#sec-3" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">3. Master Comparison Matrix</a>
+            <a href="#sec-4" class="block text-gold font-medium hover:text-gold-light transition pt-1 border-t border-gold/15">4. Master Exam Pitfalls</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Article Body -->
+      <main class="lg:col-span-9 space-y-12 leading-relaxed text-[15.5px]">
+
+        <!-- SECTION 1 -->
+        <section id="sec-1" class="scroll-mt-24 space-y-5">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            1. Definition
+          </h2>
+          <p>
+            <strong class="font-semibold text-charcoal dark:text-white">Anti-asthma drugs</strong> are a diverse group of pharmacological agents administered to prevent, relieve, or reverse the pathophysiology of bronchial asthma—a chronic inflammatory disorder of the conducting airways characterized by <strong>paroxysmal airway hyperresponsiveness, reversible bronchoconstriction, chronic mucosal inflammation, and excessive mucous secretion</strong>.
+          </p>
+          <p>
+            At a functional and exam-classification level, these drugs are divided into:
+          </p>
+          <ol class="list-decimal pl-5 space-y-2.5">
+            <li><strong>Bronchodilators ("Relievers" / Symptomatic Agents):</strong> Drugs that acutely reduce bronchomotor tone and reverse airflow obstruction by acting directly on airway smooth muscle or autonomic effector pathways.</li>
+            <li><strong>Anti-Inflammatory Agents ("Controllers" / "Preventers"):</strong> Drugs that suppress airway mucosal inflammation, decrease microvascular permeability and transudate oedema, prevent inflammatory mediator release, and modify airway remodeling without exerting any direct relaxant action on bronchial smooth muscle.</li>
+          </ol>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 2 -->
+        <section id="sec-2" class="scroll-mt-24 space-y-8">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            2. Systematic Classification, Mechanisms of Action, Examples &amp; Side Effects
+          </h2>
+
+          <!-- ASCII Classification Tree -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                            ANTI-ASTHMA PHARMACOTHERAPY
+                                         │
+         ┌───────────────────────────────┴───────────────────────────────┐
+         ▼                                                               ▼
+   BRONCHODILATORS                                              ANTI-INFLAMMATORY
+("Relievers" / Smooth Muscle Direct)                        ("Preventers" / Non-Bronchodilating)
+         │                                                               │
+ ┌───────┼───────────────────────┐                               ┌───────┴───────┐
+ ▼       ▼                       ▼                               ▼               ▼
+β₂-    Muscarinic          Phosphodiesterase              Corticosteroids   Leukotriene
+Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Antagonists (LTRAs)
+(SABA/   (SAMA/LAMA)        (cAMP PDE &amp; Adenosine block)  (Gene expression) (CysLT₁ Blockers)
+ LABA)   [Ipratropium]      [Aminophylline/Theophylline]   [Budesonide,      [Montelukast]
+[Salbutamol]                                                Hydrocortisone]</pre>
+          </div>
+
+          <!-- Rapid Recall Mnemonic Box -->
+          <div class="rounded-2xl border border-gold/40 bg-gold/10 p-5 sm:p-6 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-gold">
+              🧠 Rapid Recall Mnemonics for Viva Voce
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li>
+                <strong>AEBA Emergency Management: The "O-S-I-M-A-S" Stepladder:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                  <li><strong>O</strong> – <strong>Oxygen</strong> (titrate to \(\text{SpO}_2 &gt; 94\text{–}98\%\)).</li>
+                  <li><strong>S</strong> – <strong>Salbutamol</strong> (oxygen-driven nebulization, 2.5–5 mg).</li>
+                  <li><strong>I</strong> – <strong>Ipratropium bromide</strong> (nebulized, 500 \(\mu\text{g}\)).</li>
+                  <li><strong>M</strong> – <strong>Magnesium sulphate</strong> (1.2–2 g IV over 20 min).</li>
+                  <li><strong>A</strong> – <strong>Aminophylline</strong> (loading dose 5 mg/kg IV over 20 min, omitted if already taking oral theophylline).</li>
+                  <li><strong>S</strong> – <strong>Steroids</strong> (Hydrocortisone 100–200 mg IV or Prednisolone 40 mg PO).</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 2A -->
+          <div id="sec-2a" class="scroll-mt-24 space-y-6 pt-2">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              A. Bronchodilators ("Relievers")
+            </h3>
+
+            <!-- 1. Beta-2 Agonists -->
+            <div class="space-y-3">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                1. \(\beta_2\)-Adrenoceptor Agonists
+              </h4>
+              <ul class="list-disc pl-5 space-y-3">
+                <li>
+                  <strong>Mechanism of Action:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li>Bind selectively to cell-surface <strong>\(\beta_2\)-adrenergic receptors</strong> (a class of <strong>\(G_s\)-protein coupled receptors</strong>) on bronchial smooth muscle.</li>
+                    <li>Activation of the \(\alpha_s\) subunit stimulates <strong>membrane-bound adenylyl cyclase</strong> (in the presence of magnesium ions), accelerating the intracellular conversion of ATP to <strong>cyclic adenosine monophosphate (cAMP)</strong>.</li>
+                    <li>Elevated intracellular cAMP activates <strong>protein kinase A (PKA)</strong>, which phosphorylates key regulatory proteins: it inhibits <strong>myosin light-chain kinase (MLCK)</strong>, activates <strong>myosin light-chain phosphatase</strong>, stimulates <strong>\(\text{Na}^+/\text{Ca}^{2+}\) exchange</strong>, and promotes \(\text{Ca}^{2+}\) extrusion and sequestration into the sarcoplasmic reticulum.</li>
+                    <li>The resulting reduction in free intracellular ionized calcium initiates <strong>bronchial smooth muscle relaxation</strong>.</li>
+                    <li><strong>Secondary Non-Bronchomotor Action:</strong> Agonism at presynaptic \(\beta_2\)-receptors on airway mast cells <strong>inhibits antigen-induced exocytosis of histamine, leukotrienes, and slow-reacting substance of anaphylaxis (SRS-A)</strong>.</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Classification &amp; Examples:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Short-Acting \(\beta_2\)-Agonists (SABA):</strong> Rapid onset (5–15 min), duration 3–6 hours. Examples: <strong>Salbutamol (Albuterol)</strong>, <strong>Terbutaline</strong>.</li>
+                    <li><strong>Long-Acting \(\beta_2\)-Agonists (LABA):</strong> High lipid solubility with an extended non-polar lipophilic side chain that anchors the drug near the receptor site; duration \(\ge 12\text{ hours}\). Examples: <strong>Salmeterol</strong>, <strong>Formoterol</strong>.</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Adverse / Side Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Skeletal Muscle:</strong> <strong>Fine muscle tremor</strong> (due to stimulation of somatic \(\beta_2\)-adrenoceptors on skeletal muscle fibres; not accompanied by altered motor strength).</li>
+                    <li><strong>Cardiovascular:</strong> <strong>Tachycardia and palpitations</strong> (mediated by peripheral \(\beta_2\)-vasodilation triggering reflex tachycardia, combined with direct \(\beta_1\)-inotropic and chronotropic stimulation at high doses or with intravenous administration).</li>
+                    <li><strong>Metabolic:</strong> <strong>Hypokalaemia</strong> (stimulation of \(\beta_2\)-adrenoceptors activates the membrane-bound <strong>\(\text{Na}^+/\text{K}^+\) ATPase pump</strong>, driving an acute influx of potassium into skeletal muscle cells); <strong>hyperglycaemia</strong> and elevated free fatty acids via hepatic glycogenolysis and lipolysis, stimulating secondary insulin release.</li>
+                    <li><strong>V/Q Mismatch &amp; Hypoxaemia:</strong> Blunts hypoxic pulmonary vasoconstriction (HPV). In areas of poorly ventilated, atelectatic lung, drug-induced vasodilation restores perfusion without ventilation, acutely increasing physiological intrapulmonary shunt and precipitating a transient fall in \(\text{PaO}_2\). <em>(High-yield: Always administer nebulized salbutamol driven by high-flow oxygen).</em></li>
+                    <li><strong>Acid-Base:</strong> <strong>Lactic acidosis</strong> (especially with intravenous infusions) and ketosis.</li>
+                    <li><strong>Uterine:</strong> Tocolysis (relaxation of the gravid myometrium); crosses the placenta, predisposing to fetal tachycardia.</li>
+                  </ul>
+                </li>
+              </ul>
+
+              <!-- THAMPS Mnemonic Box -->
+              <div class="p-4 sm:p-5 rounded-xl border border-gold/30 bg-alabaster dark:bg-charcoal/70 space-y-2">
+                <p class="font-semibold text-gold">Salbutamol Adverse Profile: The "T-H-A-M-P-S" Mnemonic:</p>
+                <ul class="list-disc pl-5 space-y-1">
+                  <li><strong>T</strong> – <strong>Tremor</strong> (somatic \(\beta_2\) receptor stimulation).</li>
+                  <li><strong>H</strong> – <strong>Hypokalaemia</strong> (\(\text{Na}^+/\text{K}^+\) ATPase activation).</li>
+                  <li><strong>A</strong> – <strong>Arrhythmias / Tachycardia</strong> (reflex &amp; direct \(\beta_1\) action).</li>
+                  <li><strong>M</strong> – <strong>Mismatch</strong> (V/Q shunt worsening via loss of HPV).</li>
+                  <li><strong>P</strong> – <strong>Peripheral vasodilation</strong> (diastolic hypotension).</li>
+                  <li><strong>S</strong> – <strong>Sugar elevation</strong> (glycogenolysis &amp; lipolysis).</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 2. Muscarinic Receptor Antagonists -->
+            <div class="space-y-3 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                2. Muscarinic Receptor Antagonists (Anticholinergics)
+              </h4>
+              <ul class="list-disc pl-5 space-y-3">
+                <li>
+                  <strong>Mechanism of Action:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li>Competitive antagonism of acetylcholine at <strong>\(M_3\) muscarinic receptors</strong> (which are \(G_q\)-protein coupled) on bronchial smooth muscle and submucosal mucous glands.</li>
+                    <li>Blocks vagally mediated efferent parasympathetic bronchoconstrictor tone and prevents the \(\text{IP}_3/\text{DAG}\)-mediated surge in intracellular calcium.</li>
+                    <li><strong>Mast Cell Interaction:</strong> May concurrently inhibit acetylcholine-induced enhancement of inflammatory mediator release from mast cells.</li>
+                  </ul>
+                </li>
+                <li><strong>Chemical Characteristics:</strong> Synthetic <strong>quaternary ammonium compounds</strong>. Because they carry a permanent positive charge, they possess extremely poor lipid solubility, exhibit minimal systemic bioavailability (5% inhaled), and <strong>do not cross the blood-brain barrier</strong>.</li>
+                <li>
+                  <strong>Examples:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Short-Acting Muscarinic Antagonist (SAMA):</strong> <strong>Ipratropium bromide</strong> (onset 15–30 min, peak 1.5–2 hours, duration 4–6 hours).</li>
+                    <li><strong>Long-Acting Muscarinic Antagonist (LAMA):</strong> <strong>Tiotropium bromide</strong> (dissociates very slowly from \(M_3\) receptors; duration &gt;24 hours).</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Adverse / Side Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Local Airway &amp; Oral Effects:</strong> Dry mouth, bitter/metallic or unpleasant taste (in up to 20–30% of patients), and localized pharyngeal irritation.</li>
+                    <li><strong>Ophthalmic Complication:</strong> If nebulized aerosol escapes the face mask and deposits directly onto the cornea, it blocks pupillary and ciliary muscarinic receptors, causing <strong>mydriasis, cycloplegia (loss of accommodation), and precipitation of acute angle-closure glaucoma</strong>.</li>
+                    <li><strong>Absence of Classical Anticholinergic Toxicity:</strong> Unlike tertiary amines (atropine, hyoscine), inhaled ipratropium <strong>does not produce central anticholinergic syndrome, urinary retention, or systemic tachycardia</strong> at standard inhaled doses. Does not alter the viscosity or volume of bronchial secretions or impair mucociliary clearance.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 3. Methylxanthines -->
+            <div class="space-y-3 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                3. Methylxanthines / Phosphodiesterase (PDE) Inhibitors
+              </h4>
+              <ul class="list-disc pl-5 space-y-3">
+                <li>
+                  <strong>Mechanism of Action:</strong> Multi-target cellular mechanism:
+                  <ol class="list-decimal pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Non-Selective Inhibition of Cyclic Nucleotide Phosphodiesterases (PDE):</strong> Inhibits the magnesium-dependent phosphodiesterases (principally PDE3, PDE4, and PDE5) responsible for degrading cAMP and cGMP, leading to intracellular cAMP accumulation. This pathway acts <strong>synergistically with \(\beta_2\)-agonists</strong>, which stimulate cAMP production via adenylyl cyclase.</li>
+                    <li><strong>Adenosine Receptor Antagonism:</strong> Competitively blocks <strong>adenosine \(A_1\) and \(A_{2B}\) receptors</strong>, preventing adenosine-mediated bronchoconstriction and halting mast-cell degranulation.</li>
+                    <li><strong>Intracellular Calcium Interference:</strong> Directly inhibits the inward flux of \(\text{Ca}^{2+}\) across smooth muscle sarcolemma.</li>
+                    <li><strong>Extrabronchial Actions:</strong> <strong>Improves diaphragmatic contractility</strong> and <strong>increases the central respiratory center sensitivity to hypoxia and hypercapnia</strong>.</li>
+                  </ol>
+                </li>
+                <li>
+                  <strong>Examples:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Theophylline:</strong> 1,3-dimethylxanthine.</li>
+                    <li><strong>Aminophylline:</strong> The stable ethylenediamine salt complex containing <strong>80% anhydrous theophylline and 20% ethylenediamine</strong> (ethylenediamine confers aqueous solubility for parenteral delivery; salt factor \(S = 0.8\)).</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Pharmacokinetic Profile &amp; Therapeutic Drug Monitoring (TDM):</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Therapeutic Range:</strong> <strong>10 to 20 mg/L (\(\mu\text{g/mL}\))</strong>; modern targets favor <strong>5 to 15 mg/L</strong> to minimize life-threatening toxicity.</li>
+                    <li><strong>Non-Linear Elimination Kinetics:</strong> Exhibits first-order elimination at therapeutic concentrations, but converts to <strong>capacity-limited, saturable (zero-order) elimination kinetics at toxic levels (&gt;35 mg/L)</strong>, where small dose increments lead to disproportionate surges in plasma concentration.</li>
+                    <li><strong>Hepatic Metabolism:</strong> Extensively metabolised (&gt;90%) by hepatic <strong>CYP1A2</strong>. Clearance is accelerated by enzyme inducers (tobacco smoking, phenytoin, carbamazepine, barbiturates, rifampicin) and retarded by enzyme inhibitors (cimetidine, erythromycin, ciprofloxacin, propranolol).</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Adverse / Toxic Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Mild / Concentration-Related (&gt;20 mg/L):</strong> Nausea, vomiting (coffee-ground emesis), anorexia, headache, restlessness, insomnia, and fine tremors.</li>
+                    <li><strong>Severe / Life-Threatening (&gt;35 mg/L):</strong> Intractable tachyarrhythmias (supraventricular tachycardia, ventricular tachycardia, ventricular fibrillation), <strong>intractable generalized seizures</strong> (alkyl substitution at position 1 lowers the seizure threshold), severe hypotension, hyperthermia, and profound hypokalaemia.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 4. Adjunctive & Critical Care -->
+            <div class="space-y-3 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                4. Adjunctive &amp; Critical Care Bronchodilators (Acute Severe Asthma)
+              </h4>
+              <ul class="list-disc pl-5 space-y-3">
+                <li>
+                  <strong>Magnesium Sulphate (\(\text{MgSO}_4\)):</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Mechanism:</strong> Competitively antagonizes calcium entry through <strong>voltage-gated \(L\)-type calcium channels</strong> on bronchial smooth muscle; inhibits acetylcholine release at the motor endplate and presynaptic parasympathetic junctions; suppresses histamine release from mast cells.</li>
+                    <li><strong>Dose:</strong> 1.2–2 g IV infused over 20 minutes.</li>
+                    <li><strong>Side Effects:</strong> Flushing, systemic hypotension, muscular weakness, loss of deep tendon reflexes, and respiratory depression at toxic concentrations.</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Volatile Inhalational Anaesthetics (Sevoflurane, Isoflurane):</strong>
+                  <ul class="list-disc pl-5 mt-1.5">
+                    <li><strong>Mechanism:</strong> Directly relax bronchial smooth muscle by depleting intracellular calcium stores and attenuating vagal reflex bronchoconstriction; indicated for life-threatening, refractory status asthmaticus.</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Intravenous Ketamine:</strong>
+                  <ul class="list-disc pl-5 mt-1.5">
+                    <li><strong>Mechanism:</strong> Non-competitive <strong>NMDA receptor antagonist</strong> that enhances central sympathetic catecholamine outflow and directly relaxes bronchial smooth muscle.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2B -->
+          <div id="sec-2b" class="scroll-mt-24 space-y-6 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              B. Anti-Inflammatory Agents ("Controllers / Preventers")
+            </h3>
+
+            <div class="p-4 sm:p-5 rounded-xl border-l-4 border-gold bg-gold/10 text-charcoal dark:text-white">
+              <p><strong class="text-gold">High-Yield Exam Core:</strong> These agents have <strong>zero direct relaxant action on bronchial smooth muscle</strong>.</p>
+            </div>
+
+            <!-- 1. Corticosteroids -->
+            <div class="space-y-3">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                1. Corticosteroids (Glucocorticoids)
+              </h4>
+              <ul class="list-disc pl-5 space-y-3">
+                <li>
+                  <strong>Mechanism of Action:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li>Lipophilic glucocorticoid molecules diffuse across the target cell plasma membrane and bind with high affinity to <strong>cytosolic glucocorticoid receptors (GR)</strong>.</li>
+                    <li>The drug-receptor complex dissociates from heat-shock proteins and <strong>translocates into the nucleus</strong>, where it binds to specific palindromic DNA sequences known as <strong>Glucocorticoid Response Elements (GRE)</strong>.</li>
+                    <li><strong>Transactivation:</strong> Increases gene transcription of anti-inflammatory proteins, notably <strong>lipocortin-1 (annexin A1)</strong>. Lipocortin-1 directly inhibits <strong>phospholipase \(A_2\) (\(\text{PLA}_2\))</strong>, preventing the cleavage of membrane phospholipids into arachidonic acid and halting downstream synthesis of bronchoconstricting prostaglandins and leukotrienes.</li>
+                    <li><strong>Transrepression:</strong> Inactivates pro-inflammatory transcription factors (e.g., NF-\(\kappa\)B, AP-1), potently suppressing gene expression of pro-inflammatory cytokines (IL-1, IL-2, IL-3, IL-4, IL-5, TNF-\(\alpha\)), granulocyte-macrophage colony-stimulating factor (GM-CSF), and inducible nitric oxide synthase (iNOS).</li>
+                    <li><strong>Reversal of Tachyphylaxis:</strong> Upregulates and restores cell-surface \(\beta_2\)-adrenoceptor density and coupling efficiency, reversing \(\beta_2\)-agonist desensitisation.</li>
+                    <li><strong>Biological Latency:</strong> Because it relies on altered mRNA transcription and protein synthesis, the onset of clinical anti-inflammatory action requires <strong>6 to 8 hours</strong> following parenteral administration.</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Classification &amp; Examples:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Inhaled Corticosteroids (ICS):</strong> High topical potency with high first-pass hepatic clearance. Examples: <strong>Budesonide</strong>, <strong>Fluticasone propionate</strong>, <strong>Beclometasone dipropionate</strong>.</li>
+                    <li><strong>Systemic Corticosteroids (Oral / IV):</strong> Examples: <strong>Hydrocortisone</strong> (IV, short half-life, significant mineralocorticoid action), <strong>Prednisolone</strong> (oral, intermediate potency), <strong>Dexamethasone</strong> (potent, pure glucocorticoid lacking mineralocorticoid activity).</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Adverse / Side Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Local Complications (ICS):</strong> <strong>Oropharyngeal candidiasis (thrush)</strong> (due to local immunosuppression), <strong>dysphonia</strong> (myopathy of the laryngeal adductor muscles), cough, and paradoxical bronchospasm. <em>(Reduced by using a spacer device and mouth rinsing after inhalation).</em></li>
+                    <li><strong>Systemic Complications (High-dose ICS / Systemic Therapy):</strong> Suppression of the hypothalamic-pituitary-adrenal (HPA) axis, Cushingoid habitus, <strong>impaired glucose tolerance / hyperglycaemia</strong> (stimulated gluconeogenesis and peripheral insulin resistance), fluid retention and hypertension, skin atrophy, accelerated osteoporosis and bone fractures (impaired calcium absorption), increased risk of peptic ulceration, posterior subcapsular cataracts, and growth retardation in children.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 2. LTRAs -->
+            <div class="space-y-3 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                2. Leukotriene Receptor Antagonists (LTRAs)
+              </h4>
+              <ul class="list-disc pl-5 space-y-3">
+                <li>
+                  <strong>Mechanism of Action:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li>Selective, competitive antagonists at the <strong>cysteinyl leukotriene 1 (\(\text{CysLT}_1\)) receptor</strong> located on respiratory smooth muscle and vascular endothelial cells.</li>
+                    <li>Blocks the binding of inflammatory cysteinyl leukotrienes (\(\text{LTC}_4, \text{LTD}_4, \text{LTE}_4\))—which are potent end-products of the 5-lipoxygenase pathway that are roughly 1000 times more potent than histamine in inducing bronchospasm, mucous hypersecretion, and microvascular transudation.</li>
+                    <li>Effective in <strong>aspirin/NSAID-exacerbated respiratory disease (AERD)</strong>, where cyclooxygenase inhibition diverts arachidonic acid entirely down the 5-lipoxygenase pathway.</li>
+                  </ul>
+                </li>
+                <li><strong>Examples:</strong> <strong>Montelukast</strong>, <strong>Zafirlukast</strong>.</li>
+                <li>
+                  <strong>Adverse / Side Effects:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li>Headache, abdominal pain, dyspepsia, hyperkinesia/neuropsychiatric changes (abnormal dreams, insomnia, agitation).</li>
+                    <li><strong>Eponymous Syndrome:</strong> Rare association with <strong>Churg-Strauss Syndrome (Eosinophilic Granulomatosis with Polyangiitis [EGPA])</strong>, characterized by eosinophilia, pulmonary infiltrates, and systemic vasculitis (often unmasked during systemic steroid taper).</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 3. Mast Cell Stabilizers -->
+            <div class="space-y-3 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                3. Mast Cell Stabilizers (Chromones)
+              </h4>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>Mechanism of Action:</strong> Alter transmembrane chloride channel conductance in mast cells, preventing membrane destabilization, calcium influx, and degranulation following antigen challenge. They are <strong>purely prophylactic</strong> (ineffective once bronchospasm has commenced).</li>
+                <li><strong>Examples:</strong> <strong>Sodium cromoglicate</strong>, <strong>Nedocromil sodium</strong>.</li>
+                <li><strong>Adverse Effects:</strong> Bitter taste, transient throat irritation, bronchospasm, and hypersensitivity rash.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 3 -->
+        <section id="sec-3" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            3. Master Comparison Matrix for Rapid Revision
+          </h2>
+
+          <div class="overflow-x-auto rounded-xl border border-gold/25">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-charcoal text-gold border-b border-gold/30">
+                  <th class="p-3.5 font-semibold">Drug Class</th>
+                  <th class="p-3.5 font-semibold">Prototype Drug</th>
+                  <th class="p-3.5 font-semibold">Molecular Target</th>
+                  <th class="p-3.5 font-semibold">Primary Pharmacological Action</th>
+                  <th class="p-3.5 font-semibold">Direct Bronchodilator?</th>
+                  <th class="p-3.5 font-semibold">Key Adverse Effects</th>
+                  <th class="p-3.5 font-semibold">High-Yield Exam Distinctions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gold/15 bg-alabaster/50 dark:bg-charcoal/40">
+                <tr>
+                  <td class="p-3.5 font-semibold">SABA</td>
+                  <td class="p-3.5">Salbutamol</td>
+                  <td class="p-3.5">\(\beta_2\)-Adrenoceptor (\(G_s\))</td>
+                  <td class="p-3.5">\(\uparrow\) cAMP \(\rightarrow\) PKA \(\rightarrow \downarrow \text{Ca}^{2+}\)</td>
+                  <td class="p-3.5 font-semibold text-gold">YES (Potent &amp; Rapid)</td>
+                  <td class="p-3.5">Tremor, tachycardia, hypokalaemia, lactic acidosis</td>
+                  <td class="p-3.5">Blunts HPV (worsens shunt; <strong>give driven by \(\text{O}_2\)</strong>)</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">LABA</td>
+                  <td class="p-3.5">Salmeterol</td>
+                  <td class="p-3.5">\(\beta_2\)-Adrenoceptor (\(G_s\))</td>
+                  <td class="p-3.5">Prolonged \(\uparrow\) cAMP (&gt;12 h)</td>
+                  <td class="p-3.5 font-semibold text-gold">YES (Sustained)</td>
+                  <td class="p-3.5">Tachycardia, tolerance / downregulation</td>
+                  <td class="p-3.5">Lipophilic tail anchors to exosite; not for acute attacks</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">SAMA</td>
+                  <td class="p-3.5">Ipratropium</td>
+                  <td class="p-3.5">\(M_3\) Receptor (\(G_q\))</td>
+                  <td class="p-3.5">Blocks vagal reflex bronchospasm</td>
+                  <td class="p-3.5 font-semibold text-gold">YES (Moderate)</td>
+                  <td class="p-3.5">Dry mouth, <strong>mydriasis / glaucoma if in eye</strong></td>
+                  <td class="p-3.5">Quaternary ammonium; <strong>does not cross BBB</strong></td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Xanthine</td>
+                  <td class="p-3.5">Aminophylline</td>
+                  <td class="p-3.5">Non-selective PDE &amp; Adenosine</td>
+                  <td class="p-3.5">\(\uparrow\) cAMP; mast cell stabilization</td>
+                  <td class="p-3.5 font-semibold text-gold">YES (Synergistic with \(\beta_2\))</td>
+                  <td class="p-3.5">Arrhythmias, seizures, nausea, vomiting</td>
+                  <td class="p-3.5">Narrow therapeutic index (10–20 mg/L); zero-order kinetics</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">ICS</td>
+                  <td class="p-3.5">Budesonide</td>
+                  <td class="p-3.5">Cytosolic Glucocorticoid Receptor</td>
+                  <td class="p-3.5">Modulates gene transcription (\(\uparrow\) lipocortin)</td>
+                  <td class="p-3.5">NO (Anti-inflammatory only)</td>
+                  <td class="p-3.5">Oropharyngeal thrush, dysphonia, HPA suppression</td>
+                  <td class="p-3.5">Restores \(\beta_2\)-adrenoceptors; <strong>6–8 h latency</strong></td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">LTRA</td>
+                  <td class="p-3.5">Montelukast</td>
+                  <td class="p-3.5">\(\text{CysLT}_1\) Receptor</td>
+                  <td class="p-3.5">Blocks \(\text{LTC}_4/\text{D}_4/\text{E}_4\) actions</td>
+                  <td class="p-3.5">NO (Prevents spasm/oedema)</td>
+                  <td class="p-3.5">Headache, GI upset, Churg-Strauss unmasking</td>
+                  <td class="p-3.5">Oral administration; excellent in aspirin-induced asthma</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 4: MASTER EXAM PITFALLS -->
+        <section id="sec-4" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            4. Master Exam Pitfalls, High-Yield Traps &amp; Examiner Tips Summary
+          </h2>
+          <p>
+            Examiner reports from Part I (Specialty Committee in Anaesthesiology and Master of Medicine) repeatedly reveal classic candidate failures in respiratory pharmacology:
+          </p>
+
+          <!-- Pitfall 1 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 1: Failing to Categorize Anti-Asthma Drugs into Two Broad Conceptual Groups
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Fatal Mistake:</strong> "Most candidates were able to list down the common drugs used to treat asthma but only few had categorised the drugs into two broad groups i.e. bronchodilators and anti-inflammatories. This was to ascertain whether the candidates knew the underlying concept of asthma pharmacotherapy."</li>
+              <li><strong>Full-Mark Structure:</strong> Always open your answer by segregating drugs into <strong>Bronchodilators (Relievers)</strong> and <strong>Anti-Inflammatories (Controllers)</strong> before detailing individual pharmacological classes.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 2 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 2: Stating that Steroids or Leukotriene Antagonists "Cause Bronchodilatation"
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Fatal Error:</strong> candidates lost major marks by asserting that corticosteroids or montelukast directly dilate airways: "Many candidates included steroids in their answer. Steroids do NOT cause bronchodilatation, it may reduce the inflammatory effect but do not have any direct action on the smooth muscle of the bronchial tree. Similarly, montelukast (leukotriene receptor antagonist) and other mast cell stabilizers do NOT have any direct action on bronchomotor tone."</li>
+              <li><strong>The Truth:</strong> Glucocorticoids reduce mucosal oedema, prevent inflammatory exudation, and upregulate \(\beta_2\)-receptors, but have <strong>zero direct action on smooth muscle resting tone</strong>.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 3 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 3: Confusing G-Protein Coupling Mechanisms for Salbutamol
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Fact:</strong> Salbutamol acts strictly via <strong>\(G_s\)</strong> (stimulating adenylyl cyclase and cAMP), whereas \(G_i\) inhibits adenylyl cyclase, and \(G_q\) activates phospholipase C.</li>
+              <li><strong>Budesonide Specificity:</strong> For budesonide, examiners awarded marks for detailing the <strong>arachidonic acid pathway, intracellular cytoplasmic receptor binding, nuclear translocation, lipocortin induction, and \(\beta_2\)-receptor upregulation</strong>. For side effects, candidates scored poorly by omitting <strong>local unwanted effects (oral thrush, dysphonia, paradoxical bronchospasm)</strong> compared to systemic complications.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 4 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 4: Overlooking Hypoxic Pulmonary Vasoconstriction (HPV) Inhibition by Salbutamol
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Mechanism:</strong> Salbutamol relaxes vascular smooth muscle in pulmonary capillaries, abolishing physiological hypoxic pulmonary vasoconstriction.</li>
+              <li><strong>Clinical Consequence:</strong> Perfusion of unventilated alveoli increases the intrapulmonary shunt fraction, resulting in an <strong>acute, paradoxical drop in \(\text{PaO}_2\)</strong>. In examinations, always state that <strong>high-dose nebulized salbutamol must be driven by high-flow 100% oxygen</strong>.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 5 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 5: Theophylline Kinetics, Toxicity, and Drug Interactions
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Kinetics:</strong> At therapeutic levels (10–20 mg/L), elimination is first-order; at high levels (&gt;35 mg/L), enzymes saturate, converting clearance to <strong>zero-order kinetics</strong>.</li>
+              <li>
+                <strong>Interactions:</strong> hepatic enzyme induction versus inhibition with theophylline.
+                <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                  <li><strong>Enzyme Inducers (e.g., tobacco smoke, carbamazepine, phenytoin, rifampicin)</strong> \(\rightarrow\) accelerate clearance, reducing theophylline levels.</li>
+                  <li><strong>Enzyme Inhibitors (e.g., cimetidine, erythromycin, ciprofloxacin)</strong> \(\rightarrow\) decrease clearance, causing toxic accumulation.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Minimalist Academic Footer -->
+  <footer class="border-t border-gold/20 bg-alabaster dark:bg-charcoal/40 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slatewarm-light dark:text-slatewarm-dark">
+      <div class="font-serif text-sm text-charcoal dark:text-white">
+        Dr. Anam’s Anaesthesiology Notes
+      </div>
+      <p>Intended for postgraduate medical education and exam preparation.</p>
+      <p>© 2026 Dr. Anam’s Anaesthesiology Notes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Light / Dark Mode Script -->
+  <script>
+    const html = document.documentElement;
+    const toggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeLabel = document.getElementById('theme-label');
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        html.classList.remove('dark');
+        themeIcon.textContent = '🌙';
+        themeLabel.textContent = 'Dark Mode';
+      } else {
+        html.classList.add('dark');
+        themeIcon.textContent = '☀️';
+        themeLabel.textContent = 'Light Mode';
+      }
+      localStorage.setItem('dr-anam-theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('dr-anam-theme') || 'dark';
+    applyTheme(savedTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      const nextTheme = html.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(nextTheme);
+    });
+  </script>
+</body>
+</html>
+
+```
