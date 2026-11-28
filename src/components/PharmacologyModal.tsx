@@ -15,6 +15,7 @@ import { AntidepressantsContent } from './AntidepressantsContent';
 import { AntiarrhythmicsContent } from './AntiarrhythmicsContent';
 import { AntiemeticsProkineticsContent } from './AntiemeticsProkineticsContent';
 import { AntihypertensivesContent } from './AntihypertensivesContent';
+import { AntiplateletsContent } from './AntiplateletsContent';
 import { AntithyroidsContent } from './AntithyroidsContent';
 import { AsthmaTreatmentContent } from './AsthmaTreatmentContent';
 import { DiureticsContent } from './DiureticsContent';
@@ -252,6 +253,7 @@ export function PharmacologyModal({
                   sub.id === 'pharm-sympathomimetics' ||
                   sub.id === 'pharm-antihypertensives' ||
                   sub.id === 'pharm-anticoagulants-antiplatelets' ||
+                  sub.id === 'pharm-antiplatelets' ||
                   sub.id === 'pharm-glucose-regulation' ||
                   sub.id === 'pharm-antidepressants' ||
                   sub.id === 'pharm-antiemetics-prokinetics' ||
@@ -277,6 +279,8 @@ export function PharmacologyModal({
                   <AntihypertensivesContent />
                 ) : sub.id === 'pharm-anticoagulants-antiplatelets' ? (
                   <AnticoagulantsContent />
+                ) : sub.id === 'pharm-antiplatelets' ? (
+                  <AntiplateletsContent />
                 ) : sub.id === 'pharm-glucose-regulation' ? (
                   <GlucoseRegulationContent />
                 ) : sub.id === 'pharm-antidepressants' ? (

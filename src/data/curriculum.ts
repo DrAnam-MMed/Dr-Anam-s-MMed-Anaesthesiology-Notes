@@ -1053,8 +1053,28 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
       'Observe strict ASRA/AAGBI regional anaesthesia intervals before neuraxial block insertion or epidural catheter removal (e.g., 12 h after prophylactic LMWH, 24 h after therapeutic LMWH, and ≥48–72 h after DOACs/P2Y12 inhibitors depending on renal function).',
   },
   {
-    id: 'pharm-glucose-regulation',
+    id: 'pharm-antiplatelets',
     number: '10',
+    title: 'Antiplatelets',
+    subtitle: 'COX-1 inhibitors, P2Y12 ADP receptor antagonists, GP IIb/IIIa inhibitors, and perioperative cessation windows',
+    summary:
+      'Antiplatelet agents inhibit primary haemostasis by targeting platelet thromboxane A2 synthesis, P2Y12 ADP receptor activation, phosphodiesterase signalling, or glycoprotein IIb/IIIa fibrinogen cross-linking.',
+    keyPoints: [
+      {
+        heading: 'Core Antiplatelet Classes',
+        items: [
+          'COX-1 Inhibitors (Aspirin): Irreversibly acetylates platelet cyclooxygenase-1, blocking thromboxane A2 (TXA2) synthesis for the 7–10 day platelet lifespan.',
+          'P2Y12 Receptor Antagonists (Clopidogrel, Prasugrel, Ticagrelor, Cangrelor): Inhibit ADP-mediated platelet activation and amplification.',
+          'GP IIb/IIIa Inhibitors (Abciximab, Eptifibatide, Tirofiban) & PDE Inhibitors (Dipyridamole, Cilostazol): Block final common platelet aggregation or elevate intraplatelet cAMP.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Antiplatelet agents target primary haemostasis (platelet plug formation), whereas anticoagulants target secondary haemostasis (coagulation cascade serine proteases).',
+  },
+  {
+    id: 'pharm-glucose-regulation',
+    number: '11',
     title: 'Glucose-Regulating Drugs',
     subtitle: 'Insulin formulations, oral hypoglycaemics, SGLT2 inhibitors, GLP-1 agonists, and perioperative glycaemic control',
     summary:
@@ -1085,7 +1105,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antidepressants',
-    number: '11',
+    number: '12',
     title: 'Antidepressants',
     subtitle: 'SSRIs, SNRIs, TCAs, MAOIs, serotonin syndrome, and perioperative anaesthetic interactions',
     summary:
@@ -1114,7 +1134,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiemetics-prokinetics',
-    number: '12',
+    number: '13',
     title: 'Antiemetics & prokinetics',
     subtitle: 'CTZ & vomiting centre pathways, 5-HT3/D2/NK1/H1/M1 antagonists, and prokinetic agents',
     summary:
@@ -1134,7 +1154,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-acid-secretion-modulators',
-    number: '13',
+    number: '14',
     title: 'Acid & secretion modulators',
     subtitle: 'Non-particulate antacids, H2-receptor antagonists, proton pump inhibitors, and mucosal protectants',
     summary:
@@ -1154,7 +1174,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-asthma-treatment',
-    number: '14',
+    number: '15',
     title: 'Asthma treatment',
     subtitle: 'Bronchodilators, inhaled corticosteroids, leukotriene antagonists, methylxanthines, and acute bronchospasm therapy',
     summary:
@@ -1174,7 +1194,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-diuretics',
-    number: '15',
+    number: '16',
     title: 'Diuretics',
     subtitle: 'Loop diuretics, thiazides, potassium-sparing agents, carbonic anhydrase inhibitors, and osmotic diuretics',
     summary:
@@ -1194,7 +1214,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antithyroids',
-    number: '16',
+    number: '17',
     title: 'Antithyroids',
     subtitle: 'Thioamides, iodides, beta-blockers, radioactive iodine, and perioperative thyroid storm management',
     summary:
@@ -1214,7 +1234,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiarrhythmics',
-    number: '17',
+    number: '18',
     title: 'Antiarrhythmics',
     subtitle: 'Vaughan Williams classification, sodium/potassium/calcium channel blockers, adenosine, amiodarone, and digoxin',
     summary:
@@ -1234,7 +1254,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-intravenous-fluids',
-    number: '18',
+    number: '19',
     title: 'Intravenous fluids',
     subtitle: 'Crystalloids, balanced salt solutions, colloids, tonicity, and Starling glycocalyx physiology',
     summary:
