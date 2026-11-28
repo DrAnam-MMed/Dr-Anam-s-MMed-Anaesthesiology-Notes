@@ -19,6 +19,7 @@ import { AsthmaTreatmentContent } from './AsthmaTreatmentContent';
 import { DiureticsContent } from './DiureticsContent';
 import { GlucoseRegulationContent } from './GlucoseRegulationContent';
 import { LocalAnaestheticsContent } from './LocalAnaestheticsContent';
+import { SympathomimeticsContent } from './SympathomimeticsContent';
 
 interface PharmacologyModalProps {
   isOpen: boolean;
@@ -246,6 +247,7 @@ export function PharmacologyModal({
                 }}
                 className={`scroll-mt-6 pb-12 border-b border-[#D59F0F]/20 last:border-b-0 last:pb-4 ${
                   sub.id === 'pharm-local-anaesthetics' ||
+                  sub.id === 'pharm-sympathomimetics' ||
                   sub.id === 'pharm-antihypertensives' ||
                   sub.id === 'pharm-glucose-regulation' ||
                   sub.id === 'pharm-antidepressants' ||
@@ -265,6 +267,8 @@ export function PharmacologyModal({
               >
                 {sub.id === 'pharm-local-anaesthetics' ? (
                   <LocalAnaestheticsContent />
+                ) : sub.id === 'pharm-sympathomimetics' ? (
+                  <SympathomimeticsContent />
                 ) : sub.id === 'pharm-antihypertensives' ? (
                   <AntihypertensivesContent />
                 ) : sub.id === 'pharm-glucose-regulation' ? (

@@ -1,0 +1,856 @@
+Here is the complete, standalone HTML page (`sympathomimetic-agents.html`) built in the exact same luxury design language as your previous subsection pages, with **100% of your text preserved verbatim**.
+
+Save the code below as `sympathomimetic-agents.html` and open it in any web browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sympathomimetic Agents | Dr. Anam’s Anaesthesiology Notes</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '\\[', right: '\\]', display: true},
+        {left: '\\(', right: '\\)', display: false}
+      ]
+    });"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#D59F0F',
+              light: '#E5B83B',
+              muted: 'rgba(213, 159, 15, 0.25)',
+            },
+            obsidian: '#0D0804',
+            charcoal: '#231F20',
+            alabaster: '#F8F7F4',
+            slatewarm: {
+              dark: '#A39E93',
+              light: '#5C5852',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(213, 159, 15, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(213, 159, 15, 0.65);
+    }
+
+    /* Subtle Heritage Gold Pattern Divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(213, 159, 15, 0.45), transparent);
+    }
+
+    /* KaTeX dark mode polish */
+    .dark .katex {
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-charcoal dark:bg-obsidian dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-gold/30 selection:text-gold">
+
+  <!-- Sticky Glassmorphic Navigation Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-obsidian/85 border-b border-gold/25 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Left: Brand & Breadcrumb -->
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="#" class="flex items-center gap-2.5 group shrink-0">
+          <div class="w-9 h-9 rounded-full border border-gold/60 bg-charcoal flex items-center justify-center shadow-sm group-hover:border-gold transition">
+            <span class="font-serif text-gold font-bold text-sm">DA</span>
+          </div>
+          <span class="font-serif font-semibold text-base sm:text-lg tracking-tight text-charcoal dark:text-white">
+            Dr. Anam’s Notes
+          </span>
+        </a>
+        <span class="hidden md:inline text-gold/50">/</span>
+        <nav class="hidden md:flex items-center gap-2 text-xs uppercase tracking-widest font-medium text-slatewarm-light dark:text-slatewarm-dark truncate">
+          <a href="#" class="hover:text-gold transition">Pharmacology</a>
+          <span class="text-gold/50">/</span>
+          <span class="text-gold">Sympathomimetic Agents</span>
+        </nav>
+      </div>
+
+      <!-- Right: Theme Toggle -->
+      <div class="flex items-center gap-3">
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle Light and Dark Mode"
+          class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold/35 bg-alabaster dark:bg-charcoal text-xs font-medium text-charcoal dark:text-white hover:border-gold transition"
+        >
+          <span id="theme-icon" class="text-gold text-sm">☀️</span>
+          <span id="theme-label" class="hidden sm:inline">Light Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Page Header -->
+  <section class="relative overflow-hidden border-b border-gold/20 bg-alabaster dark:bg-charcoal/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/35 bg-gold/10 text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-4">
+        Pharmacology • Master of Medicine (Anaesthesiology)
+      </div>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-charcoal dark:text-white">
+        Sympathomimetic Agents
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slatewarm-light dark:text-slatewarm-dark max-w-2xl">
+        Catecholamine Biosynthesis, Structure-Activity Relationships, GPCR Signaling, Receptor Physiology, Metabolism, and Master Exam Pitfalls.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content Grid -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10">
+
+      <!-- Sticky Sidebar Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-3">
+        <div class="sticky top-24 p-5 rounded-2xl border border-gold/20 bg-alabaster/70 dark:bg-charcoal/60">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-4">
+            On This Page
+          </p>
+          <nav class="space-y-2.5 text-sm">
+            <a href="#sec-1" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">1. Definition</a>
+            <a href="#sec-2" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">2. Catecholamine Biosynthesis</a>
+            <a href="#sec-3" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">3. Structure-Activity Relationships</a>
+            <a href="#sec-4" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">4. Systematic Classification</a>
+            <a href="#sec-5" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">5. GPCR Signaling Cascades</a>
+            <a href="#sec-6" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">6. Physiological Effects</a>
+            <a href="#sec-7" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">7. Metabolism &amp; Elimination</a>
+            <a href="#sec-8" class="block text-gold font-medium hover:text-gold-light transition pt-1 border-t border-gold/15">8. Master Exam Pitfalls</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Article Body -->
+      <main class="lg:col-span-9 space-y-12 leading-relaxed text-[15.5px]">
+
+        <!-- SECTION 1 -->
+        <section id="sec-1" class="scroll-mt-24 space-y-5">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            1. Definition of Sympathomimetic Agents
+          </h2>
+          <p>
+            <strong class="font-semibold text-charcoal dark:text-white">Sympathomimetic agents</strong> are pharmacological compounds that stimulate and activate adrenergic receptors (\(\alpha_1, \alpha_2, \beta_1, \beta_2, \beta_3\)) or dopamine receptors (\(D_1, D_2\)), either by:
+          </p>
+          <ol class="list-decimal pl-5 space-y-2.5">
+            <li>Directly binding to and activating these transmembrane receptors as agonists.</li>
+            <li>Indirectly augmenting the synaptic concentration of endogenous catecholamines (predominantly noradrenaline) by promoting their presynaptic exocytosis/displacement or inhibiting their reuptake/enzymatic degradation.</li>
+            <li>A combination of both mechanisms (mixed-acting).</li>
+          </ol>
+          <div class="p-4 sm:p-5 rounded-xl border-l-4 border-gold bg-gold/10 text-charcoal dark:text-white">
+            <p><strong class="text-gold">Examiner's Warning:</strong> In the Primary Specialty Examinations (e.g., April 2016 and April 2021 reports), examiners awarded zero marks for tautological or linguistic definitions like "drugs that mimic, act like, or exert the action of the sympathetic nervous system". A passing mark strictly requires stating direct and/or indirect stimulation of adrenergic (\(\alpha\) and/or \(\beta\)) and dopaminergic receptors. Furthermore, phosphodiesterase inhibitors (e.g., milrinone) and \(\alpha_2\)-agonists/antagonists are not classified as sympathomimetics.</p>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 2 -->
+        <section id="sec-2" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            2. Pathway for Biosynthesis of Endogenous Catecholamines
+          </h2>
+          <p>
+            Endogenous catecholamine synthesis takes place within postganglionic sympathetic varicosities and adrenal medullary chromaffin cells, proceeding through five sequential enzymatic steps:
+          </p>
+
+          <!-- ASCII Biosynthesis Diagram -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">      L-Tyrosine
+          │
+          │  ◄── Tyrosine Hydroxylase (Rate-Limiting Step)
+          ▼      (Requires O₂, Fe²⁺, Tetrahydrobiopterin)
+       L-DOPA (Dihydroxyphenylalanine)
+          │
+          │  ◄── DOPA Decarboxylase (Aromatic L-amino acid decarboxylase)
+          ▼      (Requires Pyridoxal Phosphate / Vit B₆)
+       Dopamine
+          │
+          │  ◄── Dopamine β-Hydroxylase (Inside storage granules)
+          ▼      (Requires O₂, Cu²⁺, Ascorbic Acid)
+     Noradrenaline (Norepinephrine)
+          │
+          │  ◄── Phenylethanolamine N-Methyltransferase (PNMT)
+          ▼      (Adrenal medulla only; upregulated by cortisol via SAMe)
+      Adrenaline (Epinephrine)</pre>
+          </div>
+
+          <ol class="list-decimal pl-5 space-y-3">
+            <li><strong>L-Tyrosine \(\rightarrow\) L-DOPA:</strong> Catalysed by tyrosine hydroxylase in the axoplasm. This is the rate-limiting step governed by end-product feedback inhibition. (Competitively inhibited by metirosine in phaeochromocytoma management).</li>
+            <li><strong>L-DOPA \(\rightarrow\) Dopamine:</strong> Rapidly decarboxylated in the cytoplasm by DOPA decarboxylase. (Inhibited peripherally by carbidopa and benserazide in Parkinson's disease).</li>
+            <li><strong>Dopamine \(\rightarrow\) Noradrenaline:</strong> Dopamine is actively transported via VMAT-2 into neurosecretory storage granules where it is hydroxylated on its \(\beta\)-carbon by dopamine \(\beta\)-hydroxylase.</li>
+            <li><strong>Noradrenaline \(\rightarrow\) Adrenaline:</strong> In adrenal chromaffin cells, noradrenaline diffuses into the cytoplasm to undergo \(N\)-methylation by phenylethanolamine \(N\)-methyltransferase (PNMT). Cortisol from the adjacent adrenal cortex reaches chromaffin cells via portal flow, dramatically upregulating PNMT synthesis. Adrenaline is re-sequestered into granules for exocytosis.</li>
+          </ol>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 3 -->
+        <section id="sec-3" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            3. Structure-Activity Relationships (SAR)
+          </h2>
+          <p>
+            The core pharmacophore of all sympathomimetics is \(\beta\)-phenylethylamine, consisting of a planar benzene ring attached to an ethylamine side-chain (\(\beta\)-carbon \(\rightarrow\) \(\alpha\)-carbon \(\rightarrow\) terminal nitrogen):
+          </p>
+
+          <!-- ASCII SAR Diagram -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                      (β)     (α)
+           [Benzene]──CH₂ ─── CH₂ ─── NH₂
+           (Ring)    Carbon  Carbon   Amine
+                  STRUCTURE-ACTIVITY RELATIONSHIP (SAR) MAP
+                  ─────────────────────────────────────────
+             C3, C4 Hydroxyls                     Terminal Amine (R₁)
+       ┌───────────┴───────────┐                ┌──────────┴──────────┐
+       ▼                       ▼                ▼                     ▼
+ Both -OH present        Missing -OH       Small/No Sub.        Bulky Alkyl Group
+ (Catecholamine)         (Non-catechol)    (e.g., -H, -CH₃)     (e.g., Isopropyl)
+- High α &amp; β potency    • Longer t½       • High α-selectivity • High β-selectivity
+- Susceptible to COMT   • Resistant COMT  • Noradrenaline      • Isoprenaline
+- Poor BBB penetrance   • High lipophilic</pre>
+          </div>
+
+          <!-- 3A -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              A. Substitutions on the Benzene Ring (Positions C3, C4, C5)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2.5">
+              <li>
+                <strong>The Catechol Moiety (3,4-dihydroxybenzene):</strong> The presence of adjacent hydroxyl (\(-\text{OH}\)) groups at both the 3- and 4-positions confers maximal intrinsic activity at both \(\alpha\)- and \(\beta\)-adrenoceptors.
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Loss of Ring Hydroxyls (Non-Catecholamines):</strong> Losing one hydroxyl group (e.g., phenylephrine, metaraminol) decreases receptor potency ~10-fold and abolishes susceptibility to Catechol-\(O\)-Methyltransferase (COMT), significantly prolonging the duration of action.</li>
+                  <li>Losing both hydroxyl groups (e.g., ephedrine, amphetamine) decreases potency ~100-fold, renders the drug completely resistant to COMT, increases lipid solubility, and allows extensive blood-brain barrier penetration.</li>
+                </ul>
+              </li>
+              <li><strong>Relocation of Hydroxyls (3,5-dihydroxybenzene / Resorcinol):</strong> Shifting ring hydroxyls to C3 and C5 (e.g., terbutaline, metaproterenol) or substituting with a saligenin hydroxymethyl group at C3 (e.g., salbutamol) confers potent \(\beta_2\)-selectivity and complete resistance to COMT.</li>
+            </ul>
+          </div>
+
+          <!-- 3B -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              B. Substitutions on the Terminal Amine Nitrogen (\(R_1\))
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li>
+                <strong>Size Governs \(\beta\)-Selectivity:</strong> Increasing the steric bulk of the alkyl substituent on the terminal amine progressively enhances \(\beta\)-receptor affinity and decreases \(\alpha\)-affinity:
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Noradrenaline (\(-\text{NH}_2\)):</strong> No alkyl substituent \(\rightarrow\) potent \(\alpha_1, \alpha_2, \beta_1\); negligible \(\beta_2\).</li>
+                  <li><strong>Adrenaline (\(-\text{NH}-\text{CH}_3\)):</strong> Single methyl group \(\rightarrow\) balanced \(\alpha_1, \alpha_2, \beta_1, \beta_2\).</li>
+                  <li><strong>Isoprenaline (\(-\text{NH}-\text{CH}(\text{CH}_3)_2\)):</strong> Bulky isopropyl substituent \(\rightarrow\) pure \(\beta_1, \beta_2\) activity; zero \(\alpha\) affinity.</li>
+                  <li><strong>Salmeterol:</strong> Massive lipophilic non-polar side chain anchors the molecule to the \(\beta_2\)-receptor exosite, providing an extended duration of action (&gt;12 hours).</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 3C -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              C. Substitutions on the \(\alpha\)-Carbon
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>MAO Resistance &amp; Indirect Activity:</strong> Addition of an alkyl (methyl, \(-\text{CH}_3\)) group to the \(\alpha\)-carbon (e.g., ephedrine, metaraminol, amphetamine) sterically hinders the mitochondrial enzyme Monoamine Oxidase (MAO).</li>
+              <li>This confers oral bioavailability, extends plasma half-life, and enhances the drug's capacity to displace vesicular noradrenaline, conferring indirect sympathomimetic activity.</li>
+            </ul>
+          </div>
+
+          <!-- 3D -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              D. Substitutions on the \(\beta\)-Carbon
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Hydroxyl Addition:</strong> Introducing an \(-\text{OH}\) group on the \(\beta\)-carbon decreases lipid solubility (preventing CNS penetration) and maximizes direct agonist efficacy at both \(\alpha\) and \(\beta\) receptors (e.g., dopamine lacks a \(\beta\text{-OH}\) and is less potent than noradrenaline at adrenoceptors).</li>
+              <li><strong>Stereoisomerism (Chirality):</strong> Hydroxylation of the \(\beta\)-carbon creates a chiral centre. The \(R(-)\)-levo-enantiomer possesses up to 12- to 18-fold greater adrenoceptor affinity than the \(S(+)\)-dextro-enantiomer.</li>
+            </ul>
+          </div>
+
+          <!-- SAR Hydroxyl Profile Box -->
+          <div class="p-4 sm:p-5 rounded-xl border border-gold/30 bg-alabaster dark:bg-charcoal/70 space-y-2">
+            <p class="font-semibold text-gold">SAR Hydroxyl Profile: "Catechol = Two, Phenol = One, Ephedrine = None"</p>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong>Two ring -OH (3,4-OH):</strong> Highly potent, COMT-metabolised, brief action (Adrenaline, Noradrenaline, Dopamine).</li>
+              <li><strong>One ring -OH (3-OH):</strong> Moderate potency, COMT-resistant, longer action (Phenylephrine, Metaraminol).</li>
+              <li><strong>Zero ring -OH:</strong> Lower potency, COMT-resistant, crosses BBB, long half-life (Ephedrine, Amphetamine).</li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 4 -->
+        <section id="sec-4" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            4. Systematic Classification of Sympathomimetics
+          </h2>
+          <p>
+            Examiner reports emphasize classifying sympathomimetics across multiple complementary dimensions:
+          </p>
+
+          <!-- ASCII Taxonomy -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                       TAXONOMY OF SYMPATHOMIMETICS
+                                     │
+     ┌───────────────────────┬───────┴───────────────┬───────────────────────┐
+     ▼                       ▼                       ▼                       ▼
+1. BY ORIGIN &amp; STRUCTURE 2. BY MECHANISM OF ACTION 3. BY RECEPTOR PROFILE  4. BY CLINICAL USES
+   ├─ Natural Catechol      ├─ Direct-Acting         ├─ Pure α-Agonists       ├─ Vasopressors
+   ├─ Synthetic Catechol    ├─ Indirect-Acting       ├─ Pure β-Agonists       ├─ Inotropes / Inodilators
+   └─ Synthetic Non-        └─ Mixed-Acting          ├─ Mixed α/β Agonists    ├─ Bronchodilators
+      Catecholamine                                  └─ Dopaminergic          └─ Tocolytics</pre>
+          </div>
+
+          <!-- 4A -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              A. Classification by Origin and Chemical Structure
+            </h3>
+            <ol class="list-decimal pl-5 space-y-2.5">
+              <li>
+                <strong>Naturally Occurring Catecholamines:</strong> Contain a 3,4-dihydroxybenzene core; endogenous hormones/transmitters.
+                <ul class="list-disc pl-5 mt-1">
+                  <li>Examples: Adrenaline, Noradrenaline, Dopamine.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Synthetic Catecholamines:</strong> Retain the 3,4-dihydroxybenzene core but synthesized chemically.
+                <ul class="list-disc pl-5 mt-1">
+                  <li>Examples: Isoprenaline, Dobutamine, Dopexamine.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Synthetic Non-Catecholamines:</strong> Lack one or both ring hydroxyls.
+                <ul class="list-disc pl-5 mt-1">
+                  <li>Examples: Ephedrine, Metaraminol, Phenylephrine, Salbutamol, Clonidine.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <!-- 4B -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              B. Classification by Mechanism of Action (The Examiner Gold Standard)
+            </h3>
+            <p>
+              The April 2021 and April 2025 examiner reports identified this as the single most critical classification framework:
+            </p>
+            <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">MECHANISM OF ACTION CLASSIFICATION:
+─────────────────────────────────────────────────────────────────────────────
+Class             Pharmacological Definition              Representative Drugs
+─────────────────────────────────────────────────────────────────────────────
+Direct-Acting     Directly binds to &amp; activates postsynaptic  Adrenaline, Noradrenaline,
+                  α/β-adrenoceptors or dopamine receptors   Phenylephrine, Dobutamine,
+                                                          Salbutamol, Isoprenaline
+
+Indirect-Acting   Does not bind receptors directly; acts   Amphetamine, Tyramine,
+                  presynaptically to displace vesicular   Cocaine (NET blocker)
+                  NA or inhibit uptake-1 (NET)
+
+Mixed-Acting      Exerts simultaneous direct receptor     Ephedrine, Metaraminol
+                  agonism AND indirect displacement of
+                  presynaptic noradrenaline
+─────────────────────────────────────────────────────────────────────────────</pre>
+            </div>
+          </div>
+
+          <!-- 4C -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              C. Classification by Receptor Selectivity
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Selective \(\alpha_1\)-Agonists:</strong> Phenylephrine, Methoxamine.</li>
+              <li><strong>Selective \(\alpha_2\)-Agonists:</strong> Clonidine, Dexmedetomidine.</li>
+              <li><strong>Non-Selective \(\beta_1 / \beta_2\)-Agonists:</strong> Isoprenaline.</li>
+              <li><strong>Selective \(\beta_1\)-Agonists:</strong> Dobutamine (predominantly \(\beta_1 &gt; \beta_2 &gt; \alpha_1\)).</li>
+              <li><strong>Selective \(\beta_2\)-Agonists:</strong> Salbutamol, Terbutaline, Salmeterol.</li>
+              <li><strong>Mixed \(\alpha\) and \(\beta\)-Agonists:</strong> Adrenaline (\(\beta &gt; \alpha\) at low doses; \(\alpha &gt; \beta\) at high doses), Noradrenaline (\(\alpha_1, \alpha_2, \beta_1 \gg \beta_2\)), Ephedrine.</li>
+              <li><strong>Dopaminergic Agonists:</strong> Dopamine (dose-dependent: \(D_1/D_2 \rightarrow \beta_1 \rightarrow \alpha_1\)), Dopexamine (\(D_1, D_2, \beta_2\)).</li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 5 -->
+        <section id="sec-5" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            5. Cellular Mechanisms of Action (GPCR Signaling Cascades)
+          </h2>
+          <p>
+            All adrenergic and dopaminergic receptors are heptahelical (7-transmembrane domain) G-protein coupled receptors (GPCRs). Signal transduction occurs via three principal G-protein families:
+          </p>
+
+          <!-- ASCII GPCR Diagram -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                                  GPCR SIGNALING PATHWAYS
+                                             │
+         ┌───────────────────────────────────┼───────────────────────────────────┐
+         ▼                                   ▼                                   ▼
+    Gq PATHWAY                          Gs PATHWAY                          Gi PATHWAY
+ (α₁-Adrenoceptor)                (β₁, β₂, β₃, D₁ Receptors)             (α₂, D₂ Receptors)
+         │                                   │                                   │
+Activates Phospholipase C (PLC)     Activates Adenylyl Cyclase (AC)     Inhibits Adenylyl Cyclase (AC)
+         │                                   │                                   │
+Hydrolyses PIP₂ to IP₃ + DAG        Accelerates ATP ──► cAMP            Decreases intracellular cAMP
+         │                                   │                                   │
+IP₃ releases Ca²⁺ from SR           Activates Protein Kinase A (PKA)    Suppresses PKA activation
+DAG activates Protein Kinase C      PKA phosphorylates target proteins  Opens inward K⁺ channels (GIRK)
+         │                                   │                          Inhibits voltage-gated Ca²⁺ channels
+Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpolarization / ↓ NA Release</pre>
+          </div>
+
+          <!-- 1. Gq Pathway -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              1. The \(G_q\) Pathway (\(\alpha_1\)-Adrenoceptors)
+            </h3>
+            <ol class="list-decimal pl-5 space-y-2" start="2">
+              <li>Agonist binding causes a conformational change that promotes GTP exchange for GDP on the \(\alpha_q\) subunit.</li>
+              <li>The active \(\text{G}\alpha_q\text{-GTP}\) complex stimulates phospholipase C-\(\beta\) (PLC) on the inner sarcolemma.</li>
+              <li>
+                PLC hydrolyses membrane phosphatidylinositol 4,5-bisphosphate (\(\text{PIP}_2\)) into two second messengers:
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Inositol 1,4,5-trisphosphate (\(\text{IP}_3\)):</strong> Diffuses into the cytosol and binds to \(\text{IP}_3\)-gated calcium channels on the sarcoplasmic reticulum, triggering rapid efflux of stored \(\text{Ca}^{2+}\).</li>
+                  <li><strong>Diacylglycerol (DAG):</strong> Activates membrane-bound Protein Kinase C (PKC), which phosphorylates regulatory proteins and sustains calcium sensitivity.</li>
+                </ul>
+              </li>
+              <li>Free cytosolic \(\text{Ca}^{2+}\) binds to calmodulin; the \(\text{Ca}^{2+}\text{-calmodulin}\) complex activates myosin light-chain kinase (MLCK), which phosphorylates myosin light chains, driving cross-bridge cycling and smooth muscle contraction (vasoconstriction).</li>
+            </ol>
+          </div>
+
+          <!-- 2. Gs Pathway -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              2. The \(G_s\) Pathway (\(\beta_1, \beta_2, \beta_3, D_1\) Receptors)
+            </h3>
+            <ol class="list-decimal pl-5 space-y-2.5">
+              <li>Agonist binding dissociates the \(\text{G}\alpha_s\) subunit, which binds and activates adenylyl cyclase (AC) in the presence of magnesium.</li>
+              <li>Adenylyl cyclase catalyses the conversion of cellular ATP into cyclic adenosine monophosphate (cAMP).</li>
+              <li>
+                cAMP binds to the regulatory subunits of Protein Kinase A (PKA), releasing the active catalytic subunits.
+                <ul class="list-disc pl-5 mt-1.5 space-y-2">
+                  <li>
+                    <strong>Tissue-Specific Divergence of PKA Actions: In Cardiac Myocytes (\(\beta_1\)):</strong> PKA phosphorylates:
+                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                      <li><strong>Sarcolemmal L-type \(\text{Ca}^{2+}\) channels (\(\text{Ca}_v1.2\)):</strong> Increases open probability, augmenting the Phase 2 inward calcium current (positive inotropy).</li>
+                      <li><strong>Ryanodine receptors (RyR2):</strong> Enhances calcium-induced calcium release (CICR) from the sarcoplasmic reticulum.</li>
+                      <li><strong>Phospholamban:</strong> Relieves its tonic inhibition on SERCA2a, accelerating \(\text{Ca}^{2+}\) re-uptake back into the sarcoplasmic reticulum, hastening myocardial relaxation (positive lusitropy).</li>
+                      <li><strong>SA/AV Nodal Channels:</strong> Enhances Phase 4 inward pacemaker currents (\(I_f\) funny current and \(I_{\text{Ca-L}}\)), accelerating heart rate (positive chronotropy) and AV nodal conduction (positive dromotropy).</li>
+                    </ul>
+                  </li>
+                  <li>
+                    <strong>In Bronchial &amp; Vascular Smooth Muscle (\(\beta_2\)):</strong> Elevated cAMP/PKA promotes smooth muscle relaxation:
+                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                      <li>PKA phosphorylates and inactivates Myosin Light-Chain Kinase (MLCK).</li>
+                      <li>Stimulates \(\text{Na}^+/\text{Ca}^{2+}\) exchange (NCX) and sarcolemmal \(\text{Ca}^{2+}\) ATPases, lowering cytosolic calcium.</li>
+                      <li>Directly stimulates the \(\text{Na}^+/\text{K}^+\) ATPase pump, causing intracellular potassium uptake and hyperpolarization.</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <!-- 3. Gi Pathway -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              3. The \(G_i\) Pathway (\(\alpha_2, D_2\) Receptors)
+            </h3>
+            <ol class="list-decimal pl-5 space-y-2">
+              <li>Agonist binding releases the inhibitory \(\text{G}\alpha_i\) subunit, which inhibits adenylyl cyclase, suppressing cAMP formation and PKA activity.</li>
+              <li>
+                The dissociated \(\text{G}\beta\gamma\) subunit interacts directly with membrane ion channels:
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>Inwardly rectifying potassium channels (GIRK):</strong> Opens \(\text{K}^+\) channels, promoting potassium efflux and inducing cellular hyperpolarization.</li>
+                  <li><strong>Voltage-gated N-type \(\text{Ca}^{2+}\) channels:</strong> Directly inhibits presynaptic calcium influx, preventing the exocytosis of noradrenaline storage vesicles at the synaptic cleft (presynaptic negative feedback autoinhibition).</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Q-I-S-S Mnemonic Box -->
+          <div class="p-4 sm:p-5 rounded-xl border border-gold/30 bg-alabaster dark:bg-charcoal/70 space-y-2">
+            <p class="font-semibold text-gold">G-Protein Receptor Coupling: The "Q-I-S-S" Mnemonic</p>
+            <ul class="list-disc pl-5 space-y-1">
+              <li>\(\alpha_1\) \(\rightarrow\) \(G_q\) (PLC / \(\text{IP}_3\) / DAG / \(\text{Ca}^{2+}\)).</li>
+              <li>\(\alpha_2\) \(\rightarrow\) \(G_i\) (Inhibits AC / \(\downarrow\) cAMP).</li>
+              <li>\(\beta_1\) \(\rightarrow\) \(G_s\) (Stimulates AC / \(\uparrow\) cAMP / PKA).</li>
+              <li>\(\beta_2\) \(\rightarrow\) \(G_s\) (Stimulates AC / \(\uparrow\) cAMP / PKA).</li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 6 -->
+        <section id="sec-6" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            6. Physiological Effects of Receptor Activation
+          </h2>
+
+          <div class="overflow-x-auto rounded-xl border border-gold/25">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-charcoal text-gold border-b border-gold/30">
+                  <th class="p-3.5 font-semibold">Receptor Subtype</th>
+                  <th class="p-3.5 font-semibold">Primary G-Protein Coupling</th>
+                  <th class="p-3.5 font-semibold">Anatomical Tissue Distribution</th>
+                  <th class="p-3.5 font-semibold">Physiological Action upon Stimulation</th>
+                  <th class="p-3.5 font-semibold">Master Clinical Pearls &amp; Exam Flags</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gold/15 bg-alabaster/50 dark:bg-charcoal/40">
+                <tr>
+                  <td class="p-3.5 font-semibold">\(\alpha_1\)</td>
+                  <td class="p-3.5">\(G_q\) (\(\uparrow \text{IP}_3, \text{DAG}, \text{Ca}^{2+}\))</td>
+                  <td class="p-3.5">Vascular smooth muscle (arterioles &amp; venules), radial eye muscle, bladder neck, liver</td>
+                  <td class="p-3.5">Arteriolar vasoconstriction (\(\uparrow\uparrow\) SVR &amp; MAP), venoconstriction, mydriasis, contraction of internal bladder sphincter, glycogenolysis</td>
+                  <td class="p-3.5">Induces baroreceptor-mediated reflex bradycardia; reduces uterine blood flow and causes myometrial hypertonus.</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">\(\alpha_2\)</td>
+                  <td class="p-3.5">\(G_i\) (\(\downarrow \text{cAMP}\))</td>
+                  <td class="p-3.5">Presynaptic sympathetic varicosities, CNS (locus coeruleus, NTS, dorsal horn), pancreatic beta-cells, platelets</td>
+                  <td class="p-3.5">Inhibits presynaptic noradrenaline release (negative feedback autoinhibition); centrally mediates sedation, anxiolysis, sympatholysis, analgesia; inhibits insulin release; promotes platelet aggregation.</td>
+                  <td class="p-3.5">Postsynaptic \(\alpha_2\) on peripheral vessels causes transient initial vasoconstriction upon rapid IV bolus.</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">\(\beta_1\)</td>
+                  <td class="p-3.5">\(G_s\) (\(\uparrow \text{cAMP}\))</td>
+                  <td class="p-3.5">Myocardium (atria, ventricles, SA/AV nodes), juxtaglomerular apparatus (JGA) of kidney</td>
+                  <td class="p-3.5">\(\uparrow\) Inotropy, \(\uparrow\) Chronotropy, \(\uparrow\) Dromotropy, \(\uparrow\) Lusitropy; increases myocardial \(\text{MVO}_2\); stimulates renin release.</td>
+                  <td class="p-3.5">Primary driver of tachyarrhythmias; renal \(\beta_1\) activation initiates downstream RAAS vasoconstriction.</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">\(\beta_2\)</td>
+                  <td class="p-3.5">\(G_s\) (\(\uparrow \text{cAMP}\))</td>
+                  <td class="p-3.5">Bronchial smooth muscle, skeletal muscle arterioles, liver, uterus, skeletal muscle cell membranes</td>
+                  <td class="p-3.5">Bronchodilation, vasodilation (\(\downarrow\) SVR, \(\downarrow\) diastolic BP); uterine relaxation (tocolysis); glycogenolysis &amp; gluconeogenesis; \(\uparrow \text{Na}^+/\text{K}^+\) ATPase pump activity.</td>
+                  <td class="p-3.5">Drives potassium into cells (causes hypokalaemia); triggers fine skeletal muscle tremor; blunts hypoxic pulmonary vasoconstriction.</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">\(\beta_3\)</td>
+                  <td class="p-3.5">\(G_s\) (\(\uparrow \text{cAMP}\))</td>
+                  <td class="p-3.5">Adipose tissue, human detrusor muscle</td>
+                  <td class="p-3.5">Lipolysis, thermogenesis; detrusor muscle relaxation (mirabegron target).</td>
+                  <td class="p-3.5">Frequently missed in viva exams; ephedrine stimulates lipolysis and thermogenesis via \(\beta_3\).</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">\(D_1\)</td>
+                  <td class="p-3.5">\(G_s\) (\(\uparrow \text{cAMP}\))</td>
+                  <td class="p-3.5">Renal, mesenteric, coronary, and cerebral arterial beds</td>
+                  <td class="p-3.5">Vasodilation of renal, mesenteric, and coronary vasculature; promotes renal natriuresis and diuresis.</td>
+                  <td class="p-3.5">Low-dose dopamine (1–5 \(\mu\text{g/kg/min}\)) selectively activates vascular \(D_1\) receptors.</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">\(D_2\)</td>
+                  <td class="p-3.5">\(G_i\) (\(\downarrow \text{cAMP}\))</td>
+                  <td class="p-3.5">Presynaptic sympathetic terminals, Chemoreceptor Trigger Zone (CTZ), pituitary gland</td>
+                  <td class="p-3.5">Inhibits presynaptic noradrenaline release; modulates extrapyramidal movement; inhibits prolactin release; triggers nausea and vomiting.</td>
+                  <td class="p-3.5">Dopexamine targets \(D_2\) to downregulate sympathetic tone.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 7 -->
+        <section id="sec-7" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            7. Metabolism and Elimination of Sympathomimetics
+          </h2>
+          <p>
+            The termination of sympathomimetic action differs fundamentally between endogenous/natural catecholamines and synthetic non-catecholamines:
+          </p>
+
+          <!-- ASCII Inactivation Diagram -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                     CATECHOLAMINE INACTIVATION ARCHITECTURE
+                                        │
+           ┌────────────────────────────┴────────────────────────────┐
+           ▼                                                         ▼
+  UPTAKE 1 (Neuronal / 75-80%)                             UPTAKE 2 (Extraneuronal / 15-20%)
+- High-affinity, low-capacity (NET)                      • Low-affinity, high-capacity (OCT3)
+- Transported back into presynaptic cytoplasm            • Diffuses into vascular endothelia, liver, kidneys
+- Sequestrated by VMAT-2 into granules (recycled)        • Inactivated by cytoplasmic COMT &amp; mitochondrial MAO
+- Excess deaminated by mitochondrial MAO                 • Converted to VMA, metanephrines, &amp; sulfate conjugates
+- Inhibited by Cocaine, TCAs, Pethidine                  • Excreted renally</pre>
+          </div>
+
+          <!-- 7A -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              A. The Reuptake Pathways (Uptake 1 vs. Uptake 2)
+            </h3>
+            <ul class="list-disc pl-5 space-y-3">
+              <li>
+                <strong>Neuronal Reuptake (Uptake 1):</strong> Active, high-affinity, saturable, sodium- and chloride-dependent transporter system (Norepinephrine Transporter, NET / SLC6A2) located on the presynaptic nerve terminal.
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Responsible for terminating 75% to 80% of endogenously released noradrenaline.</li>
+                  <li>Once returned to the axoplasm, noradrenaline is largely re-sequestered by VMAT-2 into storage vesicles for reuse; the excess is deaminated by mitochondrial MAO.</li>
+                  <li><strong>Inhibitors:</strong> Cocaine, Tricyclic Antidepressants (TCAs), and Pethidine block NET, producing a dangerous accumulation of synaptic noradrenaline that triggers severe hypertension and tachyarrhythmias.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Extraneuronal Uptake (Uptake 2):</strong> Low-affinity, non-saturable transport system (Organic Cation Transporter 3, OCT3) into adjacent non-neuronal cells (vascular endothelium, myocardium, liver, kidneys).
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Responsible for the remaining 15% to 20% of released transmitter and the dominant pathway for circulating exogenous catecholamines.</li>
+                  <li>Molecules entering Uptake 2 are degraded by COMT and MAO.</li>
+                </ul>
+              </li>
+            </ul>
+            <ol class="list-decimal pl-5 space-y-2">
+              <li><strong>Pulmonary Clearance:</strong> Up to 25% of circulating noradrenaline is extracted and degraded in a single pass through the pulmonary capillary bed (adrenaline and dopamine pass through the pulmonary vasculature largely unaffected).</li>
+            </ol>
+          </div>
+
+          <!-- 7B -->
+          <div class="space-y-4 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              B. Enzymatic Breakdown Cascades (MAO and COMT)
+            </h3>
+            <p>
+              Endogenous catecholamines are enzymatically degraded into inactive, water-soluble products via two principal enzymes:
+            </p>
+
+            <!-- ASCII Metabolic Cascade -->
+            <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                               CATECHOLAMINE METABOLIC CASCADE
+                               ───────────────────────────────
+                                         Noradrenaline
+                                        /             \
+                   Mitochondrial MAO   /               \   Cytoplasmic COMT
+                  (Oxidative Deamination)             (3-O-Methylation via SAMe)
+                                     /                   \
+                                    ▼                     ▼
+                           DOMA                       Normetadrenaline
+                      (Dihydroxymandelic Acid)         (Normetanephrine)
+                                    \                     /
+                   Cytoplasmic COMT  \                   /   Mitochondrial MAO
+                                      \                 /
+                                       ▼               ▼
+                                       Vanillylmandelic Acid (VMA)
+                                    (3-Methoxy-4-Hydroxymandelic Acid)
+                                                │
+                                                ▼
+                                    Renal Excretion (&gt;90%)</pre>
+            </div>
+
+            <ul class="list-disc pl-5 space-y-3">
+              <li>
+                <strong>Monoamine Oxidase (MAO):</strong> A flavin-containing enzyme localized to the outer mitochondrial membrane of neuronal terminals, liver, kidneys, and intestinal mucosa.
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Catalyses oxidative deamination of primary and secondary monoamines to their corresponding aldehydes.</li>
+                  <li>
+                    <strong>Isoforms:</strong>
+                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                      <li><strong>MAO-A:</strong> Preferentially degrades noradrenaline, adrenaline, and 5-HT (serotonin). Inhibited by phenelzine and moclobemide.</li>
+                      <li><strong>MAO-B:</strong> Preferentially degrades non-polar aromatic amines, phenylethylamine, and dopamine. Inhibited by selegiline.</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Catechol-\(O\)-Methyltransferase (COMT):</strong> A soluble cytoplasmic enzyme distributed widely in extraneuronal tissues (highest concentrations in the liver and kidneys; completely absent from sympathetic nerve endings).
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Catalyses the transfer of a methyl group from \(S\)-adenosylmethionine (SAMe) to the hydroxyl group at the 3-position (meta-position) of the catechol ring.</li>
+                  <li>
+                    <strong>Inactivation Sequence:</strong>
+                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                      <li>Noradrenaline is methylated to normetadrenaline (normetanephrine).</li>
+                      <li>Adrenaline is methylated to metadrenaline (metanephrine).</li>
+                      <li>Dopamine is converted to 3,4-dihydroxyphenylacetic acid (DOPAC) and ultimately to homovanillic acid (HVA).</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Final Common Metabolites &amp; Renal Elimination:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>The end-products of adrenaline and noradrenaline metabolism converge upon 3-methoxy-4-hydroxymandelic acid (Vanillylmandelic Acid, VMA).</li>
+                  <li>Metabolites are conjugated with glucuronic acid or sulfate in the liver and excreted in the urine (&gt;90%).</li>
+                  <li><strong>Elimination Half-Life:</strong> Due to instantaneous Uptake 1 and rapid hepatic/endothelial clearance, circulating endogenous catecholamines (adrenaline, noradrenaline) have an elimination half-life of only 1 to 3 minutes.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 7C -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              C. Metabolism of Synthetic Non-Catecholamines
+            </h3>
+            <ul class="list-disc pl-5 space-y-2.5">
+              <li><strong>Ephedrine:</strong> Lacks ring hydroxyls (resistant to COMT) and has an \(\alpha\)-methyl group (resistant to MAO). Consequently, it is largely excreted unchanged in the urine (60–65%), with a prolonged elimination half-life of 3 to 6 hours.</li>
+              <li><strong>Metaraminol:</strong> Contains only one ring hydroxyl (resistant to COMT) and possesses an \(\alpha\)-methyl group (resistant to MAO). It is metabolised slowly in the liver, with an effective duration of action of 20 to 60 minutes.</li>
+              <li><strong>Phenylephrine:</strong> Lacks a 4-hydroxyl group (resistant to COMT) but has no \(\alpha\)-methyl substitution; it is metabolised by hepatic and gut mucosal MAO into phenolic conjugates, giving an IV duration of 5 to 10 minutes.</li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 8: MASTER EXAM PITFALLS -->
+        <section id="sec-8" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            8. Master Exam Pitfalls &amp; Examiner Tips Summary
+          </h2>
+
+          <!-- Pitfall 1 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 1: Defining Sympathomimetics by Linguistics Rather than Receptors
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Fatal Mistake:</strong> Writing "drugs that mimic the sympathetic system".</li>
+              <li><strong>The Examiner Feedback:</strong> "Only 19% of candidates passed... No marks were awarded for linguistic definitions that included 'mimic', 'act', or 'exert' the action of the sympathetic nervous system. Candidates were expected to state stimulation of \(\alpha\) and/or \(\beta\) adrenergic receptors directly or indirectly."</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 2 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 2: Misunderstanding the Term "Mixed-Acting"
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Candidates often state that ephedrine or metaraminol are "mixed" because they act on both alpha and beta receptors.</li>
+              <li><strong>The Truth:</strong> "Mixed" refers strictly to the mechanism of action: a drug that exerts direct receptor agonism COMBINED with indirect presynaptic displacement of noradrenaline.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 3 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 3: Failing to Explain Ephedrine Tachyphylaxis
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Stating that ephedrine causes tachyphylaxis due to "receptor downregulation."</li>
+              <li><strong>The Accurate Fact:</strong> Repeated boluses of ephedrine cause acute exhaustion and depletion of finite intracytoplasmic and vesicular noradrenaline stores within sympathetic nerve varicosities. Because noradrenaline cannot be re-synthesized as rapidly as it is displaced, subsequent doses yield progressively smaller cardiovascular responses.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 4 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 4: Ephedrine vs. Phenylephrine in Obstetric Hypotension
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Stating that ephedrine is preferred because it preserves uterine blood flow, or attributing fetal acidosis from ephedrine to "ion trapping."</li>
+              <li>
+                <strong>The Model Answer:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li>Phenylephrine is the first-line vasopressor in obstetrics because it is associated with a higher umbilical artery pH and significantly lower incidence of fetal acidosis.</li>
+                  <li>Although ephedrine maintains uterine perfusion pressure, it is highly lipophilic and readily crosses the placenta. In the fetus, ephedrine stimulates fetal \(\beta\)-adrenoceptors, driving accelerated fetal metabolism, lipolysis, and oxygen consumption, which causes fetal accumulation of non-esterified fatty acids, lactate, and progressive acidosis.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 5 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 5: Vasopressor Interactions with MAOIs
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Lethal Clinical Mistake:</strong> Administering an indirect-acting sympathomimetic (ephedrine, metaraminol) to a patient taking a Monoamine Oxidase Inhibitor (e.g., phenelzine).</li>
+              <li><strong>The Mechanism:</strong> MAO inhibition leads to supranormal accumulation of un-degraded noradrenaline in presynaptic vesicles. An indirect-acting agent provokes massive, explosive release of this expanded pool into the synaptic cleft, triggering fatal malignant hypertensive crisis, intracranial haemorrhage, and hyperpyrexia. In patients on MAOIs, titrate direct-acting agents (e.g., phenylephrine or noradrenaline) with extreme caution.</li>
+            </ul>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Minimalist Academic Footer -->
+  <footer class="border-t border-gold/20 bg-alabaster dark:bg-charcoal/40 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slatewarm-light dark:text-slatewarm-dark">
+      <div class="font-serif text-sm text-charcoal dark:text-white">
+        Dr. Anam’s Anaesthesiology Notes
+      </div>
+      <p>Intended for postgraduate medical education and exam preparation.</p>
+      <p>© 2026 Dr. Anam’s Anaesthesiology Notes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Light / Dark Mode Script -->
+  <script>
+    const html = document.documentElement;
+    const toggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeLabel = document.getElementById('theme-label');
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        html.classList.remove('dark');
+        themeIcon.textContent = '🌙';
+        themeLabel.textContent = 'Dark Mode';
+      } else {
+        html.classList.add('dark');
+        themeIcon.textContent = '☀️';
+        themeLabel.textContent = 'Light Mode';
+      }
+      localStorage.setItem('dr-anam-theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('dr-anam-theme') || 'dark';
+    applyTheme(savedTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      const nextTheme = html.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(nextTheme);
+    });
+  </script>
+</body>
+</html>
+
+```
