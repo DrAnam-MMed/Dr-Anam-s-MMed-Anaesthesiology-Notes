@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { PHARMACOLOGY_SUBSECTIONS } from '../data/curriculum';
 import { AcidSecretionModulatorsContent } from './AcidSecretionModulatorsContent';
+import { AnticoagulantsContent } from './AnticoagulantsContent';
 import { AntidepressantsContent } from './AntidepressantsContent';
 import { AntiarrhythmicsContent } from './AntiarrhythmicsContent';
 import { AntiemeticsProkineticsContent } from './AntiemeticsProkineticsContent';
@@ -18,6 +19,7 @@ import { AntithyroidsContent } from './AntithyroidsContent';
 import { AsthmaTreatmentContent } from './AsthmaTreatmentContent';
 import { DiureticsContent } from './DiureticsContent';
 import { GlucoseRegulationContent } from './GlucoseRegulationContent';
+import { IntravenousFluidsContent } from './IntravenousFluidsContent';
 import { LocalAnaestheticsContent } from './LocalAnaestheticsContent';
 import { SympathomimeticsContent } from './SympathomimeticsContent';
 
@@ -249,6 +251,7 @@ export function PharmacologyModal({
                   sub.id === 'pharm-local-anaesthetics' ||
                   sub.id === 'pharm-sympathomimetics' ||
                   sub.id === 'pharm-antihypertensives' ||
+                  sub.id === 'pharm-anticoagulants-antiplatelets' ||
                   sub.id === 'pharm-glucose-regulation' ||
                   sub.id === 'pharm-antidepressants' ||
                   sub.id === 'pharm-antiemetics-prokinetics' ||
@@ -256,7 +259,8 @@ export function PharmacologyModal({
                   sub.id === 'pharm-asthma-treatment' ||
                   sub.id === 'pharm-diuretics' ||
                   sub.id === 'pharm-antithyroids' ||
-                  sub.id === 'pharm-antiarrhythmics'
+                  sub.id === 'pharm-antiarrhythmics' ||
+                  sub.id === 'pharm-intravenous-fluids'
                     ? sidebarCollapsed
                       ? 'max-w-5xl mx-auto'
                       : 'max-w-4xl'
@@ -271,6 +275,8 @@ export function PharmacologyModal({
                   <SympathomimeticsContent />
                 ) : sub.id === 'pharm-antihypertensives' ? (
                   <AntihypertensivesContent />
+                ) : sub.id === 'pharm-anticoagulants-antiplatelets' ? (
+                  <AnticoagulantsContent />
                 ) : sub.id === 'pharm-glucose-regulation' ? (
                   <GlucoseRegulationContent />
                 ) : sub.id === 'pharm-antidepressants' ? (
@@ -287,6 +293,8 @@ export function PharmacologyModal({
                   <AntithyroidsContent />
                 ) : sub.id === 'pharm-antiarrhythmics' ? (
                   <AntiarrhythmicsContent />
+                ) : sub.id === 'pharm-intravenous-fluids' ? (
+                  <IntravenousFluidsContent />
                 ) : (
                   <div className="space-y-6">
                     <header className="space-y-2">

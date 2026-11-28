@@ -1,0 +1,858 @@
+Here is the complete, standalone HTML page (`intravenous-fluids.html`) built in the exact same luxury design language as your previous subsection pages, with **100% of your text preserved verbatim**.
+
+Save the code below as `intravenous-fluids.html` and open it in any web browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intravenous Fluids | Dr. Anam’s Anaesthesiology Notes</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '\\[', right: '\\]', display: true},
+        {left: '\\(', right: '\\)', display: false}
+      ]
+    });"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#D59F0F',
+              light: '#E5B83B',
+              muted: 'rgba(213, 159, 15, 0.25)',
+            },
+            obsidian: '#0D0804',
+            charcoal: '#231F20',
+            alabaster: '#F8F7F4',
+            slatewarm: {
+              dark: '#A39E93',
+              light: '#5C5852',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(213, 159, 15, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(213, 159, 15, 0.65);
+    }
+
+    /* Subtle Heritage Gold Pattern Divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(213, 159, 15, 0.45), transparent);
+    }
+
+    /* KaTeX dark mode polish */
+    .dark .katex {
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-charcoal dark:bg-obsidian dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-gold/30 selection:text-gold">
+
+  <!-- Sticky Glassmorphic Navigation Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-obsidian/85 border-b border-gold/25 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Left: Brand & Breadcrumb -->
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="#" class="flex items-center gap-2.5 group shrink-0">
+          <div class="w-9 h-9 rounded-full border border-gold/60 bg-charcoal flex items-center justify-center shadow-sm group-hover:border-gold transition">
+            <span class="font-serif text-gold font-bold text-sm">DA</span>
+          </div>
+          <span class="font-serif font-semibold text-base sm:text-lg tracking-tight text-charcoal dark:text-white">
+            Dr. Anam’s Notes
+          </span>
+        </a>
+        <span class="hidden md:inline text-gold/50">/</span>
+        <nav class="hidden md:flex items-center gap-2 text-xs uppercase tracking-widest fontHere is the complete, standalone HTML page (`intravenous-fluids.html`) built in the exact same luxury design language as your previous subsection pages, with **100% of your text preserved verbatim**.
+
+Save the code below as `intravenous-fluids.html` and open it in any web browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intravenous Fluids | Dr. Anam’s Anaesthesiology Notes</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)" />
+  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin />
+  <link href="[https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap](https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap)" rel="stylesheet" />
+
+  <!-- KaTeX for Math Rendering -->
+  <link rel="stylesheet" href="[https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css](https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css)" />
+  <script defer src="[https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js](https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js)"></script>
+  <script defer src="[https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js](https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js)"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '\\[', right: '\\]', display: true},
+        {left: '\\(', right: '\\)', display: false},
+        {left: '$', right: '$', display: false}
+      ]
+    });"></script>
+
+  <!-- Tailwind CSS -->
+  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#D59F0F',
+              light: '#E5B83B',
+              muted: 'rgba(213, 159, 15, 0.25)',
+            },
+            obsidian: '#0D0804',
+            charcoal: '#231F20',
+            alabaster: '#F8F7F4',
+            slatewarm: {
+              dark: '#A39E93',
+              light: '#5C5852',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(213, 159, 15, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(213, 159, 15, 0.65);
+    }
+
+    /* Subtle Heritage Gold Pattern Divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(213, 159, 15, 0.45), transparent);
+    }
+
+    /* KaTeX dark mode polish */
+    .dark .katex {
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-charcoal dark:bg-obsidian dark:text-white font-sans antialiased transition-colors duration-300 selection:bg-gold/30 selection:text-gold">
+
+  <!-- Sticky Glassmorphic Navigation Bar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-obsidian/85 border-b border-gold/25 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Left: Brand & Breadcrumb -->
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="#" class="flex items-center gap-2.5 group shrink-0">
+          <div class="w-9 h-9 rounded-full border border-gold/60 bg-charcoal flex items-center justify-center shadow-sm group-hover:border-gold transition">
+            <span class="font-serif text-gold font-bold text-sm">DA</span>
+          </div>
+          <span class="font-serif font-semibold text-base sm:text-lg tracking-tight text-charcoal dark:text-white">
+            Dr. Anam’s Notes
+          </span>
+        </a>
+        <span class="hidden md:inline text-gold/50">/</span>
+        <nav class="hidden md:flex items-center gap-2 text-xs uppercase tracking-widest font-medium text-slatewarm-light dark:text-slatewarm-dark truncate">
+          <a href="#" class="hover:text-gold transition">Pharmacology</a>
+          <span class="text-gold/50">/</span>
+          <span class="text-gold">Intravenous Fluids</span>
+        </nav>
+      </div>
+
+      <!-- Right: Theme Toggle -->
+      <div class="flex items-center gap-3">
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle Light and Dark Mode"
+          class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold/35 bg-alabaster dark:bg-charcoal text-xs font-medium text-charcoal dark:text-white hover:border-gold transition"
+        >
+          <span id="theme-icon" class="text-gold text-sm">☀️</span>
+          <span id="theme-label" class="hidden sm:inline">Light Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Page Header -->
+  <section class="relative overflow-hidden border-b border-gold/20 bg-alabaster dark:bg-charcoal/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/35 bg-gold/10 text-gold text-[11px] font-semibold uppercase tracking-[0.2em] mb-4">
+        Pharmacology • Master of Medicine (Anaesthesiology)
+      </div>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-charcoal dark:text-white">
+        Intravenous Fluids
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-slatewarm-light dark:text-slatewarm-dark max-w-2xl">
+        Crystalloids, Colloids, Biochemical Composition, Clinical Indications, Adverse Profiles, and Master Exam Pitfalls.
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content Grid -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10">
+
+      <!-- Sticky Sidebar Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-3">
+        <div class="sticky top-24 p-5 rounded-2xl border border-gold/20 bg-alabaster/70 dark:bg-charcoal/60">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold mb-4">
+            On This Page
+          </p>
+          <nav class="space-y-2.5 text-sm">
+            <a href="#sec-1" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">1. Definition</a>
+            <a href="#sec-2" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">2. Systematic Classification</a>
+            <a href="#sec-3" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">3. Examples, Formulations &amp; Content</a>
+            <div class="pl-3 space-y-1.5 text-xs border-l border-gold/20">
+              <a href="#sec-3a" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">A. Crystalloid Solutions</a>
+              <a href="#sec-3b" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">B. Colloid Solutions</a>
+            </div>
+            <a href="#sec-4" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">4. Clinical Indications</a>
+            <a href="#sec-5" class="block text-slatewarm-light dark:text-slatewarm-dark hover:text-gold transition">5. Adverse Effects &amp; Complications</a>
+            <a href="#sec-6" class="block text-gold font-medium hover:text-gold-light transition pt-1 border-t border-gold/15">6. Master Exam Pitfalls</a>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Article Body -->
+      <main class="lg:col-span-9 space-y-12 leading-relaxed text-[15.5px]">
+
+        <!-- SECTION 1 -->
+        <section id="sec-1" class="scroll-mt-24 space-y-5">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            1. Definition of Intravenous Fluids
+          </h2>
+          <p>
+            <strong class="font-semibold text-charcoal dark:text-white">Intravenous (IV) fluids</strong> are sterile, non-pyrogenic aqueous solutions administered directly into the intravascular compartment to:
+          </p>
+          <ol class="list-decimal pl-5 space-y-2.5">
+            <li><strong>Restore or expand intravascular volume and cardiac preload</strong> (resuscitation).</li>
+            <li><strong>Meet basal physiological daily losses of water, electrolytes, and minimal dextrose</strong> (maintenance).</li>
+            <li><strong>Correct ongoing internal or external fluid, electrolyte, and acid-base deficits</strong> (replacement).</li>
+          </ol>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 2 -->
+        <section id="sec-2" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            2. Systematic Classification of Intravenous Fluids
+          </h2>
+
+          <!-- ASCII Classification Tree -->
+          <div class="overflow-x-auto rounded-xl border border-gold/25 bg-charcoal text-white p-5">
+<pre class="font-mono text-xs sm:text-sm leading-snug text-gold-light">                         INTRAVENOUS FLUIDS
+                                 │
+        ┌────────────────────────┴────────────────────────┐
+        ▼                                                 ▼
+   CRYSTALLOIDS                                       COLLOIDS
+(Aqueous solutions of inorganic                    (High molecular weight molecules
+ ions &amp; small organic solutes)                     dispersed in a carrier crystalloid)
+        │                                                 │
+ ┌──────┴────────────────┐                         ┌──────┴────────────────┐
+ ▼                       ▼                         ▼                       ▼
+ECF REPLACEMENT /       MAINTENANCE &amp;             NATURALLY OCCURRING     SEMISYNTHETIC
+RESUSCITATION           SPECIAL SOLUTIONS         HUMAN DERIVATIVES       COLLOIDS
+- 0.9% NaCl             • 5% Glucose / Dextrose   • Human Albumin         • Gelatins:
+- Balanced Solutions:   • 0.18% NaCl + 4% Dextrose  Solution (HAS 4.5%,     - Succinylated
+  - Hartmann's (CSL)    • Hypertonic Saline         20%, 25%)               - Urea-crosslinked
+  - Lactated Ringer's     (1.8%, 3%, 5%, 7.5%)    • Fresh Frozen Plasma   • Hydroxyethyl Starches
+  - Plasma-Lyte 148     • 8.4% NaHCO₃             • Cryoprecipitate         (HES - e.g., Voluven)
+  - Sterofundin         • Mannitol (10%, 20%)                             • Dextrans (Dextran 40, 70)</pre>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 3 -->
+        <section id="sec-3" class="scroll-mt-24 space-y-8">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            3. Detailed Examples, Formulations &amp; Content
+          </h2>
+
+          <!-- 3A -->
+          <div id="sec-3a" class="scroll-mt-24 space-y-5">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              A. Crystalloid Solutions
+            </h3>
+            <p>
+              Crystalloids consist of inorganic ions (salts) and small organic solutes (glucose) dissolved in water, capable of passing freely through semipermeable membranes.
+            </p>
+
+            <!-- Crystalloids Table -->
+            <div class="overflow-x-auto rounded-xl border border-gold/25">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm whitespace-nowrap">
+                <thead>
+                  <tr class="bg-charcoal text-gold border-b border-gold/30">
+                    <th class="p-3 font-semibold">Fluid Parameter (mmol/L)</th>
+                    <th class="p-3 font-semibold">Na⁺ (mmol/L)</th>
+                    <th class="p-3 font-semibold">Cl⁻ (mmol/L)</th>
+                    <th class="p-3 font-semibold">K⁺ (mmol/L)</th>
+                    <th class="p-3 font-semibold">Ca²⁺ (mmol/L)</th>
+                    <th class="p-3 font-semibold">Mg²⁺ (mmol/L)</th>
+                    <th class="p-3 font-semibold">Buffer / Anion</th>
+                    <th class="p-3 font-semibold">Osmolarity (mOsm/L)</th>
+                    <th class="p-3 font-semibold">In Vivo Tonicity</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-gold/15 bg-alabaster/50 dark:bg-charcoal/40 font-mono text-xs">
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Human Plasma</td>
+                    <td class="p-3">135–145</td>
+                    <td class="p-3">95–105</td>
+                    <td class="p-3">3.5–5.0</td>
+                    <td class="p-3">2.2–2.6</td>
+                    <td class="p-3">0.8–1.2</td>
+                    <td class="p-3 font-sans">HCO₃⁻ 24–32</td>
+                    <td class="p-3">275–295</td>
+                    <td class="p-3 font-sans">Isotonic</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">0.9% NaCl ("Normal" Sal.)</td>
+                    <td class="p-3">154</td>
+                    <td class="p-3">154</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">None (pH 4.5–7)</td>
+                    <td class="p-3">308</td>
+                    <td class="p-3 font-sans">Isotonic (286 mOsm)</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Hartmann’s Sol. (Compound Na L.)</td>
+                    <td class="p-3">131</td>
+                    <td class="p-3">111</td>
+                    <td class="p-3">5.0</td>
+                    <td class="p-3">2.0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">Lactate 29</td>
+                    <td class="p-3">278</td>
+                    <td class="p-3 font-sans">Slightly Hypotonic</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Lactated Ringer's (LR)</td>
+                    <td class="p-3">130</td>
+                    <td class="p-3">109</td>
+                    <td class="p-3">4.0</td>
+                    <td class="p-3">1.4</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">Lactate 28</td>
+                    <td class="p-3">273</td>
+                    <td class="p-3 font-sans">Slightly Hypotonic</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Plasma-Lyte 148 (Physiolyte)</td>
+                    <td class="p-3">140</td>
+                    <td class="p-3">98</td>
+                    <td class="p-3">5.0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">1.5</td>
+                    <td class="p-3 font-sans">Acetate 27 / Gluconate 23</td>
+                    <td class="p-3">295</td>
+                    <td class="p-3 font-sans">Isotonic</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">5% Glucose (D5W / Dextrose)</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">Glucose (278 mmol)</td>
+                    <td class="p-3">278 (in vitro)</td>
+                    <td class="p-3 font-sans">Hypotonic (in vivo)</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">0.18% NaCl + 4% Dextrose</td>
+                    <td class="p-3">31</td>
+                    <td class="p-3">31</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">Glucose (222 mmol)</td>
+                    <td class="p-3">284</td>
+                    <td class="p-3 font-sans">Severely Hypotonic</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">8.4% Sodium Bicarbonate</td>
+                    <td class="p-3">1000</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">HCO₃⁻ 1000</td>
+                    <td class="p-3">2000</td>
+                    <td class="p-3 font-sans">Severely Hypertonic</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-xs italic text-slatewarm-light dark:text-slatewarm-dark">
+              (Data synthesized from standard pharmacological composition indices) [18, 34, 53–55, 108].
+            </p>
+
+            <div class="space-y-3 pt-2">
+              <p class="font-semibold text-charcoal dark:text-white">Molecular Biochemical Notes on Crystalloid Solutes:</p>
+              <ul class="list-disc pl-5 space-y-2.5">
+                <li><strong>0.9% Sodium Chloride:</strong> 9 g/L NaCl. Although widely termed "normal saline", its chloride concentration (154 mmol/L) exceeds physiological plasma chloride (95–105 mmol/L) by &gt;45%. The strong ion difference (\(\text{SID} = [\text{Na}^+] - [\text{Cl}^-]\)) is <strong>zero</strong>, driving metabolic acidosis.</li>
+                <li><strong>Hartmann’s Solution (Compound Sodium Lactate):</strong> Formulated by Alexis Hartmann in the 1930s by adding sodium lactate to Sydney Ringer's original electrolyte solution. Sodium lactate acts as a <strong>bicarbonate precursor</strong>; each mole of sodium lactate undergoes hepatic oxidative decarboxylation via the citric acid cycle over 1 to 2 hours, consuming a hydrogen ion (\(\text{H}^+\)) and yielding one mole of bicarbonate (\(\text{HCO}_3^-\)) and glycogen [18–20, 174]. <strong>This hepatic clearance depends entirely on tissue oxygenation and is impaired in shock or cirrhosis.</strong></li>
+                <li><strong>Plasma-Lyte 148:</strong> Formulated to match the normal human SID (~42 mmol/L) using <strong>acetate (27 mmol/L)</strong> and <strong>gluconate (23 mmol/L)</strong> as metabolizable bicarbonate precursors. Acetate is rapidly oxidized in extrahepatic tissues (skeletal muscle, myocardium) at rates 3 to 4 times faster than lactate, independent of hepatic clearance.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 3B -->
+          <div id="sec-3b" class="scroll-mt-24 space-y-5 pt-4 border-t border-gold/15">
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-gold">
+              B. Colloid Solutions
+            </h3>
+            <p>
+              Colloids consist of large, high-molecular-weight macromolecules (proteins or polysaccharides) suspended in an aqueous carrier crystalloid. They exert an oncotic pressure (colloid osmotic pressure) that retards rapid transvascular extravasation across an intact endothelial glycocalyx.
+            </p>
+
+            <!-- Colloids Table -->
+            <div class="overflow-x-auto rounded-xl border border-gold/25">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm whitespace-nowrap">
+                <thead>
+                  <tr class="bg-charcoal text-gold border-b border-gold/30">
+                    <th class="p-3 font-semibold">Colloid Prototype</th>
+                    <th class="p-3 font-semibold">Na⁺ (mmol/L)</th>
+                    <th class="p-3 font-semibold">Cl⁻ (mmol/L)</th>
+                    <th class="p-3 font-semibold">K⁺ (mmol/L)</th>
+                    <th class="p-3 font-semibold">Ca²⁺ (mmol/L)</th>
+                    <th class="p-3 font-semibold">Oncotic Solute / Concentration</th>
+                    <th class="p-3 font-semibold">Weight Avg MW (Da)</th>
+                    <th class="p-3 font-semibold">In Vivo Half-Life</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-gold/15 bg-alabaster/50 dark:bg-charcoal/40 font-mono text-xs">
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Human Albumin (4.5% or 5% Solution)</td>
+                    <td class="p-3">130–160</td>
+                    <td class="p-3">130–160</td>
+                    <td class="p-3">&lt;2</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">Pooled Human Albumin (45–50 g/L)</td>
+                    <td class="p-3">69,000</td>
+                    <td class="p-3 font-sans">16–24 hours (intravasc.)</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Human Albumin (20% or 25% Solution)</td>
+                    <td class="p-3">100–120</td>
+                    <td class="p-3">&lt;40</td>
+                    <td class="p-3">&lt;10</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">Pooled Human Albumin (200–250 g/L)</td>
+                    <td class="p-3">69,000</td>
+                    <td class="p-3 font-sans">Sustained (hyper-onco)</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Gelofusine 4% (Succinylated Gel.)</td>
+                    <td class="p-3">154</td>
+                    <td class="p-3">120–125</td>
+                    <td class="p-3">0.4</td>
+                    <td class="p-3">0.4</td>
+                    <td class="p-3 font-sans">Succinylated Bovine Gelatin (40 g/L)</td>
+                    <td class="p-3">30,000</td>
+                    <td class="p-3 font-sans">3–4 hours</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Haemaccel 3.5% (Urea-crosslinked)</td>
+                    <td class="p-3">145</td>
+                    <td class="p-3">145</td>
+                    <td class="p-3">5.1</td>
+                    <td class="p-3">6.25</td>
+                    <td class="p-3 font-sans">Urea-crosslinked Gelatin (35 g/L)</td>
+                    <td class="p-3">35,000</td>
+                    <td class="p-3 font-sans">3–4 hours</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Hydroxyethyl Starch 6% (HES 130/0.4)</td>
+                    <td class="p-3">154</td>
+                    <td class="p-3">154</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">Synthetic Amylopectin (60 g/L)</td>
+                    <td class="p-3">130,000</td>
+                    <td class="p-3 font-sans">4–6 hours (stored RES)</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-sans font-semibold">Dextran 70 (6%) (Polysaccharide)</td>
+                    <td class="p-3">154</td>
+                    <td class="p-3">154</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3">0</td>
+                    <td class="p-3 font-sans">Leuconostoc mesent. Polysaccharide (60g/L)</td>
+                    <td class="p-3">70,000</td>
+                    <td class="p-3 font-sans">6–12 hours</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-xs italic text-slatewarm-light dark:text-slatewarm-dark">
+              (Data synthesized from ICU and perioperative pharmacology curricula).
+            </p>
+
+            <div class="space-y-3 pt-2">
+              <p class="font-semibold text-charcoal dark:text-white">Molecular Biochemical Notes on Colloids:</p>
+              <ol class="list-decimal pl-5 space-y-3">
+                <li>
+                  <strong>Human Albumin Solution (HAS):</strong> Prepared by cold ethanol fractionation (Cohn process) of pooled donor plasma, followed by <strong>pasteurization at 60°C for 10 hours</strong> to eliminate blood-borne viruses (HIV, Hepatitis B/C). Albumin is an acidic, negatively charged 585-amino-acid globular protein (MW 69,000 Da) that accounts for ~70–80% of physiological plasma colloid oncotic pressure.
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                    <li><strong>5% HAS:</strong> Iso-oncotic with plasma (~20 mmHg); expands intravascular volume 1:1.</li>
+                    <li><strong>20% HAS:</strong> Hyper-oncotic (~100 mmHg); <strong>draws 3 to 3.5 times its administered volume from the interstitial space into the circulation within 15–30 minutes</strong>.</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Gelatins (Succinylated vs. Urea-Crosslinked):</strong> Polypeptides derived from the thermal degradation and hydrolysis of bovine collagen.
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                    <li><strong>Succinylation (Gelofusine):</strong> Chemically links succinic acid to amino groups, conferring a net negative charge that unfolds the molecule, increases its hydration radius, and prolongs intravascular retention.</li>
+                    <li><strong>Urea-Crosslinking (Haemaccel):</strong> Cross-links peptide chains via urea bridges. <strong>High calcium content (6.25 mmol/L)</strong> means it <strong>must never be co-administered in the same giving set as citrated blood products, as it precipitates clotting</strong>.</li>
+                  </ul>
+                </li>
+                <li><strong>Hydroxyethyl Starches (HES):</strong> Synthetic polymers of amylopectin modified by hydroxyethyl ether substitutions at the C2 and C6 positions of glucose rings to retard enzymatic cleavage by serum \(\alpha\)-amylase. Described by: Concentration (6%), Molecular Weight (130 kDa), and Degree of Molar Substitution (0.4).</li>
+                <li><strong>Dextrans:</strong> Branched polysaccharides synthesized from sucrose by <em>Leuconostoc mesenteroides</em>. Available as Dextran 40 (10%) and Dextran 70 (6%). They coat erythrocytes and platelets, impairing ADP-induced platelet aggregation and reducing von Willebrand factor (vWF) activity, exerting an antithrombotic effect.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 4 -->
+        <section id="sec-4" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            4. Clinical Indications
+          </h2>
+
+          <div class="space-y-2.5">
+            <h3 class="font-serif text-lg font-semibold text-gold">
+              Intravascular Resuscitation (Hypovolaemic / Distributive Shock):
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Goal:</strong> Rapid expansion of plasma volume to restore end-organ perfusion, cardiac output, and mean arterial pressure1.</li>
+              <li><strong>First-Line Fluids:</strong> <strong>Balanced isotonic crystalloids</strong> (Plasma-Lyte 148, Hartmann's solution) administered as discrete, rapid boluses (e.g., 500 mL or 10–20 mL/kg) titrated against dynamic markers of fluid responsiveness (stroke volume variation, arterial line pulse pressure variation, passive leg raise)3940.</li>
+              <li><strong>Haemorrhagic Shock:</strong> Transfusion of packed red blood cells, fresh frozen plasma, and platelets (balanced 1:1:1 massive transfusion protocol) rather than massive crystalloids4142.</li>
+            </ul>
+          </div>
+
+          <div class="space-y-2.5 pt-2">
+            <h3 class="font-serif text-lg font-semibold text-gold">
+              Maintenance Fluid Therapy:
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Goal:</strong> Meet normal daily metabolic, insensible, and renal maintenance requirements in patients nil-by-mouth3.</li>
+              <li>
+                <strong>Daily Adult Basal Requirements:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                  <li><strong>Water:</strong> 25 to 30 mL/kg/day3.</li>
+                  <li><strong>Electrolytes:</strong> 1 mmol/kg/day each of $\text{Na}^+$, $\text{K}^+$, and $\text{Cl}^-$3.</li>
+                  <li><strong>Glucose:</strong> 50 to 100 g/day (prevents starvation ketosis and limits muscle catabolism)3.</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Paediatric Maintenance Rule (4-2-1 / Holliday-Segar Formula):</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                  <li>First 10 kg: 4 mL/kg/hr (100 mL/kg/day)43.</li>
+                  <li>Second 10 kg: 2 mL/kg/hr (50 mL/kg/day)43.</li>
+                  <li>Each kg thereafter: 1 mL/kg/hr (20 mL/kg/day)43.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <div class="space-y-2.5 pt-2">
+            <h3 class="font-serif text-lg font-semibold text-gold">
+              Replacement of Ongoing Pathological Losses:
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>Gastric Drainage / Prolonged Vomiting:</strong> High $\text{H}^+$ and $\text{Cl}^-$ content; replace with <strong>0.9% NaCl + KCl</strong> to correct hypokalaemic, hypochloraemic metabolic alkalosis2.</li>
+              <li><strong>Diarrhoea / Pancreatic / Biliary Fistulae:</strong> High $\text{HCO}_3^-$ and electrolyte losses; replace with <strong>balanced crystalloids</strong> (Plasma-Lyte or Hartmann’s).</li>
+              <li><strong>Surgical "Third-Space" Fluid Shifts:</strong> Large open-cavity bowel surgery with interstitial exudation; replace with balanced crystalloids.</li>
+            </ul>
+          </div>
+
+          <div class="space-y-2.5 pt-2">
+            <h3 class="font-serif text-lg font-semibold text-gold">
+              Specialized / Niche Clinical Indications:
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li>
+                <strong>Raised Intracranial Pressure (ICP) &amp; Cerebral Oedema:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1">
+                  <li><strong>Mannitol (20%):</strong> 0.25 to 1 g/kg IV; draws water from the intact brain parenchyma across the blood-brain barrier via an osmotic gradient4445.</li>
+                  <li><strong>Hypertonic Saline (3% or 5%):</strong> Administered centrally to reduce brain water volume without inducing severe osmotic diuresis and hypovolaemic hypotension2.</li>
+                </ul>
+              </li>
+              <li><strong>Cirrhotic Ascites &amp; Paracentesis:</strong> <strong>20% Human Albumin Solution (HAS)</strong> administered at 8 g albumin per litre of ascites removed (&gt;5 L paracentesis) to prevent paracentesis-induced circulatory dysfunction (PICD) and hepatorenal syndrome29.</li>
+              <li><strong>Toxic Methaemoglobinaemia &amp; TCA Overdose:</strong> <strong>8.4% Sodium Bicarbonate</strong> (1–2 mmol/kg) to induce alkalinization (serum pH 7.45–7.55), increasing drug protein binding and providing a high sodium load to unblock myocardial fast $\text{Nav}1.5$ channels4647.</li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 5 -->
+        <section id="sec-5" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            5. Adverse Effects &amp; Systemic Complications
+          </h2>
+          <p>
+            Fluid therapy carries specific, dose-dependent pharmacological toxicities that can be categorized by systemic impact and fluid class:
+          </p>
+
+          <!-- 5A -->
+          <div class="space-y-3 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              A. General Complications of Overtransfusion
+            </h3>
+            <ul class="list-disc pl-5 space-y-2.5">
+              <li><strong>Hypervolaemia &amp; Pulmonary Oedema:</strong> Increased left-ventricular end-diastolic pressure and elevated capillary hydrostatic pressure (\(P_c\)) exceed lymphatic drainage capacity, flooding the pulmonary alveoli and interstitium.</li>
+              <li><strong>Endothelial Glycocalyx Degradation:</strong> Acute hypervolaemic fluid boluses trigger atrial stretch, stimulating <strong>Atrial Natriuretic Peptide (ANP)</strong> release. ANP enzymatically cleaves and sheds the protective endothelial glycocalyx (syndecans, heparan sulfates), leading to widespread vascular hyperpermeability and systemic tissue oedema.</li>
+              <li><strong>Dilutional Coagulopathy:</strong> Rapid infusions of large volumes of crystalloid or colloid dilute circulating coagulation factors and platelets, causing clinical coagulopathic haemorrhage.</li>
+              <li><strong>Tissue Hypoperfusion / Compartment Syndromes:</strong> Severe intestinal, visceral, and extremity interstitial oedema, predisposing to <strong>abdominal compartment syndrome</strong>.</li>
+            </ul>
+          </div>
+
+          <!-- 5B -->
+          <div class="space-y-5 pt-2">
+            <h3 class="font-serif text-xl font-semibold text-gold">
+              B. Fluid-Specific Adverse Profiles
+            </h3>
+
+            <!-- 1. 0.9% NaCl -->
+            <div class="space-y-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                1. 0.9% Sodium Chloride: Hyperchloraemic Metabolic Acidosis
+              </h4>
+              <ul class="list-disc pl-5 space-y-2">
+                <li><strong>Biochemical Mechanism (Stewart Acid-Base Approach):</strong> 0.9% NaCl contains 154 mmol/L of both \(\text{Na}^+\) and \(\text{Cl}^-\), giving an effective strong ion difference (SID) of zero. Rapid, large-volume infusion increases serum chloride disproportionately relative to sodium, <strong>shrinking the plasma Strong Ion Difference (\(\text{SID} = [\text{Na}^+] - [\text{Cl}^-]\))</strong>. To preserve electrical neutrality, the dissociation of water increases (\(\text{H}_2\text{O} \rightarrow \text{H}^+ + \text{OH}^-\)), yielding free \(\text{H}^+\) ions that bind bicarbonate, precipitating <strong>normal anion-gap hyperchloraemic metabolic acidosis</strong>.</li>
+                <li><strong>Renal Hemodynamic Sequelae:</strong> Excessive chloride load reaching the macula densa triggers <strong>tubuloglomerular feedback (TGF)</strong>, inducing profound <strong>renal afferent arteriolar vasoconstriction</strong>, reduced renal cortical blood flow, and reduced glomerular filtration rate (GFR).</li>
+              </ul>
+            </div>
+
+            <!-- 2. Balanced Solutions -->
+            <div class="space-y-2 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                2. Balanced Solutions (Hartmann's &amp; Lactated Ringer's)
+              </h4>
+              <ul class="list-disc pl-5 space-y-2">
+                <li><strong>In Vivo Hypotonicity &amp; Cerebral Oedema:</strong> Although Hartmann's solution has an in vitro calculated osmolarity of 278 mOsm/L, its in vivo effective osmolality (tonicity) is only <strong>~256 mOsm/kg</strong>. In patients with <strong>traumatic brain injury or intracranial masses</strong>, infusing hypotonic balanced solutions lowers plasma osmolality, driving water across the intact blood-brain barrier via osmosis into brain cells, precipitating <strong>cerebral oedema and intracranial hypertension</strong>.</li>
+                <li><strong>Metabolic Alkalosis:</strong> High-volume infusions supply excess sodium lactate, which is converted in the liver to bicarbonate, precipitating iatrogenic metabolic alkalosis.</li>
+                <li><strong>Lactate Accumulation in Hypoperfusion:</strong> In severe septic shock, hepatic ischaemia, or hypothermia, cellular oxidative metabolism is inhibited, preventing hepatic conversion of lactate into bicarbonate, causing endogenous hyperlactataemia and confounding clinical resuscitation monitoring.</li>
+              </ul>
+            </div>
+
+            <!-- 3. Hypotonic Dextrose -->
+            <div class="space-y-2 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                3. Hypotonic Dextrose / Glucose Solutions (5% Dextrose &amp; 0.18% Saline/4% Dextrose)
+              </h4>
+              <ul class="list-disc pl-5 space-y-2">
+                <li>
+                  <strong>Severe Hyponatraemia &amp; Water Intoxication:</strong> Once infused, dextrose is taken up into cells and oxidized by hexokinase within minutes. The solution behaves physiologically as <strong>pure free water</strong>, distributing throughout Total Body Water (two-thirds intracellular, one-third extracellular).
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Hazard:</strong> Injudicious administration (especially in children and post-operative patients with high stress-induced ADH secretion) triggers acute dilutional <strong>hypoosmolar hyponatraemia, cerebral oedema, seizures, and death</strong>. 0.18% saline + 4% dextrose is <strong>strictly contraindicated in paediatric maintenance</strong>.</li>
+                    <li><strong>Osmotic Demyelination Risk:</strong> Rapid, over-aggressive correction of chronic hyponatraemia triggers <strong>Central Pontine Myelinolysis (Osmotic Demyelination Syndrome)</strong>.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 4. Semisynthetic Colloids -->
+            <div class="space-y-2 pt-2">
+              <h4 class="font-serif text-lg font-semibold text-charcoal dark:text-white">
+                4. Semisynthetic Colloids
+              </h4>
+              <ul class="list-disc pl-5 space-y-3">
+                <li>
+                  <strong>Gelatins:</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Highest Anaphylaxis / Hypersensitivity Risk:</strong> Anaphylactoid/anaphylactic reactions occur in approximately <strong>1 in 10,000 administrations</strong> (6.2 per 100,000, comparable to rocuronium) via direct mast cell and basophil degranulation.</li>
+                    <li><strong>Incompatibility with Blood:</strong> Haemaccel's high ionized calcium concentration (6.25 mmol/L) triggers clotting if infused through lines containing citrated blood.</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>Hydroxyethyl Starches (HES):</strong>
+                  <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                    <li><strong>Acute Kidney Injury (AKI) &amp; Renal Replacement Therapy:</strong> Suspended across the European Union and restricted globally due to landmark trials (6S, CHEST) demonstrating <strong>increased mortality and need for renal replacement therapy</strong> in critically ill and septic patients. HES molecules accumulate within renal tubular cells, producing <strong>osmotic nephrosis</strong>.</li>
+                    <li><strong>Coagulopathy:</strong> Impairs haemostasis by reducing circulating Factor VIII and von Willebrand factor (vWF) complexes, coating platelet surfaces, and weakening fibrin clot structure.</li>
+                    <li><strong>Tissue Accumulation:</strong> Reticuloendothelial uptake into skin and liver causes intractable <strong>pruritus</strong>.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="gold-divider"></div>
+
+        <!-- SECTION 6: MASTER EXAM PITFALLS -->
+        <section id="sec-6" class="scroll-mt-24 space-y-6">
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal dark:text-white border-b border-gold/25 pb-3">
+            6. Master Exam Pitfalls &amp; Examiner Tips Summary
+          </h2>
+
+          <!-- Pitfall 1 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 1: Confusing Osmolarity, Osmolality, and In Vivo Tonicity
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Examination Trap:</strong> Stating that 0.9% NaCl is "hypertonic" or that Hartmann's solution is strictly "isotonic".</li>
+              <li>
+                <strong>The Exact Distinction:</strong>
+                <ul class="list-disc pl-5 mt-1.5 space-y-1.5">
+                  <li><strong>0.9% NaCl:</strong> In vitro osmolarity is <strong>308 mOsm/L</strong>, but due to incomplete ionic dissociation (osmotic coefficient ~0.93), its in vivo effective osmolality is <strong>286 mOsm/kg</strong> (identical to plasma 275–295 mOsm/kg); hence, it is <strong>isotonic in vivo</strong>.</li>
+                  <li><strong>Hartmann’s / Lactated Ringer’s:</strong> Formally quoted as 278 mOsm/L, but its effective in vivo osmolality is <strong>~256 mOsm/kg</strong>, making it <strong>hypotonic in vivo</strong>.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 2 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 2: Administering Balanced Crystalloids in Traumatic Brain Injury (April 2026 Examination)
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Lethal Mistake:</strong> Recommending Hartmann's solution or Lactated Ringer's for acute fluid resuscitation in a patient with severe traumatic brain injury.</li>
+              <li><strong>The Physiological Truth:</strong> Because Hartmann's is <strong>hypotonic in vivo (256 mOsm/kg)</strong>, infusing large volumes lowers serum osmolality, establishing a water gradient that drives fluid into the brain parenchyma, worsening <strong>cerebral oedema and elevating intracranial pressure (ICP)</strong>. <strong>0.9% NaCl (isotonic) or hypertonic saline (3%)</strong> are the crystalloids of choice in neurotrauma.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 3 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 3: Blood Products and Calcium-Containing Fluids
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Suggesting Hartmann’s solution or Haemaccel as a flush or dilution vehicle for packed red blood cells.</li>
+              <li><strong>The Biochemical Fact:</strong> Hartmann's contains <strong>2.0 mmol/L \(\text{Ca}^{2+}\)</strong> and Haemaccel contains <strong>6.25 mmol/L \(\text{Ca}^{2+}\)</strong>. Transfused blood is preserved with <strong>citrate</strong>, which prevents coagulation by chelating ionized calcium. Co-administering calcium-containing solutions overwhelms the citrate buffer, <strong>activating the clotting cascade and forming microthrombi inside the infusion line</strong>. <strong>Only 0.9% NaCl</strong> is licensed for concurrent blood administration.</li>
+            </ul>
+          </div>
+
+          <!-- Pitfall 4 -->
+          <div class="p-5 sm:p-6 rounded-2xl border-l-4 border-red-500/80 bg-red-500/5 dark:bg-red-500/10 space-y-3">
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+              ❌ Pitfall 4: Misunderstanding the Metabolism of Hartmann's Lactate
+            </h3>
+            <ul class="list-disc pl-5 space-y-2">
+              <li><strong>The Trap:</strong> Candidates often believe that the lactate in Hartmann's causes lactic acidosis, or conversely, that it can be used to treat metabolic acidosis in severe hepatic failure.</li>
+              <li>
+                <strong>The Marking Key:</strong>
+                <ol class="list-decimal pl-5 mt-1.5 space-y-1.5">
+                  <li>The lactate in Hartmann's is sodium lactate, not lactic acid; it does <strong>not</strong> cause an anion-gap metabolic acidosis.</li>
+                  <li>Sodium lactate is <strong>converted to bicarbonate in the liver via oxidative metabolism over 1 to 2 hours</strong> (1 L of Hartmann's yields ~29 mmol \(\text{HCO}_3^-\)) [18–20, 174].</li>
+                  <li>In severe hypoxia, circulatory shock, or end-stage liver failure, hepatic lactate clearance is impaired, causing exogenous lactate to accumulate and confounding blood gas interpretation.</li>
+                </ol>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Minimalist Academic Footer -->
+  <footer class="border-t border-gold/20 bg-alabaster dark:bg-charcoal/40 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slatewarm-light dark:text-slatewarm-dark">
+      <div class="font-serif text-sm text-charcoal dark:text-white">
+        Dr. Anam’s Anaesthesiology Notes
+      </div>
+      <p>Intended for postgraduate medical education and exam preparation.</p>
+      <p>© 2026 Dr. Anam’s Anaesthesiology Notes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Light / Dark Mode Script -->
+  <script>
+    const html = document.documentElement;
+    const toggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeLabel = document.getElementById('theme-label');
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        html.classList.remove('dark');
+        themeIcon.textContent = '🌙';
+        themeLabel.textContent = 'Dark Mode';
+      } else {
+        html.classList.add('dark');
+        themeIcon.textContent = '☀️';
+        themeLabel.textContent = 'Light Mode';
+      }
+      localStorage.setItem('dr-anam-theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('dr-anam-theme') || 'dark';
+    applyTheme(savedTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      const nextTheme = html.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(nextTheme);
+    });
+  </script>
+</body>
+</html>
+
+```

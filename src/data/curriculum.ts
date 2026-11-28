@@ -1034,8 +1034,27 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
       'Patients maintained on ACE inhibitors or ARBs up to the morning of surgery frequently develop profound post-induction hypotension refractory to ephedrine—vasopressin or phenylephrine/noradrenaline may be required.',
   },
   {
-    id: 'pharm-glucose-regulation',
+    id: 'pharm-anticoagulants-antiplatelets',
     number: '09',
+    title: 'Anticoagulants',
+    subtitle: 'Heparins, warfarin, DOACs, antiplatelet agents, reversal protocols, and neuraxial timing guidelines',
+    summary:
+      'Anticoagulant and antiplatelet agents modulate coagulation cascade serine proteases and platelet activation pathways, requiring strict perioperative bridging and neuraxial anaesthesia safety intervals.',
+    keyPoints: [
+      {
+        heading: 'Core Anticoagulant & Antiplatelet Classes',
+        items: [
+          'Parenteral & Oral Anticoagulants (UFH, LMWH, Fondaparinux, Warfarin, Dabigatran, Rivaroxaban, Apixaban): Target antithrombin III, vitamin K epoxide reductase, Factor Xa, or Factor IIa.',
+          'Antiplatelet Agents (Aspirin, Clopidogrel, Prasugrel, Ticagrelor, GP IIb/IIIa inhibitors): Inhibit COX-1 TXA2 synthesis, P2Y12 ADP receptors, or fibrinogen cross-linking.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Observe strict ASRA/AAGBI regional anaesthesia intervals before neuraxial block insertion or epidural catheter removal (e.g., 12 h after prophylactic LMWH, 24 h after therapeutic LMWH, and ≥48–72 h after DOACs/P2Y12 inhibitors depending on renal function).',
+  },
+  {
+    id: 'pharm-glucose-regulation',
+    number: '10',
     title: 'Glucose-Regulating Drugs',
     subtitle: 'Insulin formulations, oral hypoglycaemics, SGLT2 inhibitors, GLP-1 agonists, and perioperative glycaemic control',
     summary:
@@ -1066,7 +1085,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antidepressants',
-    number: '10',
+    number: '11',
     title: 'Antidepressants',
     subtitle: 'SSRIs, SNRIs, TCAs, MAOIs, serotonin syndrome, and perioperative anaesthetic interactions',
     summary:
@@ -1095,7 +1114,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiemetics-prokinetics',
-    number: '11',
+    number: '12',
     title: 'Antiemetics & prokinetics',
     subtitle: 'CTZ & vomiting centre pathways, 5-HT3/D2/NK1/H1/M1 antagonists, and prokinetic agents',
     summary:
@@ -1115,7 +1134,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-acid-secretion-modulators',
-    number: '12',
+    number: '13',
     title: 'Acid & secretion modulators',
     subtitle: 'Non-particulate antacids, H2-receptor antagonists, proton pump inhibitors, and mucosal protectants',
     summary:
@@ -1135,7 +1154,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-asthma-treatment',
-    number: '13',
+    number: '14',
     title: 'Asthma treatment',
     subtitle: 'Bronchodilators, inhaled corticosteroids, leukotriene antagonists, methylxanthines, and acute bronchospasm therapy',
     summary:
@@ -1155,7 +1174,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-diuretics',
-    number: '14',
+    number: '15',
     title: 'Diuretics',
     subtitle: 'Loop diuretics, thiazides, potassium-sparing agents, carbonic anhydrase inhibitors, and osmotic diuretics',
     summary:
@@ -1175,7 +1194,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antithyroids',
-    number: '15',
+    number: '16',
     title: 'Antithyroids',
     subtitle: 'Thioamides, iodides, beta-blockers, radioactive iodine, and perioperative thyroid storm management',
     summary:
@@ -1195,7 +1214,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiarrhythmics',
-    number: '16',
+    number: '17',
     title: 'Antiarrhythmics',
     subtitle: 'Vaughan Williams classification, sodium/potassium/calcium channel blockers, adenosine, amiodarone, and digoxin',
     summary:
@@ -1212,6 +1231,26 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
     ],
     clinicalPearl:
       'Adenosine (6 mg rapid IV bolus followed by 12 mg if needed) transiently blocks AV nodal conduction via A1-receptor-mediated K+ efflux and is contraindicated in severe asthma or pre-excited atrial fibrillation (WPW).',
+  },
+  {
+    id: 'pharm-intravenous-fluids',
+    number: '18',
+    title: 'Intravenous fluids',
+    subtitle: 'Crystalloids, balanced salt solutions, colloids, tonicity, and Starling glycocalyx physiology',
+    summary:
+      'Intravenous fluid therapy restores intravascular volume, preload, and electrolyte homeostasis using isotonic, hypotonic, and hypertonic crystalloids alongside synthetic and natural colloids governed by endothelial glycocalyx dynamics.',
+    keyPoints: [
+      {
+        heading: 'Core Intravenous Fluid Classes',
+        items: [
+          'Balanced Crystalloids (Hartmann’s / Ringer’s Lactate, Plasma-Lyte 148): Physiological chloride and buffer profiles that avoid hyperchloraemic metabolic acidosis.',
+          '0.9% Saline & Hypertonic Saline: High chloride load (154 mmol/L) in normal saline; hypertonic preparations (3%) for raised ICP and severe hyponatraemia.',
+          'Colloids (Human Albumin 4–5% / 20%, Gelatins, Hydroxyethyl Starches): Higher oncotic pressure with distinct anaphylaxis, coagulopathy, and renal safety considerations.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Large-volume resuscitation with 0.9% normal saline causes hyperchloraemic metabolic acidosis (reduced strong ion difference), renal afferent arteriolar vasoconstriction, and acute kidney injury compared with balanced crystalloids.',
   },
 ];
 
