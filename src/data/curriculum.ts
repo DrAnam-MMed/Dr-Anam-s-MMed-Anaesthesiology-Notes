@@ -995,8 +995,27 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
       'Alfentanil achieves faster brain equilibration than Fentanyl despite lower lipid solubility because its low pKa (6.5) renders ~89% unionised at physiological pH 7.4.',
   },
   {
-    id: 'pharm-antihypertensives',
+    id: 'pharm-sympathomimetics',
     number: '07',
+    title: 'Sympathomimetics',
+    subtitle: 'Adrenoceptor agonists, catecholamines, direct vs indirect vasopressors, and inotropes',
+    summary:
+      'Sympathomimetic agents activate α- and β-adrenoceptors directly or enhance endogenous noradrenaline release to regulate systemic vascular resistance, heart rate, myocardial contractility, and bronchodilation during anaesthesia and critical care.',
+    keyPoints: [
+      {
+        heading: 'Core Sympathomimetic Classes',
+        items: [
+          'Endogenous Catecholamines (Adrenaline, Noradrenaline, Dopamine) & Synthetic Catecholamines (Dobutamine, Isoprenaline): Rapid onset and short plasma half-life via COMT/MAO metabolism.',
+          'Non-Catecholamines (Ephedrine, Metaraminol, Phenylephrine): Resistant to COMT/MAO degradation with direct and/or indirect sympathomimetic actions.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Repeated boluses of indirect-acting sympathomimetics such as ephedrine lead to tachyphylaxis due to progressive depletion of presynaptic noradrenaline vesicles.',
+  },
+  {
+    id: 'pharm-antihypertensives',
+    number: '08',
     title: 'Antihypertensives',
     subtitle: 'ACE inhibitors, ARBs, calcium channel blockers, beta-blockers, alpha-2 agonists, and vasodilators',
     summary:
@@ -1016,7 +1035,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-glucose-regulation',
-    number: '08',
+    number: '09',
     title: 'Glucose-Regulating Drugs',
     subtitle: 'Insulin formulations, oral hypoglycaemics, SGLT2 inhibitors, GLP-1 agonists, and perioperative glycaemic control',
     summary:
@@ -1047,7 +1066,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antidepressants',
-    number: '09',
+    number: '10',
     title: 'Antidepressants',
     subtitle: 'SSRIs, SNRIs, TCAs, MAOIs, serotonin syndrome, and perioperative anaesthetic interactions',
     summary:
@@ -1076,7 +1095,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiemetics-prokinetics',
-    number: '10',
+    number: '11',
     title: 'Antiemetics & prokinetics',
     subtitle: 'CTZ & vomiting centre pathways, 5-HT3/D2/NK1/H1/M1 antagonists, and prokinetic agents',
     summary:
@@ -1096,7 +1115,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-acid-secretion-modulators',
-    number: '11',
+    number: '12',
     title: 'Acid & secretion modulators',
     subtitle: 'Non-particulate antacids, H2-receptor antagonists, proton pump inhibitors, and mucosal protectants',
     summary:
@@ -1116,7 +1135,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-asthma-treatment',
-    number: '12',
+    number: '13',
     title: 'Asthma treatment',
     subtitle: 'Bronchodilators, inhaled corticosteroids, leukotriene antagonists, methylxanthines, and acute bronchospasm therapy',
     summary:
@@ -1136,7 +1155,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-diuretics',
-    number: '13',
+    number: '14',
     title: 'Diuretics',
     subtitle: 'Loop diuretics, thiazides, potassium-sparing agents, carbonic anhydrase inhibitors, and osmotic diuretics',
     summary:
@@ -1156,7 +1175,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antithyroids',
-    number: '14',
+    number: '15',
     title: 'Antithyroids',
     subtitle: 'Thioamides, iodides, beta-blockers, radioactive iodine, and perioperative thyroid storm management',
     summary:
@@ -1176,7 +1195,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiarrhythmics',
-    number: '15',
+    number: '16',
     title: 'Antiarrhythmics',
     subtitle: 'Vaughan Williams classification, sodium/potassium/calcium channel blockers, adenosine, amiodarone, and digoxin',
     summary:
