@@ -902,8 +902,47 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
       'MAC reflects spinal cord immobility, whereas MAC-awake (~0.3–0.4 MAC) reflects cortical amnesia and unconsciousness, and MAC-BAR (~1.5–2.0 MAC) suppresses autonomic adrenergic responses to incision.',
   },
   {
-    id: 'pharm-local-anaesthetics',
+    id: 'pharm-muscle-relaxants',
     number: '05',
+    title: 'Muscle Relaxants',
+    subtitle: 'Depolarising and non-depolarising NMBAs, neuromuscular junction physiology, reversal agents, and monitoring',
+    summary:
+      'Neuromuscular blocking agents (NMBAs) interrupt transmission at the post-junctional nicotinic acetylcholine receptor of the neuromuscular junction via depolarising agonism (succinylcholine) or competitive non-depolarising antagonism (aminosteroids and benzylisoquinoliniums).',
+    keyPoints: [
+      {
+        heading: 'Core Neuromuscular Blocking & Reversal Classes',
+        items: [
+          'Depolarising NMBAs (Succinylcholine / Suxamethonium): Sustained endplate depolarisation causing fasciculations followed by flaccid paralysis; metabolised by plasma pseudocholinesterase.',
+          'Aminosteroids (Rocuronium, Vecuronium, Pancuronium) & Benzylisoquinoliniums (Atracurium, Cisatracurium, Mivacurium): Competitive nAChR antagonists cleared by biliary/renal excretion or Hofmann elimination.',
+          'Reversal Agents (Neostigmine + Glycopyrrolate/Atropine, Sugammadex): Acetylcholinesterase inhibition vs selective cyclodextrin encapsulation of rocuronium and vecuronium.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Always verify quantitative train-of-four (TOF) ratio ≥ 0.90 at the adductor pollicis before extubation to prevent residual neuromuscular blockade and postoperative pulmonary complications.',
+  },
+  {
+    id: 'pharm-nmb-reversal-agents',
+    number: '06',
+    title: 'NMB reversal agents',
+    subtitle: 'Anticholinesterases (neostigmine, edrophonium), antimuscarinic co-agents, and sugammadex cyclodextrin encapsulation',
+    summary:
+      'Neuromuscular blockade reversal agents restore synaptic transmission at the neuromuscular junction either indirectly by inhibiting acetylcholinesterase (neostigmine, edrophonium) or directly by encapsulating steroidal NMBAs in plasma (sugammadex).',
+    keyPoints: [
+      {
+        heading: 'Core Reversal Strategies',
+        items: [
+          'Anticholinesterases (Neostigmine, Edrophonium, Pyridostigmine): Reversible acetylcholinesterase inhibition raising synaptic ACh to competitively displace NDMRs; requires antimuscarinic co-administration (glycopyrrolate or atropine) and exhibits a ceiling effect.',
+          'Selective Relaxant Binding Agents (Sugammadex): Modified γ-cyclodextrin forming 1:1 water-soluble inclusion complexes with rocuronium and vecuronium, enabling rapid reversal of moderate, deep, and immediate RSI blockade.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Always match neostigmine with glycopyrrolate (matching onset ~7–10 min) and never administer neostigmine before at least two twitches are present on TOF stimulation; use sugammadex 2 mg/kg at TOF 2, 4 mg/kg at PTC 1–2, or 16 mg/kg for immediate rescue reversal.',
+  },
+  {
+    id: 'pharm-local-anaesthetics',
+    number: '07',
     title: 'Local anaesthetics',
     subtitle: 'Physicochemical determinants, amide vs ester metabolism, and LAST resuscitation',
     summary:
@@ -950,7 +989,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-opioids',
-    number: '06',
+    number: '08',
     title: 'Opioids',
     subtitle: 'Opioid receptor pharmacology, phenylpiperidines, CSHT, and multimodal analgesia',
     summary:
@@ -996,7 +1035,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-non-opioid-analgesics',
-    number: '07',
+    number: '09',
     title: 'Non-opioid analgesics',
     subtitle: 'Paracetamol, NSAIDs, COX-2 selective inhibitors, nefopam, ketamine, and multimodal adjuncts',
     summary:
@@ -1016,7 +1055,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-sympathomimetics',
-    number: '08',
+    number: '10',
     title: 'Sympathomimetics',
     subtitle: 'Adrenoceptor agonists, catecholamines, direct vs indirect vasopressors, and inotropes',
     summary:
@@ -1035,7 +1074,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antihypertensives',
-    number: '09',
+    number: '11',
     title: 'Antihypertensives',
     subtitle: 'ACE inhibitors, ARBs, calcium channel blockers, beta-blockers, alpha-2 agonists, and vasodilators',
     summary:
@@ -1055,7 +1094,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-anticoagulants-antiplatelets',
-    number: '10',
+    number: '12',
     title: 'Anticoagulants',
     subtitle: 'Heparins, warfarin, DOACs, antiplatelet agents, reversal protocols, and neuraxial timing guidelines',
     summary:
@@ -1074,7 +1113,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiplatelets',
-    number: '11',
+    number: '13',
     title: 'Antiplatelets',
     subtitle: 'COX-1 inhibitors, P2Y12 ADP receptor antagonists, GP IIb/IIIa inhibitors, and perioperative cessation windows',
     summary:
@@ -1094,7 +1133,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-glucose-regulation',
-    number: '12',
+    number: '14',
     title: 'Glucose-Regulating Drugs',
     subtitle: 'Insulin formulations, oral hypoglycaemics, SGLT2 inhibitors, GLP-1 agonists, and perioperative glycaemic control',
     summary:
@@ -1125,7 +1164,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antidepressants',
-    number: '13',
+    number: '15',
     title: 'Antidepressants',
     subtitle: 'SSRIs, SNRIs, TCAs, MAOIs, serotonin syndrome, and perioperative anaesthetic interactions',
     summary:
@@ -1154,7 +1193,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiemetics-prokinetics',
-    number: '14',
+    number: '16',
     title: 'Antiemetics & prokinetics',
     subtitle: 'CTZ & vomiting centre pathways, 5-HT3/D2/NK1/H1/M1 antagonists, and prokinetic agents',
     summary:
@@ -1174,7 +1213,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-acid-secretion-modulators',
-    number: '15',
+    number: '17',
     title: 'Acid & secretion modulators',
     subtitle: 'Non-particulate antacids, H2-receptor antagonists, proton pump inhibitors, and mucosal protectants',
     summary:
@@ -1194,7 +1233,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-asthma-treatment',
-    number: '16',
+    number: '18',
     title: 'Asthma treatment',
     subtitle: 'Bronchodilators, inhaled corticosteroids, leukotriene antagonists, methylxanthines, and acute bronchospasm therapy',
     summary:
@@ -1214,7 +1253,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-diuretics',
-    number: '17',
+    number: '19',
     title: 'Diuretics',
     subtitle: 'Loop diuretics, thiazides, potassium-sparing agents, carbonic anhydrase inhibitors, and osmotic diuretics',
     summary:
@@ -1234,7 +1273,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antithyroids',
-    number: '18',
+    number: '20',
     title: 'Antithyroids',
     subtitle: 'Thioamides, iodides, beta-blockers, radioactive iodine, and perioperative thyroid storm management',
     summary:
@@ -1254,7 +1293,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiarrhythmics',
-    number: '19',
+    number: '21',
     title: 'Antiarrhythmics',
     subtitle: 'Vaughan Williams classification, sodium/potassium/calcium channel blockers, adenosine, amiodarone, and digoxin',
     summary:
@@ -1274,7 +1313,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-intravenous-fluids',
-    number: '20',
+    number: '22',
     title: 'Intravenous fluids',
     subtitle: 'Crystalloids, balanced salt solutions, colloids, tonicity, and Starling glycocalyx physiology',
     summary:
@@ -1291,6 +1330,65 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
     ],
     clinicalPearl:
       'Large-volume resuscitation with 0.9% normal saline causes hyperchloraemic metabolic acidosis (reduced strong ion difference), renal afferent arteriolar vasoconstriction, and acute kidney injury compared with balanced crystalloids.',
+  },
+  {
+    id: 'pharm-antimuscarinics',
+    number: '23',
+    title: 'Antimuscarinics',
+    subtitle: 'Atropine, glycopyrrolate, hyoscine, muscarinic receptor subtypes, and central anticholinergic syndrome',
+    summary:
+      'Antimuscarinic (anticholinergic) agents competitively antagonise acetylcholine at muscarinic receptors across cardiac nodal tissue, exocrine glands, bronchial/gastrointestinal smooth muscle, and (for tertiary amines) the central nervous system.',
+    keyPoints: [
+      {
+        heading: 'Tertiary vs Quaternary Ammonium Antimuscarinics',
+        items: [
+          'Tertiary Amines (Atropine, Hyoscine/Scopolamine): Lipid-soluble, cross the blood-brain barrier and placenta; carry risk of central anticholinergic syndrome (reversed by physostigmine).',
+          'Quaternary Ammonium Compounds (Glycopyrrolate, Ipratropium): Ionised, poor CNS penetration; glycopyrrolate provides superior antisialogogue action and matches neostigmine onset.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Tertiary amines (atropine, hyoscine) cross the blood-brain barrier and can trigger central anticholinergic syndrome, whereas quaternary ammonium antimuscarinics (glycopyrrolate) remain peripherally restricted.',
+  },
+  {
+    id: 'pharm-uterotonics',
+    number: '24',
+    title: 'Uterotonics',
+    subtitle: 'Oxytocin, carbetocin, ergometrine, carboprost, misoprostol, and postpartum haemorrhage pharmacology',
+    summary:
+      'Uterotonic agents stimulate uterine myometrial contraction to prevent and treat uterine atony and postpartum haemorrhage via oxytocin GPCR signalling, ergot alkaloid α-adrenergic/serotonergic stimulation, and prostaglandin-mediated calcium mobilisation.',
+    keyPoints: [
+      {
+        heading: 'Core Uterotonic Drug Classes',
+        items: [
+          'Oxytocin & Carbetocin: Gq-coupled oxytocin receptor agonists increasing intracellular Ca²⁺; rapid IV boluses of oxytocin cause vasodilation, hypotension, and reflex tachycardia.',
+          'Ergometrine & Syntometrine: Ergot alkaloids acting on α-adrenergic, 5-HT, and dopamine receptors; contraindicated in hypertension, pre-eclampsia, and ischaemic heart disease.',
+          'Prostaglandins (Carboprost / PGF₂α, Misoprostol / PGE₁): Rescue uterotonics; carboprost can precipitate severe bronchospasm and pulmonary hypertension.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Never administer a rapid 5–10 IU IV bolus of oxytocin in a hypotensive or hypovolaemic parturient; give 3–5 IU slowly over 1–2 minutes followed by a maintenance infusion, and avoid ergometrine in pre-eclampsia.',
+  },
+  {
+    id: 'pharm-antimicrobials',
+    number: '25',
+    title: 'Antimicrobials',
+    subtitle: 'Beta-lactams, glycopeptides, aminoglycosides, fluoroquinolones, surgical prophylaxis, and ICU sepsis stewardship',
+    summary:
+      'Antimicrobial agents selectively target bacterial cell wall synthesis, ribosomal protein translation, nucleic acid replication, or folate metabolism to prevent surgical site infections and treat life-threatening perioperative sepsis.',
+    keyPoints: [
+      {
+        heading: 'Core Antimicrobial Mechanisms & Pharmacokinetics',
+        items: [
+          'Cell Wall Synthesis Inhibitors (Penicillins, Cephalosporins, Carbapenems, Vancomycin): Time-dependent (T > MIC) or AUC/MIC bactericidal agents requiring perioperative timing and renal dose adjustment.',
+          'Protein Synthesis Inhibitors (Aminoglycosides, Macrolides, Linezolid, Clindamycin): Target 30S or 50S ribosomal subunits; aminoglycosides exhibit concentration-dependent killing and potentiate neuromuscular blockade.',
+          'Nucleic Acid & Antifolate Agents (Fluoroquinolones, Metronidazole, Co-trimoxazole): Inhibit DNA gyrase, generate nitro radicals in anaerobes, or block sequential folate synthesis.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Administer routine surgical prophylaxis (e.g., cefazolin 2 g IV) within 60 minutes prior to skin incision (120 minutes for vancomycin or fluoroquinolones), and re-dose intraoperatively after two half-lives or blood loss >1500 mL.',
   },
 ];
 
@@ -1331,6 +1429,8 @@ export const SEARCHABLE_INDEX: SearchableItem[] = [
     targetPharmacologyId:
       d.id === 'sevoflurane'
         ? 'pharm-inhalational-agents'
+        : d.id === 'rocuronium'
+        ? 'pharm-muscle-relaxants'
         : d.id === 'remifentanil'
         ? 'pharm-opioids'
         : 'pharm-hypnotic-agents',

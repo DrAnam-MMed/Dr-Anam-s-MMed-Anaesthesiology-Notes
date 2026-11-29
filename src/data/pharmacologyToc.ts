@@ -4,6 +4,29 @@ export interface PharmacologySectionTocItem {
 }
 
 export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem[]> = {
+  'pharm-muscle-relaxants': [
+    { id: 'mr-sec-1', title: '1. Definition & NMJ Physiology' },
+    { id: 'mr-sec-2', title: '2. Clinical Usage & Indications' },
+    { id: 'mr-sec-3', title: '3. Dosing Science & ED95' },
+    { id: 'mr-sec-4', title: '4. Classification & Phase I vs II' },
+    { id: 'mr-sec-5', title: '5. Structure-Activity Relationships' },
+    { id: 'mr-sec-6', title: '6. Factors Modifying Activity' },
+    { id: 'mr-sec-7', title: '7. Monitoring: TOF, DBS & PTC' },
+    { id: 'mr-sec-8', title: '8. Key Muscle Relaxant Drugs' },
+    { id: 'mr-sec-9', title: '9. Suxamethonium Apnoea & Genetics' },
+    { id: 'mr-sec-10', title: '10. Malignant Hyperthermia (MH)' },
+    { id: 'mr-sec-11', title: '11. Master Comparison Matrix' },
+    { id: 'mr-sec-pitfalls', title: 'Master Exam Pitfalls & Tips' },
+    { id: 'mr-sec-pyq', title: 'Past Years Questions' },
+  ],
+  'pharm-nmb-reversal-agents': [
+    { id: 'nmb-rev-sec-1', title: '1. Definition' },
+    { id: 'nmb-rev-sec-2', title: '2. Classification & Group Features' },
+    { id: 'nmb-rev-sec-3', title: '3. Class-by-Class Pharmacology' },
+    { id: 'nmb-rev-sec-4', title: '4. Master Comparison Matrix' },
+    { id: 'nmb-rev-sec-pitfalls', title: '5. Master Exam Pitfalls & Tips' },
+    { id: 'nmb-rev-sec-pyq', title: 'Past Years Questions' },
+  ],
   'pharm-local-anaesthetics': [
     { id: 'la-sec-1', title: '1. Definition' },
     { id: 'la-sec-2', title: '2. Classification & Differences' },
@@ -143,5 +166,22 @@ export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem
     { id: 'ivf-sec-5', title: '5. Adverse Effects & Complications' },
     { id: 'ivf-sec-6', title: '6. Master Exam Pitfalls & Tips' },
     { id: 'ivf-sec-7', title: 'Past Years Questions' },
+  ],
+  'pharm-antimuscarinics': [
+    { id: 'am-sec-1', title: '1. Definition & Physiology' },
+    { id: 'am-sec-2', title: '2. Systematic Classification' },
+    { id: 'am-sec-3', title: '3. Class-by-Class Pharmacology' },
+    { id: 'am-sec-4', title: '4. Master Comparison Matrix' },
+    { id: 'am-sec-5', title: '5. Central Anticholinergic Syndrome' },
+    { id: 'am-sec-pitfalls', title: '6. Master Exam Pitfalls & Tips' },
+    { id: 'am-sec-pyq', title: 'Past Years Questions' },
+  ],
+  'pharm-uterotonics': [
+    { id: 'ut-sec-1', title: '1. Definition & Physiology' },
+    { id: 'ut-sec-2', title: '2. Systematic Classification' },
+    { id: 'ut-sec-3', title: '3. Class-by-Class Pharmacology' },
+    { id: 'ut-sec-4', title: '4. Master Comparison Matrix' },
+    { id: 'ut-sec-pitfalls', title: 'Master Exam Pitfalls & Tips' },
+    { id: 'ut-sec-pyq', title: 'Past Years Questions' },
   ],
 };

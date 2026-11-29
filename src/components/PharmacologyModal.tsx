@@ -15,6 +15,7 @@ import { AntidepressantsContent } from './AntidepressantsContent';
 import { AntiarrhythmicsContent } from './AntiarrhythmicsContent';
 import { AntiemeticsProkineticsContent } from './AntiemeticsProkineticsContent';
 import { AntihypertensivesContent } from './AntihypertensivesContent';
+import { AntimuscarinicsContent } from './AntimuscarinicsContent';
 import { AntiplateletsContent } from './AntiplateletsContent';
 import { AntithyroidsContent } from './AntithyroidsContent';
 import { AsthmaTreatmentContent } from './AsthmaTreatmentContent';
@@ -22,9 +23,12 @@ import { DiureticsContent } from './DiureticsContent';
 import { GlucoseRegulationContent } from './GlucoseRegulationContent';
 import { IntravenousFluidsContent } from './IntravenousFluidsContent';
 import { LocalAnaestheticsContent } from './LocalAnaestheticsContent';
+import { MuscleRelaxantsContent } from './MuscleRelaxantsContent';
+import { NmbReversalAgentsContent } from './NmbReversalAgentsContent';
 import { NonOpioidAnalgesicsContent } from './NonOpioidAnalgesicsContent';
 import { OpioidsContent } from './OpioidsContent';
 import { SympathomimeticsContent } from './SympathomimeticsContent';
+import { UterotonicsContent } from './UterotonicsContent';
 
 interface PharmacologyModalProps {
   isOpen: boolean;
@@ -355,7 +359,11 @@ export function PharmacologyModal({
                   sidebarCollapsed ? 'max-w-5xl mx-auto' : 'max-w-4xl mx-auto'
                 }`}
               >
-                {sub.id === 'pharm-local-anaesthetics' ? (
+                {sub.id === 'pharm-muscle-relaxants' ? (
+                  <MuscleRelaxantsContent />
+                ) : sub.id === 'pharm-nmb-reversal-agents' ? (
+                  <NmbReversalAgentsContent />
+                ) : sub.id === 'pharm-local-anaesthetics' ? (
                   <LocalAnaestheticsContent />
                 ) : sub.id === 'pharm-opioids' ? (
                   <OpioidsContent />
@@ -387,6 +395,10 @@ export function PharmacologyModal({
                   <AntiarrhythmicsContent />
                 ) : sub.id === 'pharm-intravenous-fluids' ? (
                   <IntravenousFluidsContent />
+                ) : sub.id === 'pharm-antimuscarinics' ? (
+                  <AntimuscarinicsContent />
+                ) : sub.id === 'pharm-uterotonics' ? (
+                  <UterotonicsContent />
                 ) : (
                   <div className="space-y-8">
                     <header className="space-y-2 border-b border-[#D59F0F]/25 pb-6">

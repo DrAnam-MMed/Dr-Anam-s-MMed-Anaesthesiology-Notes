@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import katex from 'katex';
+import paracetamolMetabolismImg from '../assets/images/paracetamol_metabolism_diagram_1795949383794.jpg';
 
 interface MathTexProps {
   tex: string;
@@ -153,7 +154,7 @@ export function NonOpioidOtherAgentsSection() {
 
         <div className="rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-5 sm:p-6 space-y-4">
           <h5 className="font-serif text-xl font-bold text-[#D59F0F]">
-            Paracetamol Toxicity: Comprehensive Examination Focus
+            Paracetamol Toxicity
           </h5>
           <ul className="list-disc pl-5 space-y-3">
             <li>
@@ -189,6 +190,18 @@ export function NonOpioidOtherAgentsSection() {
                   <strong>centrilobular hepatic necrosis</strong>.
                 </li>
               </ul>
+              <figure className="mt-4 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
+                <img
+                  src={paracetamolMetabolismImg}
+                  alt="Metabolism of paracetamol in normal therapeutic state versus overdose or starvation showing Phase II conjugation saturation, glutathione depletion, and NAPQI-mediated hepatotoxicity"
+                  referrerPolicy="no-referrer"
+                  className="w-full max-w-md h-auto object-contain rounded-lg"
+                />
+                <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+                  <strong>A:</strong> In a healthy individual, ~95% of paracetamol is conjugated with glucuronide and sulfate and excreted in the urine, while the remainder (NAPQI) is detoxified by glutathione.{' '}
+                  <strong>B:</strong> In overdose or starvation, impaired conjugation and glutathione depletion result in accumulation of hepatotoxic N-acetyl-p-benzoquinone imine (NAPQI).
+                </figcaption>
+              </figure>
             </li>
             <li>
               <strong>Diagnosis:</strong>
@@ -199,6 +212,17 @@ export function NonOpioidOtherAgentsSection() {
                 </li>
                 <li>
                   <em>The &ldquo;Treatment Line&rdquo;:</em> Plotted <strong>25% below the probable toxicity line</strong> (starting at 150 mg/L or 1000 <MathTex tex="\mu\text{mol/L}" /> at 4 hours) to incorporate a safety buffer for estimation errors and high-risk patients.
+                  <figure className="mt-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
+                    <img
+                      src={`${import.meta.env.BASE_URL}assets/aistudio/image_3fea0540.png`}
+                      alt="Paracetamol Treatment Nomogram (adapted from Rumack and Matthew) showing blood paracetamol concentration in µmol/L and mg/L versus time from 4 to 24 hours post-ingestion"
+                      referrerPolicy="no-referrer"
+                      className="w-full max-w-xl h-auto object-contain rounded-lg"
+                    />
+                    <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+                      Paracetamol Treatment Nomogram (adapted from Rumack &amp; Matthew): single treatment line lowered by 25%, starting at 1000 <MathTex tex="\mu\text{mol/L}" /> (150 mg/L) at 4 hours post-ingestion.
+                    </figcaption>
+                  </figure>
                 </li>
                 <li>
                   <em>Laboratory Workup:</em> Serial LFTs (ALT/AST &gt;1000 IU/L defines hepatotoxicity), PT/INR, serum creatinine, urea, electrolytes, blood glucose, venous/arterial blood gas, and serum lactate.
