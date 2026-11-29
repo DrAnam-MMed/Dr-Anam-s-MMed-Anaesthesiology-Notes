@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
   ChevronDown,
-  ChevronRight,
   Construction,
   FlaskConical,
   PanelLeftClose,
@@ -9,6 +8,7 @@ import {
   X,
 } from 'lucide-react';
 import { PHARMACOLOGY_SUBSECTIONS } from '../data/curriculum';
+import { PHARMACOLOGY_SECTION_TOC } from '../data/pharmacologyToc';
 import { AcidSecretionModulatorsContent } from './AcidSecretionModulatorsContent';
 import { AnticoagulantsContent } from './AnticoagulantsContent';
 import { AntidepressantsContent } from './AntidepressantsContent';
@@ -22,6 +22,7 @@ import { DiureticsContent } from './DiureticsContent';
 import { GlucoseRegulationContent } from './GlucoseRegulationContent';
 import { IntravenousFluidsContent } from './IntravenousFluidsContent';
 import { LocalAnaestheticsContent } from './LocalAnaestheticsContent';
+import { NonOpioidAnalgesicsContent } from './NonOpioidAnalgesicsContent';
 import { OpioidsContent } from './OpioidsContent';
 import { SympathomimeticsContent } from './SympathomimeticsContent';
 
@@ -39,6 +40,13 @@ export function PharmacologyModal({
   const [activeId, setActiveId] = useState<string>(
     initialSubsectionId ?? PHARMACOLOGY_SUBSECTIONS[0].id
   );
+  const [activeSectionId, setActiveSectionId] = useState<string | null>(
+    PHARMACOLOGY_SECTION_TOC[initialSubsectionId ?? PHARMACOLOGY_SUBSECTIONS[0].id]?.[0]?.id ?? null
+  );
+  const [expandedSubIds, setExpandedSubIds] = useState<Record<string, boolean>>(() => {
+    const startId = initialSubsectionId ?? PHARMACOLOGY_SUBSECTIONS[0].id;
+    return { [startId]: true };
+  });
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
@@ -47,6 +55,8 @@ export function PharmacologyModal({
     if (!isOpen) return;
     const targetId = initialSubsectionId ?? PHARMACOLOGY_SUBSECTIONS[0].id;
     setActiveId(targetId);
+    setActiveSectionId(PHARMACOLOGY_SECTION_TOC[targetId]?.[0]?.id ?? null);
+    setExpandedSubIds((prev) => ({ ...prev, [targetId]: true }));
 
     const timer = window.setTimeout(() => {
       const targetEl = sectionRefs.current[targetId];
@@ -68,11 +78,33 @@ export function PharmacologyModal({
     };
   }, [isOpen, initialSubsectionId, onClose]);
 
+  const handleToggleSubsectionDropdown = (id: string) => {
+    setExpandedSubIds((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
+
   const handleSelectSubsection = (id: string) => {
     setActiveId(id);
+    setActiveSectionId(PHARMACOLOGY_SECTION_TOC[id]?.[0]?.id ?? null);
+    setExpandedSubIds((prev) => ({
+      ...prev,
+      [id]: activeId === id ? !prev[id] : true,
+    }));
     const el = sectionRefs.current[id];
     if (el) {
       el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  const handleSelectSection = (subId: string, secId: string) => {
+    setActiveId(subId);
+    setActiveSectionId(secId);
+    setExpandedSubIds((prev) => ({ ...prev, [subId]: true }));
+    const parentEl = sectionRefs.current[subId];
+    const targetEl = parentEl?.querySelector<HTMLElement>(`#${secId}`);
+    if (targetEl) {
+      targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else if (parentEl) {
+      parentEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   };
 
@@ -91,6 +123,23 @@ export function PharmacologyModal({
       }
     }
     setActiveId(currentId);
+
+    const activeParentEl = sectionRefs.current[currentId];
+    const tocItems = PHARMACOLOGY_SECTION_TOC[currentId];
+    if (activeParentEl && tocItems && tocItems.length > 0) {
+      let currentSecId: string | null = tocItems[0].id;
+      for (const item of tocItems) {
+        const secEl = activeParentEl.querySelector<HTMLElement>(`#${item.id}`);
+        if (!secEl) continue;
+        const offset = secEl.getBoundingClientRect().top - containerTop;
+        if (offset <= 140) {
+          currentSecId = item.id;
+        }
+      }
+      setActiveSectionId(currentSecId);
+    } else {
+      setActiveSectionId(null);
+    }
   };
 
   if (!isOpen) return null;
@@ -203,33 +252,86 @@ export function PharmacologyModal({
               <nav className="flex-1 min-h-0 overflow-y-auto space-y-1 p-3 sm:p-4 pt-2.5">
                 {PHARMACOLOGY_SUBSECTIONS.map((sub) => {
                   const isActive = activeId === sub.id;
+                  const isExpanded = Boolean(expandedSubIds[sub.id]);
+                  const sections = PHARMACOLOGY_SECTION_TOC[sub.id] ?? [];
+
                   return (
-                    <button
-                      key={sub.id}
-                      type="button"
-                      onClick={() => handleSelectSubsection(sub.id)}
-                      className={`w-full text-left px-3 py-2.5 rounded-lg flex items-center justify-between gap-2.5 transition-colors cursor-pointer ${
-                        isActive
-                          ? 'bg-[#D59F0F] text-[#0D0804] font-semibold'
-                          : 'text-[#231F20] dark:text-[#FFFFFF] hover:bg-[#FFFFFF] dark:hover:bg-[#231F20]'
-                      }`}
-                    >
-                      <div className="min-w-0 flex items-baseline gap-2.5">
-                        <span
-                          className={`font-mono tabular-nums text-xs shrink-0 ${
-                            isActive ? 'text-[#0D0804]/80' : 'text-[#D59F0F]'
+                    <div key={sub.id} className="space-y-0.5">
+                      <div
+                        className={`w-full rounded-lg flex items-center transition-colors ${
+                          isActive
+                            ? 'bg-[#D59F0F] text-[#0D0804] font-semibold'
+                            : 'text-[#231F20] dark:text-[#FFFFFF] hover:bg-[#FFFFFF] dark:hover:bg-[#231F20]'
+                        }`}
+                      >
+                        <button
+                          type="button"
+                          onClick={() => handleSelectSubsection(sub.id)}
+                          className="flex-1 min-w-0 text-left pl-3 pr-1.5 py-2.5 flex items-baseline gap-2.5 cursor-pointer"
+                        >
+                          <span
+                            className={`font-mono tabular-nums text-xs shrink-0 ${
+                              isActive ? 'text-[#0D0804]/80' : 'text-[#D59F0F]'
+                            }`}
+                          >
+                            {sub.number}
+                          </span>
+                          <span className="text-sm leading-snug">{sub.title}</span>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleToggleSubsectionDropdown(sub.id);
+                          }}
+                          aria-expanded={isExpanded}
+                          aria-label={
+                            isExpanded
+                              ? `Collapse ${sub.title} sections`
+                              : `Expand ${sub.title} sections`
+                          }
+                          className={`p-2 mr-1 rounded-md transition-colors cursor-pointer shrink-0 ${
+                            isActive
+                              ? 'text-[#0D0804] hover:bg-[#0D0804]/10'
+                              : 'text-[#D59F0F]/80 hover:text-[#D59F0F] hover:bg-[#D59F0F]/10'
                           }`}
                         >
-                          {sub.number}
-                        </span>
-                        <span className="text-sm leading-snug">{sub.title}</span>
+                          <ChevronDown
+                            className={`w-4 h-4 transition-transform duration-200 ${
+                              isExpanded ? 'rotate-0' : '-rotate-90'
+                            }`}
+                          />
+                        </button>
                       </div>
-                      <ChevronRight
-                        className={`w-4 h-4 shrink-0 ${
-                          isActive ? 'text-[#0D0804]' : 'text-[#D59F0F]/70'
-                        }`}
-                      />
-                    </button>
+
+                      {isExpanded && (
+                        <div className="ml-4 pl-2.5 py-1 space-y-0.5 border-l border-[#D59F0F]/25">
+                          {sections.length > 0 ? (
+                            sections.map((sec) => {
+                              const isSecActive = isActive && activeSectionId === sec.id;
+                              return (
+                                <button
+                                  key={`${sub.id}-${sec.id}`}
+                                  type="button"
+                                  onClick={() => handleSelectSection(sub.id, sec.id)}
+                                  className={`w-full text-left px-2.5 py-1.5 rounded-md text-xs leading-snug transition-colors cursor-pointer ${
+                                    isSecActive
+                                      ? 'bg-[#D59F0F]/15 text-[#D59F0F] font-semibold'
+                                      : 'text-[#5C5852] dark:text-[#A39E93] hover:text-[#231F20] dark:hover:text-[#FFFFFF] hover:bg-[#FFFFFF]/80 dark:hover:bg-[#231F20]/80'
+                                  }`}
+                                >
+                                  {sec.title}
+                                </button>
+                              );
+                            })
+                          ) : (
+                            <p className="px-2.5 py-1.5 text-[11px] italic text-[#5C5852] dark:text-[#A39E93]">
+                              Sections coming soon
+                            </p>
+                          )}
+                        </div>
+                      )}
+                    </div>
                   );
                 })}
               </nav>
@@ -250,33 +352,15 @@ export function PharmacologyModal({
                   sectionRefs.current[sub.id] = el;
                 }}
                 className={`scroll-mt-6 pb-12 border-b border-[#D59F0F]/20 last:border-b-0 last:pb-4 ${
-                  sub.id === 'pharm-local-anaesthetics' ||
-                  sub.id === 'pharm-opioids' ||
-                  sub.id === 'pharm-sympathomimetics' ||
-                  sub.id === 'pharm-antihypertensives' ||
-                  sub.id === 'pharm-anticoagulants-antiplatelets' ||
-                  sub.id === 'pharm-antiplatelets' ||
-                  sub.id === 'pharm-glucose-regulation' ||
-                  sub.id === 'pharm-antidepressants' ||
-                  sub.id === 'pharm-antiemetics-prokinetics' ||
-                  sub.id === 'pharm-acid-secretion-modulators' ||
-                  sub.id === 'pharm-asthma-treatment' ||
-                  sub.id === 'pharm-diuretics' ||
-                  sub.id === 'pharm-antithyroids' ||
-                  sub.id === 'pharm-antiarrhythmics' ||
-                  sub.id === 'pharm-intravenous-fluids'
-                    ? sidebarCollapsed
-                      ? 'max-w-5xl mx-auto'
-                      : 'max-w-4xl'
-                    : sidebarCollapsed
-                      ? 'space-y-6 max-w-4xl mx-auto'
-                      : 'space-y-6 max-w-3xl'
+                  sidebarCollapsed ? 'max-w-5xl mx-auto' : 'max-w-4xl mx-auto'
                 }`}
               >
                 {sub.id === 'pharm-local-anaesthetics' ? (
                   <LocalAnaestheticsContent />
                 ) : sub.id === 'pharm-opioids' ? (
                   <OpioidsContent />
+                ) : sub.id === 'pharm-non-opioid-analgesics' ? (
+                  <NonOpioidAnalgesicsContent />
                 ) : sub.id === 'pharm-sympathomimetics' ? (
                   <SympathomimeticsContent />
                 ) : sub.id === 'pharm-antihypertensives' ? (
@@ -304,18 +388,21 @@ export function PharmacologyModal({
                 ) : sub.id === 'pharm-intravenous-fluids' ? (
                   <IntravenousFluidsContent />
                 ) : (
-                  <div className="space-y-6">
-                    <header className="space-y-2">
+                  <div className="space-y-8">
+                    <header className="space-y-2 border-b border-[#D59F0F]/25 pb-6">
                       <div className="flex items-center gap-2 text-xs text-[#5C5852] dark:text-[#A39E93]">
                         <span className="font-mono tabular-nums font-semibold text-[#D59F0F]">
                           Subsection {sub.number}
                         </span>
                         <span aria-hidden="true">·</span>
-                        <span>Pharmacology</span>
+                        <span>Pharmacology · Master of Medicine (Anaesthesiology)</span>
                       </div>
-                      <h3 className="font-serif text-2xl sm:text-3xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                      <h3 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#231F20] dark:text-[#FFFFFF]">
                         {sub.title}
                       </h3>
+                      <p className="text-sm sm:text-base text-[#5C5852] dark:text-[#A39E93]">
+                        {sub.subtitle}
+                      </p>
                     </header>
 
                     <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] py-12 px-6 flex flex-col items-center justify-center text-center">

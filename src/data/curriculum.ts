@@ -995,8 +995,28 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
       'Alfentanil achieves faster brain equilibration than Fentanyl despite lower lipid solubility because its low pKa (6.5) renders ~89% unionised at physiological pH 7.4.',
   },
   {
-    id: 'pharm-sympathomimetics',
+    id: 'pharm-non-opioid-analgesics',
     number: '07',
+    title: 'Non-opioid analgesics',
+    subtitle: 'Paracetamol, NSAIDs, COX-2 selective inhibitors, nefopam, ketamine, and multimodal adjuncts',
+    summary:
+      'Non-opioid analgesics provide opioid-sparing multimodal analgesia by targeting peripheral and central cyclooxygenase (COX-1/COX-2) pathways, descending serotonergic/noradrenergic modulation, NMDA receptors, and voltage-gated calcium channel α₂δ subunits.',
+    keyPoints: [
+      {
+        heading: 'Core Non-Opioid Analgesic Classes',
+        items: [
+          'Paracetamol (Acetaminophen): Centrally acting analgesic and antipyretic with hepatotoxic NAPQI metabolite risks above ceiling doses.',
+          'Non-Selective NSAIDs & Coxibs (Ketorolac, Diclofenac, Ibuprofen, Parecoxib, Celecoxib): COX-1/COX-2 prostaglandin inhibition carrying gastric, renal, and cardiovascular considerations.',
+          'Adjuvant Analgesics (Low-dose Ketamine, Gabapentinoids, α₂-Agonists, IV Lignocaine): Multimodal antihyperalgesic strategies for acute and chronic perioperative pain.',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Avoid NSAIDs in patients with hypovolaemia, acute kidney injury, renal hypoperfusion, active peptic ulceration, or NSAID-exacerbated respiratory disease, and respect ceiling dosing for IV paracetamol in low body weight or glutathione-depleted patients.',
+  },
+  {
+    id: 'pharm-sympathomimetics',
+    number: '08',
     title: 'Sympathomimetics',
     subtitle: 'Adrenoceptor agonists, catecholamines, direct vs indirect vasopressors, and inotropes',
     summary:
@@ -1015,7 +1035,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antihypertensives',
-    number: '08',
+    number: '09',
     title: 'Antihypertensives',
     subtitle: 'ACE inhibitors, ARBs, calcium channel blockers, beta-blockers, alpha-2 agonists, and vasodilators',
     summary:
@@ -1035,7 +1055,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-anticoagulants-antiplatelets',
-    number: '09',
+    number: '10',
     title: 'Anticoagulants',
     subtitle: 'Heparins, warfarin, DOACs, antiplatelet agents, reversal protocols, and neuraxial timing guidelines',
     summary:
@@ -1054,7 +1074,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiplatelets',
-    number: '10',
+    number: '11',
     title: 'Antiplatelets',
     subtitle: 'COX-1 inhibitors, P2Y12 ADP receptor antagonists, GP IIb/IIIa inhibitors, and perioperative cessation windows',
     summary:
@@ -1074,7 +1094,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-glucose-regulation',
-    number: '11',
+    number: '12',
     title: 'Glucose-Regulating Drugs',
     subtitle: 'Insulin formulations, oral hypoglycaemics, SGLT2 inhibitors, GLP-1 agonists, and perioperative glycaemic control',
     summary:
@@ -1105,7 +1125,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antidepressants',
-    number: '12',
+    number: '13',
     title: 'Antidepressants',
     subtitle: 'SSRIs, SNRIs, TCAs, MAOIs, serotonin syndrome, and perioperative anaesthetic interactions',
     summary:
@@ -1134,7 +1154,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiemetics-prokinetics',
-    number: '13',
+    number: '14',
     title: 'Antiemetics & prokinetics',
     subtitle: 'CTZ & vomiting centre pathways, 5-HT3/D2/NK1/H1/M1 antagonists, and prokinetic agents',
     summary:
@@ -1154,7 +1174,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-acid-secretion-modulators',
-    number: '14',
+    number: '15',
     title: 'Acid & secretion modulators',
     subtitle: 'Non-particulate antacids, H2-receptor antagonists, proton pump inhibitors, and mucosal protectants',
     summary:
@@ -1174,7 +1194,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-asthma-treatment',
-    number: '15',
+    number: '16',
     title: 'Asthma treatment',
     subtitle: 'Bronchodilators, inhaled corticosteroids, leukotriene antagonists, methylxanthines, and acute bronchospasm therapy',
     summary:
@@ -1194,7 +1214,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-diuretics',
-    number: '16',
+    number: '17',
     title: 'Diuretics',
     subtitle: 'Loop diuretics, thiazides, potassium-sparing agents, carbonic anhydrase inhibitors, and osmotic diuretics',
     summary:
@@ -1214,7 +1234,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antithyroids',
-    number: '17',
+    number: '18',
     title: 'Antithyroids',
     subtitle: 'Thioamides, iodides, beta-blockers, radioactive iodine, and perioperative thyroid storm management',
     summary:
@@ -1234,7 +1254,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiarrhythmics',
-    number: '18',
+    number: '19',
     title: 'Antiarrhythmics',
     subtitle: 'Vaughan Williams classification, sodium/potassium/calcium channel blockers, adenosine, amiodarone, and digoxin',
     summary:
@@ -1254,7 +1274,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-intravenous-fluids',
-    number: '19',
+    number: '20',
     title: 'Intravenous fluids',
     subtitle: 'Crystalloids, balanced salt solutions, colloids, tonicity, and Starling glycocalyx physiology',
     summary:

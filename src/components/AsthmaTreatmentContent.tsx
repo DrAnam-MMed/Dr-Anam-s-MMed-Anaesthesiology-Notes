@@ -28,13 +28,13 @@ export function AsthmaTreatmentContent() {
       <header className="space-y-2 border-b border-[#D59F0F]/25 pb-6">
         <div className="flex items-center gap-2 text-xs text-[#5C5852] dark:text-[#A39E93]">
           <span className="font-mono tabular-nums font-semibold text-[#D59F0F]">
-            Subsection 15
+            Subsection 16
           </span>
           <span aria-hidden="true">·</span>
           <span>Pharmacology · Master of Medicine (Anaesthesiology)</span>
         </div>
         <h3 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#231F20] dark:text-[#FFFFFF]">
-          Asthma treatment
+          Asthma Treatment
         </h3>
       </header>
 

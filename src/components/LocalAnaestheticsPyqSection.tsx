@@ -446,7 +446,7 @@ export function LocalAnaestheticsPyqSection() {
         <button
           type="button"
           onClick={handleToggleAll}
-          className="px-3 py-1.5 rounded-lg border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] text-xs font-medium text-[#231F20] dark:text-[#FFFFFF] hover:border-[#D59F0F] hover:text-[#D59F0F] transition-colors cursor-pointer whitespace-nowrap shrink-0"
+          className="px-3.5 py-2 rounded-lg border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] text-xs font-semibold text-[#D59F0F] hover:bg-[#D59F0F] hover:text-[#0D0804] transition-colors cursor-pointer whitespace-nowrap shrink-0"
         >
           {allExpanded ? 'Collapse All Reports' : 'Expand All Reports'}
         </button>

@@ -183,10 +183,15 @@ export function AntiplateletsPyqSection() {
 
   return (
     <section id="ap-sec-pyq" className="scroll-mt-6 space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#D59F0F]/25 pb-2.5">
-        <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-          Past Years Questions
-        </h4>
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Antiplatelets
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
         <button
           type="button"
           onClick={toggleAll}

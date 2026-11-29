@@ -734,41 +734,43 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
       {/* MASTER EXAM PITFALLS */}
-      <section id="la-sec-pitfalls" className="scroll-mt-6 rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-6 sm:p-8 space-y-5">
-        <h4 className="font-serif text-2xl font-bold text-[#D59F0F]">
-          💡 Master Exam Pitfalls and Tips Summary
+      <section id="la-sec-pitfalls" className="scroll-mt-6 space-y-6">
+        <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
+          Master Exam Pitfalls &amp; Tips
         </h4>
-        <ol className="list-decimal pl-5 space-y-5">
-          <li>
-            <strong>The Fetal Ion-Trapping Phenomenon:</strong>
-            <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
-              <li><strong>Exam question:</strong> &ldquo;Why do acidotic fetuses suffer higher local anaesthetic toxicity during labour epidural analgesia?&rdquo;</li>
-              <li>
-                <strong>Answer:</strong> The uncharged base fraction crosses the placenta freely. When the fetus is acidemic (<MathTex tex="\text{pH } < 7.20" />), the transplacental environment drives protonation into the charged cationic form (<MathTex tex="\text{BH}^+" />). The charged cation cannot traverse back across the placental barrier to the maternal circulation, becoming physically &ldquo;trapped&rdquo; within the fetus.
-              </li>
-            </ul>
-          </li>
-          <li>
-            <strong>The Prilocaine Methemoglobinaemia Mechanism:</strong>
-            <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
-              <li><strong>Exam question:</strong> &ldquo;How does prilocaine cause cyanosis unresponsive to oxygen, and what is its treatment?&rdquo;</li>
-              <li>
-                <strong>Answer:</strong> Prilocaine is metabolised in the liver, lungs, and kidneys to <strong>ortho-toluidine (<MathTex tex="o" />-toluidine)</strong>. <MathTex tex="O" />-toluidine oxidises the iron in haemoglobin from the <strong>ferrous state (<MathTex tex="\text{Fe}^{2+}" />) to the ferric state (<MathTex tex="\text{Fe}^{3+}" />)</strong>, forming <strong>methemoglobin</strong>. Methemoglobin cannot bind oxygen and shifts the oxyhaemoglobin curve to the left, impairing tissue oxygen delivery. Usually seen at doses <MathTex tex=">600\text{ mg}" />.
-              </li>
-              <li>
-                <strong>Antidote:</strong> <strong>Methylene blue <MathTex tex="1\text{ to }2\text{ mg/kg}" /> IV over 5 minutes</strong> (acts as an artificial electron acceptor reducing <MathTex tex="\text{Fe}^{3+}" /> back to <MathTex tex="\text{Fe}^{2+}" />). Contraindicated in G6PD deficiency.
-              </li>
-            </ul>
-          </li>
-          <li>
-            <strong>Drawing the Quantal Dose-Response / Therapeutic Index Curve:</strong>
-            <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
-              <li>
-                Examiner reports repeatedly flag candidates who incorrectly label the y-axis as &ldquo;percentage of response&rdquo; instead of <strong>&ldquo;percentage of population&rdquo;</strong>. Remember that Therapeutic Index (<MathTex tex="TI = LD_{50}/ED_{50}" />) is derived strictly from quantal, population-based curves.
-              </li>
-            </ul>
-          </li>
-        </ol>
+        <div className="rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-6 sm:p-8 space-y-5">
+          <ol className="list-decimal pl-5 space-y-5">
+            <li>
+              <strong>The Fetal Ion-Trapping Phenomenon:</strong>
+              <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Exam question:</strong> &ldquo;Why do acidotic fetuses suffer higher local anaesthetic toxicity during labour epidural analgesia?&rdquo;</li>
+                <li>
+                  <strong>Answer:</strong> The uncharged base fraction crosses the placenta freely. When the fetus is acidemic (<MathTex tex="\text{pH } < 7.20" />), the transplacental environment drives protonation into the charged cationic form (<MathTex tex="\text{BH}^+" />). The charged cation cannot traverse back across the placental barrier to the maternal circulation, becoming physically &ldquo;trapped&rdquo; within the fetus.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>The Prilocaine Methemoglobinaemia Mechanism:</strong>
+              <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li><strong>Exam question:</strong> &ldquo;How does prilocaine cause cyanosis unresponsive to oxygen, and what is its treatment?&rdquo;</li>
+                <li>
+                  <strong>Answer:</strong> Prilocaine is metabolised in the liver, lungs, and kidneys to <strong>ortho-toluidine (<MathTex tex="o" />-toluidine)</strong>. <MathTex tex="O" />-toluidine oxidises the iron in haemoglobin from the <strong>ferrous state (<MathTex tex="\text{Fe}^{2+}" />) to the ferric state (<MathTex tex="\text{Fe}^{3+}" />)</strong>, forming <strong>methemoglobin</strong>. Methemoglobin cannot bind oxygen and shifts the oxyhaemoglobin curve to the left, impairing tissue oxygen delivery. Usually seen at doses <MathTex tex=">600\text{ mg}" />.
+                </li>
+                <li>
+                  <strong>Antidote:</strong> <strong>Methylene blue <MathTex tex="1\text{ to }2\text{ mg/kg}" /> IV over 5 minutes</strong> (acts as an artificial electron acceptor reducing <MathTex tex="\text{Fe}^{3+}" /> back to <MathTex tex="\text{Fe}^{2+}" />). Contraindicated in G6PD deficiency.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>Drawing the Quantal Dose-Response / Therapeutic Index Curve:</strong>
+              <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li>
+                  Examiner reports repeatedly flag candidates who incorrectly label the y-axis as &ldquo;percentage of response&rdquo; instead of <strong>&ldquo;percentage of population&rdquo;</strong>. Remember that Therapeutic Index (<MathTex tex="TI = LD_{50}/ED_{50}" />) is derived strictly from quantal, population-based curves.
+                </li>
+              </ul>
+            </li>
+          </ol>
+        </div>
       </section>
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
