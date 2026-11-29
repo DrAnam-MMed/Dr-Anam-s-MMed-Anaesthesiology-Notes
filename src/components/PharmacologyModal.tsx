@@ -22,6 +22,7 @@ import { DiureticsContent } from './DiureticsContent';
 import { GlucoseRegulationContent } from './GlucoseRegulationContent';
 import { IntravenousFluidsContent } from './IntravenousFluidsContent';
 import { LocalAnaestheticsContent } from './LocalAnaestheticsContent';
+import { OpioidsContent } from './OpioidsContent';
 import { SympathomimeticsContent } from './SympathomimeticsContent';
 
 interface PharmacologyModalProps {
@@ -250,6 +251,7 @@ export function PharmacologyModal({
                 }}
                 className={`scroll-mt-6 pb-12 border-b border-[#D59F0F]/20 last:border-b-0 last:pb-4 ${
                   sub.id === 'pharm-local-anaesthetics' ||
+                  sub.id === 'pharm-opioids' ||
                   sub.id === 'pharm-sympathomimetics' ||
                   sub.id === 'pharm-antihypertensives' ||
                   sub.id === 'pharm-anticoagulants-antiplatelets' ||
@@ -273,6 +275,8 @@ export function PharmacologyModal({
               >
                 {sub.id === 'pharm-local-anaesthetics' ? (
                   <LocalAnaestheticsContent />
+                ) : sub.id === 'pharm-opioids' ? (
+                  <OpioidsContent />
                 ) : sub.id === 'pharm-sympathomimetics' ? (
                   <SympathomimeticsContent />
                 ) : sub.id === 'pharm-antihypertensives' ? (
