@@ -22,12 +22,16 @@ import { AntithyroidsContent } from './AntithyroidsContent';
 import { AsthmaTreatmentContent } from './AsthmaTreatmentContent';
 import { DiureticsContent } from './DiureticsContent';
 import { GlucoseRegulationContent } from './GlucoseRegulationContent';
+import { HypnoticAgentsContent } from './HypnoticAgentsContent';
+import { InhalationalAgentsContent } from './InhalationalAgentsContent';
 import { IntravenousFluidsContent } from './IntravenousFluidsContent';
 import { LocalAnaestheticsContent } from './LocalAnaestheticsContent';
 import { MuscleRelaxantsContent } from './MuscleRelaxantsContent';
 import { NmbReversalAgentsContent } from './NmbReversalAgentsContent';
 import { NonOpioidAnalgesicsContent } from './NonOpioidAnalgesicsContent';
 import { OpioidsContent } from './OpioidsContent';
+import { PharmacodynamicsContent } from './PharmacodynamicsContent';
+import { PharmacokineticsContent } from './PharmacokineticsContent';
 import { SympathomimeticsContent } from './SympathomimeticsContent';
 import { UterotonicsContent } from './UterotonicsContent';
 
@@ -48,10 +52,9 @@ export function PharmacologyModal({
   const [activeSectionId, setActiveSectionId] = useState<string | null>(
     PHARMACOLOGY_SECTION_TOC[initialSubsectionId ?? PHARMACOLOGY_SUBSECTIONS[0].id]?.[0]?.id ?? null
   );
-  const [expandedSubIds, setExpandedSubIds] = useState<Record<string, boolean>>(() => {
-    const startId = initialSubsectionId ?? PHARMACOLOGY_SUBSECTIONS[0].id;
-    return { [startId]: true };
-  });
+  const [expandedSubIds, setExpandedSubIds] = useState<Record<string, boolean>>(() =>
+    initialSubsectionId ? { [initialSubsectionId]: true } : {}
+  );
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
@@ -61,7 +64,7 @@ export function PharmacologyModal({
     const targetId = initialSubsectionId ?? PHARMACOLOGY_SUBSECTIONS[0].id;
     setActiveId(targetId);
     setActiveSectionId(PHARMACOLOGY_SECTION_TOC[targetId]?.[0]?.id ?? null);
-    setExpandedSubIds((prev) => ({ ...prev, [targetId]: true }));
+    setExpandedSubIds(initialSubsectionId ? { [initialSubsectionId]: true } : {});
 
     const timer = window.setTimeout(() => {
       const targetEl = sectionRefs.current[targetId];
@@ -360,7 +363,15 @@ export function PharmacologyModal({
                   sidebarCollapsed ? 'max-w-5xl mx-auto' : 'max-w-4xl mx-auto'
                 }`}
               >
-                {sub.id === 'pharm-muscle-relaxants' ? (
+                {sub.id === 'pharm-pharmacokinetics' ? (
+                  <PharmacokineticsContent />
+                ) : sub.id === 'pharm-pharmacodynamics' ? (
+                  <PharmacodynamicsContent />
+                ) : sub.id === 'pharm-hypnotic-agents' ? (
+                  <HypnoticAgentsContent />
+                ) : sub.id === 'pharm-inhalational-agents' ? (
+                  <InhalationalAgentsContent />
+                ) : sub.id === 'pharm-muscle-relaxants' ? (
                   <MuscleRelaxantsContent />
                 ) : sub.id === 'pharm-nmb-reversal-agents' ? (
                   <NmbReversalAgentsContent />

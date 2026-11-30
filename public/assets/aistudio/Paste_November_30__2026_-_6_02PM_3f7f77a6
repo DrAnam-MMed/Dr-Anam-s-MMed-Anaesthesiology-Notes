@@ -1,0 +1,325 @@
+### April 2014
+Question number: Question 3  
+Marks allocated: 10 marks *(Part a = 7 marks, Part b = 3 marks)*  
+Question:  
+a) Describe the physicochemical properties and side effects of Halothane which makes it non-ideal as an inhalational agent. (7 marks)  
+b) Briefly describe the second gas effect. (3 marks)  
+Candidates performance: **51% of candidates passed** this question.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Physicochemical Properties and Clinical Correlation (Part a):** Candidates who performed well did not merely recite numbers; they correlated each property to its clinical drawback. For example, quoting a **blood:gas partition coefficient of 2.4** is insufficient without explaining that this high solubility confers a **slow onset of induction and prolonged emergence/offset**. Conversely, weak candidates unnecessarily spent time describing the abstract criteria of an "ideal" agent.
+* **System-Based Adverse Effect Profiling:** High marks required categorizing side effects across organ systems:
+  * *Cardiovascular:* Negative inotropy and direct myocardial depression; blunting of the baroreceptor reflex; **arrhythmogenicity due to myocardial sensitization to endogenous and exogenous catecholamines**.
+  * *Central Nervous System:* Significant cerebral vasodilation increasing cerebral blood flow (CBF) and intracranial pressure (ICP).
+  * *Hepatic:* **Halothane hepatitis**, characterized by immune-mediated fulminant hepatic necrosis triggered by oxidative metabolism via CYP2E1 forming trifluoroacetylated (TFA) liver protein neoantigens, as well as reductive metabolism in hypoxic environments.
+  * *Musculoskeletal:* Potent trigger for **malignant hyperthermia** in susceptible individuals.
+* **The Mechanics of the Second Gas Effect (Part b):** Many candidates confused the "first gas" with the "second gas". Full marks required explaining that the second gas effect results directly from:
+  1. **Concentration Effect:** Rapid, high-volume alveolar uptake of the first gas (nitrous oxide, \\(\text{N}_2\text{O}\\)) shrinks residual alveolar volume, thereby concentrating the concurrently administered second gas (volatile agent or oxygen).
+  2. **Augmented Tracheal Inflow:** The rapid removal of gas volume creates a sub-atmospheric alveolar pressure gradient, drawing in a higher volume of fresh gas mixture into the alveoli.
+* **Master's Exam Strategy:** When defining the second gas effect, clearly state its clinical utility—**to accelerate the speed of inhalational induction**—and accompany the explanation with a properly labeled diagram showing concentrated companion gas.
+
+---
+
+### October 2014
+Question number: Question 2  
+Marks allocated: 10 marks  
+Question: Describe the effects of inhalational agents on the central nervous system. (10 marks)  
+Candidates performance: **Extreme discriminator: only 19.7% of candidates passed** this question.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Severe Misinterpretation of the Question Stem:** Candidates lost nearly all marks by spending pages drawing wash-in and wash-out curves (uptake and distribution pharmacokinetics), which was completely off-track and earned zero marks. The question evaluated **central nervous system pharmacodynamics**.
+* **Comprehensive CNS Pharmacodynamic Architecture Required:**
+  * *Cerebral Metabolic Rate & Flow Coupling:* Dose-dependent reduction in cerebral metabolic rate of oxygen consumption (\\(\text{CMRO}_2\\)). Above 1.0 MAC, direct intrinsic cerebral vasodilation occurs, **uncoupling cerebral blood flow (CBF) from \\(\text{CMRO}_2\\)** and elevating intracranial pressure (ICP), which blunts or abolishes normal cerebral autoregulation.
+  * *Cerebral Protection & Conditioning:* Postulated neuroprotective mechanisms, including ischemic pre-conditioning and post-conditioning mediated via mitochondrial \\(\text{K}_{\text{ATP}}\\) channel activation and reduced excitotoxic glutamate release.
+  * *Electrophysiology & Epileptogenesis:* Dose-dependent progressive EEG slowing transitioning from high-frequency activity to burst suppression and electrical silence at deep planes; specific distinction that **enflurane and high-dose sevoflurane (under hypocapnia) can provoke epileptiform spike-and-wave discharges**.
+  * *CSF Dynamics & Evoked Potentials:* Alterations in cerebrospinal fluid (CSF) production and reabsorption resistance; dose-dependent depression of cortical somatosensory (SSEP) and motor evoked potentials (MEP) with increased latency and reduced amplitude.
+  * *Brainstem & Autonomic Centered Effects:* Depression of central respiratory pacemaker centers in the medulla (blunting hypercapnic and hypoxic drive); reduction in central sympathetic efferent outflow; and stimulation of the chemoreceptor trigger zone predisposing to postoperative nausea and vomiting (PONV).
+* **Master's Exam Strategy:** Always organize systemic pharmacodynamic questions using functional subheadings: Flow-Metabolism Coupling, Autoregulation, ICP/CSF Dynamics, Electrophysiology/Seizure Threshold, Neuroprotection/Conditioning, and Brainstem Autonomic Centers.
+
+---
+
+### April 2015
+Question number: Question 5  
+Marks allocated: 10 marks *(Part a = 4 marks, Part b = 6 marks)*  
+Question:  
+a) Describe the structure activity relationship of desflurane. (4 marks)  
+b) Discuss the adverse effects that may occur with the administration of desflurane. (6 marks)  
+Candidates performance: **Poorly answered: only 34% of candidates passed** this question.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Structure-Activity Relationship (SAR) Specifics (Part a):** Candidates struggled with SAR principles. Candidates were expected to contrast desflurane's chemical structure with that of **isoflurane**:
+  * *Fluorination Substitution:* Desflurane is halogenated exclusively with fluorine; it is synthesized by **substituting a single chlorine atom on the alpha-ethyl carbon of isoflurane with a fluorine atom**.
+  * *Saturated Vapour Pressure (SVP):* Total fluorination dramatically increases volatility and saturated vapour pressure (**664 mmHg / 88.5 kPa at 20°C**, boiling point 22.8°C), necessitating a specialized heated, pressurized vaporizer (Tec 6) to deliver controlled concentrations.
+  * *Blood:Gas Solubility:* Total fluorination reduces intermolecular attraction in aqueous solutions, conferring an extremely low **blood:gas partition coefficient of 0.42** (hastening wash-in, wash-out, and rapid emergence).
+  * *Metabolic Stability vs. Potency:* The high strength of the carbon-fluorine bond confers extreme resistance to biodegradation (only **0.02% metabolized** in vivo), but lowers lipid solubility, resulting in a higher MAC and **lower potency (MAC ~6.0–6.6%)** compared to isoflurane (MAC 1.15%).
+* **Systematic Adverse Effect Profile (Part b):**
+  * *Cardiovascular:* Dose-dependent reduction in systemic vascular resistance (SVR) and mean arterial pressure (MAP). **Sudden rapid increases in inspired desflurane concentration provoke transient neurogenic sympathetic hyperactivity**, triggering marked tachycardia, hypertension, and activation of the renin-angiotensin-aldosterone axis via irritation of tracheobronchial sensory receptors.
+  * *Respiratory:* Marked pungency and airway irritability; can induce coughing, breath-holding, salivation, and laryngospasm, making it **unsuitable for gas induction**; increases airway resistance in smokers and asthmatics.
+  * *Carbon Monoxide (CO) Production:* Reacts with desiccated strong-base carbon dioxide absorbents (particularly dry barium hydroxide lime or soda lime) to generate **toxic levels of carbon monoxide**, predisposing to carboxyhaemoglobinemia.
+  * *Other Toxicities:* Uterine smooth muscle relaxation predisposing to postpartum hemorrhage; triggering agent for **malignant hyperthermia**; and potent environmental **greenhouse warming potential**.
+
+---
+
+### October 2015
+Question number: Question 4  
+Marks allocated: 10 marks *(Part a = 1 mark, Part b = 6 marks, Part c = 3 marks)*  
+Question:  
+a) Define Minimum Alveolar Concentration (MAC). (1 mark)  
+b) Outline the factors that influence it. (6 marks)  
+c) Briefly explain MAC-BAR and MAC awake and the application of these terms. (3 marks)  
+Candidates performance: **66% of candidates passed** this question.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Rigorous Definition Criteria (Part a):** Candidates lost the opening mark by omitting mandatory standardized conditions. The precise definition requires: **the minimum alveolar concentration of a volatile agent in 100% oxygen at steady state, at 1 atmosphere of pressure, that prevents purposeful movement in 50% of patients exposed to a standard noxious surgical stimulus (skin incision)**.
+* **Conflating MAC with Wash-In Kinetics (Part b):** A recurring, fundamental error was candidates describing factors that influence the **rate of rise of alveolar concentration (\\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\))** instead of factors altering MAC itself (potency/pharmacodynamics).
+  * *Factors Increasing MAC:* Hyperthermia; hypernatremia; young age (infants peak at ~6 months); chronic alcohol abuse; central nervous system stimulant drugs (amphetamine, ephedrine, cocaine); acute sympathetic stimulation.
+  * *Factors Decreasing MAC:* Increasing age (declines ~6% per decade above 40 years); hypothermia; hyponatremia; pregnancy and postpartum state; acute alcohol ingestion; co-administered depressant drugs (opioids, benzodiazepines, alpha-2 agonists, local anaesthetics, ketamine); severe hypoxemia (\\(\text{PaO}_2 < 30\text{ mmHg}\\)); severe hypotension (\\(\text{MAP} < 40\text{–}50\text{ mmHg}\\)); severe anemia; and metabolic acidosis.
+  * *Factors Having No Effect on MAC:* Duration of anaesthesia, gender, species, thyroid status (unless altered temperature/CO), and hyper- or hypocarbia (within physiological ranges).
+* **MAC Subtypes and Clinical Applications (Part c):**
+  * *MAC-Awake:* The alveolar concentration at which 50% of patients will open their eyes or respond appropriately to verbal command on emergence; typically represents **0.3 to 0.5 MAC**. Application: used to predict recovery of consciousness, assess extubation readiness, and avoid intraoperative awareness during maintenance.
+  * *MAC-BAR (Block Autonomic Reflexes):* The alveolar concentration that blocks autonomic cardiovascular responses (tachycardia, hypertension, pupillary dilation) to noxious surgical stimulation in 50% of patients; typically represents **1.5 to 2.0 MAC**. Application: guides the titration of volatile depth or the required co-administration of opioid analgesics to blunt neurovegetative stress surges.
+
+---
+
+### April 2017
+Question number: Question 4  
+Marks allocated: 10 marks *(Part a = 6 marks, Part b = 4 marks)*  
+Question:  
+a) Compare and contrast the wash-out curves and recovery from anaesthesia between sevoflurane and isoflurane. (6 marks)  
+b) Explain the mechanism of diffusion hypoxia when nitrous oxide is used and how to overcome it. (4 marks)  
+Candidates performance: Overall pass rate for Question 4 was acceptable; however, many candidates confused induction kinetics with recovery kinetics.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Wash-Out Kinetics and Graphical Plotting (Part a):** Candidates lost marks by drawing wash-in curves or discussing factors affecting uptake rather than elimination. Full marks required illustrating an **alveolar partial pressure decay curve (\\(\text{F}_{\text{A}}/\text{F}_{\text{A}0}\\) vs. time)** showing three distinct exponential phases:
+  1. *Rapid Initial Drop:* Dependent on alveolar ventilation and clearing of the functional residual capacity.
+  2. *Intermediate Phase ("Knee"):* Transfer from highly perfused vessel-rich tissues back into venous blood.
+  3. *Terminal Slow Elimination ("Tail"):* Return from vessel-poor and fat compartments.
+* **Pharmacokinetic Determinants of Recovery:** Isoflurane has higher blood:gas (1.4 vs. 0.65) and oil:gas (98 vs. 47) partition coefficients compared to sevoflurane. Greater uptake into muscle and fat compartments during maintenance creates a **tissue reservoir that leaches back into the circulation**, significantly prolonging the terminal wash-out phase and delaying emergence after prolonged surgeries. In contrast, sevoflurane’s lower tissue and blood solubility ensures an emergence trajectory largely independent of surgical duration.
+* **Diffusion Hypoxia / Fink Effect (Part b):** At the cessation of anaesthesia, highly insoluble nitrous oxide diffuses rapidly down its partial pressure gradient from pulmonary capillary blood into the alveoli in **massive volumes (~1–2 L/min initially)**. This massive outward flux exerts two distinct consequences:
+  1. *Dilution of Alveolar Gases:* It dilutes intra-alveolar oxygen, dropping the alveolar partial pressure of oxygen (\\(\text{P}_{\text{A}}\text{O}_2\\)) and precipitating acute arterial hypoxemia.
+  2. *Hypocapnic Hypoventilation:* It simultaneously dilutes alveolar carbon dioxide (\\(\text{P}_{\text{A}}\text{CO}_2\\)), which lowers arterial \\(\text{PaCO}_2\\) and blunts central chemoreceptor respiratory drive.
+* **Management:** Routine administration of **100% inspired oxygen for at least 5 to 10 minutes** upon discontinuation of nitrous oxide.
+
+---
+
+### October 2017
+Question number: Question 3  
+Marks allocated: 10 marks *(Part a = 2 marks, Part b = 5 marks, Part c = 3 marks)*  
+Question:  
+a) Define effective dose. (2 marks)  
+b) Using the log dose-response curve, illustrate and describe the effective dose of an inhaled anaesthetic agent. (5 marks)  
+c) List the factors that decrease the effective dose of an anaesthetic agent. (3 marks)  
+Candidates performance: **Only 43.75% of candidates passed** this question.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Effective Dose Definition Deficit (Part a):** Only one candidate defined effective dose accurately. The **Effective Dose 50 (\\(\text{ED}_{50}\\))** is the dose or concentration of a drug that produces a specified quantal therapeutic effect in 50% of the population tested.
+* **Graphical Representation of MAC as ED50 (Part b):** 48.75% of candidates recognized that for inhalational agents, **\\(\text{ED}_{50}\\) is synonymous with Minimum Alveolar Concentration (MAC)**. However, graph construction was heavily penalized:
+  * *X-axis Inaccuracies:* The X-axis must represent the **log alveolar concentration of the volatile agent (expressed as volume percentage, % atm)**. Only 6.25% of candidates provided the correct unit, and 47.5% failed to denote \\(\text{ED}_{50}\\) or MAC on the X-axis.
+  * *Y-axis Inaccuracies:* The Y-axis represents the **percentage of the population exhibiting immobility (non-movement) in response to a standard skin incision**; only 10% labelled this correctly. Only 5 candidates noted that this response is observed at **1 atmosphere of pressure**.
+  * *Sigmoidal Curve:* Candidates were required to plot a steep quantal sigmoidal curve, noting that \\(\text{ED}_{95}\\) (~1.2–1.3 MAC) reflects the surgical anaesthetic threshold for 95% of patients.
+* **Factors Decreasing the Effective Dose (Part c):** Candidates who understood that \\(\text{ED}_{50} = \text{MAC}\\) correctly identified that factors decreasing the effective dose are identical to **factors that decrease MAC** (e.g., advanced age, hypothermia, co-administered opioids/sedatives, severe anemia, acute alcohol ingestion, and pregnancy).
+
+---
+
+### October 2018
+Question number: Question 2  
+Marks allocated: 10 marks *(Part a = 5 marks, Part b = 5 marks)*  
+Question:  
+a) Briefly discuss the pharmacokinetic properties which determine the onset of inhalational agents. (5 marks)  
+b) Write short notes on renal effects of inhalational agents. (5 marks)  
+Candidates performance: **Pass rate: 54%**.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Pharmacokinetic Determinants of Onset (Part a):** Candidates were expected to detail factors governing the rate of rise of alveolar to inspired concentration ratio (\\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\)):
+  * *Inspiratory Gas Delivery:* Inspired concentration (\\(\text{F}_{\text{I}}\\)), fresh gas flow rate, breathing circuit volume, and time constants.
+  * *Alveolar Ventilation:* Increased alveolar ventilation accelerates \\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\) rise. Examiners highlighted that **changes in alveolar ventilation have a pronounced accelerating effect on soluble agents (isoflurane, halothane)** by rapidly overcoming pulmonary uptake, whereas insoluble agents (desflurane) are minimally affected because their \\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\) rises rapidly regardless.
+  * *Blood:Gas Solubility:* Low blood:gas partition coefficients prevent blood from acting as a massive capacity sink, permitting rapid saturation and swift rise in alveolar and arterial partial pressures.
+  * *Cardiac Output Divergence:* An **increase in cardiac output increases pulmonary capillary blood flow, augmenting drug uptake and slowing the rate of rise of \\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\)**, thereby delaying induction. This uptake-retardant effect of high cardiac output is marked in soluble agents, but negligible in poorly soluble agents.
+* **Renal Hemodynamics vs. Nephrotoxicity (Part b):** Many candidates failed by discussing only nephrotoxic metabolites. Full marks required covering:
+  * *Hemodynamic Alterations:* Dose-dependent reductions in mean arterial pressure reduce renal perfusion pressure; increase in renal vascular resistance; and proportional **decreases in renal blood flow (RBF), glomerular filtration rate (GFR), and urine output** mediated by central sympathetic activation and renin-angiotensin-aldosterone stimulation.
+  * *Fluoride-Induced Nephrotoxicity:* Inorganic fluoride ion (\\(\text{F}^-\\)) release from hepatic oxidative defluorination. Methoxyflurane causes high-output vasopressin-resistant renal failure at \\(\text{F}^- > 50\text{ }\mu\text{mol/L}\\). Sevoflurane defluorination produces peak fluoride levels occasionally exceeding \\(50\text{ }\mu\text{mol/L}\\), but does not cause overt clinical nephropathy due to rapid pulmonary clearance and lack of intrarenal metabolism.
+  * *Compound A Degradation:* Degraded by strong-base carbon dioxide absorbents into fluoromethyl-2,2-difluoro-1-(trifluoromethyl)vinyl ether (**Compound A**), which causes dose-dependent proximal tubular necrosis in rat models, necessitating minimum fresh gas flows of 1–2 L/min during sevoflurane delivery.
+
+---
+
+### April 2019
+Question number: Question 2  
+Marks allocated: 10 marks  
+Question: Describe how the physico-chemical properties of volatile anaesthetic agents affect their use in anaesthesia. (10 marks)  
+Candidates performance: **Pass rate was low at 40.3%**.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Superficial Lists Penalized:** Candidates memorized numbers without explaining their clinical and practical relevance. Nitrous oxide and xenon are anaesthetic gases, not volatile agents; dedicating space to them earned no credit.
+* **Expected Physicochemical Correlates:**
+  * *Blood:Gas Partition Coefficient:* Quantifies relative solubility; governs speed of alveolar partial pressure equilibrium (\\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\)) and dictates **speed of onset and emergence**.
+  * *Oil:Gas Partition Coefficient & MAC:* Governed by the Meyer-Overton correlation (lipid solubility correlates with hypnotic potency); dictates the **Minimum Alveolar Concentration (MAC)** and clinical vaporizer dial settings.
+  * *Saturated Vapour Pressure (SVP) & Boiling Point:* Dictates the volatility and design of delivery systems; volatile liquids with high SVP (isoflurane 238 mmHg, sevoflurane 157 mmHg at 20°C) require agent-specific, temperature-compensated variable-bypass vaporizers. Desflurane’s near-ambient boiling point (22.8°C) and high SVP (664 mmHg) necessitate an electrically heated, pressurized injection vaporizer (Tec 6).
+  * *Halogenation & Chemical Stability:* Incorporating fluorine atoms enhances molecular stability, renders compounds non-flammable, and eliminates hepatic metabolism to toxic free-radical intermediates, while chlorine and bromine increase potency.
+  * *Airway Irritability / Pungency:* Physical property of the vapor; sevoflurane is sweet-smelling and non-pungent (ideal for gas induction), whereas desflurane and isoflurane are pungent and irritate airway mucosa, inducing salivation, coughing, and laryngospasm.
+
+---
+
+### October 2019
+Question number: Question 3  
+Marks allocated: 10 marks *(Part a = 2 marks, Part b = 4 marks, Part c = 4 marks)*  
+Question:  
+a) Define the term “partition coefficient” of inhalational anaesthetic agents. (2 marks)  
+b) Account for the clinical effects of blood:gas partition coefficient on the onset and offset of anaesthesia and the underlying mechanism. (4 marks)  
+c) Describe the preferred pharmacodynamic profile of sevoflurane. (4 marks)  
+Candidates performance: Pass rate was **63.9%**; however, less than half showed depth of understanding.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Rigorous Definition of Partition Coefficient (Part a):** Only 30% of candidates provided a complete definition. The partition coefficient is defined as **the distribution ratio of an inhalational anaesthetic between two immiscible phases at equilibrium at a specified temperature, where the partial pressures in both phases are equal**. It reflects relative solubility and the storage capacity of each phase.
+* **The "Blood as a Reservoir" Concept (Part b):** While most candidates noted that low blood:gas solubility accelerates \\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\) rise, less than 30% explained the mechanism: **blood acts as a pharmacologically inactive reservoir**. Highly soluble agents dissolve into this blood reservoir in large quantities before exerting a significant partial pressure, delaying alveolar-to-arterial partial pressure equilibrium and slowing clinical onset and offset.
+* **Preferred Pharmacodynamic Profile of Sevoflurane (Part c):**
+  * *Airway / Respiratory:* Pleasant odor, non-pungent; low incidence of airway irritation; potent dose-dependent bronchodilation, making it the **agent of choice for gas induction in pediatrics and patients with reactive airway disease**.
+  * *Cardiovascular:* Maintains heart rate; causes minimal myocardial depression; non-arrhythmogenic; preserves ischemic preconditioning without inducing coronary steal.
+  * *Cerebral:* Preserves cerebral flow-metabolism coupling up to 1.0 MAC; reduces \\(\text{CMRO}_2\\); provides smooth hypnosis without significant emergence excitation in adults.
+
+---
+
+### October 2020
+Question number: Question 2  
+Marks allocated: 10 marks  
+Question: Discuss the pharmacological properties of sevoflurane that make it a suitable volatile anaesthetic agent compared to other agents. (10 marks)  
+Candidates performance: Overall pass rate was low; candidates lacked depth in metabolism and cardiovascular comparisons.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Physicochemical & Engineering Considerations:** Non-flammable, non-corrosive, stable liquid delivered via standard unheated variable-bypass vaporizers (unlike desflurane, which requires an electrically heated Tec 6 vaporizer); minimal production of carbon monoxide over dry absorbents.
+* **Pharmacokinetic Superiority:** Blood:gas partition coefficient of **0.65–0.69** provides rapid wash-in and wash-out; low blood solubility hastens the second gas effect when combined with nitrous oxide.
+* **Metabolism & Hepatic Safety:** Sevoflurane undergoes oxidative metabolism (approx. 3–5%) by CYP2E1 to hexafluoroisopropanol (HFIP) and inorganic fluoride ions. **Crucially, sevoflurane does not undergo biotransformation to an acyl halide intermediate and cannot form trifluoroacetylated (TFA) liver protein adducts**, completely eliminating the risk of immune-mediated halothane-like hepatitis. Rapid pulmonary elimination ensures short renal tubular exposure to circulating fluoride ions.
+* **Cardiovascular Stability:** Produces mild dose-dependent systemic vasodilation with minimal direct negative inotropic depression, **maintaining stroke volume, heart rate, and cardiac output far better than isoflurane or halothane**; does not cause coronary steal; and confers myocardial protection via **ischemic pre-conditioning**.
+
+---
+
+### April 2022
+Question number: Question 3  
+Marks allocated: 10 marks *(Part a = 3 marks, Part b = 7 marks)*  
+Question:  
+a) Briefly explain the second gas effect of volatile agents with an example. (3 marks)  
+b) Discuss the effects of sevoflurane on the central nervous system. (7 marks)  
+Candidates performance: **Pass rate: 46%**.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Second Gas Effect Precision (Part a):** Candidates struggled to define the concept accurately. Full marks required stating that the **high-volume uptake of a primary gas (nitrous oxide, \\(\text{N}_2\text{O}\\)) accelerates the rate of increase of alveolar partial pressure (\\(\text{P}_{\text{A}}\\)) of a concurrently administered companion gas (volatile agent or oxygen)**. Mechanics required detailing:
+  1. *Concentrating Effect:* Rapid transfer of large \\(\text{N}_2\text{O}\\) volumes into blood shrinks total alveolar gas volume, concentrating the second gas in the remaining space.
+  2. *Augmented Tracheal Inflow:* The resulting sub-atmospheric alveolar pressure gradient draws in additional fresh gas mixture from the circuit.
+  *A common candidate misconception was stating that the net effect is to reduce MAC; the correct answer is that it **accelerates the speed of inhalational induction**. None of the candidates drew a correct second gas effect curve.*
+* **Sevoflurane Central Nervous System Pharmacodynamics (Part b):**
+  * *Cerebral Dynamics:* Dose-dependent reduction in \\(\text{CMRO}_2\\); at concentrations below 1.0 MAC, cerebral blood flow (CBF) and intracranial pressure (ICP) remain low. At >1.0 MAC, direct intrinsic cerebral vasodilation uncouples flow from metabolism, causing modest increases in CBF and ICP.
+  * *EEG & Seizure Activity:* Produces dose-dependent EEG slowing culminating in isoelectric burst suppression. At high concentrations (\\(>1.5\text{ MAC}\\)) during deep anaesthesia, particularly under concurrent hyperventilation/hypocapnia, **sevoflurane can induce epileptiform spike-and-wave activity**, though it does not cause clinical seizures in normal patients.
+  * *Evoked Potentials:* Dose-dependent depression of cortical somatosensory (SSEP) and motor evoked potentials (MEP), with minimal effect on brainstem auditory evoked potentials.
+  * *Emergence Agitation & Delirium:* High incidence of **emergence delirium/agitation in pediatric patients**, attributed to rapid awakening in an unfamiliar environment without residual analgesia.
+  * *Brainstem Depression:* Dose-dependent depression of the medullary respiratory centers, blunting the ventilatory response to hypercapnia and hypoxemia.
+
+---
+
+### October 2022
+Question number: Question 2  
+Marks allocated: 10 marks *(Part a = 2 marks, Part b = 8 marks)*  
+Question:  
+a) Define Minimum Alveolar Concentration (MAC) of an anaesthetic agent? (2 marks)  
+b) Briefly describe the application of MAC in anaesthetic practice. (8 marks)  
+Candidates performance: Pass rate was below expectations; candidates gave incomplete definitions and struggled to outline clinical applications systematically.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Standardized Conditions in MAC Definition (Part a):** Candidates must include: **minimum alveolar concentration of a volatile agent at steady state, in 100% oxygen at 1 atmosphere of pressure, that prevents purposeful movement in 50% of subjects exposed to a standard noxious surgical stimulus (skin incision)**.
+* **Systematic Clinical Applications of MAC (Part b):**
+  * *Standard of Potency Comparison:* Serves as the universal yardstick to compare the relative clinical potencies of different inhalational agents (e.g., methoxyflurane 0.16% > halothane 0.75% > isoflurane 1.15% > sevoflurane 1.8–2.0% > desflurane 6.0–6.6% > nitrous oxide 104%).
+  * *Vaporizer Dial Titration:* Guides clinical vaporizer delivery settings, where **1.2 to 1.3 MAC corresponds to \\(\text{ED}_{95}\\)** (suppressing movement in 95% of patients).
+  * *Additivity Principle:* The MAC values of concurrently administered inhalational agents are strictly additive (e.g., 0.5 MAC of nitrous oxide + 0.5 MAC of sevoflurane = 1.0 MAC of total anaesthetic depth).
+  * *Targeting Clinical Endpoints via Subtypes:*
+    * *0.3–0.5 MAC:* Corresponds to **MAC-Awake**, predicting recovery of consciousness and safe airway extubation.
+    * *1.5–2.0 MAC:* Corresponds to **MAC-BAR**, blocking autonomic cardiovascular stress reflexes during intense stimulation.
+  * *Dosing Adjustments Across Demographics:* Accounting for physiological shifts that alter MAC: age-related decrease in elderly patients; reduction during hypothermia; reduction by concurrent adjuvant analgesics/hypnotics (opioids, midazolam, dexmedetomidine, ketamine).
+
+---
+
+### April 2023
+Question number: Question 3  
+Marks allocated: 10 marks  
+Question:  
+a) Discuss the factors that affect the time taken for an inhaled anaesthetic agent to achieve steady state. (7 marks)  
+b) Discuss the effects of inhaled anaesthetics on skeletal muscles. (3 marks)  
+Candidates performance: Candidates struggled with uptake concepts, ventilation/perfusion mismatch, and the second gas effect.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Determinants of Steady State (Part a):** Achieving steady state requires equilibrium between delivered, inspired (\\(\text{F}_{\text{I}}\\)), alveolar (\\(\text{F}_{\text{A}}\\)), arterial, and tissue partial pressures. Factors must be categorized into:
+  * *Delivery Factors & Time Constants (\\(\tau\\)):* Governed by fresh gas flow, breathing circuit volume, dead space, and functional residual capacity (FRC). Time constant \\(\tau = \text{Volume} / \text{Flow}\\); reaching 95% equilibrium requires **three time constants (\\(3\tau\\))**.
+  * *Inspired Concentration & Concentration Effect:* A higher inspired concentration creates a steep concentration gradient between inspired gas and blood, accelerating alveolar saturation.
+  * *Alveolar Ventilation:* Hyperventilation accelerates \\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\) rise, predominantly for soluble agents.
+  * *Blood:Gas Solubility:* Insoluble agents dissolve minimally in blood, saturating the blood reservoir quickly and driving a rapid rise in alveolar partial pressure toward equilibrium.
+  * *Cardiac Output:* **Increased cardiac output increases pulmonary blood flow and drug uptake from alveoli, slowing the rate of rise of \\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\) and delaying steady state**.
+  * *Ventilation-Perfusion (V/Q) Mismatch:* Shunt and dead space increase the alveolar-arterial partial pressure difference, retarding arterial equilibration.
+  * *Second Gas Effect:* Co-administration of high-volume nitrous oxide concentrates the volatile agent via shrinkage of alveolar volume and augmented tracheal inflow.
+* **Skeletal Muscle Pharmacodynamics (Part b):**
+  * *Direct Myorelaxation:* Volatile agents produce a **dose-dependent relaxation of skeletal muscle** via central depression of spinal motor neurons, inhibition of post-junctional nicotinic acetylcholine receptors, and increased membrane fluidity.
+  * *Potentiation of Neuromuscular Blockers:* Volatiles significantly potentiate the magnitude and duration of non-depolarising neuromuscular blocking agents (NDMRs).
+  * *Malignant Hyperthermia Trigger:* In genetically susceptible individuals possessing mutations in the **ryanodine receptor 1 (RYR1)** or dihydropyridine receptor, volatile agents induce uncontrolled intracellular calcium release from the sarcoplasmic reticulum, triggering sustained hypermetabolic rigidity, hypercapnia, hyperthermia, rhabdomyolysis, and metabolic acidosis.
+  * *Nitrous Oxide Distinction:* **Nitrous oxide lacks intrinsic muscle relaxant properties** and does not potentiate NDMRs.
+
+---
+
+### October 2023
+Question number: Question 2  
+Marks allocated: 10 marks *(Part a = 1 mark, Part b = 4 marks, Part c = 3 marks, Part d = 2 marks)*  
+Question:  
+a) Define the term partition coefficient of inhaled anaesthetic agent. (1 mark)  
+b) Explain the relationship between blood:gas partition coefficient and the clinical effect of anaesthesia. (4 marks)  
+c) Explain how these factors alter the blood gas partition coefficient: i. Anaemia; ii. Fatty meal; iii. Age. (3 marks)  
+d) Describe the preferred pharmacodynamic profile of sevoflurane compared to other inhalation agents in the cardiovascular system. (2 marks)  
+Candidates performance: **Pass rate: 74.3%**.  
+Examiners' Report Summary & Critical Takeaways:  
+* **Partition Coefficient & Blood Reservoir Mechanics (Parts a & b):** Partition coefficient reflects relative solubility across phases at equilibrium. Inhalational agents dissolve in blood without exerting partial pressure; hence, **blood acts as an inactive storage reservoir**. A low blood:gas partition coefficient means a smaller capacity sink, allowing alveolar and arterial partial pressures to equilibrate rapidly, producing faster induction and emergence.
+* **Physiological Determinants of Blood:Gas Partition Coefficient (Part c):**
+  * *Anaemia:* Red blood cells and plasma proteins dissolve volatile agents; severe reduction in hemoglobin and hematocrit **reduces the blood reservoir capacity, lowering the effective blood:gas partition coefficient** and hastening induction and emergence.
+  * *Fatty Meal:* Ingestion of a fatty meal causes postprandial lipemia, elevating circulating chylomicrons and triglycerides in plasma. Because volatile agents are lipophilic, this **increases their solubility in blood, raising the blood:gas partition coefficient** and slowing the rate of induction.
+  * *Age:* Age has no significant effect on the blood:gas partition coefficient of newer fluorinated agents (sevoflurane and desflurane). However, in older agents (halothane, isoflurane), elderly patients exhibit reduced blood solubility due to altered plasma lipid and protein fractions.
+* **Cardiovascular Advantages of Sevoflurane (Part d):** Minimal direct myocardial depression; stable cardiac output; lack of reflex tachycardia; non-arrhythmogenic; preserves coronary perfusion without causing coronary steal; and provides cardioprotection via **ischemic pre-conditioning**.
+
+---
+
+### April 2025
+Question number: Question 2  
+Marks allocated: 10 marks *(Part a = 4 marks, Part b = 6 marks)*  
+Question:  
+a) Briefly explain how nitrous oxide accelerates the rate of increase in alveolar partial pressure of concurrently administered sevoflurane. (4 marks)  
+b) Compare and contrast cardiovascular effects of desflurane and sevoflurane. (6 marks)  
+Candidates performance: **Pass rate: 42%** (mean score: 4 out of 10).  
+Examiners' Report Summary & Critical Takeaways:  
+* **Quantitative Mechanics of the Second Gas Effect (Part a):** Nitrous oxide has a low blood:gas partition coefficient (0.47), driving **rapid and high-volume alveolar uptake into pulmonary capillary blood**. This high-volume uptake exerts two additive physical effects:
+  1. *Sub-atmospheric Pressure Gradient & Tracheal Inflow:* Generates a pressure gradient that increases fresh gas inflow from the breathing circuit into the alveoli, delivering more sevoflurane molecules per unit time.
+  2. *Concentrating Effect:* The removal of large volumes of nitrous oxide reduces total alveolar gas volume, concentrating the remaining sevoflurane within a smaller lung space.
+  *The combined result is a rapid rise in alveolar partial pressure of sevoflurane, speeding induction.*
+* **Detailed Cardiovascular Comparison Matrix (Part b):** Both agents produce dose-dependent myocardial depression and systemic vasodilation, but differ significantly in hemodynamic stability:
+  * *Blood Pressure & SVR:* Desflurane causes a greater reduction in systemic vascular resistance and mean arterial pressure than sevoflurane.
+  * *Heart Rate Dynamics:* At concentrations exceeding 1.0–1.5 MAC, **rapid increases in desflurane concentration provoke sympathetic hyperactivation, causing marked tachycardia and hypertension**. In contrast, sevoflurane maintains a stable heart rate across routine clinical ranges.
+  * *Pulmonary Vascular Resistance:* Desflurane elevates right atrial pressure and slightly reduces pulmonary vascular resistance (PVR), while sevoflurane preserves baseline PVR and right atrial pressure.
+  * *Coronary Circulation & HPV:* Both agents cause mild coronary vasodilation without significant coronary steal, do not sensitize the myocardium to catecholamines, and blunt hypoxic pulmonary vasoconstriction (HPV).
+
+---
+
+### April 2026
+Question number: Question 3  
+Marks allocated: 10 marks *(Part a = 4 marks, Part b = 5 marks, Part c = 1 mark)*  
+Question:  
+a) Using a graph, describe the alveolar elimination (FA/FA0) of desflurane at the conclusion of general anaesthesia compared to other volatile agents. (4 marks)  
+b) Discuss the factors that determine the rate of elimination of desflurane. (5 marks)  
+c) Outline two (2) specific physicochemical or environmental properties of desflurane that contribute to its potent greenhouse effect. (1 mark)  
+Candidates performance: **Pass rate: 50.6%** (mean score: 4.70 out of 10).  
+Examiners' Report Summary & Critical Takeaways:  
+* **Alveolar Wash-Out Graph Construction (Part a):** The graph plots the ratio of alveolar concentration to initial alveolar concentration at time zero (\\(\text{F}_{\text{A}}/\text{F}_{\text{A}0}\\)) on the Y-axis against time on the X-axis. To achieve full marks:
+  * The curve must begin at **1.0 on the Y-axis at time 0**.
+  * It must display exponential decay with three distinct phases: **steep initial drop** (alveolar ventilation clearing FRC), **the "knee"** (vessel-rich tissue clearance), and **the "tail"** (muscle and fat wash-out).
+  * **Desflurane must be placed as the lowest curve**, showing the fastest decline toward zero compared to sevoflurane, isoflurane, and halothane, due to its low blood (0.42) and tissue solubility.
+* **Determinants of Desflurane Elimination (Part b):**
+  * *Alveolar Ventilation & Circuit Washout:* High fresh gas flows and high alveolar ventilation prevent rebreathing and accelerate clearance.
+  * *Blood and Tissue Solubility:* Low blood:gas (0.42) and fat:blood partition coefficients mean tissue depot accumulation is minimal.
+  * *Independence from Duration:* High-scoring answers linked clearance to context-sensitive half-time, emphasizing that **recovery from desflurane is largely independent of surgical duration**.
+  * *Absence of the Concentration Effect:* **The concentration effect does NOT operate during elimination**, because the inspired concentration cannot be reduced below zero.
+* **Environmental Impact & Greenhouse Warming (Part c):**
+  1. **High Atmospheric Lifetime:** Desflurane resists atmospheric photo-oxidation and degradation, exhibiting a prolonged atmospheric lifespan of approximately **14 years**.
+  2. **High Global Warming Potential (GWP):** Possesses intense infrared absorption bands in the atmospheric window, conferring a 100-year GWP of approximately **2,500 to 3,700 times that of carbon dioxide (\\(\text{CO}_2\\))**, far exceeding sevoflurane and isoflurane.
+
+---
+
+### **High-Yield Cross-Topic Examination Touchpoints on Inhalation Agents**
+
+* **October 2013 – Question 6:** In discussing drugs that **reduce bronchomotor tone**, examiners placed volatile inhalational agents (particularly **sevoflurane and isoflurane**) on the expected list alongside \\(\beta_2\\)-agonists, citing direct relaxation of bronchial smooth muscle and inhibition of airway neural reflexes.
+* **April 2015 – Question 1 (Part c):** In assessing **aspiration prophylaxis and tocolytics**, volatile agents were highlighted as potent tocolytics that relax uterine smooth muscle via inhibition of intracellular calcium mobilization, with the adverse consequence of worsening postpartum hemorrhage.
+* **October 2015 – Question 6:** In managing an **intraoperative hypertensive crisis**, examiners commended candidates who included volatile agents (sevoflurane, isoflurane) as rapid, titratable vasodilators that blunt sympathetic tone.
+* **April 2018 – Question 1 (Part a):** In discussing the **pharmacokinetics of pregnancy**, candidates were evaluated on why inhalational induction is accelerated in pregnancy: reduced Functional Residual Capacity (FRC) combined with increased alveolar ventilation (elevated \\(\text{V}_{\text{A}}/\text{FRC}\\) ratio) hastens the rise of \\(\text{F}_{\text{A}}/\text{F}_{\text{I}}\\).
+* **April 2018 – Question 6 (Part b):** In discussing **dantrolene**, examiners emphasized that volatile anaesthetics are potent triggers for **malignant hyperthermia**, which must be recognized early and treated with hyperventilation with 100% oxygen, cessation of volatile agents, and administration of IV dantrolene (2.5 mg/kg).
+* **April 2022 – Question 1 (Part c):** In discussing the **pharmacokinetics of obesity**, examiners noted that while lipophilic drugs accumulate in fat stores, **low-solubility volatile agents (desflurane and sevoflurane) display minimal accumulation in adipose tissue**, maintaining rapid emergence profiles in morbidly obese patients.
+* **October 2025 – Question 4 (Part c):** In discussing drugs that **potentiate non-depolarising neuromuscular blockers**, volatile agents were highlighted for their ability to augment blockade via central depression of spinal motor reflexes, enhanced post-junctional receptor affinity, and increased skeletal muscle blood flow.
+
+---
+
+💡 *To help consolidate these principles for oral vivas, I can provide a side-by-side comparative guide on **Sevoflurane versus Desflurane**, detailing their vapor pressure equations, exact partition coefficients (blood, brain, fat), and metabolic breakdown products (Compound A vs. Carbon Monoxide). Would you like to review that next?*
