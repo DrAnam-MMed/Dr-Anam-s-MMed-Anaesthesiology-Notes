@@ -1392,15 +1392,33 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
 ];
 
+export interface AnaesthesiologySubsection {
+  id: string;
+  number: string;
+  title: string;
+  subtitle: string;
+}
+
+export const ANAESTHESIOLOGY_SUBSECTIONS: AnaesthesiologySubsection[] = [
+  {
+    id: 'anaes-diabetes-mellitus',
+    number: '01',
+    title: 'Diabetes mellitus',
+    subtitle:
+      'Perioperative glycaemic management, variable rate intravenous insulin infusion, oral hypoglycaemic withholding, autonomic neuropathy, and DKA/HHS',
+  },
+];
+
 export interface SearchableItem {
   id: string;
-  type: 'Note' | 'Drug' | 'Past Year' | 'Pharmacology';
+  type: 'Note' | 'Drug' | 'Past Year' | 'Pharmacology' | 'Anaesthesiology';
   title: string;
   subtitle: string;
   category: string;
   targetNoteId?: string;
   targetQuestionId?: string;
   targetPharmacologyId?: string;
+  targetAnaesthesiologyId?: string;
 }
 
 export const SEARCHABLE_INDEX: SearchableItem[] = [
@@ -1411,6 +1429,14 @@ export const SEARCHABLE_INDEX: SearchableItem[] = [
     subtitle: sub.subtitle,
     category: `Pharmacology · Subsection ${sub.number}`,
     targetPharmacologyId: sub.id,
+  })),
+  ...ANAESTHESIOLOGY_SUBSECTIONS.map((sub) => ({
+    id: sub.id,
+    type: 'Anaesthesiology' as const,
+    title: sub.title,
+    subtitle: sub.subtitle,
+    category: `Anaesthesiology · Subsection ${sub.number}`,
+    targetAnaesthesiologyId: sub.id,
   })),
   ...SAMPLE_NOTES.map((n) => ({
     id: n.id,

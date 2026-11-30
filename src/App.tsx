@@ -5,6 +5,7 @@
 
 import React, { useCallback, useEffect, useState } from 'react';
 import { X } from 'lucide-react';
+import { AnaesthesiologyModal } from './components/AnaesthesiologyModal';
 import { Footer } from './components/Footer';
 import { HeroSpotlight } from './components/HeroSpotlight';
 import { Navbar } from './components/Navbar';
@@ -16,7 +17,6 @@ import { SearchCommandModal } from './components/SearchCommandModal';
 const MODULE_NOTE_MAP: Record<string, string> = {
   'module-physiology': 'note-respiratory-bohr',
   'module-equipments': 'note-capnography-physics',
-  'module-final': 'note-obstetric-cat1',
   'module-icu': 'note-icu',
   'module-pain': 'note-pain',
 };
@@ -36,6 +36,10 @@ export default function App() {
   const [pastYearsOpen, setPastYearsOpen] = useState(false);
   const [pharmacologyOpen, setPharmacologyOpen] = useState(false);
   const [pharmacologySubsectionId, setPharmacologySubsectionId] = useState<string | null>(
+    null
+  );
+  const [anaesthesiologyOpen, setAnaesthesiologyOpen] = useState(false);
+  const [anaesthesiologySubsectionId, setAnaesthesiologySubsectionId] = useState<string | null>(
     null
   );
   const [highlightedQuestionId, setHighlightedQuestionId] = useState<string | null>(
@@ -78,6 +82,11 @@ export default function App() {
       setPharmacologyOpen(true);
       return;
     }
+    if (sectionId === 'module-final') {
+      setAnaesthesiologySubsectionId(null);
+      setAnaesthesiologyOpen(true);
+      return;
+    }
     if (MODULE_NOTE_MAP[sectionId]) {
       setActiveNoteId(MODULE_NOTE_MAP[sectionId]);
       return;
@@ -117,6 +126,16 @@ export default function App() {
       <NoteReaderModal
         noteId={activeNoteId}
         onSelectNote={(id) => setActiveNoteId(id)}
+        onOpenPharmacology={() => {
+          setActiveNoteId(null);
+          setPharmacologySubsectionId(null);
+          setPharmacologyOpen(true);
+        }}
+        onOpenAnaesthesiology={() => {
+          setActiveNoteId(null);
+          setAnaesthesiologySubsectionId(null);
+          setAnaesthesiologyOpen(true);
+        }}
         onClose={() => setActiveNoteId(null)}
       />
 
@@ -151,6 +170,12 @@ export default function App() {
         onClose={() => setPharmacologyOpen(false)}
       />
 
+      <AnaesthesiologyModal
+        isOpen={anaesthesiologyOpen}
+        initialSubsectionId={anaesthesiologySubsectionId}
+        onClose={() => setAnaesthesiologyOpen(false)}
+      />
+
       <SearchCommandModal
         isOpen={searchOpen}
         onClose={() => setSearchOpen(false)}
@@ -159,6 +184,10 @@ export default function App() {
         onSelectPharmacology={(subsectionId) => {
           setPharmacologySubsectionId(subsectionId);
           setPharmacologyOpen(true);
+        }}
+        onSelectAnaesthesiology={(subsectionId) => {
+          setAnaesthesiologySubsectionId(subsectionId);
+          setAnaesthesiologyOpen(true);
         }}
       />
     </div>

@@ -5,6 +5,8 @@ import { SAMPLE_NOTES, SampleNote } from '../data/curriculum';
 interface NoteReaderModalProps {
   noteId: string | null;
   onSelectNote: (noteId: string) => void;
+  onOpenPharmacology?: () => void;
+  onOpenAnaesthesiology?: () => void;
   onClose: () => void;
 }
 
@@ -20,6 +22,8 @@ const MODULE_TABS: Array<{ id: string; label: string }> = [
 export function NoteReaderModal({
   noteId,
   onSelectNote,
+  onOpenPharmacology,
+  onOpenAnaesthesiology,
   onClose,
 }: NoteReaderModalProps) {
   useEffect(() => {
@@ -72,7 +76,15 @@ export function NoteReaderModal({
                   <button
                     key={item.id}
                     type="button"
-                    onClick={() => onSelectNote(item.id)}
+                    onClick={() => {
+                      if (item.id === 'note-propofol-tci' && onOpenPharmacology) {
+                        onOpenPharmacology();
+                      } else if (item.id === 'note-obstetric-cat1' && onOpenAnaesthesiology) {
+                        onOpenAnaesthesiology();
+                      } else {
+                        onSelectNote(item.id);
+                      }
+                    }}
                     className={`px-2.5 py-1 rounded text-xs font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
                       active
                         ? 'bg-[#D59F0F] text-[#0D0804] font-semibold'

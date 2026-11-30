@@ -8,6 +8,7 @@ interface SearchCommandModalProps {
   onSelectNote: (noteId: string) => void;
   onSelectQuestion: (questionId: string) => void;
   onSelectPharmacology: (subsectionId: string) => void;
+  onSelectAnaesthesiology: (subsectionId: string) => void;
 }
 
 export function SearchCommandModal({
@@ -16,6 +17,7 @@ export function SearchCommandModal({
   onSelectNote,
   onSelectQuestion,
   onSelectPharmacology,
+  onSelectAnaesthesiology,
 }: SearchCommandModalProps) {
   const [query, setQuery] = useState('');
   const inputRef = useRef<HTMLInputElement | null>(null);
@@ -54,6 +56,8 @@ export function SearchCommandModal({
     onClose();
     if (item.targetPharmacologyId) {
       onSelectPharmacology(item.targetPharmacologyId);
+    } else if (item.targetAnaesthesiologyId) {
+      onSelectAnaesthesiology(item.targetAnaesthesiologyId);
     } else if (item.targetQuestionId) {
       onSelectQuestion(item.targetQuestionId);
     } else if (item.targetNoteId) {
