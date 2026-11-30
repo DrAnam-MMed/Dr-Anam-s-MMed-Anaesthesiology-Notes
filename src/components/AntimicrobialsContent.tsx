@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import katex from 'katex';
+import { AntimicrobialsPyqSection } from './AntimicrobialsPyqSection';
 
 interface MathTexProps {
   tex: string;
@@ -839,6 +840,29 @@ MIC ┼─/──────────────\────────�
             <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               2. 50S Ribosomal Subunit Inhibitors
             </h6>
+
+            <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+              <p className="text-sm font-bold text-[#D59F0F]">
+                Mnemonic — 50S Ribosome: &ldquo;C-L-E-A-N&rdquo;
+              </p>
+              <ul className="list-disc pl-5 space-y-1 text-sm">
+                <li>
+                  <strong>C</strong> &ndash; <strong>C</strong>hloramphenicol
+                </li>
+                <li>
+                  <strong>L</strong> &ndash; <strong>L</strong>incosamides (Clindamycin)
+                </li>
+                <li>
+                  <strong>E</strong> &ndash; <strong>E</strong>rythromycin (Macrolides)
+                </li>
+                <li>
+                  <strong>A</strong> &ndash; <strong>A</strong>zithromycin
+                </li>
+                <li>
+                  <strong>N</strong> &ndash; <strong>N</strong>ew Oxazolidinones (Linezolid)
+                </li>
+              </ul>
+            </div>
 
             {/* A. Macrolides */}
             <div className="space-y-3">
@@ -1783,6 +1807,11 @@ INTEGRITY (POLYENES)    BIOSYNTHESIS (AZOLES)  SYNTHESIS (CELL WALL)  MITOSIS (A
           </ul>
         </div>
       </section>
+
+      <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
+
+      {/* PAST YEARS QUESTIONS */}
+      <AntimicrobialsPyqSection />
     </div>
   );
 }

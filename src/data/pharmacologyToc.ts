@@ -193,5 +193,6 @@ export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem
     { id: 'amc-sec-6', title: '6. Antifungal Classification' },
     { id: 'amc-sec-7', title: '7. Master Comparison Matrix' },
     { id: 'amc-sec-pitfalls', title: '8. Master Exam Pitfalls & Tips' },
+    { id: 'amc-sec-pyq', title: 'Past Years Questions' },
   ],
 };
