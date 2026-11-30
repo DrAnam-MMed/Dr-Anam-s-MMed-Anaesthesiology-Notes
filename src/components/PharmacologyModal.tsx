@@ -15,6 +15,7 @@ import { AntidepressantsContent } from './AntidepressantsContent';
 import { AntiarrhythmicsContent } from './AntiarrhythmicsContent';
 import { AntiemeticsProkineticsContent } from './AntiemeticsProkineticsContent';
 import { AntihypertensivesContent } from './AntihypertensivesContent';
+import { AntimicrobialsContent } from './AntimicrobialsContent';
 import { AntimuscarinicsContent } from './AntimuscarinicsContent';
 import { AntiplateletsContent } from './AntiplateletsContent';
 import { AntithyroidsContent } from './AntithyroidsContent';
@@ -399,6 +400,8 @@ export function PharmacologyModal({
                   <AntimuscarinicsContent />
                 ) : sub.id === 'pharm-uterotonics' ? (
                   <UterotonicsContent />
+                ) : sub.id === 'pharm-antimicrobials' ? (
+                  <AntimicrobialsContent />
                 ) : (
                   <div className="space-y-8">
                     <header className="space-y-2 border-b border-[#D59F0F]/25 pb-6">

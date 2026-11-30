@@ -184,4 +184,14 @@ export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem
     { id: 'ut-sec-pitfalls', title: 'Master Exam Pitfalls & Tips' },
     { id: 'ut-sec-pyq', title: 'Past Years Questions' },
   ],
+  'pharm-antimicrobials': [
+    { id: 'amc-sec-1', title: '1. Definition & Concepts' },
+    { id: 'amc-sec-2', title: '2. Antimicrobial Stewardship' },
+    { id: 'amc-sec-3', title: '3. PK/PD Concepts' },
+    { id: 'amc-sec-4', title: '4. Antibiotic Classification' },
+    { id: 'amc-sec-5', title: '5. Antibiotic Comparison Matrix' },
+    { id: 'amc-sec-6', title: '6. Antifungal Classification' },
+    { id: 'amc-sec-7', title: '7. Master Comparison Matrix' },
+    { id: 'amc-sec-pitfalls', title: '8. Master Exam Pitfalls & Tips' },
+  ],
 };
