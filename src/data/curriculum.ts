@@ -1392,6 +1392,65 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
 ];
 
+export interface EquipmentsSubsection {
+  id: string;
+  number: string;
+  title: string;
+  subtitle: string;
+}
+
+export const EQUIPMENTS_SUBSECTIONS: EquipmentsSubsection[] = [
+  {
+    id: 'equip-respiratory-gas-oxygenation',
+    number: '01',
+    title: 'Respiratory Gas and Oxygenation',
+    subtitle:
+      'Pulse oximetry, Beer–Lambert law, capnography, paramagnetic O₂ analysers, and anaesthetic gas monitoring',
+  },
+  {
+    id: 'equip-blood-pressure',
+    number: '02',
+    title: 'Blood Pressure',
+    subtitle:
+      'NIBP oscillometry, invasive arterial transduction, damping, natural frequency, and arterial waveform analysis',
+  },
+  {
+    id: 'equip-cardiac-output',
+    number: '03',
+    title: 'Cardiac Output',
+    subtitle:
+      'Pulmonary artery catheter thermodilution, PiCCO, LiDCO, oesophageal Doppler, and arterial pulse contour analysis',
+  },
+  {
+    id: 'equip-ecg',
+    number: '04',
+    title: 'Electrocardiography (ECG)',
+    subtitle:
+      'Lead systems, CM5 configuration, signal filtering, ST-segment monitoring, and electrosurgical diathermy interference',
+  },
+  {
+    id: 'equip-neuromuscular-monitoring',
+    number: '05',
+    title: 'Neuromuscular Monitoring',
+    subtitle:
+      'PNS patterns (TOF, DBS, PTC), mechanomyography, acceleromyography, electromyography, and residual block assessment',
+  },
+  {
+    id: 'equip-depth-of-anesthesia',
+    number: '06',
+    title: 'Depth of Anesthesia',
+    subtitle:
+      'Processed EEG indices (BIS, Entropy, Narcotrend), burst suppression, raw EEG waveforms, and isolated forearm technique',
+  },
+  {
+    id: 'equip-temperature',
+    number: '07',
+    title: 'Temperature',
+    subtitle:
+      'Thermistors, thermocouples, infrared tympanic and zero-heat-flux probes, core sites, and perioperative hypothermia',
+  },
+];
+
 export interface AnaesthesiologySubsection {
   id: string;
   number: string;
@@ -1428,13 +1487,14 @@ export const ICU_SUBSECTIONS: IcuSubsection[] = [
 
 export interface SearchableItem {
   id: string;
-  type: 'Note' | 'Drug' | 'Past Year' | 'Pharmacology' | 'Anaesthesiology' | 'ICU';
+  type: 'Note' | 'Drug' | 'Past Year' | 'Pharmacology' | 'Equipments' | 'Anaesthesiology' | 'ICU';
   title: string;
   subtitle: string;
   category: string;
   targetNoteId?: string;
   targetQuestionId?: string;
   targetPharmacologyId?: string;
+  targetEquipmentsId?: string;
   targetAnaesthesiologyId?: string;
   targetIcuId?: string;
 }
@@ -1447,6 +1507,14 @@ export const SEARCHABLE_INDEX: SearchableItem[] = [
     subtitle: sub.subtitle,
     category: `Pharmacology · Subsection ${sub.number}`,
     targetPharmacologyId: sub.id,
+  })),
+  ...EQUIPMENTS_SUBSECTIONS.map((sub) => ({
+    id: sub.id,
+    type: 'Equipments' as const,
+    title: sub.title,
+    subtitle: sub.subtitle,
+    category: `Equipments · Subsection ${sub.number}`,
+    targetEquipmentsId: sub.id,
   })),
   ...ANAESTHESIOLOGY_SUBSECTIONS.map((sub) => ({
     id: sub.id,

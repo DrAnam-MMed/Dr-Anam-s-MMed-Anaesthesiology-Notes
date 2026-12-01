@@ -12,6 +12,9 @@ import { Navbar } from './components/Navbar';
 const AnaesthesiologyModal = lazy(() =>
   import('./components/AnaesthesiologyModal').then((m) => ({ default: m.AnaesthesiologyModal }))
 );
+const EquipmentsModal = lazy(() =>
+  import('./components/EquipmentsModal').then((m) => ({ default: m.EquipmentsModal }))
+);
 const ICUModal = lazy(() =>
   import('./components/ICUModal').then((m) => ({ default: m.ICUModal }))
 );
@@ -30,7 +33,6 @@ const SearchCommandModal = lazy(() =>
 
 const MODULE_NOTE_MAP: Record<string, string> = {
   'module-physiology': 'note-respiratory-bohr',
-  'module-equipments': 'note-capnography-physics',
   'module-pain': 'note-pain',
 };
 
@@ -55,6 +57,8 @@ export default function App() {
   const [anaesthesiologySubsectionId, setAnaesthesiologySubsectionId] = useState<string | null>(
     null
   );
+  const [equipmentsOpen, setEquipmentsOpen] = useState(false);
+  const [equipmentsSubsectionId, setEquipmentsSubsectionId] = useState<string | null>(null);
   const [icuOpen, setIcuOpen] = useState(false);
   const [icuSubsectionId, setIcuSubsectionId] = useState<string | null>(null);
   const [highlightedQuestionId, setHighlightedQuestionId] = useState<string | null>(
@@ -106,6 +110,11 @@ export default function App() {
       setPharmacologyOpen(true);
       return;
     }
+    if (sectionId === 'module-equipments') {
+      setEquipmentsSubsectionId(null);
+      setEquipmentsOpen(true);
+      return;
+    }
     if (sectionId === 'module-final') {
       setAnaesthesiologySubsectionId(null);
       setAnaesthesiologyOpen(true);
@@ -152,6 +161,7 @@ export default function App() {
             activeNoteId ||
               pastYearsOpen ||
               pharmacologyOpen ||
+              equipmentsOpen ||
               anaesthesiologyOpen ||
               icuOpen ||
               searchOpen
@@ -171,6 +181,11 @@ export default function App() {
               setActiveNoteId(null);
               setPharmacologySubsectionId(null);
               setPharmacologyOpen(true);
+            }}
+            onOpenEquipments={() => {
+              setActiveNoteId(null);
+              setEquipmentsSubsectionId(null);
+              setEquipmentsOpen(true);
             }}
             onOpenAnaesthesiology={() => {
               setActiveNoteId(null);
@@ -243,6 +258,14 @@ export default function App() {
           />
         )}
 
+        {equipmentsOpen && (
+          <EquipmentsModal
+            isOpen={equipmentsOpen}
+            initialSubsectionId={equipmentsSubsectionId}
+            onClose={() => setEquipmentsOpen(false)}
+          />
+        )}
+
         {anaesthesiologyOpen && (
           <AnaesthesiologyModal
             isOpen={anaesthesiologyOpen}
@@ -268,6 +291,10 @@ export default function App() {
             onSelectPharmacology={(subsectionId) => {
               setPharmacologySubsectionId(subsectionId);
               setPharmacologyOpen(true);
+            }}
+            onSelectEquipments={(subsectionId) => {
+              setEquipmentsSubsectionId(subsectionId);
+              setEquipmentsOpen(true);
             }}
             onSelectAnaesthesiology={(subsectionId) => {
               setAnaesthesiologySubsectionId(subsectionId);

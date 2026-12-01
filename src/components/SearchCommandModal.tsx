@@ -8,6 +8,7 @@ interface SearchCommandModalProps {
   onSelectNote: (noteId: string) => void;
   onSelectQuestion: (questionId: string) => void;
   onSelectPharmacology: (subsectionId: string) => void;
+  onSelectEquipments: (subsectionId: string) => void;
   onSelectAnaesthesiology: (subsectionId: string) => void;
   onSelectIcu: (subsectionId: string) => void;
 }
@@ -18,6 +19,7 @@ export function SearchCommandModal({
   onSelectNote,
   onSelectQuestion,
   onSelectPharmacology,
+  onSelectEquipments,
   onSelectAnaesthesiology,
   onSelectIcu,
 }: SearchCommandModalProps) {
@@ -60,6 +62,8 @@ export function SearchCommandModal({
     onClose();
     if (item.targetPharmacologyId) {
       onSelectPharmacology(item.targetPharmacologyId);
+    } else if (item.targetEquipmentsId) {
+      onSelectEquipments(item.targetEquipmentsId);
     } else if (item.targetAnaesthesiologyId) {
       onSelectAnaesthesiology(item.targetAnaesthesiologyId);
     } else if (item.targetIcuId) {

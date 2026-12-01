@@ -6,6 +6,7 @@ interface NoteReaderModalProps {
   noteId: string | null;
   onSelectNote: (noteId: string) => void;
   onOpenPharmacology?: () => void;
+  onOpenEquipments?: () => void;
   onOpenAnaesthesiology?: () => void;
   onOpenIcu?: () => void;
   onClose: () => void;
@@ -24,6 +25,7 @@ export function NoteReaderModal({
   noteId,
   onSelectNote,
   onOpenPharmacology,
+  onOpenEquipments,
   onOpenAnaesthesiology,
   onOpenIcu,
   onClose,
@@ -104,6 +106,8 @@ export function NoteReaderModal({
                   onClick={() => {
                     if (item.id === 'note-propofol-tci' && onOpenPharmacology) {
                       onOpenPharmacology();
+                    } else if (item.id === 'note-capnography-physics' && onOpenEquipments) {
+                      onOpenEquipments();
                     } else if (item.id === 'note-obstetric-cat1' && onOpenAnaesthesiology) {
                       onOpenAnaesthesiology();
                     } else if (item.id === 'note-icu' && onOpenIcu) {
