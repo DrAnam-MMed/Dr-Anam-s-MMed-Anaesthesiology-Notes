@@ -55,9 +55,35 @@ export default defineConfig(({command}) => {
           ],
         },
         workbox: {
-          maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
-          globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
+          maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+          globPatterns: ['index.html', 'assets/hero/*.webp', '*.png', '*.ico'],
+          globIgnores: ['**/assets/aistudio/**'],
           runtimeCaching: [
+            {
+              urlPattern: /\/assets\/.*\.(js|css|woff2)$/i,
+              handler: 'StaleWhileRevalidate',
+              options: {
+                cacheName: 'app-chunks-cache',
+                expiration: {
+                  maxEntries: 120,
+                  maxAgeSeconds: 60 * 60 * 24 * 30,
+                },
+              },
+            },
+            {
+              urlPattern: /\/assets\/aistudio\/.*\.(png|jpg|jpeg|webp)$/i,
+              handler: 'CacheFirst',
+              options: {
+                cacheName: 'clinical-diagrams-cache',
+                expiration: {
+                  maxEntries: 40,
+                  maxAgeSeconds: 60 * 60 * 24 * 90,
+                },
+                cacheableResponse: {
+                  statuses: [0, 200],
+                },
+              },
+            },
             {
               urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
               handler: 'CacheFirst',
@@ -89,8 +115,7 @@ export default defineConfig(({command}) => {
           ],
         },
         devOptions: {
-          enabled: true,
-          type: 'module',
+          enabled: false,
         },
       }),
       // Copies src/assets into dist/ so root-relative URLs like

@@ -1,25 +1,6 @@
-import React, { useEffect, useRef } from 'react';
-import katex from 'katex';
+import React from 'react';
+import { MathTex } from './MathTex';
 import { LocalAnaestheticsPyqSection } from './LocalAnaestheticsPyqSection';
-
-interface MathTexProps {
-  tex: string;
-  display?: boolean;
-}
-
-function MathTex({ tex, display = false }: MathTexProps) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: display,
-    });
-  }, [tex, display]);
-
-  return <span ref={ref} className={display ? 'block overflow-x-auto' : 'inline-block'} />;
-}
 
 export const LOCAL_ANAESTHETICS_SECTIONS = [
   { id: 'la-sec-1', label: '1. Definition' },
@@ -412,6 +393,8 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
           <p className="font-semibold">Plasma Concentration Profile:</p>
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#FFFFFF] p-4 sm:p-6 flex justify-center">
             <img
+              loading="lazy"
+              decoding="async"
               src={`${import.meta.env.BASE_URL}assets/aistudio/image_7ca223f5.png`}
               alt="Graph showing dose-dependent local anaesthetic plasma concentration (micrograms/mL) against progressive adverse effects from tongue numbness and lightheadedness to seizures, coma, respiratory arrest, and cardiac arrest"
               referrerPolicy="no-referrer"
@@ -463,6 +446,8 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
             </ul>
             <div className="mt-4 rounded-xl border border-[#D59F0F]/30 bg-[#FFFFFF] p-4 sm:p-6 flex justify-center">
               <img
+                loading="lazy"
+                decoding="async"
                 src={`${import.meta.env.BASE_URL}assets/aistudio/image_029e3871.png`}
                 alt="Bar chart comparing convulsive dose versus cardiovascular collapse dose in mg/kg for Lidocaine, Etidocaine, and Bupivacaine"
                 referrerPolicy="no-referrer"

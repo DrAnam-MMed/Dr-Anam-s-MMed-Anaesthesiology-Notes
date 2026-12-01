@@ -1,25 +1,7 @@
-import React, { useEffect, useRef } from 'react';
-import katex from 'katex';
+import React from 'react';
+import { MathTex } from './MathTex';
 import { OpioidsKeyDrugsSection } from './OpioidsKeyDrugsSection';
 import { OpioidsPyqSection } from './OpioidsPyqSection';
-
-interface MathTexProps {
-  tex: string;
-}
-
-function MathTex({ tex }: MathTexProps) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: false,
-    });
-  }, [tex]);
-
-  return <span ref={ref} className="inline-block" />;
-}
 
 export function OpioidsContent() {
   return (
@@ -268,6 +250,8 @@ export function OpioidsContent() {
               </ul>
               <figure className="mt-4 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={`${import.meta.env.BASE_URL}assets/aistudio/Analgesics3_56b37b6e.png`}
                   alt="Fractional response versus effect-site opioid concentration log dose-response curves for sufentanil, remifentanil, fentanyl, alfentanil, morphine, and pethidine"
                   className="w-full max-w-xl h-auto object-contain"
@@ -290,6 +274,8 @@ export function OpioidsContent() {
               </ul>
               <figure className="mt-4 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={`${import.meta.env.BASE_URL}assets/aistudio/Analgesics2_53806388.png`}
                   alt="Log dose-response curves comparing a full agonist, a partial agonist, and a full agonist in the presence of a partial agonist"
                   className="w-full max-w-xl h-auto object-contain"
@@ -724,6 +710,8 @@ export function OpioidsContent() {
                   </ul>
                   <figure className="mt-4 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
                     <img
+                      loading="lazy"
+                      decoding="async"
                       src={`${import.meta.env.BASE_URL}assets/aistudio/Pharmacokinetics_110715_2a309f1d.png`}
                       alt="Graph comparing percentage ionisation across pH for alfentanil (pKa 6.5, 90% unionised at pH 7.4) and fentanyl (pKa 8.4, 10% unionised at pH 7.4)"
                       className="w-full max-w-xl h-auto object-contain"
@@ -739,6 +727,8 @@ export function OpioidsContent() {
               </p>
               <figure className="mt-4 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={`${import.meta.env.BASE_URL}assets/aistudio/Analgesics_853b1713.png`}
                   alt="Graph of context-sensitive half-time (time to 50% drop in minutes) versus infusion duration (minutes) comparing fentanyl, alfentanil, sufentanil, and remifentanil"
                   className="w-full max-w-xl h-auto object-contain"

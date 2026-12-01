@@ -1,20 +1,6 @@
-import React, { useEffect, useRef, useState } from 'react';
-import katex from 'katex';
+import React, { useState } from 'react';
+import { MathTex } from './MathTex';
 import { ChevronDown, FileCheck2 } from 'lucide-react';
-
-function MathTex({ tex }: { tex: string }) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: false,
-    });
-  }, [tex]);
-
-  return <span ref={ref} className="inline-block" />;
-}
 
 export function IntravenousFluidsPyqSection() {
   const [openIds, setOpenIds] = useState<Record<string, boolean>>({});

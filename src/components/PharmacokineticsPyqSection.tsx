@@ -1,20 +1,6 @@
-import React, { useEffect, useRef, useState } from 'react';
-import katex from 'katex';
+import React, { useState } from 'react';
+import { MathTex } from './MathTex';
 import { ChevronDown, FileCheck2 } from 'lucide-react';
-
-function MathTex({ tex, display = false }: { tex: string; display?: boolean }) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: display,
-    });
-  }, [tex, display]);
-
-  return <span ref={ref} className={display ? 'block overflow-x-auto my-2' : 'inline-block'} />;
-}
 
 interface PyqItem {
   id: string;

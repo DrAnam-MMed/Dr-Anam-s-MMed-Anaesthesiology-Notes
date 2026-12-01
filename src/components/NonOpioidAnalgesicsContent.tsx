@@ -1,27 +1,8 @@
-import React, { useEffect, useRef } from 'react';
-import katex from 'katex';
+import React from 'react';
+import { MathTex } from './MathTex';
 import { NonOpioidOtherAgentsSection } from './NonOpioidOtherAgentsSection';
 import { NonOpioidAnalgesicsPyqSection } from './NonOpioidAnalgesicsPyqSection';
 import arachidonicAcidCascadeImg from '../assets/images/arachidonic_acid_cascade_1795947860810.jpg';
-
-interface MathTexProps {
-  tex: string;
-  display?: boolean;
-}
-
-function MathTex({ tex, display = false }: MathTexProps) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: display,
-    });
-  }, [tex, display]);
-
-  return <span ref={ref} className={display ? 'block overflow-x-auto' : 'inline-block'} />;
-}
 
 export function NonOpioidAnalgesicsContent() {
   return (
@@ -496,6 +477,8 @@ export function NonOpioidAnalgesicsContent() {
           {/* Arachidonic Acid Cascade Diagram */}
           <figure className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center">
             <img
+              loading="lazy"
+              decoding="async"
               src={arachidonicAcidCascadeImg}
               alt="The Arachidonic Acid Cascade showing Phospholipase A2 inhibition by steroids, Cyclooxygenase COX-1 and COX-2 pathways inhibited by NSAIDs, and the 5-Lipoxygenase leukotriene pathway"
               referrerPolicy="no-referrer"

@@ -1,24 +1,6 @@
-import React, { useEffect, useRef } from 'react';
-import katex from 'katex';
+import React from 'react';
+import { MathTex } from './MathTex';
 import paracetamolMetabolismImg from '../assets/images/paracetamol_metabolism_diagram_1795949383794.jpg';
-
-interface MathTexProps {
-  tex: string;
-}
-
-function MathTex({ tex }: MathTexProps) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: false,
-    });
-  }, [tex]);
-
-  return <span ref={ref} className="inline-block" />;
-}
 
 export function NonOpioidOtherAgentsSection() {
   return (
@@ -192,6 +174,8 @@ export function NonOpioidOtherAgentsSection() {
               </ul>
               <figure className="mt-4 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={paracetamolMetabolismImg}
                   alt="Metabolism of paracetamol in normal therapeutic state versus overdose or starvation showing Phase II conjugation saturation, glutathione depletion, and NAPQI-mediated hepatotoxicity"
                   referrerPolicy="no-referrer"
@@ -214,6 +198,8 @@ export function NonOpioidOtherAgentsSection() {
                   <em>The &ldquo;Treatment Line&rdquo;:</em> Plotted <strong>25% below the probable toxicity line</strong> (starting at 150 mg/L or 1000 <MathTex tex="\mu\text{mol/L}" /> at 4 hours) to incorporate a safety buffer for estimation errors and high-risk patients.
                   <figure className="mt-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
                     <img
+                      loading="lazy"
+                      decoding="async"
                       src={`${import.meta.env.BASE_URL}assets/aistudio/image_3fea0540.png`}
                       alt="Paracetamol Treatment Nomogram (adapted from Rumack and Matthew) showing blood paracetamol concentration in µmol/L and mg/L versus time from 4 to 24 hours post-ingestion"
                       referrerPolicy="no-referrer"

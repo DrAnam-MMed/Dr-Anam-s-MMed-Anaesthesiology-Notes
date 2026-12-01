@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { PHARMACOLOGY_SUBSECTIONS } from '../data/curriculum';
 import { PHARMACOLOGY_SECTION_TOC } from '../data/pharmacologyToc';
+import { SectionScrollObserver } from './SectionScrollObserver';
 
 const CONTENT_COMPONENTS: Record<string, React.LazyExoticComponent<React.ComponentType>> = {
   'pharm-pharmacokinetics': lazy(() =>
@@ -106,27 +107,6 @@ function SubsectionLoadingFallback() {
   );
 }
 
-function SectionScroller({
-  targetSecId,
-  sectionRef,
-  onDone,
-}: {
-  targetSecId: string | null;
-  sectionRef: React.RefObject<HTMLElement | null>;
-  onDone: () => void;
-}) {
-  useEffect(() => {
-    if (!targetSecId) return;
-    const el = sectionRef.current?.querySelector<HTMLElement>(`#${CSS.escape(targetSecId)}`);
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-    onDone();
-  }, [targetSecId, sectionRef, onDone]);
-
-  return null;
-}
-
 interface PharmacologyModalProps {
   isOpen: boolean;
   initialSubsectionId?: string | null;
@@ -151,7 +131,6 @@ export function PharmacologyModal({
   const [pendingSectionId, setPendingSectionId] = useState<string | null>(null);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const activeSectionRef = useRef<HTMLElement | null>(null);
-  const scrollRafRef = useRef<number>(0);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -160,6 +139,9 @@ export function PharmacologyModal({
     setActiveSectionId(PHARMACOLOGY_SECTION_TOC[targetId]?.[0]?.id ?? null);
     setExpandedSubIds(initialSubsectionId ? { [initialSubsectionId]: true } : {});
     setPendingSectionId(null);
+    if (initialSubsectionId && typeof window !== 'undefined' && window.innerWidth < 1024) {
+      setSidebarCollapsed(true);
+    }
 
     if (scrollContainerRef.current) {
       scrollContainerRef.current.scrollTop = 0;
@@ -177,14 +159,6 @@ export function PharmacologyModal({
     };
   }, [isOpen, initialSubsectionId, onClose]);
 
-  useEffect(() => {
-    return () => {
-      if (scrollRafRef.current) {
-        window.cancelAnimationFrame(scrollRafRef.current);
-      }
-    };
-  }, []);
-
   const handleToggleSubsectionDropdown = (id: string) => {
     setExpandedSubIds((prev) => ({ ...prev, [id]: !prev[id] }));
   };
@@ -198,6 +172,9 @@ export function PharmacologyModal({
       [id]: isSame ? !prev[id] : true,
     }));
     setPendingSectionId(null);
+    if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+      setSidebarCollapsed(true);
+    }
     if (!isSame && scrollContainerRef.current) {
       scrollContainerRef.current.scrollTop = 0;
     } else if (isSame && scrollContainerRef.current) {
@@ -210,6 +187,9 @@ export function PharmacologyModal({
     setActiveId(subId);
     setActiveSectionId(secId);
     setExpandedSubIds((prev) => ({ ...prev, [subId]: true }));
+    if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+      setSidebarCollapsed(true);
+    }
 
     if (isSame) {
       const targetEl = activeSectionRef.current?.querySelector<HTMLElement>(
@@ -224,29 +204,6 @@ export function PharmacologyModal({
       }
       setPendingSectionId(secId);
     }
-  };
-
-  const handleScroll = () => {
-    if (scrollRafRef.current) return;
-    scrollRafRef.current = window.requestAnimationFrame(() => {
-      scrollRafRef.current = 0;
-      const container = scrollContainerRef.current;
-      const activeParentEl = activeSectionRef.current;
-      const tocItems = PHARMACOLOGY_SECTION_TOC[activeId];
-      if (!container || !activeParentEl || !tocItems || tocItems.length === 0) return;
-
-      const containerTop = container.getBoundingClientRect().top;
-      let currentSecId: string | null = tocItems[0].id;
-      for (const item of tocItems) {
-        const secEl = activeParentEl.querySelector<HTMLElement>(`#${CSS.escape(item.id)}`);
-        if (!secEl) continue;
-        const offset = secEl.getBoundingClientRect().top - containerTop;
-        if (offset <= 140) {
-          currentSecId = item.id;
-        }
-      }
-      setActiveSectionId((prev) => (prev === currentSecId ? prev : currentSecId));
-    });
   };
 
   if (!isOpen) return null;
@@ -272,7 +229,7 @@ export function PharmacologyModal({
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-6xl h-[90vh] flex flex-col rounded-xl border border-[#D59F0F]/35 bg-[#FFFFFF] dark:bg-[#0D0804] text-[#231F20] dark:text-[#FFFFFF] shadow-2xl overflow-hidden"
+        className="relative w-full max-w-6xl h-[92dvh] sm:h-[90vh] flex flex-col rounded-xl border border-[#D59F0F]/35 bg-[#FFFFFF] dark:bg-[#0D0804] text-[#231F20] dark:text-[#FFFFFF] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top Modal Header */}
@@ -312,7 +269,7 @@ export function PharmacologyModal({
             className={`shrink-0 border-b lg:border-b-0 lg:border-r border-[#D59F0F]/20 bg-[#F8F7F4]/70 dark:bg-[#171310]/70 transition-all duration-200 flex flex-col ${
               sidebarCollapsed
                 ? 'p-2.5 sm:px-4 lg:w-14 lg:p-3 lg:items-center'
-                : 'lg:w-72 max-h-52 lg:max-h-none overflow-hidden'
+                : 'lg:w-72 max-h-60 lg:max-h-none overflow-hidden'
             }`}
           >
             <div
@@ -367,7 +324,7 @@ export function PharmacologyModal({
             </div>
 
             {!sidebarCollapsed && (
-              <nav className="flex-1 min-h-0 overflow-y-auto space-y-1 p-3 sm:p-4 pt-2.5">
+              <nav className="flex-1 min-h-0 overflow-y-auto overscroll-contain space-y-1 p-3 sm:p-4 pt-2.5">
                 {PHARMACOLOGY_SUBSECTIONS.map((sub) => {
                   const isActive = activeId === sub.id;
                   const isExpanded = Boolean(expandedSubIds[sub.id]);
@@ -459,23 +416,26 @@ export function PharmacologyModal({
           {/* Active Subsection Notes Pane */}
           <div
             ref={scrollContainerRef}
-            onScroll={handleScroll}
-            className="flex-1 overflow-y-auto px-5 sm:px-10 py-8"
+            className="flex-1 min-h-0 overflow-y-auto overscroll-contain px-5 sm:px-10 py-8"
           >
             <section
               key={activeSub.id}
               id={activeSub.id}
               ref={activeSectionRef}
-              className={`scroll-mt-6 pb-8 ${
+              className={`notes-prose scroll-mt-6 pb-8 ${
                 sidebarCollapsed ? 'max-w-5xl mx-auto' : 'max-w-4xl mx-auto'
               }`}
             >
               {ActiveContent ? (
                 <Suspense fallback={<SubsectionLoadingFallback />}>
                   <ActiveContent />
-                  <SectionScroller
+                  <SectionScrollObserver
+                    activeId={activeSub.id}
+                    tocItems={PHARMACOLOGY_SECTION_TOC[activeSub.id] ?? []}
                     targetSecId={pendingSectionId}
+                    scrollContainerRef={scrollContainerRef}
                     sectionRef={activeSectionRef}
+                    onActiveSectionChange={setActiveSectionId}
                     onDone={() => setPendingSectionId(null)}
                   />
                 </Suspense>
@@ -512,47 +472,49 @@ export function PharmacologyModal({
               )}
 
               {/* Previous / Next Subsection Navigation */}
-              <div className="mt-12 pt-6 border-t border-[#D59F0F]/25 flex flex-wrap items-center justify-between gap-3">
-                {prevSub ? (
-                  <button
-                    type="button"
-                    onClick={() => handleSelectSubsection(prevSub.id)}
-                    className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-left hover:border-[#D59F0F] transition-colors cursor-pointer"
-                  >
-                    <ChevronLeft className="w-4 h-4 text-[#D59F0F] shrink-0" />
-                    <div>
-                      <p className="text-[11px] uppercase tracking-wider text-[#5C5852] dark:text-[#A39E93]">
-                        Previous
-                      </p>
-                      <p className="text-sm font-semibold text-[#231F20] dark:text-[#FFFFFF]">
-                        {prevSub.number} {prevSub.title}
-                      </p>
-                    </div>
-                  </button>
-                ) : (
-                  <div />
-                )}
+              {(prevSub || nextSub) && (
+                <div className="mt-12 pt-6 border-t border-[#D59F0F]/25 flex flex-wrap items-center justify-between gap-3">
+                  {prevSub ? (
+                    <button
+                      type="button"
+                      onClick={() => handleSelectSubsection(prevSub.id)}
+                      className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-left hover:border-[#D59F0F] transition-colors cursor-pointer"
+                    >
+                      <ChevronLeft className="w-4 h-4 text-[#D59F0F] shrink-0" />
+                      <div>
+                        <p className="text-[11px] uppercase tracking-wider text-[#5C5852] dark:text-[#A39E93]">
+                          Previous
+                        </p>
+                        <p className="text-sm font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                          {prevSub.number} {prevSub.title}
+                        </p>
+                      </div>
+                    </button>
+                  ) : (
+                    <div />
+                  )}
 
-                {nextSub ? (
-                  <button
-                    type="button"
-                    onClick={() => handleSelectSubsection(nextSub.id)}
-                    className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-right hover:border-[#D59F0F] transition-colors cursor-pointer ml-auto"
-                  >
-                    <div>
-                      <p className="text-[11px] uppercase tracking-wider text-[#5C5852] dark:text-[#A39E93]">
-                        Next
-                      </p>
-                      <p className="text-sm font-semibold text-[#231F20] dark:text-[#FFFFFF]">
-                        {nextSub.number} {nextSub.title}
-                      </p>
-                    </div>
-                    <ChevronRight className="w-4 h-4 text-[#D59F0F] shrink-0" />
-                  </button>
-                ) : (
-                  <div />
-                )}
-              </div>
+                  {nextSub ? (
+                    <button
+                      type="button"
+                      onClick={() => handleSelectSubsection(nextSub.id)}
+                      className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-right hover:border-[#D59F0F] transition-colors cursor-pointer ml-auto"
+                    >
+                      <div>
+                        <p className="text-[11px] uppercase tracking-wider text-[#5C5852] dark:text-[#A39E93]">
+                          Next
+                        </p>
+                        <p className="text-sm font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                          {nextSub.number} {nextSub.title}
+                        </p>
+                      </div>
+                      <ChevronRight className="w-4 h-4 text-[#D59F0F] shrink-0" />
+                    </button>
+                  ) : (
+                    <div />
+                  )}
+                </div>
+              )}
             </section>
           </div>
         </div>

@@ -18,9 +18,18 @@
     text-wrap: balance;
   }
 
+  button, a, [role="button"] {
+    touch-action: manipulation;
+  }
+
   .tabular-nums {
     font-variant-numeric: tabular-nums;
   }
+}
+
+.notes-prose > div > section[id] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 500px;
 }
 
 /* Subtle custom scrollbar matching luxury obsidian & gold palette */

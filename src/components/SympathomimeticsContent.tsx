@@ -1,26 +1,7 @@
-import React, { useEffect, useRef } from 'react';
-import katex from 'katex';
+import React from 'react';
+import { MathTex } from './MathTex';
 import { SympathomimeticDrugsSection } from './SympathomimeticDrugsSection';
 import { SympathomimeticsPyqSection } from './SympathomimeticsPyqSection';
-
-interface MathTexProps {
-  tex: string;
-  display?: boolean;
-}
-
-function MathTex({ tex, display = false }: MathTexProps) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: display,
-    });
-  }, [tex, display]);
-
-  return <span ref={ref} className={display ? 'block overflow-x-auto' : 'inline-block'} />;
-}
 
 export function SympathomimeticsContent() {
   return (
@@ -78,6 +59,8 @@ export function SympathomimeticsContent() {
         {/* Catecholamine Biosynthesis Diagram */}
         <figure className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
           <img
+            loading="lazy"
+            decoding="async"
             src={`${import.meta.env.BASE_URL}assets/aistudio/image_6d299ccc.png`}
             alt="Chemical structures and enzymatic biosynthesis pathway of endogenous catecholamines from L-tyrosine via L-3,4-dihydroxyphenylalanine (L-DOPA), dopamine, and noradrenaline to adrenaline"
             className="w-full max-w-md h-auto object-contain"

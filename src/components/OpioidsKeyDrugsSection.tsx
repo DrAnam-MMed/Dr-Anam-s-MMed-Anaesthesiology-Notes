@@ -1,23 +1,5 @@
-import React, { useEffect, useRef } from 'react';
-import katex from 'katex';
-
-interface MathTexProps {
-  tex: string;
-}
-
-function MathTex({ tex }: MathTexProps) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: false,
-    });
-  }, [tex]);
-
-  return <span ref={ref} className="inline-block" />;
-}
+import React from 'react';
+import { MathTex } from './MathTex';
 
 export function OpioidsKeyDrugsSection() {
   return (

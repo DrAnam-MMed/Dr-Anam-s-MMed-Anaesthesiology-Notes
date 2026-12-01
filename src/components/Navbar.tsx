@@ -34,7 +34,7 @@ export function Navbar({
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full backdrop-blur-md bg-[#FFFFFF]/88 dark:bg-[#0D0804]/85 border-b border-[#D59F0F]/25 transition-colors duration-200">
+    <header className="sticky top-0 z-40 w-full bg-[#FFFFFF]/96 dark:bg-[#0D0804]/95 lg:backdrop-blur-md lg:bg-[#FFFFFF]/88 lg:dark:bg-[#0D0804]/85 border-b border-[#D59F0F]/25 transition-colors duration-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
         {/* Zone 1: Brand Lockup */}
         <a

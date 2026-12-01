@@ -1409,9 +1409,26 @@ export const ANAESTHESIOLOGY_SUBSECTIONS: AnaesthesiologySubsection[] = [
   },
 ];
 
+export interface IcuSubsection {
+  id: string;
+  number: string;
+  title: string;
+  subtitle: string;
+}
+
+export const ICU_SUBSECTIONS: IcuSubsection[] = [
+  {
+    id: 'icu-ards',
+    number: '01',
+    title: 'ARDS',
+    subtitle:
+      'Berlin definition, lung-protective ventilation, PEEP titration, prone positioning, neuromuscular blockade, and ECMO rescue',
+  },
+];
+
 export interface SearchableItem {
   id: string;
-  type: 'Note' | 'Drug' | 'Past Year' | 'Pharmacology' | 'Anaesthesiology';
+  type: 'Note' | 'Drug' | 'Past Year' | 'Pharmacology' | 'Anaesthesiology' | 'ICU';
   title: string;
   subtitle: string;
   category: string;
@@ -1419,6 +1436,7 @@ export interface SearchableItem {
   targetQuestionId?: string;
   targetPharmacologyId?: string;
   targetAnaesthesiologyId?: string;
+  targetIcuId?: string;
 }
 
 export const SEARCHABLE_INDEX: SearchableItem[] = [
@@ -1437,6 +1455,14 @@ export const SEARCHABLE_INDEX: SearchableItem[] = [
     subtitle: sub.subtitle,
     category: `Anaesthesiology · Subsection ${sub.number}`,
     targetAnaesthesiologyId: sub.id,
+  })),
+  ...ICU_SUBSECTIONS.map((sub) => ({
+    id: sub.id,
+    type: 'ICU' as const,
+    title: sub.title,
+    subtitle: sub.subtitle,
+    category: `ICU · Subsection ${sub.number}`,
+    targetIcuId: sub.id,
   })),
   ...SAMPLE_NOTES.map((n) => ({
     id: n.id,

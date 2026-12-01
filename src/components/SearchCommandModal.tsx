@@ -9,6 +9,7 @@ interface SearchCommandModalProps {
   onSelectQuestion: (questionId: string) => void;
   onSelectPharmacology: (subsectionId: string) => void;
   onSelectAnaesthesiology: (subsectionId: string) => void;
+  onSelectIcu: (subsectionId: string) => void;
 }
 
 export function SearchCommandModal({
@@ -18,6 +19,7 @@ export function SearchCommandModal({
   onSelectQuestion,
   onSelectPharmacology,
   onSelectAnaesthesiology,
+  onSelectIcu,
 }: SearchCommandModalProps) {
   const [query, setQuery] = useState('');
   const inputRef = useRef<HTMLInputElement | null>(null);
@@ -32,9 +34,11 @@ export function SearchCommandModal({
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', handleKey);
+    document.body.style.overflow = 'hidden';
     return () => {
       window.clearTimeout(timer);
       window.removeEventListener('keydown', handleKey);
+      document.body.style.overflow = '';
     };
   }, [isOpen, onClose]);
 
@@ -58,6 +62,8 @@ export function SearchCommandModal({
       onSelectPharmacology(item.targetPharmacologyId);
     } else if (item.targetAnaesthesiologyId) {
       onSelectAnaesthesiology(item.targetAnaesthesiologyId);
+    } else if (item.targetIcuId) {
+      onSelectIcu(item.targetIcuId);
     } else if (item.targetQuestionId) {
       onSelectQuestion(item.targetQuestionId);
     } else if (item.targetNoteId) {
@@ -67,18 +73,18 @@ export function SearchCommandModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-24 px-4 bg-[#0D0804]/80 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-start justify-center pt-10 sm:pt-24 px-2 sm:px-4 bg-[#0D0804]/90"
       role="dialog"
       aria-modal="true"
       aria-label="Search study notes, drugs, and past years questions"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-2xl rounded-xl border border-[#D59F0F]/40 bg-[#FFFFFF] dark:bg-[#171310] text-[#231F20] dark:text-[#FFFFFF] shadow-2xl overflow-hidden"
+        className="w-full max-w-2xl rounded-xl border border-[#D59F0F]/35 bg-[#FFFFFF] dark:bg-[#0D0804] text-[#231F20] dark:text-[#FFFFFF] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Search Input Header */}
-        <div className="flex items-center gap-3 px-5 py-4 border-b border-[#D59F0F]/20">
+        <div className="flex items-center gap-3 px-5 py-4 border-b border-[#D59F0F]/20 bg-[#F8F7F4] dark:bg-[#171310]">
           <Search className="w-4 h-4 text-[#D59F0F] shrink-0" />
           <input
             ref={inputRef}
@@ -86,20 +92,20 @@ export function SearchCommandModal({
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search study notes, Propofol, Bohr effect, or past exam questions..."
-            className="w-full bg-transparent text-sm sm:text-base text-[#231F20] dark:text-[#FFFFFF] placeholder:text-[#5C5852] dark:placeholder:text-[#A39E93] focus:outline-none"
+            className="w-full bg-transparent text-base text-[#231F20] dark:text-[#FFFFFF] placeholder:text-[#5C5852] dark:placeholder:text-[#A39E93] focus:outline-none"
           />
           <button
             type="button"
             onClick={onClose}
             aria-label="Close search modal"
-            className="w-8 h-8 rounded-md flex items-center justify-center text-[#5C5852] dark:text-[#A39E93] hover:text-[#231F20] dark:hover:text-[#FFFFFF] cursor-pointer"
+            className="w-9 h-9 rounded-lg border border-[#D59F0F]/30 flex items-center justify-center text-[#5C5852] dark:text-[#A39E93] hover:text-[#231F20] dark:hover:text-[#FFFFFF] hover:border-[#D59F0F] transition-colors cursor-pointer shrink-0"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
         {/* Results List */}
-        <div className="max-h-[60vh] overflow-y-auto divide-y divide-[#D59F0F]/15">
+        <div className="max-h-[65dvh] sm:max-h-[60vh] overflow-y-auto overscroll-contain divide-y divide-[#D59F0F]/15">
           {results.length === 0 ? (
             <div className="p-8 text-center text-sm text-[#5C5852] dark:text-[#A39E93]">
               No matching notes, drugs, or past questions for &ldquo;{query}&rdquo;.

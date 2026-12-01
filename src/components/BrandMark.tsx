@@ -30,8 +30,11 @@ export function BrandCrest({ size = 'md', className = '' }: BrandCrestProps) {
       className={`${dimensions} rounded-full overflow-hidden border border-[#D59F0F]/50 bg-[#FFFFFF] shadow-[0_0_20px_rgba(213,159,15,0.16)] shrink-0 relative ${className}`}
     >
       <img
-        src={`${import.meta.env.BASE_URL}assets/aistudio/Videoj6R2xd_a2c98d5e.png`}
+        src={`${import.meta.env.BASE_URL}assets/hero/brand-crest.webp`}
         alt="Dr. Anam Anaesthesiology Notes Logo"
+        width={80}
+        height={80}
+        decoding="async"
         referrerPolicy="no-referrer"
         onError={() => setImgError(true)}
         className="w-full h-full object-cover object-center"

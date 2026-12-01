@@ -1,25 +1,6 @@
-import React, { useEffect, useRef } from 'react';
-import katex from 'katex';
+import React from 'react';
+import { MathTex } from './MathTex';
 import { AntiarrhythmicsPyqSection } from './AntiarrhythmicsPyqSection';
-
-interface MathTexProps {
-  tex: string;
-  display?: boolean;
-}
-
-function MathTex({ tex, display = false }: MathTexProps) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: display,
-    });
-  }, [tex, display]);
-
-  return <span ref={ref} className={display ? 'block overflow-x-auto' : 'inline-block'} />;
-}
 
 export function AntiarrhythmicsContent() {
   return (
@@ -131,6 +112,8 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
             </ul>
             <figure className="mt-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
               <img
+                loading="lazy"
+                decoding="async"
                 src={`${import.meta.env.BASE_URL}assets/aistudio/1a_308cd0f2.png`}
                 alt="Ventricular cardiac action potential graph comparing Normal (solid black) versus Class Ia antiarrhythmic effect (dashed red) showing moderate Phase 0 upstroke slowing and prolonged Phase 3 repolarization and action potential duration"
                 className="w-full max-w-md h-auto object-contain"
@@ -159,6 +142,8 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
             </ul>
             <figure className="mt-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
               <img
+                loading="lazy"
+                decoding="async"
                 src={`${import.meta.env.BASE_URL}assets/aistudio/1b_a69ca2d4.png`}
                 alt="Ventricular cardiac action potential graph comparing Normal (solid black) versus Class Ib antiarrhythmic effect (dashed blue) showing accelerated Phase 3 repolarization and shortened action potential duration"
                 className="w-full max-w-md h-auto object-contain"
@@ -187,6 +172,8 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
             </ul>
             <figure className="mt-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
               <img
+                loading="lazy"
+                decoding="async"
                 src={`${import.meta.env.BASE_URL}assets/aistudio/1c_643376b4.png`}
                 alt="Ventricular cardiac action potential graph comparing Normal (solid black) versus Class Ic antiarrhythmic effect (dashed green) showing marked Phase 0 upstroke slowing with unchanged Phase 3 repolarization and action potential duration"
                 className="w-full max-w-md h-auto object-contain"
@@ -216,6 +203,8 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
           </ul>
           <figure className="mt-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
             <img
+              loading="lazy"
+              decoding="async"
               src={`${import.meta.env.BASE_URL}assets/aistudio/2_9a4e6266.png`}
               alt="Pacemaker cardiac action potential graph comparing Normal (solid black) versus beta-blockade (dashed blue) showing decreased slope of Phase 4 spontaneous diastolic depolarization and prolonged time to threshold"
               className="w-full max-w-md h-auto object-contain"
@@ -244,6 +233,8 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
           </ul>
           <figure className="mt-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
             <img
+              loading="lazy"
+              decoding="async"
               src={`${import.meta.env.BASE_URL}assets/aistudio/3_dcba7ec9.png`}
               alt="Ventricular cardiac action potential graph comparing Normal (solid black) versus Class III antiarrhythmic effect (dashed orange) showing unchanged Phase 0 upstroke and prolonged Phase 3 repolarization and action potential duration"
               className="w-full max-w-md h-auto object-contain"
@@ -272,6 +263,8 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
           </ul>
           <figure className="mt-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center">
             <img
+              loading="lazy"
+              decoding="async"
               src={`${import.meta.env.BASE_URL}assets/aistudio/4_d5c8bd6e.png`}
               alt="Pacemaker cardiac action potential graph comparing Normal (solid black) versus calcium-channel blockade (dashed blue) showing slowed Phase 0 upstroke velocity and delayed Phase 4 threshold attainment"
               className="w-full max-w-md h-auto object-contain"

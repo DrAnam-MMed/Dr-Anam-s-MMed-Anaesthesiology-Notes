@@ -27,7 +27,7 @@ export function PWAInstallButton({ variant = 'default' }: PWAInstallButtonProps)
 
   const buttonClasses =
     variant === 'hero'
-      ? 'inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[#D59F0F]/35 bg-[#0D0804]/65 backdrop-blur-sm text-xs font-semibold text-[#E5B83B] hover:border-[#D59F0F] hover:bg-[#0D0804]/85 transition-colors cursor-pointer whitespace-nowrap shrink-0'
+      ? 'inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[#D59F0F]/35 bg-[#0D0804]/85 lg:bg-[#0D0804]/65 lg:backdrop-blur-sm text-xs font-semibold text-[#E5B83B] hover:border-[#D59F0F] hover:bg-[#0D0804]/85 transition-colors cursor-pointer whitespace-nowrap shrink-0'
       : 'inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[#D59F0F]/40 bg-[#FFFFFF] dark:bg-[#231F20] text-xs font-semibold text-[#231F20] dark:text-[#FFFFFF] hover:border-[#D59F0F] hover:text-[#D59F0F] transition-colors cursor-pointer whitespace-nowrap shrink-0';
 
   const handleClick = async () => {
@@ -72,7 +72,7 @@ export function PWAInstallButton({ variant = 'default' }: PWAInstallButtonProps)
 
       {guidePlatform && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0D0804]/80 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0D0804]/90"
           role="dialog"
           aria-modal="true"
           aria-labelledby="pwa-install-title"

@@ -42,15 +42,46 @@ function padTwo(value: number): string {
   return String(value).padStart(2, '0');
 }
 
-const ExamCountdowns = React.memo(function ExamCountdowns() {
+const ExamCountdowns = React.memo(function ExamCountdowns({ paused }: { paused: boolean }) {
   const [nowMs, setNowMs] = useState<number>(() => Date.now());
 
   useEffect(() => {
-    const intervalId = window.setInterval(() => {
-      setNowMs(Date.now());
-    }, 1000);
-    return () => window.clearInterval(intervalId);
-  }, []);
+    if (paused) return;
+    setNowMs(Date.now());
+
+    let intervalId: number | undefined;
+    const startTimer = () => {
+      if (intervalId !== undefined) return;
+      intervalId = window.setInterval(() => {
+        setNowMs(Date.now());
+      }, 1000);
+    };
+    const stopTimer = () => {
+      if (intervalId !== undefined) {
+        window.clearInterval(intervalId);
+        intervalId = undefined;
+      }
+    };
+
+    const handleVisibility = () => {
+      if (document.hidden) {
+        stopTimer();
+      } else {
+        setNowMs(Date.now());
+        startTimer();
+      }
+    };
+
+    if (!document.hidden) {
+      startTimer();
+    }
+    document.addEventListener('visibilitychange', handleVisibility);
+
+    return () => {
+      stopTimer();
+      document.removeEventListener('visibilitychange', handleVisibility);
+    };
+  }, [paused]);
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-2xl mx-auto mb-8">
@@ -65,7 +96,7 @@ const ExamCountdowns = React.memo(function ExamCountdowns() {
         return (
           <div
             key={exam.id}
-            className="rounded-xl border border-[#D59F0F]/45 dark:border-[#D59F0F]/35 bg-[#FFFFFF]/85 dark:bg-[#0D0804]/75 px-5 py-4 text-center shadow-[0_8px_28px_rgba(35,31,32,0.12)] dark:shadow-[0_8px_28px_rgba(0,0,0,0.35)]"
+            className="rounded-xl border border-[#D59F0F]/45 dark:border-[#D59F0F]/35 bg-[#FFFFFF]/90 dark:bg-[#0D0804]/80 px-5 py-4 text-center shadow-[0_8px_28px_rgba(35,31,32,0.12)] dark:shadow-[0_8px_28px_rgba(0,0,0,0.35)]"
           >
             <div className="space-y-0.5 mb-3">
               <p className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
@@ -101,7 +132,12 @@ const ExamCountdowns = React.memo(function ExamCountdowns() {
   );
 });
 
-export function HeroSpotlight() {
+interface HeroSpotlightProps {
+  theme: 'dark' | 'light';
+  isModalOpen?: boolean;
+}
+
+export function HeroSpotlight({ theme, isModalOpen = false }: HeroSpotlightProps) {
   const containerRef = useRef<HTMLElement | null>(null);
   const maskRef = useRef<HTMLDivElement | null>(null);
   const rimRef = useRef<HTMLDivElement | null>(null);
@@ -109,6 +145,7 @@ export function HeroSpotlight() {
   const lightRimRef = useRef<HTMLDivElement | null>(null);
   const [imgError, setImgError] = useState(false);
   const [lightImgError, setLightImgError] = useState(false);
+  const [hasFinePointer, setHasFinePointer] = useState(false);
 
   const targetPos = useRef({ x: 0.54, y: 0.44 });
   const currentPos = useRef({ x: 0.54, y: 0.44 });
@@ -119,6 +156,15 @@ export function HeroSpotlight() {
     height: 0,
   });
   const rafRef = useRef<number>(0);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const mq = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const sync = () => setHasFinePointer(mq.matches);
+    sync();
+    mq.addEventListener('change', sync);
+    return () => mq.removeEventListener('change', sync);
+  }, []);
 
   const updateSpotlightDOM = (nx: number, ny: number) => {
     const { width, height } = rectRef.current;
@@ -145,6 +191,7 @@ export function HeroSpotlight() {
   };
 
   useEffect(() => {
+    if (!hasFinePointer) return;
     const container = containerRef.current;
     if (!container) return;
 
@@ -164,11 +211,13 @@ export function HeroSpotlight() {
       window.removeEventListener('resize', measure);
       if (rafRef.current) {
         window.cancelAnimationFrame(rafRef.current);
+        rafRef.current = 0;
       }
     };
-  }, []);
+  }, [hasFinePointer, theme]);
 
   const handlePointerMove = (e: React.PointerEvent<HTMLElement>) => {
+    if (!hasFinePointer || isModalOpen || e.pointerType !== 'mouse') return;
     const container = containerRef.current;
     if (!container) return;
     const r = container.getBoundingClientRect();
@@ -206,122 +255,141 @@ export function HeroSpotlight() {
     }
   };
 
-  const lightBgSrc = `${import.meta.env.BASE_URL}assets/aistudio/49B5D974-599F-4CB6-B664-31B88AD03F82_1_102_o_b1131cb0.jpeg`;
+  const baseUrl = import.meta.env.BASE_URL;
+  const lightBlurSrc = `${baseUrl}assets/hero/hero-light-blur.webp`;
+  const lightSharpSrc = `${baseUrl}assets/hero/hero-light.webp`;
+  const darkBgSrc = `${baseUrl}assets/hero/hero-dark.webp`;
 
   return (
     <section
       id="hero"
       ref={containerRef}
-      onPointerMove={handlePointerMove}
-      className="relative min-h-[calc(100vh-4rem)] w-full overflow-hidden bg-[#F8F7F4] dark:bg-[#0D0804] text-[#231F20] dark:text-[#FFFFFF] flex items-center justify-center transition-colors duration-200"
+      onPointerMove={hasFinePointer ? handlePointerMove : undefined}
+      className="relative min-h-[calc(100dvh-4rem)] w-full overflow-hidden bg-[#F8F7F4] dark:bg-[#0D0804] text-[#231F20] dark:text-[#FFFFFF] flex items-center justify-center transition-colors duration-200"
     >
-      {/* ================= LIGHT MODE BACKGROUND: Blurry ICU Ward + Sharp Mouse Reveal ================= */}
-      {!lightImgError ? (
+      {theme === 'light' ? (
         <>
-          {/* Base Blurred Layer */}
-          <img
-            src={lightBgSrc}
-            alt="Intensive Care Unit clinical bay"
-            referrerPolicy="no-referrer"
-            onError={() => setLightImgError(true)}
-            className="dark:hidden absolute inset-0 w-full h-full object-cover object-center scale-105 blur-[14px] select-none pointer-events-none"
-          />
+          {/* LIGHT MODE BACKGROUND: Pre-blurred lightweight ward image (zero runtime blur filter) */}
+          {!lightImgError ? (
+            <>
+              <img
+                src={lightBlurSrc}
+                alt="Intensive Care Unit clinical bay"
+                decoding="async"
+                fetchPriority="high"
+                referrerPolicy="no-referrer"
+                onError={() => setLightImgError(true)}
+                className="absolute inset-0 w-full h-full object-cover object-center scale-105 select-none pointer-events-none"
+              />
 
-          {/* Soft Airy Light Scrim over Blurred Regions */}
-          <div
-            className="dark:hidden absolute inset-0 bg-gradient-to-b from-[#FFFFFF]/55 via-[#F8F7F4]/38 to-[#FFFFFF]/65 pointer-events-none"
-            aria-hidden="true"
-          />
+              {/* Soft Airy Light Scrim */}
+              <div
+                className="absolute inset-0 bg-gradient-to-b from-[#FFFFFF]/60 via-[#F8F7F4]/40 to-[#FFFFFF]/70 pointer-events-none"
+                aria-hidden="true"
+              />
 
-          {/* Clear, Razor-Sharp Reveal Following Mouse Cursor */}
-          <div
-            ref={lightSharpRef}
-            aria-hidden="true"
-            className="dark:hidden absolute inset-0 pointer-events-none overflow-hidden"
-            style={{
-              ['--spot-x' as string]: '54%',
-              ['--spot-y' as string]: '44%',
-              WebkitMaskImage:
-                'radial-gradient(310px circle at var(--spot-x) var(--spot-y), rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.92) 48%, rgba(0, 0, 0, 0) 80%)',
-              maskImage:
-                'radial-gradient(310px circle at var(--spot-x) var(--spot-y), rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.92) 48%, rgba(0, 0, 0, 0) 80%)',
-            }}
-          >
-            <img
-              src={lightBgSrc}
-              alt=""
-              referrerPolicy="no-referrer"
-              className="w-full h-full object-cover object-center scale-105 select-none pointer-events-none"
+              {/* Interactive Sharp Reveal & Halo ONLY on desktop fine-pointer devices */}
+              {hasFinePointer && (
+                <>
+                  <div
+                    ref={lightSharpRef}
+                    aria-hidden="true"
+                    className="absolute inset-0 pointer-events-none overflow-hidden"
+                    style={{
+                      ['--spot-x' as string]: '54%',
+                      ['--spot-y' as string]: '44%',
+                      WebkitMaskImage:
+                        'radial-gradient(310px circle at var(--spot-x) var(--spot-y), rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.92) 48%, rgba(0, 0, 0, 0) 80%)',
+                      maskImage:
+                        'radial-gradient(310px circle at var(--spot-x) var(--spot-y), rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.92) 48%, rgba(0, 0, 0, 0) 80%)',
+                    }}
+                  >
+                    <img
+                      src={lightSharpSrc}
+                      alt=""
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                      className="w-full h-full object-cover object-center scale-105 select-none pointer-events-none"
+                    />
+                  </div>
+
+                  <div
+                    ref={lightRimRef}
+                    aria-hidden="true"
+                    className="absolute inset-0 pointer-events-none"
+                    style={{
+                      ['--spot-x' as string]: '54%',
+                      ['--spot-y' as string]: '44%',
+                      background:
+                        'radial-gradient(335px circle at var(--spot-x) var(--spot-y), transparent 44%, rgba(213, 159, 15, 0.14) 68%, transparent 84%)',
+                    }}
+                  />
+                </>
+              )}
+            </>
+          ) : (
+            <div
+              className="absolute inset-0 bg-gradient-to-br from-[#FFFFFF] via-[#F8F7F4] to-[#EFECE4]"
+              aria-hidden="true"
             />
-          </div>
-
-          {/* Subtle Warm Champagne Halo Around the Sharp Focus Lens */}
-          <div
-            ref={lightRimRef}
-            aria-hidden="true"
-            className="dark:hidden absolute inset-0 pointer-events-none"
-            style={{
-              ['--spot-x' as string]: '54%',
-              ['--spot-y' as string]: '44%',
-              background:
-                'radial-gradient(335px circle at var(--spot-x) var(--spot-y), transparent 44%, rgba(213, 159, 15, 0.14) 68%, transparent 84%)',
-            }}
-          />
+          )}
         </>
       ) : (
-        <div
-          className="dark:hidden absolute inset-0 bg-gradient-to-br from-[#FFFFFF] via-[#F8F7F4] to-[#EFECE4]"
-          aria-hidden="true"
-        />
+        <>
+          {/* DARK MODE BACKGROUND: Compressed 91KB WebP Operating Theatre */}
+          {!imgError ? (
+            <img
+              src={darkBgSrc}
+              alt="Anaesthesiologist monitoring the surgical field beneath operating theatre lights"
+              decoding="async"
+              fetchPriority="high"
+              referrerPolicy="no-referrer"
+              onError={() => setImgError(true)}
+              className="absolute inset-0 w-full h-full object-cover object-center select-none pointer-events-none"
+            />
+          ) : (
+            <div
+              className="absolute inset-0 bg-gradient-to-br from-[#231F20] via-[#0D0804] to-[#1A140D]"
+              aria-hidden="true"
+            />
+          )}
+
+          {/* Contrast scrim for AA legibility */}
+          <div
+            className="absolute inset-0 bg-gradient-to-b from-[#0D0804]/70 via-[#0D0804]/45 to-[#0D0804]/90 pointer-events-none"
+            aria-hidden="true"
+          />
+
+          {/* Interactive Obsidian Flashlight Mask & Halo ONLY on desktop fine-pointer devices */}
+          {hasFinePointer && (
+            <>
+              <div
+                ref={maskRef}
+                aria-hidden="true"
+                className="absolute inset-0 pointer-events-none transition-opacity duration-300"
+                style={{
+                  ['--spot-x' as string]: '54%',
+                  ['--spot-y' as string]: '44%',
+                  background:
+                    'radial-gradient(410px circle at var(--spot-x) var(--spot-y), rgba(13, 8, 4, 0.08) 0%, rgba(13, 8, 4, 0.58) 46%, rgba(13, 8, 4, 0.94) 76%)',
+                }}
+              />
+
+              <div
+                ref={rimRef}
+                aria-hidden="true"
+                className="absolute inset-0 pointer-events-none"
+                style={{
+                  ['--spot-x' as string]: '54%',
+                  ['--spot-y' as string]: '44%',
+                  background:
+                    'radial-gradient(440px circle at var(--spot-x) var(--spot-y), rgba(213, 159, 15, 0.14) 0%, rgba(213, 159, 15, 0.05) 45%, transparent 72%)',
+                }}
+              />
+            </>
+          )}
+        </>
       )}
-
-      {/* ================= DARK MODE BACKGROUND: Operating Theatre + Obsidian Flashlight ================= */}
-      {!imgError ? (
-        <img
-          src={`${import.meta.env.BASE_URL}assets/aistudio/hero_section_background_57932470.jpg`}
-          alt="Anaesthesiologist monitoring the surgical field beneath operating theatre lights"
-          referrerPolicy="no-referrer"
-          onError={() => setImgError(true)}
-          className="hidden dark:block absolute inset-0 w-full h-full object-cover object-center select-none pointer-events-none"
-        />
-      ) : (
-        <div
-          className="hidden dark:block absolute inset-0 bg-gradient-to-br from-[#231F20] via-[#0D0804] to-[#1A140D]"
-          aria-hidden="true"
-        />
-      )}
-
-      {/* Subtle warm contrast scrim so foreground typography always meets AA contrast (Dark Mode) */}
-      <div
-        className="hidden dark:block absolute inset-0 bg-gradient-to-b from-[#0D0804]/60 via-[#0D0804]/30 to-[#0D0804]/85 pointer-events-none"
-        aria-hidden="true"
-      />
-
-      {/* Interactive Obsidian Flashlight Mask Layer (Dark Mode) */}
-      <div
-        ref={maskRef}
-        aria-hidden="true"
-        className="hidden dark:block absolute inset-0 pointer-events-none transition-opacity duration-300"
-        style={{
-          ['--spot-x' as string]: '54%',
-          ['--spot-y' as string]: '44%',
-          background:
-            'radial-gradient(410px circle at var(--spot-x) var(--spot-y), rgba(13, 8, 4, 0.08) 0%, rgba(13, 8, 4, 0.58) 46%, rgba(13, 8, 4, 0.94) 76%)',
-        }}
-      />
-
-      {/* Subtle Champagne Gold Rim Halo Following the Beam (Dark Mode) */}
-      <div
-        ref={rimRef}
-        aria-hidden="true"
-        className="hidden dark:block absolute inset-0 pointer-events-none"
-        style={{
-          ['--spot-x' as string]: '54%',
-          ['--spot-y' as string]: '44%',
-          background:
-            'radial-gradient(440px circle at var(--spot-x) var(--spot-y), rgba(213, 159, 15, 0.14) 0%, rgba(213, 159, 15, 0.05) 45%, transparent 72%)',
-        }}
-      />
 
       {/* Foreground Content Layer */}
       <div className="relative z-10 max-w-4xl mx-auto px-6 py-14 sm:py-16 text-center pointer-events-none">
@@ -341,7 +409,7 @@ export function HeroSpotlight() {
           </p>
 
           {/* Centered Exam Countdowns */}
-          <ExamCountdowns />
+          <ExamCountdowns paused={isModalOpen} />
 
           <div className="flex flex-wrap items-center justify-center gap-4 pointer-events-auto">
             <div className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-lg bg-[#D59F0F] text-[#0D0804] text-sm font-semibold tracking-wide shadow-[0_8px_30px_rgba(213,159,15,0.28)] whitespace-nowrap shrink-0 select-none">
@@ -349,7 +417,7 @@ export function HeroSpotlight() {
               <span>Explore Curriculum</span>
             </div>
 
-            <div className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-lg border border-[#D59F0F] bg-[#FFFFFF]/85 dark:bg-[#0D0804]/55 text-[#231F20] dark:text-[#FFFFFF] backdrop-blur-sm text-sm font-semibold tracking-wide whitespace-nowrap shrink-0 select-none">
+            <div className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-lg border border-[#D59F0F] bg-[#FFFFFF]/92 dark:bg-[#0D0804]/80 lg:bg-[#FFFFFF]/85 lg:dark:bg-[#0D0804]/55 text-[#231F20] dark:text-[#FFFFFF] lg:backdrop-blur-sm text-sm font-semibold tracking-wide whitespace-nowrap shrink-0 select-none">
               <Mail className="w-4 h-4 text-[#9E6F00] dark:text-[#D59F0F]" />
               <span>Contact Me</span>
             </div>

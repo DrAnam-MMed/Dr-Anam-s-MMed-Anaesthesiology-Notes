@@ -1,25 +1,6 @@
-import React, { useEffect, useRef } from 'react';
-import katex from 'katex';
+import React from 'react';
+import { MathTex } from './MathTex';
 import { GlucoseRegulationPyqSection } from './GlucoseRegulationPyqSection';
-
-interface MathTexProps {
-  tex: string;
-  display?: boolean;
-}
-
-function MathTex({ tex, display = false }: MathTexProps) {
-  const ref = useRef<HTMLSpanElement | null>(null);
-
-  useEffect(() => {
-    if (!ref.current) return;
-    katex.render(tex, ref.current, {
-      throwOnError: false,
-      displayMode: display,
-    });
-  }, [tex, display]);
-
-  return <span ref={ref} className={display ? 'block overflow-x-auto' : 'inline-block'} />;
-}
 
 export function GlucoseRegulationContent() {
   return (

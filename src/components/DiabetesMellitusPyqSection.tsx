@@ -271,7 +271,7 @@ export function DiabetesMellitusPyqSection() {
         </button>
       </div>
 
-      <div className="space-y-6">
+      <div className="space-y-5">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(openIds[item.id]);
           return (
@@ -295,7 +295,7 @@ export function DiabetesMellitusPyqSection() {
                     <div className="mt-1.5">{item.questionContent}</div>
                   </li>
                   <li>
-                    <strong className="text-[#D59F0F]">Candidate Performance:</strong>{' '}
+                    <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
                     {item.performance}
                   </li>
                 </ul>
@@ -310,8 +310,8 @@ export function DiabetesMellitusPyqSection() {
                     <FileCheck2 className="w-3.5 h-3.5" />
                     <span>
                       {isOpen
-                        ? 'Hide Examiner Feedback & Master Lessons'
-                        : 'Show Examiner Feedback & Master Lessons'}
+                        ? "Hide Examiners' Report Summary & Critical Takeaways"
+                        : "Show Examiners' Report Summary & Critical Takeaways"}
                     </span>
                     <ChevronDown
                       className={`w-3.5 h-3.5 transition-transform duration-200 ${
@@ -325,7 +325,7 @@ export function DiabetesMellitusPyqSection() {
               {isOpen && (
                 <div className="px-5 sm:px-6 pb-6 pt-5 border-t border-[#D59F0F]/20 bg-[#FFFFFF] dark:bg-[#0D0804]/60 space-y-3">
                   <h6 className="font-serif text-base sm:text-lg font-semibold text-[#D59F0F]">
-                    Examiner Feedback &amp; Master Lessons:
+                    Examiners&apos; Report Summary &amp; Critical Takeaways:
                   </h6>
                   <div className="text-sm text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
                     {item.feedbackContent}
