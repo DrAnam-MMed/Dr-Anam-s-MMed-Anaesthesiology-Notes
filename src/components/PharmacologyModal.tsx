@@ -1,39 +1,131 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import {
   ChevronDown,
+  ChevronLeft,
+  ChevronRight,
   Construction,
   FlaskConical,
+  Loader2,
   PanelLeftClose,
   PanelLeftOpen,
   X,
 } from 'lucide-react';
 import { PHARMACOLOGY_SUBSECTIONS } from '../data/curriculum';
 import { PHARMACOLOGY_SECTION_TOC } from '../data/pharmacologyToc';
-import { AcidSecretionModulatorsContent } from './AcidSecretionModulatorsContent';
-import { AnticoagulantsContent } from './AnticoagulantsContent';
-import { AntidepressantsContent } from './AntidepressantsContent';
-import { AntiarrhythmicsContent } from './AntiarrhythmicsContent';
-import { AntiemeticsProkineticsContent } from './AntiemeticsProkineticsContent';
-import { AntihypertensivesContent } from './AntihypertensivesContent';
-import { AntimicrobialsContent } from './AntimicrobialsContent';
-import { AntimuscarinicsContent } from './AntimuscarinicsContent';
-import { AntiplateletsContent } from './AntiplateletsContent';
-import { AntithyroidsContent } from './AntithyroidsContent';
-import { AsthmaTreatmentContent } from './AsthmaTreatmentContent';
-import { DiureticsContent } from './DiureticsContent';
-import { GlucoseRegulationContent } from './GlucoseRegulationContent';
-import { HypnoticAgentsContent } from './HypnoticAgentsContent';
-import { InhalationalAgentsContent } from './InhalationalAgentsContent';
-import { IntravenousFluidsContent } from './IntravenousFluidsContent';
-import { LocalAnaestheticsContent } from './LocalAnaestheticsContent';
-import { MuscleRelaxantsContent } from './MuscleRelaxantsContent';
-import { NmbReversalAgentsContent } from './NmbReversalAgentsContent';
-import { NonOpioidAnalgesicsContent } from './NonOpioidAnalgesicsContent';
-import { OpioidsContent } from './OpioidsContent';
-import { PharmacodynamicsContent } from './PharmacodynamicsContent';
-import { PharmacokineticsContent } from './PharmacokineticsContent';
-import { SympathomimeticsContent } from './SympathomimeticsContent';
-import { UterotonicsContent } from './UterotonicsContent';
+
+const CONTENT_COMPONENTS: Record<string, React.LazyExoticComponent<React.ComponentType>> = {
+  'pharm-pharmacokinetics': lazy(() =>
+    import('./PharmacokineticsContent').then((m) => ({ default: m.PharmacokineticsContent }))
+  ),
+  'pharm-pharmacodynamics': lazy(() =>
+    import('./PharmacodynamicsContent').then((m) => ({ default: m.PharmacodynamicsContent }))
+  ),
+  'pharm-hypnotic-agents': lazy(() =>
+    import('./HypnoticAgentsContent').then((m) => ({ default: m.HypnoticAgentsContent }))
+  ),
+  'pharm-inhalational-agents': lazy(() =>
+    import('./InhalationalAgentsContent').then((m) => ({ default: m.InhalationalAgentsContent }))
+  ),
+  'pharm-muscle-relaxants': lazy(() =>
+    import('./MuscleRelaxantsContent').then((m) => ({ default: m.MuscleRelaxantsContent }))
+  ),
+  'pharm-nmb-reversal-agents': lazy(() =>
+    import('./NmbReversalAgentsContent').then((m) => ({ default: m.NmbReversalAgentsContent }))
+  ),
+  'pharm-local-anaesthetics': lazy(() =>
+    import('./LocalAnaestheticsContent').then((m) => ({ default: m.LocalAnaestheticsContent }))
+  ),
+  'pharm-opioids': lazy(() =>
+    import('./OpioidsContent').then((m) => ({ default: m.OpioidsContent }))
+  ),
+  'pharm-non-opioid-analgesics': lazy(() =>
+    import('./NonOpioidAnalgesicsContent').then((m) => ({
+      default: m.NonOpioidAnalgesicsContent,
+    }))
+  ),
+  'pharm-sympathomimetics': lazy(() =>
+    import('./SympathomimeticsContent').then((m) => ({ default: m.SympathomimeticsContent }))
+  ),
+  'pharm-antihypertensives': lazy(() =>
+    import('./AntihypertensivesContent').then((m) => ({ default: m.AntihypertensivesContent }))
+  ),
+  'pharm-anticoagulants-antiplatelets': lazy(() =>
+    import('./AnticoagulantsContent').then((m) => ({ default: m.AnticoagulantsContent }))
+  ),
+  'pharm-antiplatelets': lazy(() =>
+    import('./AntiplateletsContent').then((m) => ({ default: m.AntiplateletsContent }))
+  ),
+  'pharm-glucose-regulation': lazy(() =>
+    import('./GlucoseRegulationContent').then((m) => ({ default: m.GlucoseRegulationContent }))
+  ),
+  'pharm-antidepressants': lazy(() =>
+    import('./AntidepressantsContent').then((m) => ({ default: m.AntidepressantsContent }))
+  ),
+  'pharm-antiemetics-prokinetics': lazy(() =>
+    import('./AntiemeticsProkineticsContent').then((m) => ({
+      default: m.AntiemeticsProkineticsContent,
+    }))
+  ),
+  'pharm-acid-secretion-modulators': lazy(() =>
+    import('./AcidSecretionModulatorsContent').then((m) => ({
+      default: m.AcidSecretionModulatorsContent,
+    }))
+  ),
+  'pharm-asthma-treatment': lazy(() =>
+    import('./AsthmaTreatmentContent').then((m) => ({ default: m.AsthmaTreatmentContent }))
+  ),
+  'pharm-diuretics': lazy(() =>
+    import('./DiureticsContent').then((m) => ({ default: m.DiureticsContent }))
+  ),
+  'pharm-antithyroids': lazy(() =>
+    import('./AntithyroidsContent').then((m) => ({ default: m.AntithyroidsContent }))
+  ),
+  'pharm-antiarrhythmics': lazy(() =>
+    import('./AntiarrhythmicsContent').then((m) => ({ default: m.AntiarrhythmicsContent }))
+  ),
+  'pharm-intravenous-fluids': lazy(() =>
+    import('./IntravenousFluidsContent').then((m) => ({ default: m.IntravenousFluidsContent }))
+  ),
+  'pharm-antimuscarinics': lazy(() =>
+    import('./AntimuscarinicsContent').then((m) => ({ default: m.AntimuscarinicsContent }))
+  ),
+  'pharm-uterotonics': lazy(() =>
+    import('./UterotonicsContent').then((m) => ({ default: m.UterotonicsContent }))
+  ),
+  'pharm-antimicrobials': lazy(() =>
+    import('./AntimicrobialsContent').then((m) => ({ default: m.AntimicrobialsContent }))
+  ),
+};
+
+function SubsectionLoadingFallback() {
+  return (
+    <div className="py-20 flex flex-col items-center justify-center gap-3 text-center">
+      <Loader2 className="w-7 h-7 text-[#D59F0F] animate-spin" />
+      <p className="text-sm text-[#5C5852] dark:text-[#A39E93]">Loading subsection notes...</p>
+    </div>
+  );
+}
+
+function SectionScroller({
+  targetSecId,
+  sectionRef,
+  onDone,
+}: {
+  targetSecId: string | null;
+  sectionRef: React.RefObject<HTMLElement | null>;
+  onDone: () => void;
+}) {
+  useEffect(() => {
+    if (!targetSecId) return;
+    const el = sectionRef.current?.querySelector<HTMLElement>(`#${CSS.escape(targetSecId)}`);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    onDone();
+  }, [targetSecId, sectionRef, onDone]);
+
+  return null;
+}
 
 interface PharmacologyModalProps {
   isOpen: boolean;
@@ -56,8 +148,10 @@ export function PharmacologyModal({
     initialSubsectionId ? { [initialSubsectionId]: true } : {}
   );
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [pendingSectionId, setPendingSectionId] = useState<string | null>(null);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
-  const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
+  const activeSectionRef = useRef<HTMLElement | null>(null);
+  const scrollRafRef = useRef<number>(0);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -65,13 +159,11 @@ export function PharmacologyModal({
     setActiveId(targetId);
     setActiveSectionId(PHARMACOLOGY_SECTION_TOC[targetId]?.[0]?.id ?? null);
     setExpandedSubIds(initialSubsectionId ? { [initialSubsectionId]: true } : {});
+    setPendingSectionId(null);
 
-    const timer = window.setTimeout(() => {
-      const targetEl = sectionRefs.current[targetId];
-      if (targetEl) {
-        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    }, 60);
+    if (scrollContainerRef.current) {
+      scrollContainerRef.current.scrollTop = 0;
+    }
 
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
@@ -80,81 +172,100 @@ export function PharmacologyModal({
     document.body.style.overflow = 'hidden';
 
     return () => {
-      window.clearTimeout(timer);
       window.removeEventListener('keydown', onKeyDown);
       document.body.style.overflow = '';
     };
   }, [isOpen, initialSubsectionId, onClose]);
+
+  useEffect(() => {
+    return () => {
+      if (scrollRafRef.current) {
+        window.cancelAnimationFrame(scrollRafRef.current);
+      }
+    };
+  }, []);
 
   const handleToggleSubsectionDropdown = (id: string) => {
     setExpandedSubIds((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
   const handleSelectSubsection = (id: string) => {
+    const isSame = activeId === id;
     setActiveId(id);
     setActiveSectionId(PHARMACOLOGY_SECTION_TOC[id]?.[0]?.id ?? null);
     setExpandedSubIds((prev) => ({
       ...prev,
-      [id]: activeId === id ? !prev[id] : true,
+      [id]: isSame ? !prev[id] : true,
     }));
-    const el = sectionRefs.current[id];
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    setPendingSectionId(null);
+    if (!isSame && scrollContainerRef.current) {
+      scrollContainerRef.current.scrollTop = 0;
+    } else if (isSame && scrollContainerRef.current) {
+      scrollContainerRef.current.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
 
   const handleSelectSection = (subId: string, secId: string) => {
+    const isSame = activeId === subId;
     setActiveId(subId);
     setActiveSectionId(secId);
     setExpandedSubIds((prev) => ({ ...prev, [subId]: true }));
-    const parentEl = sectionRefs.current[subId];
-    const targetEl = parentEl?.querySelector<HTMLElement>(`#${secId}`);
-    if (targetEl) {
-      targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    } else if (parentEl) {
-      parentEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+    if (isSame) {
+      const targetEl = activeSectionRef.current?.querySelector<HTMLElement>(
+        `#${CSS.escape(secId)}`
+      );
+      if (targetEl) {
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    } else {
+      if (scrollContainerRef.current) {
+        scrollContainerRef.current.scrollTop = 0;
+      }
+      setPendingSectionId(secId);
     }
   };
 
   const handleScroll = () => {
-    const container = scrollContainerRef.current;
-    if (!container) return;
-    const containerTop = container.getBoundingClientRect().top;
+    if (scrollRafRef.current) return;
+    scrollRafRef.current = window.requestAnimationFrame(() => {
+      scrollRafRef.current = 0;
+      const container = scrollContainerRef.current;
+      const activeParentEl = activeSectionRef.current;
+      const tocItems = PHARMACOLOGY_SECTION_TOC[activeId];
+      if (!container || !activeParentEl || !tocItems || tocItems.length === 0) return;
 
-    let currentId = PHARMACOLOGY_SUBSECTIONS[0].id;
-    for (const sub of PHARMACOLOGY_SUBSECTIONS) {
-      const el = sectionRefs.current[sub.id];
-      if (!el) continue;
-      const offset = el.getBoundingClientRect().top - containerTop;
-      if (offset <= 120) {
-        currentId = sub.id;
-      }
-    }
-    setActiveId(currentId);
-
-    const activeParentEl = sectionRefs.current[currentId];
-    const tocItems = PHARMACOLOGY_SECTION_TOC[currentId];
-    if (activeParentEl && tocItems && tocItems.length > 0) {
+      const containerTop = container.getBoundingClientRect().top;
       let currentSecId: string | null = tocItems[0].id;
       for (const item of tocItems) {
-        const secEl = activeParentEl.querySelector<HTMLElement>(`#${item.id}`);
+        const secEl = activeParentEl.querySelector<HTMLElement>(`#${CSS.escape(item.id)}`);
         if (!secEl) continue;
         const offset = secEl.getBoundingClientRect().top - containerTop;
         if (offset <= 140) {
           currentSecId = item.id;
         }
       }
-      setActiveSectionId(currentSecId);
-    } else {
-      setActiveSectionId(null);
-    }
+      setActiveSectionId((prev) => (prev === currentSecId ? prev : currentSecId));
+    });
   };
 
   if (!isOpen) return null;
 
+  const activeIndex = Math.max(
+    0,
+    PHARMACOLOGY_SUBSECTIONS.findIndex((s) => s.id === activeId)
+  );
+  const activeSub = PHARMACOLOGY_SUBSECTIONS[activeIndex] ?? PHARMACOLOGY_SUBSECTIONS[0];
+  const prevSub = activeIndex > 0 ? PHARMACOLOGY_SUBSECTIONS[activeIndex - 1] : null;
+  const nextSub =
+    activeIndex < PHARMACOLOGY_SUBSECTIONS.length - 1
+      ? PHARMACOLOGY_SUBSECTIONS[activeIndex + 1]
+      : null;
+  const ActiveContent = CONTENT_COMPONENTS[activeSub.id];
+
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-6 bg-[#0D0804]/85 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-6 bg-[#0D0804]/90"
       role="dialog"
       aria-modal="true"
       aria-labelledby="pharmacology-modal-title"
@@ -193,7 +304,7 @@ export function PharmacologyModal({
           </button>
         </div>
 
-        {/* Body: Collapsible Subsection Index + Scrollable Full Notes Stream */}
+        {/* Body: Collapsible Subsection Index + Active Subsection Notes */}
         <div className="flex-1 min-h-0 flex flex-col lg:flex-row">
           {/* Collapsible List of Subsections */}
           <aside
@@ -225,8 +336,7 @@ export function PharmacologyModal({
                     Subsections
                   </span>
                   <span className="text-xs text-[#5C5852] dark:text-[#A39E93] truncate">
-                    · {PHARMACOLOGY_SUBSECTIONS.find((s) => s.id === activeId)?.number}{' '}
-                    {PHARMACOLOGY_SUBSECTIONS.find((s) => s.id === activeId)?.title}
+                    · {activeSub.number} {activeSub.title}
                   </span>
                 </button>
               )}
@@ -346,106 +456,104 @@ export function PharmacologyModal({
             )}
           </aside>
 
-          {/* Scrollable Subsection Content Stream */}
+          {/* Active Subsection Notes Pane */}
           <div
             ref={scrollContainerRef}
             onScroll={handleScroll}
-            className="flex-1 overflow-y-auto px-5 sm:px-10 py-8 space-y-14 scroll-smooth"
+            className="flex-1 overflow-y-auto px-5 sm:px-10 py-8"
           >
-            {PHARMACOLOGY_SUBSECTIONS.map((sub) => (
-              <section
-                key={sub.id}
-                id={sub.id}
-                ref={(el) => {
-                  sectionRefs.current[sub.id] = el;
-                }}
-                className={`scroll-mt-6 pb-12 border-b border-[#D59F0F]/20 last:border-b-0 last:pb-4 ${
-                  sidebarCollapsed ? 'max-w-5xl mx-auto' : 'max-w-4xl mx-auto'
-                }`}
-              >
-                {sub.id === 'pharm-pharmacokinetics' ? (
-                  <PharmacokineticsContent />
-                ) : sub.id === 'pharm-pharmacodynamics' ? (
-                  <PharmacodynamicsContent />
-                ) : sub.id === 'pharm-hypnotic-agents' ? (
-                  <HypnoticAgentsContent />
-                ) : sub.id === 'pharm-inhalational-agents' ? (
-                  <InhalationalAgentsContent />
-                ) : sub.id === 'pharm-muscle-relaxants' ? (
-                  <MuscleRelaxantsContent />
-                ) : sub.id === 'pharm-nmb-reversal-agents' ? (
-                  <NmbReversalAgentsContent />
-                ) : sub.id === 'pharm-local-anaesthetics' ? (
-                  <LocalAnaestheticsContent />
-                ) : sub.id === 'pharm-opioids' ? (
-                  <OpioidsContent />
-                ) : sub.id === 'pharm-non-opioid-analgesics' ? (
-                  <NonOpioidAnalgesicsContent />
-                ) : sub.id === 'pharm-sympathomimetics' ? (
-                  <SympathomimeticsContent />
-                ) : sub.id === 'pharm-antihypertensives' ? (
-                  <AntihypertensivesContent />
-                ) : sub.id === 'pharm-anticoagulants-antiplatelets' ? (
-                  <AnticoagulantsContent />
-                ) : sub.id === 'pharm-antiplatelets' ? (
-                  <AntiplateletsContent />
-                ) : sub.id === 'pharm-glucose-regulation' ? (
-                  <GlucoseRegulationContent />
-                ) : sub.id === 'pharm-antidepressants' ? (
-                  <AntidepressantsContent />
-                ) : sub.id === 'pharm-antiemetics-prokinetics' ? (
-                  <AntiemeticsProkineticsContent />
-                ) : sub.id === 'pharm-acid-secretion-modulators' ? (
-                  <AcidSecretionModulatorsContent />
-                ) : sub.id === 'pharm-asthma-treatment' ? (
-                  <AsthmaTreatmentContent />
-                ) : sub.id === 'pharm-diuretics' ? (
-                  <DiureticsContent />
-                ) : sub.id === 'pharm-antithyroids' ? (
-                  <AntithyroidsContent />
-                ) : sub.id === 'pharm-antiarrhythmics' ? (
-                  <AntiarrhythmicsContent />
-                ) : sub.id === 'pharm-intravenous-fluids' ? (
-                  <IntravenousFluidsContent />
-                ) : sub.id === 'pharm-antimuscarinics' ? (
-                  <AntimuscarinicsContent />
-                ) : sub.id === 'pharm-uterotonics' ? (
-                  <UterotonicsContent />
-                ) : sub.id === 'pharm-antimicrobials' ? (
-                  <AntimicrobialsContent />
-                ) : (
-                  <div className="space-y-8">
-                    <header className="space-y-2 border-b border-[#D59F0F]/25 pb-6">
-                      <div className="flex items-center gap-2 text-xs text-[#5C5852] dark:text-[#A39E93]">
-                        <span className="font-mono tabular-nums font-semibold text-[#D59F0F]">
-                          Subsection {sub.number}
-                        </span>
-                        <span aria-hidden="true">·</span>
-                        <span>Pharmacology · Master of Medicine (Anaesthesiology)</span>
-                      </div>
-                      <h3 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#231F20] dark:text-[#FFFFFF]">
-                        {sub.title}
-                      </h3>
-                      <p className="text-sm sm:text-base text-[#5C5852] dark:text-[#A39E93]">
-                        {sub.subtitle}
-                      </p>
-                    </header>
+            <section
+              key={activeSub.id}
+              id={activeSub.id}
+              ref={activeSectionRef}
+              className={`scroll-mt-6 pb-8 ${
+                sidebarCollapsed ? 'max-w-5xl mx-auto' : 'max-w-4xl mx-auto'
+              }`}
+            >
+              {ActiveContent ? (
+                <Suspense fallback={<SubsectionLoadingFallback />}>
+                  <ActiveContent />
+                  <SectionScroller
+                    targetSecId={pendingSectionId}
+                    sectionRef={activeSectionRef}
+                    onDone={() => setPendingSectionId(null)}
+                  />
+                </Suspense>
+              ) : (
+                <div className="space-y-8">
+                  <header className="space-y-2 border-b border-[#D59F0F]/25 pb-6">
+                    <div className="flex items-center gap-2 text-xs text-[#5C5852] dark:text-[#A39E93]">
+                      <span className="font-mono tabular-nums font-semibold text-[#D59F0F]">
+                        Subsection {activeSub.number}
+                      </span>
+                      <span aria-hidden="true">·</span>
+                      <span>Pharmacology · Master of Medicine (Anaesthesiology)</span>
+                    </div>
+                    <h3 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#231F20] dark:text-[#FFFFFF]">
+                      {activeSub.title}
+                    </h3>
+                    <p className="text-sm sm:text-base text-[#5C5852] dark:text-[#A39E93]">
+                      {activeSub.subtitle}
+                    </p>
+                  </header>
 
-                    <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] py-12 px-6 flex flex-col items-center justify-center text-center">
-                      <div className="w-16 h-16 rounded-full border border-[#D59F0F]/45 bg-[#FFFFFF] dark:bg-[#231F20] shadow-[0_0_24px_rgba(213,159,15,0.14)] flex items-center justify-center mb-5">
-                        <Construction className="w-7 h-7 text-[#D59F0F]" strokeWidth={1.6} />
-                      </div>
-                      <h4 className="font-serif text-xl sm:text-2xl font-semibold text-[#231F20] dark:text-[#FFFFFF] mb-2">
-                        Under construction
-                      </h4>
-                      <p className="text-sm text-[#5C5852] dark:text-[#A39E93] max-w-md leading-relaxed">
-                        Notes for {sub.title} are currently being prepared for Master of Medicine trainees.
+                  <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] py-12 px-6 flex flex-col items-center justify-center text-center">
+                    <div className="w-16 h-16 rounded-full border border-[#D59F0F]/45 bg-[#FFFFFF] dark:bg-[#231F20] shadow-[0_0_24px_rgba(213,159,15,0.14)] flex items-center justify-center mb-5">
+                      <Construction className="w-7 h-7 text-[#D59F0F]" strokeWidth={1.6} />
+                    </div>
+                    <h4 className="font-serif text-xl sm:text-2xl font-semibold text-[#231F20] dark:text-[#FFFFFF] mb-2">
+                      Under construction
+                    </h4>
+                    <p className="text-sm text-[#5C5852] dark:text-[#A39E93] max-w-md leading-relaxed">
+                      Notes for {activeSub.title} are currently being prepared for Master of Medicine trainees.
+                    </p>
+                  </div>
+                </div>
+              )}
+
+              {/* Previous / Next Subsection Navigation */}
+              <div className="mt-12 pt-6 border-t border-[#D59F0F]/25 flex flex-wrap items-center justify-between gap-3">
+                {prevSub ? (
+                  <button
+                    type="button"
+                    onClick={() => handleSelectSubsection(prevSub.id)}
+                    className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-left hover:border-[#D59F0F] transition-colors cursor-pointer"
+                  >
+                    <ChevronLeft className="w-4 h-4 text-[#D59F0F] shrink-0" />
+                    <div>
+                      <p className="text-[11px] uppercase tracking-wider text-[#5C5852] dark:text-[#A39E93]">
+                        Previous
+                      </p>
+                      <p className="text-sm font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                        {prevSub.number} {prevSub.title}
                       </p>
                     </div>
-                  </div>
+                  </button>
+                ) : (
+                  <div />
                 )}
-              </section>
-            ))}
+
+                {nextSub ? (
+                  <button
+                    type="button"
+                    onClick={() => handleSelectSubsection(nextSub.id)}
+                    className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-right hover:border-[#D59F0F] transition-colors cursor-pointer ml-auto"
+                  >
+                    <div>
+                      <p className="text-[11px] uppercase tracking-wider text-[#5C5852] dark:text-[#A39E93]">
+                        Next
+                      </p>
+                      <p className="text-sm font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                        {nextSub.number} {nextSub.title}
+                      </p>
+                    </div>
+                    <ChevronRight className="w-4 h-4 text-[#D59F0F] shrink-0" />
+                  </button>
+                ) : (
+                  <div />
+                )}
+              </div>
+            </section>
           </div>
         </div>
       </div>

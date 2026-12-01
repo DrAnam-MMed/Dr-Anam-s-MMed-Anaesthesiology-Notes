@@ -42,21 +42,8 @@ function padTwo(value: number): string {
   return String(value).padStart(2, '0');
 }
 
-export function HeroSpotlight() {
+const ExamCountdowns = React.memo(function ExamCountdowns() {
   const [nowMs, setNowMs] = useState<number>(() => Date.now());
-  const containerRef = useRef<HTMLElement | null>(null);
-  const maskRef = useRef<HTMLDivElement | null>(null);
-  const rimRef = useRef<HTMLDivElement | null>(null);
-  const lightSharpRef = useRef<HTMLDivElement | null>(null);
-  const lightRimRef = useRef<HTMLDivElement | null>(null);
-  const [imgError, setImgError] = useState(false);
-  const [lightImgError, setLightImgError] = useState(false);
-
-  // Smooth spring/lerp cursor coordinates
-  const targetPos = useRef({ x: 0.54, y: 0.44 });
-  const currentPos = useRef({ x: 0.54, y: 0.44 });
-  const hasPointerInteracted = useRef(false);
-  const lastInteractionTime = useRef(0);
 
   useEffect(() => {
     const intervalId = window.setInterval(() => {
@@ -65,69 +52,158 @@ export function HeroSpotlight() {
     return () => window.clearInterval(intervalId);
   }, []);
 
+  return (
+    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-2xl mx-auto mb-8">
+      {EXAM_TARGETS.map((exam) => {
+        const parts = getCountdownParts(exam.targetMs, nowMs);
+        const units = [
+          { label: 'Days', value: String(parts.days) },
+          { label: 'Hours', value: padTwo(parts.hours) },
+          { label: 'Mins', value: padTwo(parts.minutes) },
+          { label: 'Secs', value: padTwo(parts.seconds) },
+        ];
+        return (
+          <div
+            key={exam.id}
+            className="rounded-xl border border-[#D59F0F]/45 dark:border-[#D59F0F]/35 bg-[#FFFFFF]/85 dark:bg-[#0D0804]/75 px-5 py-4 text-center shadow-[0_8px_28px_rgba(35,31,32,0.12)] dark:shadow-[0_8px_28px_rgba(0,0,0,0.35)]"
+          >
+            <div className="space-y-0.5 mb-3">
+              <p className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                {exam.label}
+              </p>
+              <p className="text-xs font-medium text-[#9E6F00] dark:text-[#E5B83B] tracking-wide">
+                {exam.dateText}
+              </p>
+            </div>
+
+            {parts.completed ? (
+              <p className="font-mono tabular-nums text-sm font-semibold text-[#9E6F00] dark:text-[#E5B83B] py-2">
+                Examination Underway
+              </p>
+            ) : (
+              <div className="grid grid-cols-4 gap-2 pt-2 border-t border-[#D59F0F]/25 dark:border-[#D59F0F]/20">
+                {units.map((unit) => (
+                  <div key={unit.label} className="flex flex-col items-center">
+                    <span className="font-mono tabular-nums text-xl sm:text-2xl font-semibold text-[#231F20] dark:text-[#FFFFFF] leading-tight">
+                      {unit.value}
+                    </span>
+                    <span className="text-[11px] text-[#5C5852] dark:text-[#A39E93] mt-0.5">
+                      {unit.label}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+});
+
+export function HeroSpotlight() {
+  const containerRef = useRef<HTMLElement | null>(null);
+  const maskRef = useRef<HTMLDivElement | null>(null);
+  const rimRef = useRef<HTMLDivElement | null>(null);
+  const lightSharpRef = useRef<HTMLDivElement | null>(null);
+  const lightRimRef = useRef<HTMLDivElement | null>(null);
+  const [imgError, setImgError] = useState(false);
+  const [lightImgError, setLightImgError] = useState(false);
+
+  const targetPos = useRef({ x: 0.54, y: 0.44 });
+  const currentPos = useRef({ x: 0.54, y: 0.44 });
+  const rectRef = useRef<{ left: number; top: number; width: number; height: number }>({
+    left: 0,
+    top: 0,
+    width: 0,
+    height: 0,
+  });
+  const rafRef = useRef<number>(0);
+
+  const updateSpotlightDOM = (nx: number, ny: number) => {
+    const { width, height } = rectRef.current;
+    if (width === 0 || height === 0) return;
+    const px = `${(nx * width).toFixed(1)}px`;
+    const py = `${(ny * height).toFixed(1)}px`;
+
+    if (maskRef.current) {
+      maskRef.current.style.setProperty('--spot-x', px);
+      maskRef.current.style.setProperty('--spot-y', py);
+    }
+    if (rimRef.current) {
+      rimRef.current.style.setProperty('--spot-x', px);
+      rimRef.current.style.setProperty('--spot-y', py);
+    }
+    if (lightSharpRef.current) {
+      lightSharpRef.current.style.setProperty('--spot-x', px);
+      lightSharpRef.current.style.setProperty('--spot-y', py);
+    }
+    if (lightRimRef.current) {
+      lightRimRef.current.style.setProperty('--spot-x', px);
+      lightRimRef.current.style.setProperty('--spot-y', py);
+    }
+  };
+
   useEffect(() => {
-    const prefersReducedMotion =
-      typeof window !== 'undefined' &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const container = containerRef.current;
+    if (!container) return;
 
-    let rafId = 0;
-
-    const updateSpotlightDOM = (nx: number, ny: number) => {
-      const container = containerRef.current;
-      if (!container) return;
-      const rect = container.getBoundingClientRect();
-      const px = nx * rect.width;
-      const py = ny * rect.height;
-
-      if (maskRef.current) {
-        maskRef.current.style.setProperty('--spot-x', `${px.toFixed(1)}px`);
-        maskRef.current.style.setProperty('--spot-y', `${py.toFixed(1)}px`);
-      }
-      if (rimRef.current) {
-        rimRef.current.style.setProperty('--spot-x', `${px.toFixed(1)}px`);
-        rimRef.current.style.setProperty('--spot-y', `${py.toFixed(1)}px`);
-      }
-      if (lightSharpRef.current) {
-        lightSharpRef.current.style.setProperty('--spot-x', `${px.toFixed(1)}px`);
-        lightSharpRef.current.style.setProperty('--spot-y', `${py.toFixed(1)}px`);
-      }
-      if (lightRimRef.current) {
-        lightRimRef.current.style.setProperty('--spot-x', `${px.toFixed(1)}px`);
-        lightRimRef.current.style.setProperty('--spot-y', `${py.toFixed(1)}px`);
-      }
-    };
-
-    const tick = (time: number) => {
-      // Gentle ambient drift when idle or on mobile touch devices without active hover
-      const idleDuration = time - lastInteractionTime.current;
-      if (!prefersReducedMotion && (!hasPointerInteracted.current || idleDuration > 4500)) {
-        const t = time * 0.00045;
-        targetPos.current.x = 0.52 + Math.sin(t) * 0.14;
-        targetPos.current.y = 0.44 + Math.cos(t * 0.78) * 0.1;
-      }
-
-      const ease = prefersReducedMotion ? 1 : 0.095;
-      currentPos.current.x += (targetPos.current.x - currentPos.current.x) * ease;
-      currentPos.current.y += (targetPos.current.y - currentPos.current.y) * ease;
-
+    const measure = () => {
+      const r = container.getBoundingClientRect();
+      rectRef.current = { left: r.left, top: r.top, width: r.width, height: r.height };
       updateSpotlightDOM(currentPos.current.x, currentPos.current.y);
-      rafId = window.requestAnimationFrame(tick);
     };
 
-    rafId = window.requestAnimationFrame(tick);
-    return () => window.cancelAnimationFrame(rafId);
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(container);
+    window.addEventListener('resize', measure, { passive: true });
+
+    return () => {
+      ro.disconnect();
+      window.removeEventListener('resize', measure);
+      if (rafRef.current) {
+        window.cancelAnimationFrame(rafRef.current);
+      }
+    };
   }, []);
 
   const handlePointerMove = (e: React.PointerEvent<HTMLElement>) => {
     const container = containerRef.current;
     if (!container) return;
-    const rect = container.getBoundingClientRect();
-    if (rect.width === 0 || rect.height === 0) return;
+    const r = container.getBoundingClientRect();
+    rectRef.current = { left: r.left, top: r.top, width: r.width, height: r.height };
+    if (r.width === 0 || r.height === 0) return;
 
-    hasPointerInteracted.current = true;
-    lastInteractionTime.current = performance.now();
-    targetPos.current.x = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
-    targetPos.current.y = Math.min(1, Math.max(0, (e.clientY - rect.top) / rect.height));
+    targetPos.current.x = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+    targetPos.current.y = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height));
+
+    if (!rafRef.current) {
+      const prefersReducedMotion =
+        typeof window !== 'undefined' &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      const step = () => {
+        const dx = targetPos.current.x - currentPos.current.x;
+        const dy = targetPos.current.y - currentPos.current.y;
+        const ease = prefersReducedMotion ? 1 : 0.14;
+
+        currentPos.current.x += dx * ease;
+        currentPos.current.y += dy * ease;
+        updateSpotlightDOM(currentPos.current.x, currentPos.current.y);
+
+        if (Math.abs(dx) > 0.0008 || Math.abs(dy) > 0.0008) {
+          rafRef.current = window.requestAnimationFrame(step);
+        } else {
+          currentPos.current.x = targetPos.current.x;
+          currentPos.current.y = targetPos.current.y;
+          updateSpotlightDOM(currentPos.current.x, currentPos.current.y);
+          rafRef.current = 0;
+        }
+      };
+
+      rafRef.current = window.requestAnimationFrame(step);
+    }
   };
 
   const lightBgSrc = `${import.meta.env.BASE_URL}assets/aistudio/49B5D974-599F-4CB6-B664-31B88AD03F82_1_102_o_b1131cb0.jpeg`;
@@ -265,51 +341,7 @@ export function HeroSpotlight() {
           </p>
 
           {/* Centered Exam Countdowns */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-2xl mx-auto mb-8">
-            {EXAM_TARGETS.map((exam) => {
-              const parts = getCountdownParts(exam.targetMs, nowMs);
-              const units = [
-                { label: 'Days', value: String(parts.days) },
-                { label: 'Hours', value: padTwo(parts.hours) },
-                { label: 'Mins', value: padTwo(parts.minutes) },
-                { label: 'Secs', value: padTwo(parts.seconds) },
-              ];
-              return (
-                <div
-                  key={exam.id}
-                  className="rounded-xl border border-[#D59F0F]/45 dark:border-[#D59F0F]/35 bg-[#FFFFFF]/82 dark:bg-[#0D0804]/70 backdrop-blur-md px-5 py-4 text-center shadow-[0_8px_28px_rgba(35,31,32,0.12)] dark:shadow-[0_8px_28px_rgba(0,0,0,0.35)]"
-                >
-                  <div className="space-y-0.5 mb-3">
-                    <p className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
-                      {exam.label}
-                    </p>
-                    <p className="text-xs font-medium text-[#9E6F00] dark:text-[#E5B83B] tracking-wide">
-                      {exam.dateText}
-                    </p>
-                  </div>
-
-                  {parts.completed ? (
-                    <p className="font-mono tabular-nums text-sm font-semibold text-[#9E6F00] dark:text-[#E5B83B] py-2">
-                      Examination Underway
-                    </p>
-                  ) : (
-                    <div className="grid grid-cols-4 gap-2 pt-2 border-t border-[#D59F0F]/25 dark:border-[#D59F0F]/20">
-                      {units.map((unit) => (
-                        <div key={unit.label} className="flex flex-col items-center">
-                          <span className="font-mono tabular-nums text-xl sm:text-2xl font-semibold text-[#231F20] dark:text-[#FFFFFF] leading-tight">
-                            {unit.value}
-                          </span>
-                          <span className="text-[11px] text-[#5C5852] dark:text-[#A39E93] mt-0.5">
-                            {unit.label}
-                          </span>
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
+          <ExamCountdowns />
 
           <div className="flex flex-wrap items-center justify-center gap-4 pointer-events-auto">
             <div className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-lg bg-[#D59F0F] text-[#0D0804] text-sm font-semibold tracking-wide shadow-[0_8px_30px_rgba(213,159,15,0.28)] whitespace-nowrap shrink-0 select-none">

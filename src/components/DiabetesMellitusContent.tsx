@@ -41,82 +41,8 @@ export function DiabetesMellitusContent() {
       {/* SECTION 1 */}
       <section id="dm-sec-1" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          1. Pathophysiological &amp; Multisystem Issues
+          1. Issues
         </h4>
-
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
-          <table className="w-full text-left border-collapse text-sm">
-            <thead>
-              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
-                <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-1/5">
-                  System / Component
-                </th>
-                <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[40%]">
-                  Pathophysiological Mechanism
-                </th>
-                <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[40%]">
-                  Perioperative Clinical Implication
-                </th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15">
-              <tr>
-                <td className="p-3.5 font-semibold align-top">Cardiovascular</td>
-                <td className="p-3.5 align-top">
-                  Accelerated macrovascular atherosclerosis; microangiopathy; autonomic denervation.
-                </td>
-                <td className="p-3.5 align-top">
-                  2–4&times; higher CAD risk; silent myocardial ischaemia; independent RCRI predictor; early diastolic failure.
-                </td>
-              </tr>
-              <tr>
-                <td className="p-3.5 font-semibold align-top">Autonomic Nervous System (ANS)</td>
-                <td className="p-3.5 align-top">
-                  Cardiovascular Autonomic Neuropathy (CAN); degeneration of unmyelinated fibers.
-                </td>
-                <td className="p-3.5 align-top">
-                  Profound post-induction vasoplegia; blunted response to ephedrine/atropine; impaired thermoregulation.
-                </td>
-              </tr>
-              <tr>
-                <td className="p-3.5 font-semibold align-top">Airway &amp; Musculoskeletal</td>
-                <td className="p-3.5 align-top">
-                  Non-enzymatic glycosylation of collagen; abnormal intermolecular cross-linking.
-                </td>
-                <td className="p-3.5 align-top">
-                  &ldquo;Stiff Joint Syndrome&rdquo; (cheiroarthropathy); restricted atlanto-occipital/TMJ extension; difficult laryngoscopy.
-                </td>
-              </tr>
-              <tr>
-                <td className="p-3.5 font-semibold align-top">Gastrointestinal</td>
-                <td className="p-3.5 align-top">
-                  Visceral autonomic neuropathy affecting vagal motor supply to the stomach.
-                </td>
-                <td className="p-3.5 align-top">
-                  Gastroparesis diabeticorum; gastric stasis; unreliable fasting; pulmonary aspiration risk.
-                </td>
-              </tr>
-              <tr>
-                <td className="p-3.5 font-semibold align-top">Renal</td>
-                <td className="p-3.5 align-top">
-                  Glomerulosclerosis, microalbuminuria, hyperfiltration, reduced nephron reserve.
-                </td>
-                <td className="p-3.5 align-top">
-                  High risk for perioperative Acute Kidney Injury (AKI); impaired drug clearance; hyperkalaemia risk.
-                </td>
-              </tr>
-              <tr>
-                <td className="p-3.5 font-semibold align-top">Metabolic &amp; Immune</td>
-                <td className="p-3.5 align-top">
-                  Insulinopenia; counter-regulatory hormone surge (glucagon, cortisol, catecholamines).
-                </td>
-                <td className="p-3.5 align-top">
-                  Impaired neutrophil phagocytosis; high surgical site infection (SSI); life-threatening DKA / HHS.
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
 
         <div className="space-y-4">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
@@ -203,6 +129,32 @@ export function DiabetesMellitusContent() {
             </li>
           </ul>
         </div>
+
+        <div className="space-y-4">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            6. Metabolic &amp; Immune System: Surgical Stress Response &amp; Metabolic Crisis
+          </h5>
+          <ul className="list-disc pl-5 space-y-2">
+            <li>
+              <strong>Pathophysiology (Insulinopenia &amp; Counter-Regulatory Surge):</strong> Surgical trauma, pain, and sepsis provoke a potent neuroendocrine stress response characterized by{' '}
+              <strong>surge release of counter-regulatory catabolic hormones (glucagon, cortisol, catecholamines, and growth hormone)</strong>. Against a backdrop of relative or absolute insulinopenia, unopposed hepatic glycogenolysis, gluconeogenesis, proteolysis, and lipolysis ensue.
+            </li>
+            <li>
+              <strong>Perioperative Clinical Implications:</strong>
+              <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
+                <li>
+                  <strong>Life-Threatening DKA / HHS:</strong> Uninhibited lipolysis and hepatic ketogenesis trigger{' '}
+                  <strong>Diabetic Ketoacidosis (DKA)</strong> (particularly in Type 1 DM or euglycaemic DKA with SGLT2 inhibitors), while severe insulin resistance with profound dehydration precipitates{' '}
+                  <strong>Hyperosmolar Hyperglycaemic State (HHS)</strong> in Type 2 DM.
+                </li>
+                <li>
+                  <strong>Impaired Neutrophil Phagocytosis &amp; High SSI Risk:</strong> Hyperglycaemia directly impairs neutrophil chemotaxis, adherence, phagocytosis, and complement fixation, markedly elevating the incidence of{' '}
+                  <strong>surgical site infections (SSIs)</strong>, anastomotic breakdown, and nosocomial sepsis.
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
       </section>
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
@@ -210,7 +162,7 @@ export function DiabetesMellitusContent() {
       {/* SECTION 2 */}
       <section id="dm-sec-2" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          2. Structured Preoperative Assessment
+          2. Preoperative Assessment
         </h4>
 
         <div className="space-y-4">
@@ -600,7 +552,7 @@ export function DiabetesMellitusContent() {
       {/* SECTION 4 */}
       <section id="dm-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          4. Master Exam Pitfalls, Common Mistakes &amp; High-Yield Mnemonics
+          4. Exam Pitfalls
         </h4>
 
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">

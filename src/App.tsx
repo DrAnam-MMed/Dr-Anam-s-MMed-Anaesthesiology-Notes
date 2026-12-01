@@ -3,16 +3,27 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { Suspense, lazy, useCallback, useEffect, useState } from 'react';
 import { X } from 'lucide-react';
-import { AnaesthesiologyModal } from './components/AnaesthesiologyModal';
 import { Footer } from './components/Footer';
 import { HeroSpotlight } from './components/HeroSpotlight';
 import { Navbar } from './components/Navbar';
-import { NoteReaderModal } from './components/NoteReaderModal';
-import { PastYearsArchive } from './components/PastYearsArchive';
-import { PharmacologyModal } from './components/PharmacologyModal';
-import { SearchCommandModal } from './components/SearchCommandModal';
+
+const AnaesthesiologyModal = lazy(() =>
+  import('./components/AnaesthesiologyModal').then((m) => ({ default: m.AnaesthesiologyModal }))
+);
+const NoteReaderModal = lazy(() =>
+  import('./components/NoteReaderModal').then((m) => ({ default: m.NoteReaderModal }))
+);
+const PastYearsArchive = lazy(() =>
+  import('./components/PastYearsArchive').then((m) => ({ default: m.PastYearsArchive }))
+);
+const PharmacologyModal = lazy(() =>
+  import('./components/PharmacologyModal').then((m) => ({ default: m.PharmacologyModal }))
+);
+const SearchCommandModal = lazy(() =>
+  import('./components/SearchCommandModal').then((m) => ({ default: m.SearchCommandModal }))
+);
 
 const MODULE_NOTE_MAP: Record<string, string> = {
   'module-physiology': 'note-respiratory-bohr',
@@ -122,74 +133,84 @@ export default function App() {
 
       <Footer />
 
-      {/* Modals */}
-      <NoteReaderModal
-        noteId={activeNoteId}
-        onSelectNote={(id) => setActiveNoteId(id)}
-        onOpenPharmacology={() => {
-          setActiveNoteId(null);
-          setPharmacologySubsectionId(null);
-          setPharmacologyOpen(true);
-        }}
-        onOpenAnaesthesiology={() => {
-          setActiveNoteId(null);
-          setAnaesthesiologySubsectionId(null);
-          setAnaesthesiologyOpen(true);
-        }}
-        onClose={() => setActiveNoteId(null)}
-      />
+      {/* Modals (lazy-loaded on demand) */}
+      <Suspense fallback={null}>
+        {activeNoteId && (
+          <NoteReaderModal
+            noteId={activeNoteId}
+            onSelectNote={(id) => setActiveNoteId(id)}
+            onOpenPharmacology={() => {
+              setActiveNoteId(null);
+              setPharmacologySubsectionId(null);
+              setPharmacologyOpen(true);
+            }}
+            onOpenAnaesthesiology={() => {
+              setActiveNoteId(null);
+              setAnaesthesiologySubsectionId(null);
+              setAnaesthesiologyOpen(true);
+            }}
+            onClose={() => setActiveNoteId(null)}
+          />
+        )}
 
-      {pastYearsOpen && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[#0D0804]/80 backdrop-blur-sm"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Past Years Questions Archive"
-          onClick={() => setPastYearsOpen(false)}
-        >
+        {pastYearsOpen && (
           <div
-            className="relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-xl border border-[#D59F0F]/35 bg-[#FFFFFF] dark:bg-[#0D0804] text-[#231F20] dark:text-[#FFFFFF] shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
+            className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[#0D0804]/90"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Past Years Questions Archive"
+            onClick={() => setPastYearsOpen(false)}
           >
-            <button
-              type="button"
-              onClick={() => setPastYearsOpen(false)}
-              aria-label="Close Past Years Questions Archive"
-              className="sticky top-4 float-right mr-4 mt-4 z-10 w-9 h-9 rounded-lg border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] flex items-center justify-center text-[#5C5852] dark:text-[#A39E93] hover:text-[#231F20] dark:hover:text-[#FFFFFF] hover:border-[#D59F0F] transition-colors cursor-pointer"
+            <div
+              className="relative w-full max-w-5xl max-h-[90vh] overflow-y-auto rounded-xl border border-[#D59F0F]/35 bg-[#FFFFFF] dark:bg-[#0D0804] text-[#231F20] dark:text-[#FFFFFF] shadow-2xl"
+              onClick={(e) => e.stopPropagation()}
             >
-              <X className="w-4 h-4" />
-            </button>
-            <PastYearsArchive highlightedQuestionId={highlightedQuestionId} />
+              <button
+                type="button"
+                onClick={() => setPastYearsOpen(false)}
+                aria-label="Close Past Years Questions Archive"
+                className="sticky top-4 float-right mr-4 mt-4 z-10 w-9 h-9 rounded-lg border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] flex items-center justify-center text-[#5C5852] dark:text-[#A39E93] hover:text-[#231F20] dark:hover:text-[#FFFFFF] hover:border-[#D59F0F] transition-colors cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+              <PastYearsArchive highlightedQuestionId={highlightedQuestionId} />
+            </div>
           </div>
-        </div>
-      )}
+        )}
 
-      <PharmacologyModal
-        isOpen={pharmacologyOpen}
-        initialSubsectionId={pharmacologySubsectionId}
-        onClose={() => setPharmacologyOpen(false)}
-      />
+        {pharmacologyOpen && (
+          <PharmacologyModal
+            isOpen={pharmacologyOpen}
+            initialSubsectionId={pharmacologySubsectionId}
+            onClose={() => setPharmacologyOpen(false)}
+          />
+        )}
 
-      <AnaesthesiologyModal
-        isOpen={anaesthesiologyOpen}
-        initialSubsectionId={anaesthesiologySubsectionId}
-        onClose={() => setAnaesthesiologyOpen(false)}
-      />
+        {anaesthesiologyOpen && (
+          <AnaesthesiologyModal
+            isOpen={anaesthesiologyOpen}
+            initialSubsectionId={anaesthesiologySubsectionId}
+            onClose={() => setAnaesthesiologyOpen(false)}
+          />
+        )}
 
-      <SearchCommandModal
-        isOpen={searchOpen}
-        onClose={() => setSearchOpen(false)}
-        onSelectNote={(noteId) => setActiveNoteId(noteId)}
-        onSelectQuestion={handleSelectQuestionFromSearch}
-        onSelectPharmacology={(subsectionId) => {
-          setPharmacologySubsectionId(subsectionId);
-          setPharmacologyOpen(true);
-        }}
-        onSelectAnaesthesiology={(subsectionId) => {
-          setAnaesthesiologySubsectionId(subsectionId);
-          setAnaesthesiologyOpen(true);
-        }}
-      />
+        {searchOpen && (
+          <SearchCommandModal
+            isOpen={searchOpen}
+            onClose={() => setSearchOpen(false)}
+            onSelectNote={(noteId) => setActiveNoteId(noteId)}
+            onSelectQuestion={handleSelectQuestionFromSearch}
+            onSelectPharmacology={(subsectionId) => {
+              setPharmacologySubsectionId(subsectionId);
+              setPharmacologyOpen(true);
+            }}
+            onSelectAnaesthesiology={(subsectionId) => {
+              setAnaesthesiologySubsectionId(subsectionId);
+              setAnaesthesiologyOpen(true);
+            }}
+          />
+        )}
+      </Suspense>
     </div>
   );
 }
