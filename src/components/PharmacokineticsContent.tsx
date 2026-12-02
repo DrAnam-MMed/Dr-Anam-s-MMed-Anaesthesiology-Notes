@@ -1,6 +1,11 @@
 import React from 'react';
 import { MathTex } from './MathTex';
 import { PharmacokineticsPyqSection } from './PharmacokineticsPyqSection';
+import pkParametersDiagramImg from '../assets/images/pk_parameters_diagram_1796205074485.jpg';
+import bioavailabilityAucImg from '../assets/images/bioavailability_auc_blue_1796208588378.jpg';
+import cmaxTmaxCurveImg from '../assets/images/cmax_tmax_curve_clean_1796209785539.jpg';
+import volumeOfDistributionImg from '../assets/images/volume_of_distribution_diagram_1796210405398.jpg';
+import wellStirredModelImg from '../assets/images/well_stirred_hepatic_model_1796210931584.jpg';
 
 export function PharmacokineticsContent() {
   return (
@@ -22,13 +27,10 @@ export function PharmacokineticsContent() {
       {/* SECTION 1 */}
       <section id="pk-sec-1" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          1. Definition &amp; Fundamental Paradigms of Pharmacokinetics
+          1. Definition
         </h4>
 
         <div className="space-y-4">
-          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            A. Definition
-          </h5>
           <p>
             <strong>Pharmacokinetics (PK)</strong> is the quantitative study of the time course of drug absorption, distribution, metabolism, and excretion (ADME), describing mathematically{' '}
             <strong>&ldquo;what the body does to the drug&rdquo;</strong>. It characterizes the relationship between the administered dose, the resulting drug concentrations in physiological fluids (predominantly plasma/blood), and time.
@@ -41,26 +43,21 @@ export function PharmacokineticsContent() {
       {/* SECTION 2 */}
       <section id="pk-sec-2" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          2. Taxonomic Classification of Pharmacokinetic Parameters (ADME)
+          2. Classification of Pharmacokinetic Parameters (ADME)
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                TAXONOMIC MAP OF PK PARAMETERS
-                                              │
-         ┌───────────────────┬────────────────┴───────────────────┬───────────────────┐
-         ▼                   ▼                                    ▼                   ▼
-     ABSORPTION         DISTRIBUTION                          METABOLISM          ELIMINATION
-• Bioavailability   • Apparent Volume of Distribution:    • Intrinsic         • Total Systemic
-  (F)                 - Initial/Central (V1)                Clearance (CLint)   Clearance (CL)
-• Absorption Rate     - Steady-State (Vss)                • Hepatic           • Renal Clearance
-  Constant (ka)       - Elimination phase (Vβ or Varea)     Extraction Ratio    (CLR)
-• Peak Time (Tmax)  • Intercompartmental Clearance          (EH)              • Non-Renal /
-• Peak Conc.          (CLd)                               • First-Pass Loss     Biliary Clearance
-  (Cmax)            • Unbound Fraction in Plasma (fu)       (1 - EH)            (CLNR)
-                                                                              • Elimination Half-
-                                                                                Life (t1/2)
-                                                                              • Area Under Curve
-                                                                                (AUC)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+          <img
+            loading="lazy"
+            decoding="async"
+            src={pkParametersDiagramImg}
+            alt="Pharmacokinetic parameters schematic categorized across Absorption, Distribution, Metabolism, and Elimination (ADME)"
+            referrerPolicy="no-referrer"
+            className="w-full max-w-3xl h-auto object-contain rounded-lg"
+          />
+          <p className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+            Classification of core pharmacokinetic parameters across Absorption, Distribution, Metabolism, and Elimination (ADME).
+          </p>
         </div>
       </section>
 
@@ -69,7 +66,7 @@ export function PharmacokineticsContent() {
       {/* SECTION 3 */}
       <section id="pk-sec-3" className="scroll-mt-6 space-y-8">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          3. Comprehensive ADME Parameters: Definition, Determinants &amp; Equations
+          3. Parameters: Definition, Determinants &amp; Equations
         </h4>
 
         {/* I. ABSORPTION */}
@@ -91,36 +88,25 @@ export function PharmacokineticsContent() {
                 following extravascular administration. By definition, for an intravenous bolus, <MathTex tex="F = 1.0" /> (100%).
               </li>
               <li>
-                <strong>Physiological Determinants:</strong>
-                <ol className="list-decimal pl-5 mt-1.5 space-y-1.5">
-                  <li>
-                    <em>Gastrointestinal Dissolution &amp; Stability:</em> Gastric acid hydrolysis, enzymatic degradation (e.g., intestinal peptidases), and dosage formulation excipients.
-                  </li>
-                  <li>
-                    <em>Physicochemical Permeation:</em> Lipid solubility, molecular weight, and degree of ionization governed by local gastrointestinal <MathTex tex="\text{pH}" /> and drug <MathTex tex="\text{pKa}" /> (Fick&rsquo;s Law of Diffusion).
-                  </li>
-                  <li>
-                    <em>Transporter Activity:</em> Counter-transport efflux pumps (e.g.,{' '}
-                    <strong>intestinal P-glycoprotein [ABCB1]</strong>) actively pumping absorbed drug back into the gut lumen.
-                  </li>
-                  <li>
-                    <em>First-Pass Hepatic and Intestinal Extraction:</em> Presystemic metabolism across intestinal mucosal enterocytes (e.g., intestinal CYP3A4) and hepatic parenchymal clearance (portal vein inflow).
-                  </li>
-                </ol>
-              </li>
-              <li>
                 <strong>Mathematical Calculation:</strong>
                 <ul className="list-disc pl-5 mt-1.5 space-y-3">
                   <li>
                     <em>From Plasma Data (Single Dose):</em>
+                    <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+                      <img
+                        loading="lazy"
+                        decoding="async"
+                        src={bioavailabilityAucImg}
+                        alt="Plasma concentration versus time curves comparing AUC of an intravenous dose and an oral dose intersecting at Cmax/tmax"
+                        referrerPolicy="no-referrer"
+                        className="w-full max-w-lg h-auto object-contain rounded-lg"
+                      />
+                      <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+                        Comparison of area under the plasma concentration&ndash;time curve (AUC) following IV versus oral dosing; the two curves intersect at oral <MathTex tex="C_{\max} / t_{\max}" />.
+                      </figcaption>
+                    </figure>
                     <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
-                      <MathTex tex="F = \frac{\text{AUC}_{\text{oral}} \cdot \text{Dose}_{\text{IV}}}{\text{AUC}_{\text{IV}} \cdot \text{Dose}_{\text{oral}}}" display />
-                    </div>
-                  </li>
-                  <li>
-                    <em>From Urinary Excretion Data (at <MathTex tex="t = \infty" />):</em>
-                    <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
-                      <MathTex tex="F = \frac{\text{Ae}_{\infty,\text{ oral}} \cdot \text{Dose}_{\text{IV}}}{\text{Ae}_{\infty,\text{ IV}} \cdot \text{Dose}_{\text{oral}}}" display />
+                      <MathTex tex="F = \frac{AUC_{(oral)}}{AUC_{(iv)}}" display />
                     </div>
                   </li>
                   <li>
@@ -134,6 +120,130 @@ export function PharmacokineticsContent() {
                   </li>
                 </ul>
               </li>
+              <li>
+                <strong>Factors Which Influence Bioavailability:</strong>
+                <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30 mt-2.5">
+                  <table className="w-full text-left border-collapse text-sm">
+                    <thead>
+                      <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                        <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[32%]">
+                          Factor Category
+                        </th>
+                        <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[68%]">
+                          Mechanisms &amp; Clinical Relevance
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-[#D59F0F]/15">
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">Route of Administration</td>
+                        <td className="p-3.5 align-top">
+                          Intravenous administration provides <MathTex tex="100\%" /> bioavailability (<MathTex tex="F = 1.0" />) by definition; extravascular routes (oral, sublingual, buccal, rectal, intramuscular, subcutaneous, transdermal, inhalational) depend on membrane permeation and variable pre-systemic loss.
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Pharmaceutical &amp; Formulation Factors
+                        </td>
+                        <td className="p-3.5 align-top">
+                          Dosage form (aqueous solution &gt; suspension &gt; capsule &gt; tablet), particle size, crystal polymorphism, excipients/binders, and rate of disintegration and dissolution (often the rate-limiting step for solid oral preparations).
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Physicochemical Properties of the Drug
+                        </td>
+                        <td className="p-3.5 align-top">
+                          Molecular size, lipophilicity (lipid solubility), aqueous solubility, chemical stability in gastric acid/luminal enzymes, and <MathTex tex="\text{p}K_a" /> relative to local <MathTex tex="\text{pH}" /> governing the unionized fraction available for passive diffusion.
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Gastrointestinal &amp; Physiological Factors
+                        </td>
+                        <td className="p-3.5 align-top">
+                          Gastric emptying rate, intestinal motility and transit time, mucosal surface area, splanchnic blood flow, gut wall integrity, and presence of food (chelation/binding, delayed gastric emptying, or enhanced bile-mediated solubilisation of lipophilic drugs).
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Pre-Systemic (First-Pass) Extraction &amp; Efflux
+                        </td>
+                        <td className="p-3.5 align-top">
+                          Luminal enzymatic or bacterial degradation, enterocyte active counter-transport via <strong>P-glycoprotein (ABCB1)</strong>, gut-wall metabolism (e.g., intestinal CYP3A4), and hepatic extraction (<MathTex tex="F = 1 - E_H" />; high-extraction drugs such as lidocaine, propranolol, morphine, and GTN exhibit very low oral bioavailability).
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Patient &amp; Disease Factors
+                        </td>
+                        <td className="p-3.5 align-top">
+                          Age, pharmacogenomic enzyme variation, hepatic dysfunction or portosystemic shunting (which reduces first-pass extraction and markedly increases <MathTex tex="F" /> of high-extraction drugs), and circulatory shock.
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </li>
+              <li>
+                <strong>Effect of Shock on Bioavailability:</strong>
+                <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30 mt-2.5">
+                  <table className="w-full text-left border-collapse text-sm">
+                    <thead>
+                      <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                        <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[32%]">
+                          Route / Mechanism
+                        </th>
+                        <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[68%]">
+                          Pathophysiological Impact &amp; Clinical Implications
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-[#D59F0F]/15">
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Oral / Gastrointestinal Route
+                        </td>
+                        <td className="p-3.5 align-top">
+                          <strong>Markedly reduced &amp; erratic:</strong> Sympathetic redistribution of cardiac output away from the splanchnic bed causes gut mucosal hypoperfusion, ischaemia, and bowel wall oedema, reducing transmembrane concentration gradients and absorption. Concurrent gastric stasis and ileus delay gastric emptying (blunting <MathTex tex="C_{\max}" /> and delaying <MathTex tex="T_{\max}" />), making oral therapy unreliable.
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          First-Pass Hepatic Extraction
+                        </td>
+                        <td className="p-3.5 align-top">
+                          <strong>Paradoxical increase in systemic bioavailability:</strong> Reduced portal and hepatic blood flow (<MathTex tex="Q_H" />) impairs first-pass clearance of high-extraction drugs; whatever fraction crosses the gut may achieve unexpectedly higher systemic bioavailability or accumulate upon resuscitation and reperfusion.
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Intramuscular (IM) &amp; Subcutaneous (SC) Routes
+                        </td>
+                        <td className="p-3.5 align-top">
+                          <strong>Severely impaired:</strong> Peripheral sympathetic vasoconstriction shunts blood away from skin and skeletal muscle, causing sluggish, incomplete absorption and local tissue drug pooling (which may wash unpredictably into the circulation once perfusion is restored). <strong>Key Exception:</strong> In <em>anaphylactic shock</em>, profound systemic vasodilation permits rapid initial absorption of IM adrenaline.
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Mucosal &amp; Transdermal Routes
+                        </td>
+                        <td className="p-3.5 align-top">
+                          <strong>Erratic &amp; reduced:</strong> Buccal, sublingual, rectal, and transdermal absorption similarly fail due to cutaneous and mucosal microvascular vasoconstriction.
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Clinical Implication
+                        </td>
+                        <td className="p-3.5 align-top">
+                          In shocked patients, avoid extravascular routes and administer critical medications <strong>intravenously</strong> (or intraosseously) to guarantee predictable, complete bioavailability (<MathTex tex="F = 1.0" />).
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </li>
             </ul>
           </div>
 
@@ -144,13 +254,19 @@ export function PharmacokineticsContent() {
             <ul className="list-disc pl-5 space-y-2">
               <li>
                 <strong>Definition:</strong> <MathTex tex="k_a" /> represents the fractional rate of drug mass transferred from the absorption site into the systemic circulation per unit time (units: <MathTex tex="\text{time}^{-1}" />). <MathTex tex="C_{\max}" /> is the observed peak systemic plasma concentration, and <MathTex tex="T_{\max}" /> is the post-dose time required to reach <MathTex tex="C_{\max}" />.
-              </li>
-              <li>
-                <strong>Calculation (One-Compartment First-Order Input):</strong>
-                <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-3 text-center">
-                  <MathTex tex="T_{\max} = \frac{\ln(k_a / k_e)}{k_a - k_e}" display />
-                  <MathTex tex="C_{\max} = \frac{F \cdot \text{Dose}}{V_d} \cdot \left(\frac{k_a}{k_a - k_e}\right) \cdot \left(e^{-k_e \cdot T_{\max}} - e^{-k_a \cdot T_{\max}}\right)" display />
-                </div>
+                <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src={cmaxTmaxCurveImg}
+                    alt="Plasma drug concentration versus time curve highlighting peak plasma concentration Cmax, time to peak Tmax, therapeutic range between MEC and MSC, onset time, duration of action, and area under the curve"
+                    referrerPolicy="no-referrer"
+                    className="w-full max-w-lg h-auto object-contain rounded-lg"
+                  />
+                  <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+                    Single-dose extravascular plasma concentration&ndash;time profile highlighting <MathTex tex="C_{\max}" /> (where absorption rate equals elimination rate), <MathTex tex="T_{\max}" />, minimum effective concentration (MEC), maximum safe concentration (MSC), and therapeutic range.
+                  </figcaption>
+                </figure>
               </li>
               <li>
                 <em>The &ldquo;Flip-Flop&rdquo; Kinetic Phenomenon:</em> Under typical conditions, <MathTex tex="k_a \gg k_e" />. However, when a drug is formulated as a sustained-release or depot preparation, or when extravascular absorption is slow (e.g., subcutaneous injections in shock),{' '}
@@ -167,25 +283,23 @@ export function PharmacokineticsContent() {
             II. Distribution Parameters
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     PHYSIOLOGICAL BASES OF VOLUME OF DISTRIBUTION
-                                           │
-         ┌─────────────────────────────────┴─────────────────────────────────┐
-         ▼                                                                   ▼
-PLASMA BINDING (RESTRICTS Vd)                                       TISSUE BINDING (EXPANDS Vd)
-• Albumin (Binds acidic drugs)                                      • Adipose lipid partitioning
-• α1-Acid Glycoprotein (Binds basic drugs)                          • Tissue intracellular protein binding
-• Unbound drug (fu) crosses endothelial pores                       • Binding to cellular elements (e.g., Na+/K+ ATPase)
-
-                     ┌─────────────────────────────────────────┐
-                     │  Vd = Vp + Vt · (fu / fut)              │
-                     │  (Vp = Plasma vol; Vt = Tissue vol)     │
-                     └─────────────────────────────────────────┘`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+            <img
+              loading="lazy"
+              decoding="async"
+              src={volumeOfDistributionImg}
+              alt="Volume of distribution diagram contrasting plasma binding which restricts Vd and tissue binding which expands Vd, with the physiological equation Vd = Vp + Vt (fu / fut)"
+              referrerPolicy="no-referrer"
+              className="w-full max-w-3xl h-auto object-contain rounded-lg"
+            />
+            <p className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+              Physiological determinants of apparent volume of distribution (<MathTex tex="V_d" />): balance between plasma protein binding (<MathTex tex="f_u" />) and tissue binding (<MathTex tex="f_{ut}" />).
+            </p>
           </div>
 
           <div className="space-y-3">
             <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
-              1. Apparent Volume of Distribution (<MathTex tex="V_d" />)
+              1. Volume of Distribution (<MathTex tex="V_d" />)
             </h6>
             <ul className="list-disc pl-5 space-y-2">
               <li>
@@ -197,24 +311,47 @@ PLASMA BINDING (RESTRICTS Vd)                                       TISSUE BINDI
               </li>
               <li>
                 <strong>Physiological Determinants:</strong>
-                <ol className="list-decimal pl-5 mt-1.5 space-y-1.5">
-                  <li>
-                    <em>Physicochemical Properties:</em> Molecular size, lipophilicity (octanol:water partition coefficient), and ionization fraction at physiological <MathTex tex="\text{pH } 7.4" />.
-                  </li>
-                  <li>
-                    <em>Plasma Protein Binding (<MathTex tex="f_u" />):</em> Free fraction in plasma. Acidic drugs bind <strong>albumin</strong>; basic drugs bind{' '}
-                    <strong><MathTex tex="\alpha_1" />-acid glycoprotein (AAG)</strong>.
-                  </li>
-                  <li>
-                    <em>Tissue Binding (<MathTex tex="f_{ut}" />):</em> Free fraction in tissues. High tissue binding or extensive lipid storage causes <MathTex tex="V_d" /> to far exceed total physiological body water (e.g., propofol <MathTex tex="V_{\text{ss}} \approx 4\text{ L/kg}" />, digoxin <MathTex tex="V_d \approx 7\text{ L/kg}" />).
-                  </li>
-                </ol>
-                <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
-                  <MathTex tex="V_d = V_p + V_t \cdot \left(\frac{f_u}{f_{ut}}\right)" display />
+                <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30 mt-2.5">
+                  <table className="w-full text-left border-collapse text-sm">
+                    <thead>
+                      <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                        <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[32%]">
+                          Determinant
+                        </th>
+                        <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[68%]">
+                          Mechanism &amp; Effect on <MathTex tex="V_d" />
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-[#D59F0F]/15">
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Physicochemical Properties
+                        </td>
+                        <td className="p-3.5 align-top">
+                          Molecular size, lipophilicity (octanol:water partition coefficient), and ionization fraction at physiological <MathTex tex="\text{pH } 7.4" />.
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Plasma Protein Binding (<MathTex tex="f_u" />)
+                        </td>
+                        <td className="p-3.5 align-top">
+                          Free fraction in plasma. Acidic drugs bind <strong>albumin</strong>; basic drugs bind{' '}
+                          <strong><MathTex tex="\alpha_1" />-acid glycoprotein (AAG)</strong>. High plasma binding lowers <MathTex tex="f_u" /> and restricts <MathTex tex="V_d" />.
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 font-semibold align-top">
+                          Tissue Binding (<MathTex tex="f_{ut}" />)
+                        </td>
+                        <td className="p-3.5 align-top">
+                          Free fraction in tissues. High tissue binding or extensive lipid storage lowers <MathTex tex="f_{ut}" /> and causes <MathTex tex="V_d" /> to far exceed total physiological body water (e.g., propofol <MathTex tex="V_{\text{ss}} \approx 4\text{ L/kg}" />, digoxin <MathTex tex="V_d \approx 7\text{ L/kg}" />).
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
-                <p className="text-xs italic text-[#5C5852] dark:text-[#A39E93]">
-                  (Rigorous physiological dilution equation, where <MathTex tex="V_p" /> is physiological plasma volume [~3 L], and <MathTex tex="V_t" /> is extravascular tissue volume [~39 L]).
-                </p>
               </li>
               <li>
                 <strong>Multi-Compartment Volumes of Distribution:</strong>
@@ -252,19 +389,18 @@ PLASMA BINDING (RESTRICTS Vd)                                       TISSUE BINDI
             III. Metabolism &amp; Clearance Parameters
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                   THE WELL-STIRRED (VENOUS EQUILIBRIUM) MODEL
-                                         │
-                    Inflow (Arterial): Qh · Ca ──┐
-                                                 ▼
-                                     ┌───────────────────────┐
-                                     │  Liver (Qh, Clint, fu)│
-                                     └───────────────────────┘
-                                                 │
-                   Outflow (Venous):  Qh · Cv ◄──┘
-                                         │
-        Rate of Hepatic Metabolism = Qh · (Ca - Cv) = Qh · Ca · EH
-        Hepatic Clearance (CLH) = Qh · EH = Qh · [ (fu · Clint) / (Qh + fu · Clint) ]`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+            <img
+              loading="lazy"
+              decoding="async"
+              src={wellStirredModelImg}
+              alt="The Well-Stirred (Venous Equilibrium) Model of hepatic clearance illustrating arterial inflow Qh·Ca, liver compartment (Qh, CLint, fu), venous outflow Qh·Cv, and hepatic clearance equations"
+              referrerPolicy="no-referrer"
+              className="w-full max-w-3xl h-auto object-contain rounded-lg"
+            />
+            <p className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+              The Well-Stirred (Venous Equilibrium) Model relating hepatic blood flow (<MathTex tex="Q_H" />), unbound fraction (<MathTex tex="f_u" />), and intrinsic clearance (<MathTex tex="CL_{\text{int}}" />).
+            </p>
           </div>
 
           <div className="space-y-3">
