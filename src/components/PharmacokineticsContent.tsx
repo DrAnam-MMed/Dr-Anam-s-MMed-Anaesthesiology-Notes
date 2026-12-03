@@ -41,9 +41,9 @@ export function PharmacokineticsContent() {
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
       {/* SECTION 2 */}
-      <section id="pk-sec-2" className="scroll-mt-6 space-y-6">
+      <section id="pk-sec-2" className="scroll-mt-6 space-y-8">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          2. Classification of Pharmacokinetic Parameters (ADME)
+          2. Parameters
         </h4>
 
         <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
@@ -59,15 +59,6 @@ export function PharmacokineticsContent() {
             Classification of core pharmacokinetic parameters across Absorption, Distribution, Metabolism, and Elimination (ADME).
           </p>
         </div>
-      </section>
-
-      <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
-
-      {/* SECTION 3 */}
-      <section id="pk-sec-3" className="scroll-mt-6 space-y-8">
-        <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          3. Parameters: Definition, Determinants &amp; Equations
-        </h4>
 
         {/* I. ABSORPTION */}
         <div className="space-y-6">
@@ -101,7 +92,7 @@ export function PharmacokineticsContent() {
                         referrerPolicy="no-referrer"
                         className="w-full max-w-lg h-auto object-contain rounded-lg"
                       />
-                      <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+                      <figcaption className="mt-3 text-xs text-[#5C5852] [&_.katex]:!text-[#231F20] text-center leading-relaxed">
                         Comparison of area under the plasma concentration&ndash;time curve (AUC) following IV versus oral dosing; the two curves intersect at oral <MathTex tex="C_{\max} / t_{\max}" />.
                       </figcaption>
                     </figure>
@@ -263,7 +254,7 @@ export function PharmacokineticsContent() {
                     referrerPolicy="no-referrer"
                     className="w-full max-w-lg h-auto object-contain rounded-lg"
                   />
-                  <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+                  <figcaption className="mt-3 text-xs text-[#5C5852] [&_.katex]:!text-[#231F20] text-center leading-relaxed">
                     Single-dose extravascular plasma concentration&ndash;time profile highlighting <MathTex tex="C_{\max}" /> (where absorption rate equals elimination rate), <MathTex tex="T_{\max}" />, minimum effective concentration (MEC), maximum safe concentration (MSC), and therapeutic range.
                   </figcaption>
                 </figure>
@@ -292,7 +283,7 @@ export function PharmacokineticsContent() {
               referrerPolicy="no-referrer"
               className="w-full max-w-3xl h-auto object-contain rounded-lg"
             />
-            <p className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+            <p className="mt-3 text-xs text-[#5C5852] [&_.katex]:!text-[#231F20] text-center leading-relaxed">
               Physiological determinants of apparent volume of distribution (<MathTex tex="V_d" />): balance between plasma protein binding (<MathTex tex="f_u" />) and tissue binding (<MathTex tex="f_{ut}" />).
             </p>
           </div>
@@ -398,8 +389,15 @@ export function PharmacokineticsContent() {
               referrerPolicy="no-referrer"
               className="w-full max-w-3xl h-auto object-contain rounded-lg"
             />
-            <p className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              The Well-Stirred (Venous Equilibrium) Model relating hepatic blood flow (<MathTex tex="Q_H" />), unbound fraction (<MathTex tex="f_u" />), and intrinsic clearance (<MathTex tex="CL_{\text{int}}" />).
+            <p className="mt-3 text-xs text-[#5C5852] [&_.katex]:!text-[#231F20] text-center leading-relaxed max-w-3xl">
+              The Well-Stirred (Venous Equilibrium) Model of hepatic clearance, where{' '}
+              <MathTex tex="Q_h" /> (<MathTex tex="Q_H" />) is hepatic blood flow (~1.5 L/min),{' '}
+              <MathTex tex="C_a" /> is arterial (inflow) drug concentration,{' '}
+              <MathTex tex="C_v" /> is venous (outflow) drug concentration,{' '}
+              <MathTex tex="f_u" /> is the unbound (free) drug fraction in blood,{' '}
+              <MathTex tex="C_{\text{lint}}" /> (<MathTex tex="CL_{\text{int}}" />) is intrinsic hepatic clearance (inherent hepatocyte enzymatic metabolizing capacity),{' '}
+              <MathTex tex="EH" /> (<MathTex tex="E_H" />) is the hepatic extraction ratio (<MathTex tex="(C_a - C_v)/C_a" />), and{' '}
+              <MathTex tex="CL_H" /> is total hepatic clearance (<MathTex tex="Q_h \cdot E_H" />).
             </p>
           </div>
 
@@ -598,10 +596,10 @@ export function PharmacokineticsContent() {
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* SECTION 4 */}
-      <section id="pk-sec-4" className="scroll-mt-6 space-y-6">
+      {/* SECTION 3 */}
+      <section id="pk-sec-3" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          4. Pharmacokinetic Changes in Special Populations
+          3. Pharmacokinetic Changes in Special Populations
         </h4>
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
           <table className="w-full text-left border-collapse text-sm">
@@ -815,10 +813,10 @@ export function PharmacokineticsContent() {
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* SECTION 5 */}
-      <section id="pk-sec-5" className="scroll-mt-6 space-y-6">
+      {/* SECTION 4 */}
+      <section id="pk-sec-4" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          5. Pharmacokinetic Modelling
+          4. Pharmacokinetic Modelling
         </h4>
 
         <div className="space-y-4">
@@ -941,10 +939,10 @@ export function PharmacokineticsContent() {
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* SECTION 6 */}
-      <section id="pk-sec-6" className="scroll-mt-6 space-y-6">
+      {/* SECTION 5 */}
+      <section id="pk-sec-5" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          6. Infusion Kinetics, TCI &amp; Context-Sensitive Half-Time
+          5. Infusion Kinetics, TCI &amp; Context-Sensitive Half-Time
         </h4>
 
         <div className="space-y-4">
@@ -1083,10 +1081,10 @@ export function PharmacokineticsContent() {
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* SECTION 7: MASTER EXAM PITFALLS */}
+      {/* SECTION 6: MASTER EXAM PITFALLS */}
       <section id="pk-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          7. Master Exam Pitfalls &amp; Tips Summary
+          6. Master Exam Pitfalls &amp; Tips Summary
         </h4>
 
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">

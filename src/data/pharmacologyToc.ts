@@ -5,13 +5,12 @@ export interface PharmacologySectionTocItem {
 
 export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem[]> = {
   'pharm-pharmacokinetics': [
-    { id: 'pk-sec-1', title: '1. Definition & Paradigms' },
-    { id: 'pk-sec-2', title: '2. Taxonomic Map (ADME)' },
-    { id: 'pk-sec-3', title: '3. ADME Parameters & Equations' },
-    { id: 'pk-sec-4', title: '4. Special Populations' },
-    { id: 'pk-sec-5', title: '5. Pharmacokinetic Modelling' },
-    { id: 'pk-sec-6', title: '6. Infusion Kinetics, TCI & CSHT' },
-    { id: 'pk-sec-pitfalls', title: '7. Master Exam Pitfalls & Tips' },
+    { id: 'pk-sec-1', title: '1. Definition' },
+    { id: 'pk-sec-2', title: '2. Parameters' },
+    { id: 'pk-sec-3', title: '3. Special Populations' },
+    { id: 'pk-sec-4', title: '4. Pharmacokinetic Modelling' },
+    { id: 'pk-sec-5', title: '5. Infusion Kinetics, TCI & CSHT' },
+    { id: 'pk-sec-pitfalls', title: '6. Master Exam Pitfalls & Tips' },
     { id: 'pk-sec-pyq', title: 'Past Years Questions' },
   ],
   'pharm-pharmacodynamics': [
