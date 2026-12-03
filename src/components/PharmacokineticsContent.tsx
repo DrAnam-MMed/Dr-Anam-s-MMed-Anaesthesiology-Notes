@@ -4,7 +4,7 @@ import { PharmacokineticsPyqSection } from './PharmacokineticsPyqSection';
 import pkParametersDiagramImg from '../assets/images/pk_parameters_diagram_1796205074485.jpg';
 import bioavailabilityAucImg from '../assets/images/bioavailability_auc_blue_1796208588378.jpg';
 import cmaxTmaxCurveImg from '../assets/images/cmax_tmax_curve_clean_1796209785539.jpg';
-import volumeOfDistributionImg from '../assets/images/volume_of_distribution_diagram_1796210405398.jpg';
+import volumeOfDistributionImg from '../assets/images/volume_of_distribution_cropped_1796265000000.jpg';
 import wellStirredModelImg from '../assets/images/well_stirred_hepatic_model_1796210931584.jpg';
 
 export function PharmacokineticsContent() {
@@ -279,12 +279,12 @@ export function PharmacokineticsContent() {
               loading="lazy"
               decoding="async"
               src={volumeOfDistributionImg}
-              alt="Volume of distribution diagram contrasting plasma binding which restricts Vd and tissue binding which expands Vd, with the physiological equation Vd = Vp + Vt (fu / fut)"
+              alt="Volume of distribution diagram contrasting plasma binding (albumin, alpha-1-acid glycoprotein, unbound fraction fu) which restricts Vd and tissue binding (adipose lipid partitioning, intracellular protein and cellular binding) which expands Vd"
               referrerPolicy="no-referrer"
               className="w-full max-w-3xl h-auto object-contain rounded-lg"
             />
-            <p className="mt-3 text-xs text-[#5C5852] [&_.katex]:!text-[#231F20] text-center leading-relaxed">
-              Physiological determinants of apparent volume of distribution (<MathTex tex="V_d" />): balance between plasma protein binding (<MathTex tex="f_u" />) and tissue binding (<MathTex tex="f_{ut}" />).
+            <p className="mt-2.5 text-xs text-[#5C5852] [&_.katex]:!text-[#231F20] text-center leading-relaxed max-w-3xl">
+              <strong>Factors affecting volume of distribution (<MathTex tex="V_d" />):</strong> plasma protein binding (albumin for acidic drugs; <MathTex tex="\alpha_1" />-acid glycoprotein for basic drugs — only the unbound fraction <MathTex tex="f_u" /> crosses capillary endothelium, restricting <MathTex tex="V_d" />), tissue binding and adipose lipid partitioning (which expand <MathTex tex="V_d" />), drug physicochemical properties (molecular size, lipophilicity, and ionization), and patient physiology (total body water, body composition, age, and fluid shifts).
             </p>
           </div>
 
@@ -351,24 +351,102 @@ export function PharmacokineticsContent() {
                     <strong>Volume of the Central Compartment (<MathTex tex="V_1" />):</strong> Represents the initial dilutional space immediately following an IV bolus (plasma plus vessel-rich organs):
                     <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3 text-center">
                       <MathTex tex="V_1 = \frac{\text{IV Bolus Dose}}{C_p(0)}" display />
+                      <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                        where <MathTex tex="V_1" /> is the central compartment volume, <MathTex tex="\text{IV Bolus Dose}" /> is the administered intravenous bolus dose, and <MathTex tex="C_p(0)" /> is the back-extrapolated plasma drug concentration at time zero (<MathTex tex="t = 0" />).
+                      </p>
                     </div>
                   </li>
                   <li>
                     <strong>Steady-State Volume of Distribution (<MathTex tex="V_{\text{ss}}" />):</strong> The true anatomical measure of drug distribution when kinetic equilibrium exists between plasma and all tissue compartments (independent of clearance):
                     <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3 text-center">
                       <MathTex tex="V_{\text{ss}} = V_1 + V_2 + V_3 = \text{Dose}_{\text{IV}} \cdot \frac{\text{AUMC}}{(\text{AUC})^2}" display />
+                      <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                        where <MathTex tex="V_{\text{ss}}" /> is steady-state volume of distribution, <MathTex tex="V_1" /> is central volume, <MathTex tex="V_2" /> is fast/shallow peripheral compartment volume (e.g., muscle/lean tissue), <MathTex tex="V_3" /> is slow/deep peripheral compartment volume (e.g., adipose tissue), <MathTex tex="\text{Dose}_{\text{IV}}" /> is the IV dose, <MathTex tex="\text{AUMC}" /> is Area Under the First Moment Curve (<MathTex tex="\int_0^\infty t \cdot C_p \, dt" />), and <MathTex tex="\text{AUC}" /> is Area Under the Concentration&ndash;Time Curve (<MathTex tex="\int_0^\infty C_p \, dt" />).
+                      </p>
                     </div>
                   </li>
                   <li>
                     <strong>Volume during the Elimination Phase (<MathTex tex="V_\beta" /> or <MathTex tex="V_{\text{area}}" />):</strong> Calculated from terminal slope kinetics:
                     <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3 text-center">
                       <MathTex tex="V_\beta = \frac{CL}{\beta} = \frac{\text{Dose}_{\text{IV}}}{\beta \cdot \text{AUC}}" display />
+                      <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                        where <MathTex tex="V_\beta" /> is volume of distribution during the terminal elimination phase, <MathTex tex="CL" /> is total systemic clearance, <MathTex tex="\beta" /> is the terminal elimination rate constant (log-linear terminal slope), <MathTex tex="\text{Dose}_{\text{IV}}" /> is the IV dose, and <MathTex tex="\text{AUC}" /> is total Area Under the Concentration&ndash;Time Curve (<MathTex tex="\text{AUC}_{0 \rightarrow \infty}" />).
+                      </p>
                     </div>
                     <p>
                       <em>Crucial distinction:</em> <strong><MathTex tex="V_\beta > V_{\text{ss}} > V_1" /></strong>. <MathTex tex="V_\beta" /> is an overestimation because drug continues to clear irreversibly from the central compartment during the terminal elimination phase.
                     </p>
                   </li>
                 </ul>
+              </li>
+              <li>
+                <strong>Clinical Implications of Drug Distribution:</strong>
+                <div className="mt-2.5 space-y-4">
+                  <div className="space-y-2">
+                    <p className="font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                      A. Loading Dose Determination (<MathTex tex="LD \propto V_d" />)
+                    </p>
+                    <p>
+                      <em>The Principle:</em> The initial loading dose is designed to immediately achieve a target biophase concentration (<MathTex tex="C_{\text{target}}" />) and depends solely on the volume of distribution (<MathTex tex="V_d" />):
+                    </p>
+                    <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3 text-center">
+                      <MathTex tex="LD = \frac{C_{\text{target}} \cdot V_d}{F}" display />
+                      <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                        where <MathTex tex="LD" /> is the loading dose, <MathTex tex="C_{\text{target}}" /> is the target biophase/plasma concentration, <MathTex tex="V_d" /> is the volume of distribution, and <MathTex tex="F" /> is bioavailability (<MathTex tex="1.0" /> for IV administration).
+                      </p>
+                    </div>
+                    <p className="text-sm italic text-[#5C5852] dark:text-[#A39E93]">
+                      <strong>Examiner note:</strong> Clearance does not influence the loading dose.
+                    </p>
+                    <p className="font-semibold pt-1">Clinical Examples:</p>
+                    <ul className="list-disc pl-5 space-y-1.5">
+                      <li>
+                        <strong>Sepsis, Critical Illness &amp; Burns:</strong> Capillary leak and aggressive fluid resuscitation expand extracellular water and total body water, substantially increasing the <MathTex tex="V_d" /> of hydrophilic drugs (e.g., aminoglycosides, <MathTex tex="\beta" />-lactam antibiotics). Standard loading doses lead to subtherapeutic plasma levels; larger initial loading doses are required to attain the target peak concentration (<MathTex tex="C_{\max}" />) or <MathTex tex="\text{AUC/MIC}" />.
+                      </li>
+                      <li>
+                        <strong>Neonates &amp; Premature Infants:</strong> Total body water represents 80&ndash;90% of body weight (vs. 60% in adults). Hydrophilic drugs (e.g., gentamicin, suxamethonium) distribute into a much larger physiological water volume, demanding higher mg/kg loading doses to produce the same initial target concentration.
+                      </li>
+                      <li>
+                        <strong>Central Compartment Overdosing (<MathTex tex="V_1" /> vs. <MathTex tex="V_{\text{ss}}" />):</strong> In multi-compartmental drugs like lidocaine, administering a loading dose calculated on steady-state <MathTex tex="V_{\text{ss}}" /> (1.3 L/kg) rather than central volume <MathTex tex="V_1" /> (0.5 L/kg) causes transient toxic plasma concentrations; hence, loading doses must be given slowly or split into divided increments.
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div className="space-y-2">
+                    <p className="font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                      B. Redistribution Governing Emergence vs. Context-Sensitive Half-Time
+                    </p>
+                    <ul className="list-disc pl-5 space-y-1.5">
+                      <li>
+                        <strong>Single-Bolus Emergence:</strong> For highly lipophilic intravenous anaesthetics (e.g., thiopental, propofol), awakening occurs within 5&ndash;10 minutes. Termination of effect is mediated entirely by rapid redistribution from vessel-rich organs (brain, heart) into intermediate muscle and poorly perfused fat compartments, not by hepatic clearance or elimination.
+                      </li>
+                      <li>
+                        <strong>Prolonged Infusion Accumulation:</strong> During long continuous infusions, peripheral compartments (muscle and adipose tissue) become progressively saturated. Once the infusion ceases, back-diffusion from fat into plasma sustains blood levels, markedly prolonging recovery (reflected by an increasing Context-Sensitive Half-Time [CSHT]).
+                      </li>
+                      <li>
+                        <strong>Contrast:</strong> Thiopental accumulates extensively (elimination <MathTex tex="t_{1/2} = 3.4\text{–}22\text{ hr}" />), resulting in prolonged sedation and hangover after infusions. Conversely, remifentanil undergoes rapid organ-independent blood/tissue esterase hydrolysis (CSHT remains 3&ndash;5 minutes regardless of duration), and propofol maintains a relatively short CSHT due to high clearance exceeding liver blood flow.
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div className="space-y-2">
+                    <p className="font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                      C. Alterations in Plasma Protein Binding (<MathTex tex="f_u" />)
+                    </p>
+                    <p>
+                      <em>The Principle:</em> Only free, unbound drug (<MathTex tex="f_u" />) is active at receptor sites, filtered at the glomerulus, or available for non-restricted enzymatic clearance.
+                    </p>
+                    <p className="font-semibold pt-1">Clinical Examples:</p>
+                    <ul className="list-disc pl-5 space-y-1.5">
+                      <li>
+                        <strong>Hypoalbuminemia &amp; Acidosis:</strong> In liver cirrhosis, nephrotic syndrome, or critical illness, serum albumin synthesis declines. Acidic drugs with high protein binding (e.g., thiopental 80% bound, warfarin 99% bound, phenytoin 90% bound) exhibit a substantial rise in free active drug fraction. In acidosis, the unionized fraction of thiopental increases further, precipitating profound cardiovascular collapse or prolonged hypnosis at standard clinical doses.
+                      </li>
+                      <li>
+                        <strong>Displacement Interactions:</strong> When ceftriaxone or sulfonamides displace unconjugated bilirubin from albumin in neonates, free bilirubin crosses the immature blood&ndash;brain barrier, precipitating kernicterus.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
               </li>
             </ul>
           </div>
@@ -377,7 +455,7 @@ export function PharmacokineticsContent() {
         {/* III. METABOLISM & CLEARANCE */}
         <div className="space-y-6">
           <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F]">
-            III. Metabolism &amp; Clearance Parameters
+            III. Metabolism Parameters
           </h5>
 
           <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
@@ -417,10 +495,10 @@ export function PharmacokineticsContent() {
                 <strong>Calculation (Non-Compartmental Model-Independent Method):</strong>
                 <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
                   <MathTex tex="CL = \frac{\text{Dose}_{\text{IV}}}{\text{AUC}_{0 \rightarrow \infty}}" display />
+                  <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                    where <MathTex tex="CL" /> is total systemic clearance, <MathTex tex="\text{Dose}_{\text{IV}}" /> is the administered intravenous dose, and <MathTex tex="\text{AUC}_{0 \rightarrow \infty}" /> is the cumulative Area Under the Plasma Concentration&ndash;Time Curve from time zero to infinity (derived via the linear-log trapezoidal integration method).
+                  </p>
                 </div>
-                <p className="text-xs italic text-[#5C5852] dark:text-[#A39E93]">
-                  (where <MathTex tex="\text{AUC}" /> is the cumulative Area Under the Concentration-Time Curve, derived via the linear-log trapezoidal integration method).
-                </p>
               </li>
             </ul>
           </div>
@@ -434,16 +512,19 @@ export function PharmacokineticsContent() {
                 <strong>Hepatic Extraction Ratio (<MathTex tex="E_H" />):</strong> The fraction of drug entering the liver that is irreversibly extracted during a single transhepatic transit:
                 <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
                   <MathTex tex="E_H = \frac{C_{\text{arterial}} - C_{\text{venous}}}{C_{\text{arterial}}} = \frac{CL_H}{Q_H}" display />
+                  <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                    where <MathTex tex="E_H" /> is the hepatic extraction ratio (<MathTex tex="0 \text{ to } 1" />), <MathTex tex="C_{\text{arterial}}" /> is the inflow drug concentration entering the liver (portal venous plus hepatic arterial), <MathTex tex="C_{\text{venous}}" /> is the hepatic venous outflow drug concentration leaving the liver, <MathTex tex="CL_H" /> is hepatic clearance, and <MathTex tex="Q_H" /> is total hepatic blood flow (~1.5 L/min or 90 L/hour).
+                  </p>
                 </div>
               </li>
               <li>
                 <strong>The Well-Stirred Mathematical Model of Organ Clearance:</strong>
                 <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
                   <MathTex tex="CL_H = Q_H \cdot E_H = Q_H \cdot \left[\frac{f_u \cdot CL_{\text{int}}}{Q_H + f_u \cdot CL_{\text{int}}}\right]" display />
+                  <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                    where <MathTex tex="CL_H" /> is hepatic clearance, <MathTex tex="Q_H" /> is total hepatic blood flow (~1.5 L/min or 90 L/hour), <MathTex tex="E_H" /> is the hepatic extraction ratio, <MathTex tex="f_u" /> is the unbound (free) fraction of drug in blood, and <MathTex tex="CL_{\text{int}}" /> is intrinsic hepatic clearance (inherent hepatocyte enzymatic metabolizing capacity).
+                  </p>
                 </div>
-                <p className="text-xs italic text-[#5C5852] dark:text-[#A39E93]">
-                  (where <MathTex tex="Q_H" /> is hepatic blood flow [~1.5 L/min or 90 L/hour], <MathTex tex="f_u" /> is unbound fraction in blood, and <MathTex tex="CL_{\text{int}}" /> is intrinsic enzymatic metabolizing capacity).
-                </p>
               </li>
             </ul>
 
@@ -510,8 +591,162 @@ export function PharmacokineticsContent() {
                       Thiopental, Diazepam, Warfarin, Theophylline, Phenytoin.
                     </td>
                   </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">Clinical Implications</td>
+                    <td className="p-3.5 align-top">
+                      <ul className="list-disc pl-4 space-y-2">
+                        <li>
+                          <strong>Shock &amp; Heart Failure:</strong> Reduced cardiac output (e.g., cardiogenic shock, congestive cardiac failure) causes proportional reductions in <MathTex tex="Q_H" />, resulting in steep declines in clearance and severe toxicity from drugs like lidocaine, propofol, or morphine.
+                        </li>
+                        <li>
+                          <strong>First-Pass Metabolism &amp; Portosystemic Shunting:</strong> High <MathTex tex="E_H" /> dictates low oral bioavailability (<MathTex tex="F = 1 - E_H" />; e.g., oral morphine <MathTex tex="F \approx 15\text{–}30\%" />, propranolol <MathTex tex="F \approx 20\text{–}30\%" />). In cirrhotic patients with portacaval shunts, blood bypasses hepatic parenchyma directly into the vena cava; first-pass extraction is lost, causing a 200% to 400% surge in systemic exposure from standard oral doses (e.g., verapamil, meptazinol, propranolol).
+                        </li>
+                      </ul>
+                    </td>
+                    <td className="p-3.5 align-top">
+                      <ul className="list-disc pl-4 space-y-2">
+                        <li>
+                          <strong>Enzyme Induction &amp; Inhibition:</strong> Co-administration of CYP enzyme inducers (e.g., rifampicin, carbamazepine, chronic ethanol) markedly increases <MathTex tex="CL_{\text{int}}" />, accelerating the clearance of warfarin, theophylline, and phenytoin, causing subtherapeutic failure. Conversely, CYP inhibitors (e.g., cimetidine, ketoconazole, amiodarone) dramatically reduce clearance and precipitate clinical toxicity.
+                        </li>
+                      </ul>
+                    </td>
+                  </tr>
                 </tbody>
               </table>
+            </div>
+          </div>
+
+          <div className="space-y-4">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+              3. Phase I &amp; Phase II Metabolism
+            </h6>
+
+            <div className="space-y-3">
+              <p>
+                <strong>Phase I Metabolism (Functionalisation Reactions):</strong> Phase I reactions alter molecular lipophilicity by exposing or inserting chemically reactive polar groups.
+              </p>
+
+              <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-3">
+                <p className="text-center font-serif text-sm font-bold tracking-wide uppercase text-[#D59F0F]">
+                  Phase I Metabolic Pathways
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm">
+                  <div className="rounded-lg border border-[#D59F0F]/25 bg-[#FFFFFF] dark:bg-[#1E1A16] p-3.5 space-y-2">
+                    <p className="font-serif font-bold text-center text-[#1E3A8A] dark:text-[#93C5FD] border-b border-[#D59F0F]/20 pb-1.5">
+                      Oxidation
+                    </p>
+                    <ul className="list-disc pl-4 space-y-1.5 text-xs sm:text-sm leading-relaxed">
+                      <li>
+                        CYP450 monooxygenases (CYP3A4, CYP2D6, CYP2C9, CYP2E1).
+                      </li>
+                      <li>
+                        Hydroxylation, dealkylation, deamination, and desulfuration.
+                      </li>
+                      <li>
+                        Forms reactive intermediates (e.g., CYP2E1 generates NAPQI from paracetamol).
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div className="rounded-lg border border-[#D59F0F]/25 bg-[#FFFFFF] dark:bg-[#1E1A16] p-3.5 space-y-2">
+                    <p className="font-serif font-bold text-center text-[#1E3A8A] dark:text-[#93C5FD] border-b border-[#D59F0F]/20 pb-1.5">
+                      Reduction
+                    </p>
+                    <ul className="list-disc pl-4 space-y-1.5 text-xs sm:text-sm leading-relaxed">
+                      <li>
+                        CYP450-mediated under low tissue oxygen tensions (<MathTex tex="PO_2 < 35\text{ mmHg}" />).
+                      </li>
+                      <li>
+                        Nitro- and azo-reduction; reductive dehalogenation (e.g., halothane <MathTex tex="\rightarrow" /> free radicals).
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div className="rounded-lg border border-[#D59F0F]/25 bg-[#FFFFFF] dark:bg-[#1E1A16] p-3.5 space-y-2">
+                    <p className="font-serif font-bold text-center text-[#1E3A8A] dark:text-[#93C5FD] border-b border-[#D59F0F]/20 pb-1.5">
+                      Hydrolysis
+                    </p>
+                    <ul className="list-disc pl-4 space-y-1.5 text-xs sm:text-sm leading-relaxed">
+                      <li>
+                        Cleavage of ester or amide bonds by water addition.
+                      </li>
+                      <li>
+                        Organ-independent plasma &amp; tissue esterases:
+                        <ul className="list-disc pl-4 mt-1 space-y-1">
+                          <li>Suxamethonium (butyrylcholinesterase).</li>
+                          <li>Remifentanil, esmolol (non-specific esterases).</li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="space-y-3 pt-1">
+              <p>
+                <strong>Phase II Metabolism (Conjugation Reactions):</strong> Phase II reactions are synthetic processes in which an endogenous, highly polar, water-soluble substrate is covalently attached to an existing functional group on the parent drug or Phase I metabolite. This shields lipid-soluble domains, rendering the conjugate ionized at physiological <MathTex tex="\text{pH}" /> and preventing tubular reabsorption in the kidney.
+              </p>
+
+              <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+                <table className="w-full text-left border-collapse text-sm">
+                  <thead>
+                    <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                      <th colSpan={3} className="p-3 text-center font-serif font-bold uppercase tracking-wide text-[#D59F0F] border-b border-[#D59F0F]/20">
+                        Phase II Conjugation Pathways
+                      </th>
+                    </tr>
+                    <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                      <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[25%]">
+                        Pathway
+                      </th>
+                      <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[35%]">
+                        Co-Substrate
+                      </th>
+                      <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[40%]">
+                        Examples &amp; Clinical Relevance
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#D59F0F]/15">
+                    <tr>
+                      <td className="p-3.5 font-semibold align-top">Glucuronidation</td>
+                      <td className="p-3.5 align-top">UDP-glucuronic acid (UDPGA)</td>
+                      <td className="p-3.5 align-top">
+                        Morphine (M3G, M6G), propofol, lorazepam.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-semibold align-top">Sulfation</td>
+                      <td className="p-3.5 align-top">PAPS (3&prime;-phosphoadenosine-5&prime;-phosphosulfate)</td>
+                      <td className="p-3.5 align-top">
+                        Quinol metabolite of propofol; acetaminophen (paracetamol) at normal therapeutic doses.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-semibold align-top">Acetylation</td>
+                      <td className="p-3.5 align-top">Acetyl-CoA</td>
+                      <td className="p-3.5 align-top">
+                        Isoniazid, hydralazine, sulfonamides.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-semibold align-top">Methylation</td>
+                      <td className="p-3.5 align-top">SAMe (S-adenosylmethionine)</td>
+                      <td className="p-3.5 align-top">
+                        6-mercaptopurine (TPMT); catecholamines (COMT).
+                      </td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-semibold align-top">Glutathione Conjugation</td>
+                      <td className="p-3.5 align-top">Glutathione (GSH)</td>
+                      <td className="p-3.5 align-top">
+                        Essential for detoxifying reactive electrophiles (e.g., NAPQI).
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
           </div>
         </div>
