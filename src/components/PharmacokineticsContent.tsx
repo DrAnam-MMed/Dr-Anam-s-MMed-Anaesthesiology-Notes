@@ -378,14 +378,7 @@ export function PharmacokineticsContent() {
                     <strong><MathTex tex="F_a" /> (Fraction Crossing Gut Wall into Enterocytes):</strong>
                     <ul className="list-disc pl-5 mt-1.5 space-y-2">
                       <li>
-                        <strong>Disintegration &amp; Dissolution:</strong> Solid dosage forms must disintegrate and dissolve into aqueous gastrointestinal fluids before permeation. Dissolution is governed by the <strong>Noyes&ndash;Whitney equation</strong>:
-                        <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3 text-center">
-                          <MathTex tex="\frac{dC}{dt} = \frac{D \cdot S}{V \cdot h} \cdot (C_s - C)" display />
-                          <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
-                            where <MathTex tex="dC/dt" /> is dissolution rate, <MathTex tex="D" /> is the diffusion coefficient, <MathTex tex="S" /> is solid surface area, <MathTex tex="V" /> is volume of dissolution fluid, <MathTex tex="h" /> is diffusion boundary layer thickness, <MathTex tex="C_s" /> is saturation solubility, and <MathTex tex="C" /> is bulk solution concentration.
-                          </p>
-                        </div>
-                        Small drug particle size, amorphous salts, and liquid formulations accelerate dissolution and shorten absorption lag time.
+                        <strong>Disintegration &amp; Dissolution:</strong> Solid dosage forms must disintegrate and dissolve into aqueous gastrointestinal fluids before permeation. Dissolution is governed by the <strong>Noyes&ndash;Whitney equation</strong>. Small drug particle size, amorphous salts, and liquid formulations accelerate dissolution and shorten absorption lag time.
                       </li>
                       <li>
                         <strong>Surface Area &amp; Intestinal Perfusion:</strong> Although acidic drugs are predominantly un-ionized in the acidic stomach, <strong>the vast majority of all drugs (acids, bases, and neutrals) are absorbed in the small intestine</strong>. The small intestine&rsquo;s microvilli provide an absorptive surface area of <MathTex tex="\sim 200\text{ m}^2" /> (perfused by <MathTex tex="\sim 1\text{ L/min}" /> capillary blood flow), compared to only <MathTex tex="\sim 1\text{ m}^2" /> and <MathTex tex="150\text{ mL/min}" /> for the stomach.
