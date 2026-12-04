@@ -6,6 +6,7 @@ import bioavailabilityAucImg from '../assets/images/bioavailability_auc_blue_179
 import cmaxTmaxCurveImg from '../assets/images/cmax_tmax_curve_clean_1796209785539.jpg';
 import volumeOfDistributionImg from '../assets/images/volume_of_distribution_cropped_1796265000000.jpg';
 import wellStirredModelImg from '../assets/images/well_stirred_hepatic_model_1796210931584.jpg';
+import routeConcentrationCurvesImg from '../assets/images/route_concentration_curves_blue_1796381190575.jpg';
 
 export function PharmacokineticsContent() {
   return (
@@ -265,6 +266,318 @@ export function PharmacokineticsContent() {
                 <strong>the terminal elimination slope reflects the absorption rate constant (<MathTex tex="k_a" />)</strong>, while the initial upstroke is dictated by elimination (<MathTex tex="k_e" />).
               </li>
             </ul>
+          </div>
+
+          <div className="space-y-5">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+              3. Routes of Administration &amp; Factors Affecting Drug Absorption
+            </h6>
+
+            {/* A. Classification */}
+            <div className="space-y-3">
+              <p className="font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                A. Classification of Routes of Administration
+              </p>
+              <p>
+                Routes of administration are classified functionally by whether drug enters the systemic circulation directly or must traverse biological membranes:
+              </p>
+
+              <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-4">
+                <p className="text-center font-serif text-sm font-bold tracking-wide uppercase text-[#D59F0F]">
+                  Administration Routes
+                </p>
+
+                <div className="grid grid-cols-1 lg:grid-cols-4 gap-3 text-sm">
+                  <div className="rounded-lg border border-[#D59F0F]/35 bg-[#FFFFFF] dark:bg-[#1E1A16] p-3.5 space-y-2">
+                    <p className="font-serif font-bold text-center text-[#1E3A8A] dark:text-[#93C5FD] border-b border-[#D59F0F]/20 pb-1.5">
+                      Intravascular / Direct Systemic
+                    </p>
+                    <p className="text-xs italic text-center text-[#5C5852] dark:text-[#A39E93]">
+                      Bypasses absorption entirely (<MathTex tex="F = 1.0" />)
+                    </p>
+                    <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm">
+                      <li>Intravenous (IV)</li>
+                      <li>Intra-arterial</li>
+                    </ul>
+                  </div>
+
+                  <div className="lg:col-span-3 rounded-lg border border-[#D59F0F]/25 bg-[#FFFFFF]/60 dark:bg-[#1E1A16]/60 p-3.5 space-y-3">
+                    <div className="text-center border-b border-[#D59F0F]/20 pb-1.5">
+                      <p className="font-serif font-bold text-[#1E3A8A] dark:text-[#93C5FD]">
+                        Extravascular Routes
+                      </p>
+                      <p className="text-xs italic text-[#5C5852] dark:text-[#A39E93]">
+                        Requires an absorption process (<MathTex tex="F \le 1.0" />)
+                      </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                      <div className="rounded-lg border border-[#D59F0F]/20 bg-[#FFFFFF] dark:bg-[#1E1A16] p-3 space-y-1.5">
+                        <p className="font-serif font-semibold text-center text-[#1E3A8A] dark:text-[#93C5FD] border-b border-[#D59F0F]/15 pb-1">
+                          Enteral / Alimentary
+                        </p>
+                        <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm">
+                          <li>Oral (PO)</li>
+                          <li>Sublingual (SL)</li>
+                          <li>Buccal</li>
+                          <li>Rectal (PR)</li>
+                        </ul>
+                      </div>
+
+                      <div className="rounded-lg border border-[#D59F0F]/20 bg-[#FFFFFF] dark:bg-[#1E1A16] p-3 space-y-1.5">
+                        <p className="font-serif font-semibold text-center text-[#1E3A8A] dark:text-[#93C5FD] border-b border-[#D59F0F]/15 pb-1">
+                          Parenteral Injections
+                        </p>
+                        <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm">
+                          <li>Intramuscular (IM)</li>
+                          <li>Subcutaneous (SC)</li>
+                          <li>Intradermal</li>
+                        </ul>
+                      </div>
+
+                      <div className="rounded-lg border border-[#D59F0F]/20 bg-[#FFFFFF] dark:bg-[#1E1A16] p-3 space-y-1.5">
+                        <p className="font-serif font-semibold text-center text-[#1E3A8A] dark:text-[#93C5FD] border-b border-[#D59F0F]/15 pb-1">
+                          Transmucosal &amp; Topical
+                        </p>
+                        <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm">
+                          <li>Inhalation (Pulmonary)</li>
+                          <li>Transdermal</li>
+                          <li>Intranasal</li>
+                          <li>Neuraxial (Epidural / Intrathecal)</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* B. Route-specific factors */}
+            <div className="space-y-5">
+              <p className="font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                B. Factors Affecting Drug Absorption Across Specific Routes
+              </p>
+
+              {/* 1. Oral */}
+              <div className="space-y-2.5">
+                <p className="font-semibold text-[#D59F0F]">
+                  1. Oral Administration (PO)
+                </p>
+                <p>
+                  Oral systemic bioavailability is governed sequentially by three fractional factors:
+                </p>
+                <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3 text-center">
+                  <MathTex tex="F = F_a \times F_g \times F_h" display />
+                  <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                    where <MathTex tex="F" /> is total oral bioavailability, <MathTex tex="F_a" /> is the fraction absorbed across the luminal enterocyte membrane, <MathTex tex="F_g" /> is the fraction escaping gut-wall metabolism, and <MathTex tex="F_h" /> is the fraction escaping hepatic first-pass extraction.
+                  </p>
+                </div>
+
+                <ul className="list-disc pl-5 space-y-2">
+                  <li>
+                    <strong><MathTex tex="F_a" /> (Fraction Crossing Gut Wall into Enterocytes):</strong>
+                    <ul className="list-disc pl-5 mt-1.5 space-y-2">
+                      <li>
+                        <strong>Disintegration &amp; Dissolution:</strong> Solid dosage forms must disintegrate and dissolve into aqueous gastrointestinal fluids before permeation. Dissolution is governed by the <strong>Noyes&ndash;Whitney equation</strong>:
+                        <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3 text-center">
+                          <MathTex tex="\frac{dC}{dt} = \frac{D \cdot S}{V \cdot h} \cdot (C_s - C)" display />
+                          <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                            where <MathTex tex="dC/dt" /> is dissolution rate, <MathTex tex="D" /> is the diffusion coefficient, <MathTex tex="S" /> is solid surface area, <MathTex tex="V" /> is volume of dissolution fluid, <MathTex tex="h" /> is diffusion boundary layer thickness, <MathTex tex="C_s" /> is saturation solubility, and <MathTex tex="C" /> is bulk solution concentration.
+                          </p>
+                        </div>
+                        Small drug particle size, amorphous salts, and liquid formulations accelerate dissolution and shorten absorption lag time.
+                      </li>
+                      <li>
+                        <strong>Surface Area &amp; Intestinal Perfusion:</strong> Although acidic drugs are predominantly un-ionized in the acidic stomach, <strong>the vast majority of all drugs (acids, bases, and neutrals) are absorbed in the small intestine</strong>. The small intestine&rsquo;s microvilli provide an absorptive surface area of <MathTex tex="\sim 200\text{ m}^2" /> (perfused by <MathTex tex="\sim 1\text{ L/min}" /> capillary blood flow), compared to only <MathTex tex="\sim 1\text{ m}^2" /> and <MathTex tex="150\text{ mL/min}" /> for the stomach.
+                      </li>
+                      <li>
+                        <strong>Gastric Emptying Rate:</strong> Because the small intestine is the primary absorptive site, <strong>gastric emptying is the primary rate-limiting physiological step for rapid oral absorption</strong>. Food (especially fat), trauma, and opioids delay gastric emptying, delaying the time to peak concentration (<MathTex tex="T_{\max}" />).
+                      </li>
+                      <li>
+                        <strong>Transporters:</strong> Efflux pumps such as <strong>P-glycoprotein (ABCB1)</strong> on the apical enterocyte membrane actively pump lipophilic drugs back into the intestinal lumen, limiting absorption.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <strong><MathTex tex="F_g" /> (Fraction Escaping Gut Enterocyte Metabolism):</strong> Enterocyte <strong>CYP3A4</strong> and glucuronosyltransferases metabolize susceptible drugs (e.g., midazolam, buspirone, simvastatin) during transepithelial transit. Grapefruit juice inhibits enterocyte CYP3A4, substantially increasing oral <MathTex tex="F" />.
+                  </li>
+                  <li>
+                    <strong><MathTex tex="F_h" /> (Fraction Escaping First-Pass Hepatic Extraction):</strong>
+                    <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3 text-center">
+                      <MathTex tex="F_h = 1 - E_H = 1 - \frac{CL_{\text{liver}}}{Q_H}" display />
+                      <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                        where <MathTex tex="F_h" /> is hepatic availability, <MathTex tex="E_H" /> is hepatic extraction ratio, <MathTex tex="CL_{\text{liver}}" /> is hepatic clearance, and <MathTex tex="Q_H" /> is hepatic blood flow.
+                      </p>
+                    </div>
+                    High hepatic extraction ratio drugs (<MathTex tex="E_H > 0.7" />, e.g., propranolol, morphine, lidocaine) undergo extensive hepatic clearance on first pass, reducing oral bioavailability.
+                  </li>
+                </ul>
+
+                <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-sm space-y-1.5">
+                  <p className="font-serif font-semibold text-[#D59F0F]">
+                    Oral Bioavailability Steps: &ldquo;F-A-G-H&rdquo;
+                  </p>
+                  <p className="text-xs text-[#5C5852] dark:text-[#A39E93]">
+                    <MathTex tex="F = F_a \times F_g \times F_h" />
+                  </p>
+                  <ul className="list-disc pl-5 space-y-1">
+                    <li><strong>F</strong> &ndash; Total <strong>F</strong>raction bioavailable</li>
+                    <li><strong>A</strong> &ndash; Fraction <strong>A</strong>bsorbed across the luminal enterocyte membrane</li>
+                    <li><strong>G</strong> &ndash; Fraction escaping <strong>G</strong>ut enterocyte metabolism (CYP3A4)</li>
+                    <li><strong>H</strong> &ndash; Fraction escaping <strong>H</strong>epatic first-pass extraction (<MathTex tex="1 - E_H" />)</li>
+                  </ul>
+                </div>
+              </div>
+
+              {/* 2. Sublingual & Buccal */}
+              <div className="space-y-1.5">
+                <p className="font-semibold text-[#D59F0F]">
+                  2. Sublingual (SL) &amp; Buccal Administration
+                </p>
+                <ul className="list-disc pl-5 space-y-1.5">
+                  <li>
+                    <strong>Mechanisms:</strong> Drugs diffuse across non-keratinized oral mucosa into the lingual and sublingual venous plexus, which <strong>drains directly into the superior vena cava (SVC)</strong>.
+                  </li>
+                  <li>
+                    <strong>Key Factors:</strong> Completely <strong>bypasses hepatic first-pass metabolism</strong> and gastrointestinal degradation. High lipid solubility and neutral charge at salivary <MathTex tex="\text{pH}" /> accelerate absorption (e.g., sublingual nitroglycerin acts within 1&ndash;2 minutes, whereas swallowed oral nitroglycerin is almost completely inactivated by hepatic extraction).
+                  </li>
+                </ul>
+              </div>
+
+              {/* 3. Rectal */}
+              <div className="space-y-1.5">
+                <p className="font-semibold text-[#D59F0F]">
+                  3. Rectal Administration (PR)
+                </p>
+                <ul className="list-disc pl-5 space-y-1.5">
+                  <li>
+                    <strong>Dual Venous Drainage Architecture:</strong>
+                    <ul className="list-disc pl-5 mt-1 space-y-1">
+                      <li>
+                        <em>Distal Rectum:</em> Drains via inferior and middle rectal veins into the internal iliac system and inferior vena cava, <strong>bypassing the liver</strong>.
+                      </li>
+                      <li>
+                        <em>Proximal Rectum:</em> Drains via the superior rectal vein into the inferior mesenteric and portal veins, <strong>subjecting drug to hepatic first-pass metabolism</strong>.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <strong>Physiological Limitations:</strong> Rectal absorption is erratic and incomplete due to a small absorptive surface area, absence of villi, presence of feces (which binds and sequesters drug), and active degradation by colonic microflora.
+                  </li>
+                </ul>
+              </div>
+
+              {/* 4. IM & SC */}
+              <div className="space-y-1.5">
+                <p className="font-semibold text-[#D59F0F]">
+                  4. Intramuscular (IM) &amp; Subcutaneous (SC) Administration
+                </p>
+                <ul className="list-disc pl-5 space-y-1.5">
+                  <li>
+                    <strong>Membrane Permeability Advantage:</strong> Unlike the tightly joined gastrointestinal epithelium, subcutaneous and skeletal muscle capillary beds feature loose inter-endothelial junctions (fenestrations). Polar, ionized, and water-soluble molecules up to <strong><MathTex tex="\sim 5,000\text{ Da}" /></strong> penetrate into capillaries rapidly and completely (bioavailability <MathTex tex="F \approx 1.0" />).
+                  </li>
+                  <li>
+                    <strong>Macromolecular Lymphatic Transit:</strong> Large macromolecules and proteins (<MathTex tex=">15,000\text{–}20,000\text{ Da}" />) cannot penetrate capillary pores and depend on slow lymphatic drainage, yielding prolonged <MathTex tex="T_{\max}" /> (hours to days).
+                  </li>
+                  <li>
+                    <strong>Perfusion Rate-Limitation:</strong> Absorption is directly proportional to regional vascular perfusion.
+                    <ul className="list-disc pl-5 mt-1 space-y-1">
+                      <li>
+                        <em>Vascular hierarchy:</em> Deltoid &gt; Quadriceps / Vastus lateralis &gt; Gluteus &gt; Subcutaneous fat.
+                      </li>
+                      <li>
+                        <em>Vasodilation vs. Vasoconstriction:</em> Local heat, exercise, or massage increases blood flow and accelerates absorption. Co-administration of adrenaline causes local vasoconstriction, delaying systemic absorption (used to prolong local anaesthetic blockade).
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+
+              {/* 5. Pulmonary */}
+              <div className="space-y-1.5">
+                <p className="font-semibold text-[#D59F0F]">
+                  5. Pulmonary (Inhalation) Administration
+                </p>
+                <ul className="list-disc pl-5 space-y-1.5">
+                  <li>
+                    <strong>Mechanisms:</strong> The alveolar-capillary membrane provides an absorptive surface area of <MathTex tex="\sim 100\text{ m}^2" />, separated from rich pulmonary blood flow by an ultrathin barrier (<MathTex tex="0.2\text{–}0.5\ \mu\text{m}" />).
+                  </li>
+                  <li>
+                    <strong>Volatile Agents:</strong> Absorption is driven by partial pressure gradients and the <strong>blood:gas partition coefficient (<MathTex tex="\lambda_{\text{b:g}}" />)</strong>; poorly soluble agents (desflurane, sevoflurane) saturate blood rapidly, producing fast wash-in and onset.
+                  </li>
+                  <li>
+                    <strong>Aerosols &amp; Suspensions:</strong> Systemic absorption depends on aerodynamic particle diameter: particles <MathTex tex=">5\text{–}10\ \mu\text{m}" /> impact the oropharynx, particles <MathTex tex="1\text{–}5\ \mu\text{m}" /> deposit in terminal bronchioles, and particles <strong><MathTex tex="<1\ \mu\text{m}" /></strong> reach alveoli for systemic uptake.
+                  </li>
+                </ul>
+              </div>
+
+              {/* 6. Transdermal */}
+              <div className="space-y-2">
+                <p className="font-semibold text-[#D59F0F]">
+                  6. Transdermal Administration
+                </p>
+                <ul className="list-disc pl-5 space-y-1.5">
+                  <li>
+                    <strong>Rate-Limiting Barrier:</strong> Passive diffusion across the keratinized, lipophilic <strong>stratum corneum</strong> of the epidermis.
+                  </li>
+                  <li>
+                    <strong>Drug Physicochemical Prerequisites:</strong>
+                    <ol className="list-decimal pl-5 mt-1 space-y-1">
+                      <li>Low daily dose requirement (potency <MathTex tex="<10\text{ mg/day}" />).</li>
+                      <li>Low molecular weight (<MathTex tex="<1,000\text{ Da}" />, ideally <MathTex tex="<400\text{–}500\text{ Da}" />).</li>
+                      <li>Balanced octanol:water partition coefficient (combined lipid and aqueous solubility to traverse both lipid corneum and aqueous viable dermis).</li>
+                      <li>Un-ionized at skin physiological <MathTex tex="\text{pH}" /> (5&ndash;9).</li>
+                    </ol>
+                  </li>
+                  <li>
+                    <strong>Physiological Determinants:</strong> Skin thickness (postauricular <MathTex tex="10\text{–}20\ \mu\text{m}" /> vs. palm <MathTex tex="400\ \mu\text{m}" />), local skin temperature, and hydration.
+                  </li>
+                </ul>
+
+                <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-sm space-y-1.5">
+                  <p className="font-serif font-semibold text-[#D59F0F]">
+                    Ideal Transdermal Characteristics: &ldquo;P-O-T-E-N-T&rdquo;
+                  </p>
+                  <ul className="list-disc pl-5 space-y-1">
+                    <li><strong>P</strong> &ndash; <strong>P</strong>otent (daily dose requirement <MathTex tex="<10\text{ mg/day}" />)</li>
+                    <li><strong>O</strong> &ndash; <strong>O</strong>ctanol:water balance (combined lipid and aqueous solubility)</li>
+                    <li><strong>T</strong> &ndash; <strong>T</strong>iny molecular weight (<MathTex tex="<1,000\text{ Da}" />, ideally <MathTex tex="<400\text{–}500\text{ Da}" />)</li>
+                    <li><strong>E</strong> &ndash; <strong>E</strong>pidermal tolerance (non-irritating, no contact dermatitis)</li>
+                    <li><strong>N</strong> &ndash; <strong>N</strong>eutral / un-ionized at skin physiological <MathTex tex="\text{pH}" /> (5&ndash;9)</li>
+                    <li><strong>T</strong> &ndash; <strong>T</strong>issue target systemic (sustained, steady maintenance, e.g., fentanyl, nitroglycerin)</li>
+                  </ul>
+                </div>
+              </div>
+
+              {/* 7. Neuraxial */}
+              <div className="space-y-1.5">
+                <p className="font-semibold text-[#D59F0F]">
+                  7. Neuraxial (Intrathecal &amp; Epidural) Administration
+                </p>
+                <ul className="list-disc pl-5 space-y-1.5">
+                  <li>
+                    <strong>Determinants:</strong> Spread and absorption are governed by drug lipophilicity, solution baricity, and molecular ionization (<MathTex tex="\text{p}K_a" />).
+                  </li>
+                  <li>
+                    <em>Lipid Solubility Divergence:</em> Highly lipophilic opioids (fentanyl, diamorphine) rapidly cross meningeal membranes and bind spinal cord white matter, producing rapid segmental analgesia. Hydrophilic <strong>morphine</strong> remains dissolved in cerebrospinal fluid, undergoing rostral bulk CSF flow, creating a risk of <strong>delayed respiratory depression (up to 12&ndash;24 hours post-administration)</strong>.
+                  </li>
+                </ul>
+              </div>
+
+              <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src={routeConcentrationCurvesImg}
+                  alt="Graph comparing blood drug concentration versus time across Intravenous, Intramuscular, Subcutaneous, and Oral modes of administration"
+                  referrerPolicy="no-referrer"
+                  className="w-full max-w-3xl h-auto object-contain rounded-lg"
+                />
+                <figcaption className="mt-3 text-xs text-[#5C5852] [&_.katex]:!text-[#231F20] text-center leading-relaxed max-w-3xl">
+                  Comparative blood drug concentration&ndash;time profiles by mode of administration: intravenous dosing yields immediate peak concentration (<MathTex tex="F = 1.0" />), whereas intramuscular, subcutaneous, and oral administration produce progressively lower <MathTex tex="C_{\max}" /> and longer <MathTex tex="T_{\max}" /> due to absorption and first-pass barriers.
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
 
