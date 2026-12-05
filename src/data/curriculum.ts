@@ -1485,9 +1485,47 @@ export const ICU_SUBSECTIONS: IcuSubsection[] = [
   },
 ];
 
+export interface PainSubsection {
+  id: string;
+  number: string;
+  title: string;
+  subtitle: string;
+}
+
+export const PAIN_SUBSECTIONS: PainSubsection[] = [
+  {
+    id: 'pain-cancer-pain',
+    number: '01',
+    title: 'Cancer pain',
+    subtitle:
+      'Epidemiology, total pain assessment, WHO analgesic ladder, opioid titration & switching, adjuvants, and interventional techniques',
+  },
+  {
+    id: 'pain-low-back-pain',
+    number: '02',
+    title: 'Low back pain',
+    subtitle:
+      'Definitions, vertebral vs non-vertebral classification, red & yellow flags, clinical algorithm, pharmacotherapy, rehabilitation, surgery, and interventions',
+  },
+  {
+    id: 'pain-chronic-post-surgical-pain',
+    number: '03',
+    title: 'Chronic post surgical pain',
+    subtitle:
+      'ICD-11 definition, surgical incidence epidemiology, patient/surgical/psychosocial risk factors, sensitization processes, and transitional pain service',
+  },
+  {
+    id: 'pain-fibromyalgia',
+    number: '04',
+    title: 'Fibromyalgia',
+    subtitle:
+      'Pathophysiology, widespread pain features, 2010 ACR diagnostic criteria (WPI & SS scales), diagnosis of exclusion, and multimodal management',
+  },
+];
+
 export interface SearchableItem {
   id: string;
-  type: 'Note' | 'Drug' | 'Past Year' | 'Pharmacology' | 'Equipments' | 'Anaesthesiology' | 'ICU';
+  type: 'Note' | 'Drug' | 'Past Year' | 'Pharmacology' | 'Equipments' | 'Anaesthesiology' | 'ICU' | 'Pain';
   title: string;
   subtitle: string;
   category: string;
@@ -1497,6 +1535,7 @@ export interface SearchableItem {
   targetEquipmentsId?: string;
   targetAnaesthesiologyId?: string;
   targetIcuId?: string;
+  targetPainId?: string;
 }
 
 export const SEARCHABLE_INDEX: SearchableItem[] = [
@@ -1531,6 +1570,14 @@ export const SEARCHABLE_INDEX: SearchableItem[] = [
     subtitle: sub.subtitle,
     category: `ICU · Subsection ${sub.number}`,
     targetIcuId: sub.id,
+  })),
+  ...PAIN_SUBSECTIONS.map((sub) => ({
+    id: sub.id,
+    type: 'Pain' as const,
+    title: sub.title,
+    subtitle: sub.subtitle,
+    category: `Pain · Subsection ${sub.number}`,
+    targetPainId: sub.id,
   })),
   ...SAMPLE_NOTES.map((n) => ({
     id: n.id,

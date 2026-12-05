@@ -64,25 +64,31 @@ function SubsectionLoadingFallback() {
 interface EquipmentsModalProps {
   isOpen: boolean;
   initialSubsectionId?: string | null;
+  initialSectionId?: string | null;
   onClose: () => void;
 }
 
 export function EquipmentsModal({
   isOpen,
   initialSubsectionId,
+  initialSectionId,
   onClose,
 }: EquipmentsModalProps) {
   const [activeId, setActiveId] = useState<string>(
     initialSubsectionId ?? EQUIPMENTS_SUBSECTIONS[0].id
   );
   const [activeSectionId, setActiveSectionId] = useState<string | null>(
-    EQUIPMENTS_SECTION_TOC[initialSubsectionId ?? EQUIPMENTS_SUBSECTIONS[0].id]?.[0]?.id ?? null
+    initialSectionId ??
+      EQUIPMENTS_SECTION_TOC[initialSubsectionId ?? EQUIPMENTS_SUBSECTIONS[0].id]?.[0]?.id ??
+      null
   );
   const [expandedSubIds, setExpandedSubIds] = useState<Record<string, boolean>>(() =>
     initialSubsectionId ? { [initialSubsectionId]: true } : {}
   );
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
-  const [pendingSectionId, setPendingSectionId] = useState<string | null>(null);
+  const [pendingSectionId, setPendingSectionId] = useState<string | null>(
+    initialSectionId ?? null
+  );
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const activeSectionRef = useRef<HTMLElement | null>(null);
 
@@ -90,14 +96,14 @@ export function EquipmentsModal({
     if (!isOpen) return;
     const targetId = initialSubsectionId ?? EQUIPMENTS_SUBSECTIONS[0].id;
     setActiveId(targetId);
-    setActiveSectionId(EQUIPMENTS_SECTION_TOC[targetId]?.[0]?.id ?? null);
+    setActiveSectionId(initialSectionId ?? EQUIPMENTS_SECTION_TOC[targetId]?.[0]?.id ?? null);
     setExpandedSubIds(initialSubsectionId ? { [initialSubsectionId]: true } : {});
-    setPendingSectionId(null);
+    setPendingSectionId(initialSectionId ?? null);
     if (initialSubsectionId && typeof window !== 'undefined' && window.innerWidth < 1024) {
       setSidebarCollapsed(true);
     }
 
-    if (scrollContainerRef.current) {
+    if (!initialSectionId && scrollContainerRef.current) {
       scrollContainerRef.current.scrollTop = 0;
     }
 
@@ -111,7 +117,7 @@ export function EquipmentsModal({
       window.removeEventListener('keydown', onKeyDown);
       document.body.style.overflow = '';
     };
-  }, [isOpen, initialSubsectionId, onClose]);
+  }, [isOpen, initialSubsectionId, initialSectionId, onClose]);
 
   const handleToggleSubsectionDropdown = (id: string) => {
     setExpandedSubIds((prev) => ({ ...prev, [id]: !prev[id] }));

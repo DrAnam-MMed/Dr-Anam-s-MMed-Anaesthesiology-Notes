@@ -11,7 +11,7 @@ interface PyqItem {
   reportContent: React.ReactNode;
 }
 
-const PYQ_ITEMS: PyqItem[] = [
+export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'gr-pyq-oct-2022-q5a',
     title: 'October 2022 — Question 5 (Part a)',

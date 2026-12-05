@@ -32,26 +32,31 @@ function SubsectionLoadingFallback() {
 interface AnaesthesiologyModalProps {
   isOpen: boolean;
   initialSubsectionId?: string | null;
+  initialSectionId?: string | null;
   onClose: () => void;
 }
 
 export function AnaesthesiologyModal({
   isOpen,
   initialSubsectionId,
+  initialSectionId,
   onClose,
 }: AnaesthesiologyModalProps) {
   const [activeId, setActiveId] = useState<string>(
     initialSubsectionId ?? ANAESTHESIOLOGY_SUBSECTIONS[0].id
   );
   const [activeSectionId, setActiveSectionId] = useState<string | null>(
-    ANAESTHESIOLOGY_SECTION_TOC[initialSubsectionId ?? ANAESTHESIOLOGY_SUBSECTIONS[0].id]?.[0]?.id ??
+    initialSectionId ??
+      ANAESTHESIOLOGY_SECTION_TOC[initialSubsectionId ?? ANAESTHESIOLOGY_SUBSECTIONS[0].id]?.[0]?.id ??
       null
   );
   const [expandedSubIds, setExpandedSubIds] = useState<Record<string, boolean>>(() =>
     initialSubsectionId ? { [initialSubsectionId]: true } : {}
   );
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
-  const [pendingSectionId, setPendingSectionId] = useState<string | null>(null);
+  const [pendingSectionId, setPendingSectionId] = useState<string | null>(
+    initialSectionId ?? null
+  );
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const activeSectionRef = useRef<HTMLElement | null>(null);
 
@@ -59,14 +64,16 @@ export function AnaesthesiologyModal({
     if (!isOpen) return;
     const targetId = initialSubsectionId ?? ANAESTHESIOLOGY_SUBSECTIONS[0].id;
     setActiveId(targetId);
-    setActiveSectionId(ANAESTHESIOLOGY_SECTION_TOC[targetId]?.[0]?.id ?? null);
+    setActiveSectionId(
+      initialSectionId ?? ANAESTHESIOLOGY_SECTION_TOC[targetId]?.[0]?.id ?? null
+    );
     setExpandedSubIds(initialSubsectionId ? { [initialSubsectionId]: true } : {});
-    setPendingSectionId(null);
+    setPendingSectionId(initialSectionId ?? null);
     if (initialSubsectionId && typeof window !== 'undefined' && window.innerWidth < 1024) {
       setSidebarCollapsed(true);
     }
 
-    if (scrollContainerRef.current) {
+    if (!initialSectionId && scrollContainerRef.current) {
       scrollContainerRef.current.scrollTop = 0;
     }
 
@@ -80,7 +87,7 @@ export function AnaesthesiologyModal({
       window.removeEventListener('keydown', onKeyDown);
       document.body.style.overflow = '';
     };
-  }, [isOpen, initialSubsectionId, onClose]);
+  }, [isOpen, initialSubsectionId, initialSectionId, onClose]);
 
   const handleToggleSubsectionDropdown = (id: string) => {
     setExpandedSubIds((prev) => ({ ...prev, [id]: !prev[id] }));

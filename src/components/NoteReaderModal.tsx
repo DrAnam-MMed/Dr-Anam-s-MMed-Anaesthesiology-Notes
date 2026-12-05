@@ -9,6 +9,7 @@ interface NoteReaderModalProps {
   onOpenEquipments?: () => void;
   onOpenAnaesthesiology?: () => void;
   onOpenIcu?: () => void;
+  onOpenPain?: () => void;
   onClose: () => void;
 }
 
@@ -28,6 +29,7 @@ export function NoteReaderModal({
   onOpenEquipments,
   onOpenAnaesthesiology,
   onOpenIcu,
+  onOpenPain,
   onClose,
 }: NoteReaderModalProps) {
   useEffect(() => {
@@ -112,6 +114,8 @@ export function NoteReaderModal({
                       onOpenAnaesthesiology();
                     } else if (item.id === 'note-icu' && onOpenIcu) {
                       onOpenIcu();
+                    } else if (item.id === 'note-pain' && onOpenPain) {
+                      onOpenPain();
                     } else {
                       onSelectNote(item.id);
                     }

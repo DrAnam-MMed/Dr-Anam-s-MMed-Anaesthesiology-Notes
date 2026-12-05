@@ -11,7 +11,7 @@ interface PyqItem {
   feedbackContent: React.ReactNode;
 }
 
-const PYQ_ITEMS: PyqItem[] = [
+export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'ards-pyq-apr-2017-saq3',
     title: '1. April 2017 — SAQ 3',

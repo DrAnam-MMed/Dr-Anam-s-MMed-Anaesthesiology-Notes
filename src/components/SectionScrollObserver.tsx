@@ -26,11 +26,28 @@ export function SectionScrollObserver({
 }: SectionScrollObserverProps) {
   useEffect(() => {
     if (!targetSecId) return;
-    const el = sectionRef.current?.querySelector<HTMLElement>(`#${CSS.escape(targetSecId)}`);
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-    onDone();
+    let rafId = 0;
+    let attempts = 0;
+
+    const tryScroll = () => {
+      const el = sectionRef.current?.querySelector<HTMLElement>(`#${CSS.escape(targetSecId)}`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        onDone();
+        return;
+      }
+      if (attempts < 6) {
+        attempts += 1;
+        rafId = window.requestAnimationFrame(tryScroll);
+      } else {
+        onDone();
+      }
+    };
+
+    rafId = window.requestAnimationFrame(tryScroll);
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId);
+    };
   }, [targetSecId, sectionRef, onDone]);
 
   useEffect(() => {

@@ -27,13 +27,15 @@ const PastYearsArchive = lazy(() =>
 const PharmacologyModal = lazy(() =>
   import('./components/PharmacologyModal').then((m) => ({ default: m.PharmacologyModal }))
 );
+const PainModal = lazy(() =>
+  import('./components/PainModal').then((m) => ({ default: m.PainModal }))
+);
 const SearchCommandModal = lazy(() =>
   import('./components/SearchCommandModal').then((m) => ({ default: m.SearchCommandModal }))
 );
 
 const MODULE_NOTE_MAP: Record<string, string> = {
   'module-physiology': 'note-respiratory-bohr',
-  'module-pain': 'note-pain',
 };
 
 export default function App() {
@@ -53,14 +55,21 @@ export default function App() {
   const [pharmacologySubsectionId, setPharmacologySubsectionId] = useState<string | null>(
     null
   );
+  const [pharmacologySectionId, setPharmacologySectionId] = useState<string | null>(null);
   const [anaesthesiologyOpen, setAnaesthesiologyOpen] = useState(false);
   const [anaesthesiologySubsectionId, setAnaesthesiologySubsectionId] = useState<string | null>(
     null
   );
+  const [anaesthesiologySectionId, setAnaesthesiologySectionId] = useState<string | null>(null);
   const [equipmentsOpen, setEquipmentsOpen] = useState(false);
   const [equipmentsSubsectionId, setEquipmentsSubsectionId] = useState<string | null>(null);
+  const [equipmentsSectionId, setEquipmentsSectionId] = useState<string | null>(null);
   const [icuOpen, setIcuOpen] = useState(false);
   const [icuSubsectionId, setIcuSubsectionId] = useState<string | null>(null);
+  const [icuSectionId, setIcuSectionId] = useState<string | null>(null);
+  const [painOpen, setPainOpen] = useState(false);
+  const [painSubsectionId, setPainSubsectionId] = useState<string | null>(null);
+  const [painSectionId, setPainSectionId] = useState<string | null>(null);
   const [highlightedQuestionId, setHighlightedQuestionId] = useState<string | null>(
     null
   );
@@ -107,22 +116,32 @@ export default function App() {
   const scrollToSection = useCallback((sectionId: string) => {
     if (sectionId === 'module-pharmacology') {
       setPharmacologySubsectionId(null);
+      setPharmacologySectionId(null);
       setPharmacologyOpen(true);
       return;
     }
     if (sectionId === 'module-equipments') {
       setEquipmentsSubsectionId(null);
+      setEquipmentsSectionId(null);
       setEquipmentsOpen(true);
       return;
     }
     if (sectionId === 'module-final') {
       setAnaesthesiologySubsectionId(null);
+      setAnaesthesiologySectionId(null);
       setAnaesthesiologyOpen(true);
       return;
     }
     if (sectionId === 'module-icu') {
       setIcuSubsectionId(null);
+      setIcuSectionId(null);
       setIcuOpen(true);
+      return;
+    }
+    if (sectionId === 'module-pain') {
+      setPainSubsectionId(null);
+      setPainSectionId(null);
+      setPainOpen(true);
       return;
     }
     if (MODULE_NOTE_MAP[sectionId]) {
@@ -164,6 +183,7 @@ export default function App() {
               equipmentsOpen ||
               anaesthesiologyOpen ||
               icuOpen ||
+              painOpen ||
               searchOpen
           )}
         />
@@ -180,22 +200,32 @@ export default function App() {
             onOpenPharmacology={() => {
               setActiveNoteId(null);
               setPharmacologySubsectionId(null);
+              setPharmacologySectionId(null);
               setPharmacologyOpen(true);
             }}
             onOpenEquipments={() => {
               setActiveNoteId(null);
               setEquipmentsSubsectionId(null);
+              setEquipmentsSectionId(null);
               setEquipmentsOpen(true);
             }}
             onOpenAnaesthesiology={() => {
               setActiveNoteId(null);
               setAnaesthesiologySubsectionId(null);
+              setAnaesthesiologySectionId(null);
               setAnaesthesiologyOpen(true);
             }}
             onOpenIcu={() => {
               setActiveNoteId(null);
               setIcuSubsectionId(null);
+              setIcuSectionId(null);
               setIcuOpen(true);
+            }}
+            onOpenPain={() => {
+              setActiveNoteId(null);
+              setPainSubsectionId(null);
+              setPainSectionId(null);
+              setPainOpen(true);
             }}
             onClose={() => setActiveNoteId(null)}
           />
@@ -244,7 +274,33 @@ export default function App() {
 
               {/* Scrollable Archive Content */}
               <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain px-5 sm:px-10 py-8">
-                <PastYearsArchive highlightedQuestionId={highlightedQuestionId} />
+                <PastYearsArchive
+                  highlightedQuestionId={highlightedQuestionId}
+                  onOpenSubsection={(section, subsectionId, pyqSectionId) => {
+                    setPastYearsOpen(false);
+                    if (section === 'Pharmacology') {
+                      setPharmacologySubsectionId(subsectionId);
+                      setPharmacologySectionId(pyqSectionId ?? null);
+                      setPharmacologyOpen(true);
+                    } else if (section === 'Equipments') {
+                      setEquipmentsSubsectionId(subsectionId);
+                      setEquipmentsSectionId(pyqSectionId ?? null);
+                      setEquipmentsOpen(true);
+                    } else if (section === 'Anaesthesiology') {
+                      setAnaesthesiologySubsectionId(subsectionId);
+                      setAnaesthesiologySectionId(pyqSectionId ?? null);
+                      setAnaesthesiologyOpen(true);
+                    } else if (section === 'ICU') {
+                      setIcuSubsectionId(subsectionId);
+                      setIcuSectionId(pyqSectionId ?? null);
+                      setIcuOpen(true);
+                    } else if (section === 'Pain') {
+                      setPainSubsectionId(subsectionId);
+                      setPainSectionId(pyqSectionId ?? null);
+                      setPainOpen(true);
+                    }
+                  }}
+                />
               </div>
             </div>
           </div>
@@ -254,6 +310,7 @@ export default function App() {
           <PharmacologyModal
             isOpen={pharmacologyOpen}
             initialSubsectionId={pharmacologySubsectionId}
+            initialSectionId={pharmacologySectionId}
             onClose={() => setPharmacologyOpen(false)}
           />
         )}
@@ -262,6 +319,7 @@ export default function App() {
           <EquipmentsModal
             isOpen={equipmentsOpen}
             initialSubsectionId={equipmentsSubsectionId}
+            initialSectionId={equipmentsSectionId}
             onClose={() => setEquipmentsOpen(false)}
           />
         )}
@@ -270,6 +328,7 @@ export default function App() {
           <AnaesthesiologyModal
             isOpen={anaesthesiologyOpen}
             initialSubsectionId={anaesthesiologySubsectionId}
+            initialSectionId={anaesthesiologySectionId}
             onClose={() => setAnaesthesiologyOpen(false)}
           />
         )}
@@ -278,7 +337,17 @@ export default function App() {
           <ICUModal
             isOpen={icuOpen}
             initialSubsectionId={icuSubsectionId}
+            initialSectionId={icuSectionId}
             onClose={() => setIcuOpen(false)}
+          />
+        )}
+
+        {painOpen && (
+          <PainModal
+            isOpen={painOpen}
+            initialSubsectionId={painSubsectionId}
+            initialSectionId={painSectionId}
+            onClose={() => setPainOpen(false)}
           />
         )}
 
@@ -288,21 +357,30 @@ export default function App() {
             onClose={() => setSearchOpen(false)}
             onSelectNote={(noteId) => setActiveNoteId(noteId)}
             onSelectQuestion={handleSelectQuestionFromSearch}
-            onSelectPharmacology={(subsectionId) => {
+            onSelectPharmacology={(subsectionId, sectionId) => {
               setPharmacologySubsectionId(subsectionId);
+              setPharmacologySectionId(sectionId ?? null);
               setPharmacologyOpen(true);
             }}
-            onSelectEquipments={(subsectionId) => {
+            onSelectEquipments={(subsectionId, sectionId) => {
               setEquipmentsSubsectionId(subsectionId);
+              setEquipmentsSectionId(sectionId ?? null);
               setEquipmentsOpen(true);
             }}
-            onSelectAnaesthesiology={(subsectionId) => {
+            onSelectAnaesthesiology={(subsectionId, sectionId) => {
               setAnaesthesiologySubsectionId(subsectionId);
+              setAnaesthesiologySectionId(sectionId ?? null);
               setAnaesthesiologyOpen(true);
             }}
-            onSelectIcu={(subsectionId) => {
+            onSelectIcu={(subsectionId, sectionId) => {
               setIcuSubsectionId(subsectionId);
+              setIcuSectionId(sectionId ?? null);
               setIcuOpen(true);
+            }}
+            onSelectPain={(subsectionId, sectionId) => {
+              setPainSubsectionId(subsectionId);
+              setPainSectionId(sectionId ?? null);
+              setPainOpen(true);
             }}
           />
         )}
