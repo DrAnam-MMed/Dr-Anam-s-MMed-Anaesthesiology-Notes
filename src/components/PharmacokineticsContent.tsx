@@ -2539,211 +2539,458 @@ export function PharmacokineticsContent() {
                   Consists of a <strong>central compartment (<MathTex tex="V_1" />)</strong> (blood plus vessel-rich organs) linked reversibly via first-order rate constants (<MathTex tex="k_{12}, k_{21}" />) to a{' '}
                   <strong>peripheral compartment (<MathTex tex="V_2" />)</strong> (muscle and lean tissue), with elimination occurring from <MathTex tex="V_1" /> (<MathTex tex="k_{10}" />):
                   <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
-                    <div className="w-full max-w-lg">
+                    <div className="w-full max-w-xl space-y-5">
+                      {/* Panel 1: Loading Dose vs Maintenance Dose */}
                       <svg
-                        viewBox="0 0 540 385"
+                        viewBox="0 0 540 305"
                         className="w-full h-auto block font-sans not-italic"
                         style={{ fontStyle: 'normal' }}
                         role="img"
-                        aria-label="Semilogarithmic graph of plasma drug concentration versus time for a two-compartment model showing a rapid initial distribution phase followed by a linear terminal elimination phase with half-life t1/2 between 8 and 12 hours"
+                        aria-label="Graph 1 comparing an isolated loading dose spike and decay with a rising maintenance dose infusion approaching steady state above the therapeutic level"
                       >
                         <defs>
                           <marker
-                            id="pk-twocomp-arrow"
+                            id="pk-2comp-bet-axis-1"
+                            viewBox="0 0 10 10"
+                            refX="8"
+                            refY="5"
+                            markerWidth="5.5"
+                            markerHeight="5.5"
+                            orient="auto"
+                          >
+                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
+                          </marker>
+                        </defs>
+
+                        {/* Y-axis & X-axis */}
+                        <line
+                          x1="76"
+                          y1="264"
+                          x2="76"
+                          y2="16"
+                          stroke="#1E3A8A"
+                          strokeWidth="2.2"
+                          markerEnd="url(#pk-2comp-bet-axis-1)"
+                        />
+                        <line
+                          x1="76"
+                          y1="264"
+                          x2="508"
+                          y2="264"
+                          stroke="#1E3A8A"
+                          strokeWidth="2.2"
+                          markerEnd="url(#pk-2comp-bet-axis-1)"
+                        />
+
+                        {/* Therapeutic Level Dotted Reference Line */}
+                        <line
+                          x1="76"
+                          y1="128"
+                          x2="500"
+                          y2="128"
+                          stroke="#60A5FA"
+                          strokeWidth="1.4"
+                          strokeDasharray="3 3"
+                        />
+                        <text
+                          x="496"
+                          y="144"
+                          textAnchor="end"
+                          fontSize="13"
+                          fontWeight="600"
+                          fill="#1E3A8A"
+                        >
+                          therapeutic level
+                        </text>
+
+                        {/* Loading Dose Curve (Bright Sky Blue) */}
+                        <path
+                          d="M 78 264 C 82 140 90 26 102 26 C 115 26 125 140 156 196 C 194 242 275 256 485 260"
+                          fill="none"
+                          stroke="#0EA5E9"
+                          strokeWidth="3.4"
+                          strokeLinecap="round"
+                        />
+                        <text
+                          x="120"
+                          y="24"
+                          textAnchor="start"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#0284C7"
+                        >
+                          loading dose
+                        </text>
+                        {/* Curved Arrow Pointing to Loading Dose Peak */}
+                        <path
+                          d="M 138 33 Q 152 46 122 44"
+                          fill="none"
+                          stroke="#0EA5E9"
+                          strokeWidth="2.4"
+                          strokeLinecap="round"
+                        />
+                        <path
+                          d="M 129 39 L 120 44 L 128 49"
+                          fill="none"
+                          stroke="#0EA5E9"
+                          strokeWidth="2.4"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+
+                        {/* Maintenance Dose Curve (Vibrant Royal Blue) */}
+                        <path
+                          d="M 78 264 C 98 184 134 114 235 104 C 310 100 400 100 485 100"
+                          fill="none"
+                          stroke="#1D4ED8"
+                          strokeWidth="3.4"
+                          strokeLinecap="round"
+                        />
+                        <text
+                          x="404"
+                          y="84"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#1D4ED8"
+                        >
+                          maintenance dose
+                        </text>
+
+                        {/* Axis Titles (upright, site font) */}
+                        <text
+                          x="46"
+                          y="142"
+                          textAnchor="middle"
+                          fontSize="14"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                          transform="rotate(-90 46 142)"
+                        >
+                          Plasma Concentration (&mu;g/mL)
+                        </text>
+                        <text
+                          x="290"
+                          y="290"
+                          textAnchor="middle"
+                          fontSize="14.5"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          Time (min)
+                        </text>
+                      </svg>
+
+                      <div className="border-t border-[#D59F0F]/20" />
+
+                      {/* Panel 2: Combining Loading Dose and Maintenance Dose (Valley of No Effect) */}
+                      <svg
+                        viewBox="0 0 540 305"
+                        className="w-full h-auto block font-sans not-italic"
+                        style={{ fontStyle: 'normal' }}
+                        role="img"
+                        aria-label="Graph 2 showing that simply combining a loading dose and maintenance dose creates a subtherapeutic dip called the valley of no effect below the therapeutic level"
+                      >
+                        <defs>
+                          <marker
+                            id="pk-2comp-bet-axis-2"
                             viewBox="0 0 10 10"
                             refX="8"
                             refY="5"
                             markerWidth="6"
                             markerHeight="6"
-                            orient="auto-start-reverse"
+                            orient="auto"
                           >
-                            <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#231F20" />
+                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
                           </marker>
                         </defs>
 
                         {/* Y-axis & X-axis */}
-                        <line x1="115" y1="325" x2="115" y2="35" stroke="#231F20" strokeWidth="2.2" />
-                        <line x1="115" y1="325" x2="495" y2="325" stroke="#231F20" strokeWidth="2.2" />
-
-                        {/* Y-axis logarithmic (powers of 2) ticks & labels */}
-                        {[
-                          { label: '32', y: 35 },
-                          { label: '16', y: 93 },
-                          { label: '8', y: 151 },
-                          { label: '4', y: 209 },
-                          { label: '2', y: 267 },
-                          { label: '1', y: 325 },
-                        ].map((tick) => (
-                          <g key={tick.label}>
-                            <line
-                              x1="107"
-                              y1={tick.y}
-                              x2="115"
-                              y2={tick.y}
-                              stroke="#231F20"
-                              strokeWidth="2"
-                            />
-                            <text
-                              x="99"
-                              y={tick.y + 4.5}
-                              textAnchor="end"
-                              fontSize="13.5"
-                              fontWeight="600"
-                              fill="#231F20"
-                            >
-                              {tick.label}
-                            </text>
-                          </g>
-                        ))}
-
-                        {/* X-axis linear time ticks & labels */}
-                        {[
-                          { label: '0', x: 115 },
-                          { label: '2', x: 175 },
-                          { label: '4', x: 235 },
-                          { label: '6', x: 295 },
-                          { label: '8', x: 355 },
-                          { label: '10', x: 415 },
-                          { label: '12', x: 475 },
-                        ].map((tick) => (
-                          <g key={tick.label}>
-                            <line
-                              x1={tick.x}
-                              y1="325"
-                              x2={tick.x}
-                              y2="332"
-                              stroke="#231F20"
-                              strokeWidth="2"
-                            />
-                            <text
-                              x={tick.x}
-                              y="349"
-                              textAnchor="middle"
-                              fontSize="13.5"
-                              fontWeight="600"
-                              fill="#231F20"
-                            >
-                              {tick.label}
-                            </text>
-                          </g>
-                        ))}
-
-                        {/* Y-axis title (upright, no italics) */}
-                        <text
-                          x="32"
-                          y="180"
-                          textAnchor="middle"
-                          fontSize="13"
-                          fontWeight="700"
-                          letterSpacing="0.03em"
-                          fill="#231F20"
-                          transform="rotate(-90 32 180)"
-                        >
-                          PLASMA DRUG CONCENTRATION
-                        </text>
-                        <text
-                          x="51"
-                          y="180"
-                          textAnchor="middle"
-                          fontSize="12.5"
-                          fontWeight="600"
-                          fill="#231F20"
-                          transform="rotate(-90 51 180)"
-                        >
-                          (&mu;g/ml)
-                        </text>
-
-                        {/* X-axis title */}
-                        <text
-                          x="305"
-                          y="374"
-                          textAnchor="middle"
-                          fontSize="13.5"
-                          fontWeight="700"
-                          letterSpacing="0.03em"
-                          fill="#231F20"
-                        >
-                          TIME (hours)
-                        </text>
-
-                        {/* Blue vertical dashed drop-lines illustrating t1/2 from t = 8 h to t = 12 h */}
                         <line
-                          x1="355"
-                          y1="209"
-                          x2="355"
-                          y2="325"
-                          stroke="#1D4ED8"
-                          strokeWidth="1.75"
-                          strokeDasharray="6 4"
+                          x1="76"
+                          y1="264"
+                          x2="76"
+                          y2="18"
+                          stroke="#1E3A8A"
+                          strokeWidth="2.6"
+                          markerEnd="url(#pk-2comp-bet-axis-2)"
                         />
                         <line
-                          x1="475"
-                          y1="267"
-                          x2="475"
-                          y2="325"
-                          stroke="#1D4ED8"
-                          strokeWidth="1.75"
-                          strokeDasharray="6 4"
+                          x1="76"
+                          y1="264"
+                          x2="508"
+                          y2="264"
+                          stroke="#1E3A8A"
+                          strokeWidth="2.6"
+                          markerEnd="url(#pk-2comp-bet-axis-2)"
                         />
 
-                        {/* Half-life double-headed arrow */}
-                        <line
-                          x1="359"
-                          y1="300"
-                          x2="471"
-                          y2="300"
-                          stroke="#231F20"
-                          strokeWidth="1.6"
-                          markerStart="url(#pk-twocomp-arrow)"
-                          markerEnd="url(#pk-twocomp-arrow)"
+                        {/* Banner */}
+                        <rect
+                          x="136"
+                          y="38"
+                          width="362"
+                          height="34"
+                          rx="4"
+                          fill="#EFF6FF"
+                          stroke="#BFDBFE"
+                          strokeWidth="1.2"
                         />
                         <text
-                          x="415"
-                          y="290"
+                          x="317"
+                          y="60"
                           textAnchor="middle"
                           fontSize="14.5"
                           fontWeight="700"
-                          fill="#231F20"
+                          fill="#1E3A8A"
                         >
-                          t
-                          <tspan dy="3" fontSize="10.5" fontWeight="700">
-                            1/2
-                          </tspan>
+                          combining loading dose and maintenance dose
                         </text>
 
-                        {/* Biexponential curve */}
+                        {/* Therapeutic Level Line */}
+                        <line
+                          x1="76"
+                          y1="146"
+                          x2="500"
+                          y2="146"
+                          stroke="#93C5FD"
+                          strokeWidth="1.4"
+                          strokeDasharray="3 3"
+                        />
+                        <text
+                          x="472"
+                          y="164"
+                          textAnchor="end"
+                          fontSize="13.5"
+                          fontWeight="600"
+                          fill="#2563EB"
+                        >
+                          therapeutic level
+                        </text>
+
+                        {/* Combined Curve with Valley of No Effect (Deep Royal Blue) */}
                         <path
-                          d="M115.0,43.2 L118.0,48.6 L121.0,53.7 L125.5,61.0 L130.0,67.8 L137.5,78.0 L145.0,87.1 L152.5,95.1 L160.0,102.2 L175.0,114.5 L190.0,124.8 L205.0,133.9 L220.0,142.2 L235.0,150.1 L265.0,165.2 L295.0,179.9 L325.0,194.5 L355.0,209.0 L385.0,223.5 L415.0,238.0 L445.0,252.5 L475.0,267.0 L499.0,278.6"
+                          d="M 76 264 C 82 140 92 48 106 48 C 122 48 128 168 152 168 C 176 168 188 122 222 122 L 485 122"
                           fill="none"
-                          stroke="#231F20"
-                          strokeWidth="2.1"
+                          stroke="#1E40AF"
+                          strokeWidth="3.4"
                           strokeLinecap="round"
-                          strokeLinejoin="round"
                         />
 
-                        {/* Measured plasma concentration points */}
-                        {[
-                          { x: 121, y: 53.7 },
-                          { x: 128.5, y: 65.6 },
-                          { x: 145, y: 87.1 },
-                          { x: 160, y: 102.2 },
-                          { x: 175, y: 114.5 },
-                          { x: 235, y: 150.1 },
-                          { x: 295, y: 179.9 },
-                          { x: 355, y: 209 },
-                          { x: 415, y: 238 },
-                          { x: 475, y: 267 },
-                        ].map((pt, idx) => (
-                          <circle
-                            key={idx}
-                            cx={pt.x}
-                            cy={pt.y}
-                            r="3.8"
-                            fill="#60A5FA"
-                            stroke="#231F20"
-                            strokeWidth="1.6"
-                          />
-                        ))}
+                        {/* Callout Arrow & Label: Valley of No Effect (Cerulean Blue) */}
+                        <line
+                          x1="205"
+                          y1="234"
+                          x2="162"
+                          y2="182"
+                          stroke="#0284C7"
+                          strokeWidth="4"
+                          strokeLinecap="round"
+                        />
+                        <path
+                          d="M 160 192 L 158 177 L 171 183"
+                          fill="#0284C7"
+                        />
+                        <text
+                          x="248"
+                          y="254"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#0284C7"
+                        >
+                          valley of no effect
+                        </text>
+
+                        {/* Axis Titles (upright, site font) */}
+                        <text
+                          x="46"
+                          y="142"
+                          textAnchor="middle"
+                          fontSize="14"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                          transform="rotate(-90 46 142)"
+                        >
+                          Plasma Concentration (mcg/ml)
+                        </text>
+                        <text
+                          x="456"
+                          y="290"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          time
+                        </text>
+                      </svg>
+
+                      <div className="border-t border-[#D59F0F]/20" />
+
+                      {/* Panel 3: BET Regime (Transfer Dose) */}
+                      <svg
+                        viewBox="0 0 540 305"
+                        className="w-full h-auto block font-sans not-italic"
+                        style={{ fontStyle: 'normal' }}
+                        role="img"
+                        aria-label="Graph 3 illustrating the BET Regime where a transfer dose bridges the post-bolus valley between the loading dose and maintenance dose to sustain therapeutic plasma levels"
+                      >
+                        <defs>
+                          <marker
+                            id="pk-2comp-bet-axis-3"
+                            viewBox="0 0 10 10"
+                            refX="8"
+                            refY="5"
+                            markerWidth="6"
+                            markerHeight="6"
+                            orient="auto"
+                          >
+                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
+                          </marker>
+                        </defs>
+
+                        {/* Shaded Transfer Dose Zone */}
+                        <rect
+                          x="112"
+                          y="102"
+                          width="88"
+                          height="162"
+                          rx="4"
+                          fill="#BAE6FD"
+                          fillOpacity="0.45"
+                          stroke="#7DD3FC"
+                          strokeWidth="1"
+                        />
+
+                        {/* Y-axis & X-axis */}
+                        <line
+                          x1="76"
+                          y1="264"
+                          x2="76"
+                          y2="18"
+                          stroke="#1E3A8A"
+                          strokeWidth="2.6"
+                          markerEnd="url(#pk-2comp-bet-axis-3)"
+                        />
+                        <line
+                          x1="76"
+                          y1="264"
+                          x2="508"
+                          y2="264"
+                          stroke="#1E3A8A"
+                          strokeWidth="2.6"
+                          markerEnd="url(#pk-2comp-bet-axis-3)"
+                        />
+
+                        {/* BET Regime Banner */}
+                        <rect
+                          x="264"
+                          y="24"
+                          width="166"
+                          height="34"
+                          rx="6"
+                          fill="#DBEAFE"
+                          stroke="#93C5FD"
+                          strokeWidth="1.3"
+                        />
+                        <text
+                          x="347"
+                          y="46"
+                          textAnchor="middle"
+                          fontSize="16"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          BET Regime
+                        </text>
+
+                        {/* Therapeutic Level Line */}
+                        <line
+                          x1="76"
+                          y1="152"
+                          x2="500"
+                          y2="152"
+                          stroke="#93C5FD"
+                          strokeWidth="1.4"
+                          strokeDasharray="3 3"
+                        />
+                        <text
+                          x="472"
+                          y="168"
+                          textAnchor="end"
+                          fontSize="13.5"
+                          fontWeight="600"
+                          fill="#2563EB"
+                        >
+                          therapeutic level
+                        </text>
+
+                        {/* BET Regime Curve (Deep Navy Blue) */}
+                        <path
+                          d="M 76 264 C 82 140 90 48 104 48 C 120 48 128 168 152 168 C 176 168 188 128 218 128 L 485 128"
+                          fill="none"
+                          stroke="#1E3A8A"
+                          strokeWidth="3.4"
+                          strokeLinecap="round"
+                        />
+
+                        {/* Component Labels */}
+                        <text
+                          x="140"
+                          y="42"
+                          textAnchor="middle"
+                          fontSize="14.5"
+                          fontWeight="700"
+                          fill="#2563EB"
+                        >
+                          <tspan x="140" dy="0">loading</tspan>
+                          <tspan x="140" dy="18">dose</tspan>
+                        </text>
+                        <text
+                          x="156"
+                          y="224"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#0369A1"
+                        >
+                          <tspan x="156" dy="0">transfer</tspan>
+                          <tspan x="156" dy="20">dose</tspan>
+                        </text>
+                        <text
+                          x="408"
+                          y="116"
+                          textAnchor="middle"
+                          fontSize="14.5"
+                          fontWeight="700"
+                          fill="#0284C7"
+                        >
+                          maintenance dose
+                        </text>
+
+                        {/* Axis Titles (upright, site font) */}
+                        <text
+                          x="46"
+                          y="142"
+                          textAnchor="middle"
+                          fontSize="14"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                          transform="rotate(-90 46 142)"
+                        >
+                          Plasma Concentration (mcg/ml)
+                        </text>
+                        <text
+                          x="456"
+                          y="290"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          time
+                        </text>
                       </svg>
                     </div>
                   </figure>
