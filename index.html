@@ -41,6 +41,72 @@
         } catch (e) {}
       })();
     </script>
+    <script>
+      (function () {
+        var reloadedKey = 'anam-boot-reload-ts';
+        function clearStaleCachesAndReload() {
+          try {
+            var last = Number(sessionStorage.getItem(reloadedKey) || '0');
+            var now = Date.now();
+            if (now - last > 15000) {
+              sessionStorage.setItem(reloadedKey, String(now));
+              if ('caches' in window) {
+                caches.keys().then(function (names) {
+                  return Promise.all(
+                    names.map(function (name) {
+                      return caches.delete(name);
+                    })
+                  );
+                }).finally(function () {
+                  window.location.reload();
+                });
+              } else {
+                window.location.reload();
+              }
+            }
+          } catch (e) {}
+        }
+
+        window.addEventListener(
+          'error',
+          function (event) {
+            var target = event && event.target;
+            if (
+              target &&
+              target.tagName === 'SCRIPT' &&
+              target.type === 'module' &&
+              !window.__ANAM_APP_MOUNTED__
+            ) {
+              clearStaleCachesAndReload();
+            }
+          },
+          true
+        );
+
+        window.addEventListener('DOMContentLoaded', function () {
+          setTimeout(function () {
+            if (window.__ANAM_APP_MOUNTED__) return;
+            var root = document.getElementById('root');
+            if (!root || root.childElementCount > 0) return;
+            var box = document.createElement('div');
+            box.style.cssText =
+              'min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:Plus Jakarta Sans,sans-serif;';
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.textContent = 'Reload Notes';
+            btn.style.cssText =
+              'margin-top:16px;padding:10px 20px;border-radius:8px;border:none;background:#D59F0F;color:#0D0804;font-weight:600;cursor:pointer;';
+            btn.onclick = clearStaleCachesAndReload;
+            var msg = document.createElement('p');
+            msg.textContent = 'Taking longer than expected to load.';
+            msg.style.cssText = 'font-size:15px;opacity:0.85;margin:0;';
+            box.appendChild(msg);
+            box.appendChild(btn);
+            root.appendChild(box);
+          }, 8000);
+        });
+      })();
+    </script>
   </head>
   <body class="bg-[#FFFFFF] text-[#231F20] dark:bg-[#0D0804] dark:text-[#FFFFFF] antialiased selection:bg-[#D59F0F]/30 selection:text-[#D59F0F]">
     <div id="root"></div>

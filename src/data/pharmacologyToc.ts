@@ -14,8 +14,9 @@ export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem
     { id: 'pk-sec-2-elimination', title: 'IV. Elimination Parameters', isSubItem: true },
     { id: 'pk-sec-3', title: '3. Special Populations' },
     { id: 'pk-sec-4', title: '4. Pharmacokinetic Modelling' },
-    { id: 'pk-sec-5', title: '5. Infusion Kinetics, TCI & CSHT' },
-    { id: 'pk-sec-pitfalls', title: '6. Master Exam Pitfalls & Tips' },
+    { id: 'pk-sec-5', title: '5. Pharmacokinetic Reaction Orders' },
+    { id: 'pk-sec-6', title: '6. Infusion Kinetics' },
+    { id: 'pk-sec-pitfalls', title: '7. Master Exam Pitfalls & Tips' },
     { id: 'pk-sec-pyq', title: 'Past Years Questions' },
   ],
   'pharm-pharmacodynamics': [

@@ -2042,6 +2042,421 @@ export function PharmacokineticsContent() {
                   <p>
                     The <strong>three-compartment model</strong> is a mathematical <strong>mammillary model</strong> (a central compartment connected to peripheral compartments, with no direct links between peripheral compartments) used to predict plasma drug concentrations over time—especially for intravenous anaesthetic agents.
                   </p>
+
+                  <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+                    <div className="w-full max-w-3xl">
+                      <svg
+                        viewBox="0 0 770 440"
+                        className="w-full h-auto block font-sans not-italic"
+                        style={{ fontStyle: 'normal' }}
+                        role="img"
+                        aria-label="Hydraulic three-compartment pharmacokinetic model illustrating 3 volumes of distribution (V3 slow, V1 central plasma concentration, V2 fast) and 3 clearances (Cl3 narrow pipe into larger V3 container, Cl2 wide pipe into smaller V2 container, and Cl1 elimination outflow from V1) with intravenous infusion into V1"
+                      >
+                        <defs>
+                          <marker
+                            id="pk-3comp-cyl-arrow-royal"
+                            viewBox="0 0 10 10"
+                            refX="8.5"
+                            refY="5"
+                            markerWidth="6"
+                            markerHeight="6"
+                            orient="auto-start-reverse"
+                          >
+                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#2563EB" />
+                          </marker>
+                          <marker
+                            id="pk-3comp-cyl-arrow-cerulean"
+                            viewBox="0 0 10 10"
+                            refX="8.5"
+                            refY="5"
+                            markerWidth="6"
+                            markerHeight="6"
+                            orient="auto-start-reverse"
+                          >
+                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#0284C7" />
+                          </marker>
+                        </defs>
+
+                        {/* Top-left summary labels */}
+                        <text
+                          x="14"
+                          y="114"
+                          fontSize="16.5"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          3 volumes of distribution
+                        </text>
+                        <text
+                          x="14"
+                          y="162"
+                          fontSize="16.5"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          3 clearances
+                        </text>
+
+                        {/* V3 Cylinder (Left, Largest, SLOW) */}
+                        <path
+                          d="M 237 104 A 78 17 0 0 0 393 104 L 393 304 A 78 18 0 0 1 237 304 Z"
+                          fill="#EFF6FF"
+                        />
+                        <ellipse
+                          cx="315"
+                          cy="104"
+                          rx="78"
+                          ry="17"
+                          fill="#DBEAFE"
+                          fillOpacity="0.65"
+                          stroke="#2563EB"
+                          strokeWidth="1.6"
+                          strokeDasharray="5 4"
+                        />
+                        <path
+                          d="M 237 34 L 237 304 A 78 18 0 0 0 393 304 L 393 34"
+                          fill="none"
+                          stroke="#2563EB"
+                          strokeWidth="2"
+                        />
+                        <ellipse
+                          cx="315"
+                          cy="34"
+                          rx="78"
+                          ry="18"
+                          fill="#FFFFFF"
+                          fillOpacity="0.45"
+                          stroke="#2563EB"
+                          strokeWidth="2"
+                        />
+                        <text
+                          x="315"
+                          y="262"
+                          textAnchor="middle"
+                          fontSize="16"
+                          fontWeight="700"
+                          fill="#1D4ED8"
+                        >
+                          SLOW
+                        </text>
+                        <text
+                          x="355"
+                          y="340"
+                          textAnchor="middle"
+                          fontSize="16"
+                          fontWeight="700"
+                          fill="#1D4ED8"
+                        >
+                          V
+                          <tspan dy="4" fontSize="11.5" fontWeight="700">
+                            3
+                          </tspan>
+                        </text>
+
+                        {/* V2 Cylinder (Right, Medium-Small, FAST) */}
+                        <path
+                          d="M 640 132 A 34 8.5 0 0 0 708 132 L 708 342 A 34 9 0 0 1 640 342 Z"
+                          fill="#E0F2FE"
+                        />
+                        <ellipse
+                          cx="674"
+                          cy="132"
+                          rx="34"
+                          ry="8.5"
+                          fill="#BAE6FD"
+                          fillOpacity="0.7"
+                          stroke="#0284C7"
+                          strokeWidth="1.6"
+                          strokeDasharray="4.5 3.5"
+                        />
+                        <path
+                          d="M 640 78 L 640 342 A 34 9 0 0 0 708 342 L 708 78"
+                          fill="none"
+                          stroke="#0284C7"
+                          strokeWidth="2"
+                        />
+                        <ellipse
+                          cx="674"
+                          cy="78"
+                          rx="34"
+                          ry="9"
+                          fill="#FFFFFF"
+                          fillOpacity="0.45"
+                          stroke="#0284C7"
+                          strokeWidth="2"
+                        />
+                        <text
+                          x="674"
+                          y="230"
+                          textAnchor="middle"
+                          fontSize="16"
+                          fontWeight="700"
+                          fill="#0369A1"
+                        >
+                          FAST
+                        </text>
+                        <text
+                          x="694"
+                          y="374"
+                          textAnchor="middle"
+                          fontSize="16"
+                          fontWeight="700"
+                          fill="#0369A1"
+                        >
+                          V
+                          <tspan dy="4" fontSize="11.5" fontWeight="700">
+                            2
+                          </tspan>
+                        </text>
+
+                        {/* Connecting Pipe Cl3 (Narrower pipe: V3 <-> V1) */}
+                        <path
+                          d="M 393 286 L 506 298 L 506 306 L 393 294 Z"
+                          fill="#EFF6FF"
+                          stroke="#2563EB"
+                          strokeWidth="1.7"
+                          strokeLinejoin="round"
+                        />
+                        <text
+                          x="435"
+                          y="322"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#1D4ED8"
+                        >
+                          Cl
+                          <tspan dy="3.5" fontSize="11" fontWeight="700">
+                            3
+                          </tspan>
+                        </text>
+
+                        {/* Connecting Pipe Cl2 (Wider pipe: V1 <-> V2) */}
+                        <path
+                          d="M 538 296 L 640 310 L 640 328 L 538 314 Z"
+                          fill="#E0F2FE"
+                          stroke="#0284C7"
+                          strokeWidth="1.8"
+                          strokeLinejoin="round"
+                        />
+                        <text
+                          x="588"
+                          y="344"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#0369A1"
+                        >
+                          Cl
+                          <tspan dy="3.5" fontSize="11" fontWeight="700">
+                            2
+                          </tspan>
+                        </text>
+
+                        {/* V1 Cylinder (Central, Narrowest, Plasma concentration) */}
+                        <path
+                          d="M 506 114 A 16 5 0 0 0 538 114 L 538 328 A 16 5.5 0 0 1 506 328 Z"
+                          fill="#DBEAFE"
+                        />
+                        <ellipse
+                          cx="522"
+                          cy="114"
+                          rx="16"
+                          ry="5"
+                          fill="#93C5FD"
+                          fillOpacity="0.65"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.5"
+                          strokeDasharray="3.5 3"
+                        />
+                        <path
+                          d="M 506 68 L 506 328 A 16 5.5 0 0 0 538 328 L 538 68"
+                          fill="none"
+                          stroke="#1E3A8A"
+                          strokeWidth="2.1"
+                        />
+                        <ellipse
+                          cx="522"
+                          cy="68"
+                          rx="16"
+                          ry="5.5"
+                          fill="#FFFFFF"
+                          fillOpacity="0.5"
+                          stroke="#1E3A8A"
+                          strokeWidth="2.1"
+                        />
+                        <text
+                          x="488"
+                          y="204"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                          transform="rotate(-90 488 204)"
+                        >
+                          Plasma concentration
+                        </text>
+                        <text
+                          x="522"
+                          y="355"
+                          textAnchor="middle"
+                          fontSize="16"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          V
+                          <tspan dy="4" fontSize="11.5" fontWeight="700">
+                            1
+                          </tspan>
+                        </text>
+
+                        {/* Cl1 Elimination Pipe from V1 */}
+                        <path
+                          d="M 518 309 L 408 344 L 408 352 L 518 317 Z"
+                          fill="#DBEAFE"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.7"
+                          strokeLinejoin="round"
+                        />
+                        <ellipse
+                          cx="408"
+                          cy="348"
+                          rx="2.2"
+                          ry="4"
+                          fill="#BFDBFE"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.5"
+                        />
+                        <line
+                          x1="404"
+                          y1="346"
+                          x2="372"
+                          y2="356"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.7"
+                          strokeDasharray="2.5 3"
+                        />
+                        <line
+                          x1="404"
+                          y1="350"
+                          x2="372"
+                          y2="360"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.7"
+                          strokeDasharray="2.5 3"
+                        />
+                        <text
+                          x="456"
+                          y="358"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          Cl
+                          <tspan dy="3.5" fontSize="11" fontWeight="700">
+                            1
+                          </tspan>
+                        </text>
+                        <text
+                          x="364"
+                          y="364"
+                          textAnchor="end"
+                          fontSize="15.5"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          Metabolism and elimination
+                        </text>
+
+                        {/* Top-right Intravenous infusion spout & dotted stream */}
+                        <path
+                          d="M 566 17 L 522 33 L 525 40 L 569 24 Z"
+                          fill="#DBEAFE"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.7"
+                          strokeLinejoin="round"
+                        />
+                        <line
+                          x1="521"
+                          y1="37"
+                          x2="521"
+                          y2="112"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.7"
+                          strokeDasharray="2.5 3"
+                        />
+                        <line
+                          x1="525"
+                          y1="39"
+                          x2="525"
+                          y2="112"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.7"
+                          strokeDasharray="2.5 3"
+                        />
+                        <text
+                          x="580"
+                          y="26"
+                          fontSize="16"
+                          fontWeight="700"
+                          fill="#1E3A8A"
+                        >
+                          Intravenous infusion
+                        </text>
+
+                        {/* Left callout: Larger container but smaller entrance pipe */}
+                        <text
+                          x="14"
+                          y="256"
+                          fontSize="15.5"
+                          fontWeight="700"
+                          fill="#1D4ED8"
+                        >
+                          Larger container but
+                        </text>
+                        <text
+                          x="14"
+                          y="277"
+                          fontSize="15.5"
+                          fontWeight="700"
+                          fill="#1D4ED8"
+                        >
+                          smaller entrance pipe
+                        </text>
+                        <line
+                          x1="196"
+                          y1="266"
+                          x2="386"
+                          y2="288"
+                          stroke="#2563EB"
+                          strokeWidth="3.2"
+                          markerEnd="url(#pk-3comp-cyl-arrow-royal)"
+                        />
+
+                        {/* Bottom callout: Smaller container but larger entrance pipe */}
+                        <text
+                          x="348"
+                          y="420"
+                          textAnchor="middle"
+                          fontSize="15.5"
+                          fontWeight="700"
+                          fill="#0369A1"
+                        >
+                          Smaller container but larger entrance pipe
+                        </text>
+                        <line
+                          x1="518"
+                          y1="406"
+                          x2="634"
+                          y2="328"
+                          stroke="#0284C7"
+                          strokeWidth="3.2"
+                          markerEnd="url(#pk-3comp-cyl-arrow-cerulean)"
+                        />
+                      </svg>
+                    </div>
+                  </figure>
                   <ul className="list-disc pl-5 space-y-1.5">
                     <li>
                       <strong>Key Concept:</strong> Compartments are <strong>virtual mathematical volumes</strong>, not true anatomical spaces, even though they are conceptually grouped by tissue perfusion.
@@ -2064,275 +2479,334 @@ export function PharmacokineticsContent() {
                   </ul>
 
                   <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
-                    <div className="w-full max-w-xl">
+                    <div className="w-full max-w-2xl">
                       <svg
-                        viewBox="0 0 640 245"
+                        viewBox="0 0 720 344"
                         className="w-full h-auto block font-sans not-italic"
                         style={{ fontStyle: 'normal' }}
                         role="img"
-                        aria-label="Three-compartment pharmacokinetic model showing drug administered via K01 into central compartment C1, rapid equilibration with C2 via K12 and K21, slow equilibration with C3 via K13 and K31, and drug eliminated via K10"
+                        aria-label="Three-compartment pharmacokinetic model with Effect Site showing Drug Delivery into central compartment V1, bidirectional transfer with peripheral compartments V3 (k13, k31) and V2 (k12, k21), elimination via k10, and transfer to the Effect Site compartment (k1e, ke0)"
                       >
                         <defs>
                           <marker
-                            id="pk-3comp-arrow"
+                            id="pk-3comp-es-navy"
                             viewBox="0 0 10 10"
-                            refX="8"
+                            refX="9"
                             refY="5"
                             markerWidth="6.5"
                             markerHeight="6.5"
                             orient="auto-start-reverse"
                           >
-                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#231F20" />
+                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
+                          </marker>
+                          <marker
+                            id="pk-3comp-es-royal"
+                            viewBox="0 0 10 10"
+                            refX="9"
+                            refY="5"
+                            markerWidth="6.5"
+                            markerHeight="6.5"
+                            orient="auto-start-reverse"
+                          >
+                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#2563EB" />
+                          </marker>
+                          <marker
+                            id="pk-3comp-es-cerulean"
+                            viewBox="0 0 10 10"
+                            refX="9"
+                            refY="5"
+                            markerWidth="6.5"
+                            markerHeight="6.5"
+                            orient="auto-start-reverse"
+                          >
+                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#0284C7" />
                           </marker>
                         </defs>
 
-                        {/* Top Input: Drug administered */}
+                        {/* Top Input: Drug Delivery -> V1 */}
                         <text
-                          x="320"
-                          y="30"
-                          textAnchor="middle"
-                          fontSize="15"
-                          fontWeight="600"
-                          fill="#231F20"
-                        >
-                          Drug administered
-                        </text>
-                        <line
-                          x1="320"
-                          y1="40"
-                          x2="320"
-                          y2="87"
-                          stroke="#231F20"
-                          strokeWidth="2"
-                          markerEnd="url(#pk-3comp-arrow)"
-                        />
-                        <text x="331" y="68" fontSize="14.5" fontWeight="600" fill="#1E3A8A">
-                          K
-                          <tspan dy="3.5" fontSize="10.5" fontWeight="600">
-                            01
-                          </tspan>
-                        </text>
-
-                        {/* Peripheral Compartment Labels */}
-                        <text
-                          x="125"
-                          y="76"
-                          textAnchor="middle"
-                          fontSize="15"
-                          fontWeight="600"
-                          fill="#231F20"
-                        >
-                          Slow equilibration
-                        </text>
-                        <text
-                          x="515"
-                          y="76"
-                          textAnchor="middle"
-                          fontSize="15"
-                          fontWeight="600"
-                          fill="#231F20"
-                        >
-                          Rapid equilibration
-                        </text>
-
-                        {/* C3 Box (Slow equilibration) */}
-                        <rect
-                          x="65"
-                          y="92"
-                          width="120"
-                          height="56"
-                          rx="4"
-                          fill="#FFFFFF"
-                          stroke="#231F20"
-                          strokeWidth="2.2"
-                        />
-                        <text
-                          x="125"
-                          y="125"
+                          x="410"
+                          y="28"
                           textAnchor="middle"
                           fontSize="16"
-                          fontWeight="700"
-                          fill="#231F20"
+                          fontWeight="600"
+                          fill="#1E3A8A"
                         >
-                          C
-                          <tspan dy="3.5" fontSize="11.5" fontWeight="700">
+                          Drug Delivery
+                        </text>
+                        <line
+                          x1="410"
+                          y1="38"
+                          x2="410"
+                          y2="86"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.9"
+                          markerEnd="url(#pk-3comp-es-navy)"
+                        />
+
+                        {/* V3 Box (Slow / Deep Compartment) */}
+                        <rect
+                          x="24"
+                          y="88"
+                          width="210"
+                          height="122"
+                          rx="4"
+                          fill="#EFF6FF"
+                          stroke="#2563EB"
+                          strokeWidth="2"
+                        />
+                        <text
+                          x="129"
+                          y="155"
+                          textAnchor="middle"
+                          fontSize="18"
+                          fontWeight="700"
+                          fill="#1D4ED8"
+                        >
+                          V
+                          <tspan dy="4" fontSize="13" fontWeight="700">
                             3
                           </tspan>
                         </text>
 
-                        {/* C1 Box (Central compartment) */}
+                        {/* V1 Box (Central Compartment) */}
                         <rect
-                          x="260"
-                          y="92"
-                          width="120"
-                          height="56"
+                          x="344"
+                          y="88"
+                          width="132"
+                          height="122"
                           rx="4"
-                          fill="#F8FAFC"
-                          stroke="#231F20"
+                          fill="#DBEAFE"
+                          stroke="#1E3A8A"
                           strokeWidth="2.2"
                         />
                         <text
-                          x="320"
-                          y="125"
+                          x="410"
+                          y="155"
                           textAnchor="middle"
-                          fontSize="16"
+                          fontSize="18"
                           fontWeight="700"
-                          fill="#231F20"
+                          fill="#1E3A8A"
                         >
-                          C
-                          <tspan dy="3.5" fontSize="11.5" fontWeight="700">
+                          V
+                          <tspan dy="4" fontSize="13" fontWeight="700">
                             1
                           </tspan>
                         </text>
 
-                        {/* C2 Box (Rapid equilibration) */}
+                        {/* V2 Box (Rapidly Equilibrating Compartment) */}
                         <rect
-                          x="455"
-                          y="92"
-                          width="120"
-                          height="56"
+                          x="586"
+                          y="88"
+                          width="106"
+                          height="122"
                           rx="4"
-                          fill="#FFFFFF"
-                          stroke="#231F20"
-                          strokeWidth="2.2"
+                          fill="#E0F2FE"
+                          stroke="#0284C7"
+                          strokeWidth="2"
                         />
                         <text
-                          x="515"
-                          y="125"
+                          x="639"
+                          y="155"
                           textAnchor="middle"
-                          fontSize="16"
+                          fontSize="18"
                           fontWeight="700"
-                          fill="#231F20"
+                          fill="#0369A1"
                         >
-                          C
-                          <tspan dy="3.5" fontSize="11.5" fontWeight="700">
+                          V
+                          <tspan dy="4" fontSize="13" fontWeight="700">
                             2
                           </tspan>
                         </text>
 
-                        {/* Transfer Arrows: C1 <-> C3 */}
-                        {/* K13: C1 -> C3 */}
+                        {/* Transfer Arrows: V3 <-> V1 */}
+                        {/* k31: V3 -> V1 */}
                         <line
-                          x1="260"
-                          y1="108"
-                          x2="190"
-                          y2="108"
-                          stroke="#231F20"
-                          strokeWidth="2"
-                          markerEnd="url(#pk-3comp-arrow)"
+                          x1="234"
+                          y1="120"
+                          x2="342"
+                          y2="120"
+                          stroke="#2563EB"
+                          strokeWidth="1.9"
+                          markerEnd="url(#pk-3comp-es-royal)"
                         />
                         <text
-                          x="222.5"
-                          y="97"
+                          x="289"
+                          y="110"
                           textAnchor="middle"
-                          fontSize="14.5"
+                          fontSize="15"
                           fontWeight="600"
-                          fill="#1E3A8A"
+                          fill="#1D4ED8"
                         >
-                          K
-                          <tspan dy="3.5" fontSize="10.5" fontWeight="600">
-                            13
-                          </tspan>
-                        </text>
-
-                        {/* K31: C3 -> C1 */}
-                        <line
-                          x1="185"
-                          y1="132"
-                          x2="255"
-                          y2="132"
-                          stroke="#231F20"
-                          strokeWidth="2"
-                          markerEnd="url(#pk-3comp-arrow)"
-                        />
-                        <text
-                          x="222.5"
-                          y="153"
-                          textAnchor="middle"
-                          fontSize="14.5"
-                          fontWeight="600"
-                          fill="#1E3A8A"
-                        >
-                          K
-                          <tspan dy="3.5" fontSize="10.5" fontWeight="600">
+                          k
+                          <tspan dy="3.5" fontSize="11" fontWeight="600">
                             31
                           </tspan>
                         </text>
 
-                        {/* Transfer Arrows: C1 <-> C2 */}
-                        {/* K12: C1 -> C2 */}
+                        {/* k13: V1 -> V3 */}
                         <line
-                          x1="380"
-                          y1="108"
-                          x2="450"
-                          y2="108"
-                          stroke="#231F20"
-                          strokeWidth="2"
-                          markerEnd="url(#pk-3comp-arrow)"
+                          x1="344"
+                          y1="176"
+                          x2="236"
+                          y2="176"
+                          stroke="#2563EB"
+                          strokeWidth="1.9"
+                          markerEnd="url(#pk-3comp-es-royal)"
                         />
                         <text
-                          x="417.5"
-                          y="97"
+                          x="289"
+                          y="166"
                           textAnchor="middle"
-                          fontSize="14.5"
+                          fontSize="15"
                           fontWeight="600"
-                          fill="#1E3A8A"
+                          fill="#1D4ED8"
                         >
-                          K
-                          <tspan dy="3.5" fontSize="10.5" fontWeight="600">
-                            12
+                          k
+                          <tspan dy="3.5" fontSize="11" fontWeight="600">
+                            13
                           </tspan>
                         </text>
 
-                        {/* K21: C2 -> C1 */}
+                        {/* Transfer Arrows: V1 <-> V2 */}
+                        {/* k21: V2 -> V1 */}
                         <line
-                          x1="455"
-                          y1="132"
-                          x2="385"
-                          y2="132"
-                          stroke="#231F20"
-                          strokeWidth="2"
-                          markerEnd="url(#pk-3comp-arrow)"
+                          x1="586"
+                          y1="120"
+                          x2="478"
+                          y2="120"
+                          stroke="#0284C7"
+                          strokeWidth="1.9"
+                          markerEnd="url(#pk-3comp-es-cerulean)"
                         />
                         <text
-                          x="417.5"
-                          y="153"
+                          x="531"
+                          y="110"
                           textAnchor="middle"
-                          fontSize="14.5"
+                          fontSize="15"
                           fontWeight="600"
-                          fill="#1E3A8A"
+                          fill="#0369A1"
                         >
-                          K
-                          <tspan dy="3.5" fontSize="10.5" fontWeight="600">
+                          k
+                          <tspan dy="3.5" fontSize="11" fontWeight="600">
                             21
                           </tspan>
                         </text>
 
-                        {/* Bottom Output: Drug eliminated */}
+                        {/* k12: V1 -> V2 */}
                         <line
-                          x1="320"
-                          y1="148"
-                          x2="320"
-                          y2="195"
-                          stroke="#231F20"
-                          strokeWidth="2"
-                          markerEnd="url(#pk-3comp-arrow)"
+                          x1="476"
+                          y1="176"
+                          x2="584"
+                          y2="176"
+                          stroke="#0284C7"
+                          strokeWidth="1.9"
+                          markerEnd="url(#pk-3comp-es-cerulean)"
                         />
-                        <text x="331" y="177" fontSize="14.5" fontWeight="600" fill="#1E3A8A">
-                          K
-                          <tspan dy="3.5" fontSize="10.5" fontWeight="600">
-                            10
-                          </tspan>
-                        </text>
                         <text
-                          x="320"
-                          y="222"
+                          x="531"
+                          y="166"
                           textAnchor="middle"
                           fontSize="15"
                           fontWeight="600"
-                          fill="#231F20"
+                          fill="#0369A1"
                         >
-                          Drug eliminated
+                          k
+                          <tspan dy="3.5" fontSize="11" fontWeight="600">
+                            12
+                          </tspan>
+                        </text>
+
+                        {/* Elimination: k10 downward from V1 */}
+                        <line
+                          x1="378"
+                          y1="210"
+                          x2="378"
+                          y2="262"
+                          stroke="#1E3A8A"
+                          strokeWidth="1.9"
+                          markerEnd="url(#pk-3comp-es-navy)"
+                        />
+                        <text
+                          x="366"
+                          y="243"
+                          textAnchor="end"
+                          fontSize="15"
+                          fontWeight="600"
+                          fill="#1E3A8A"
+                        >
+                          k
+                          <tspan dy="3.5" fontSize="11" fontWeight="600">
+                            10
+                          </tspan>
+                        </text>
+
+                        {/* Transfer to Effect Site: k1e diagonal from V1 */}
+                        <line
+                          x1="434"
+                          y1="210"
+                          x2="503"
+                          y2="258"
+                          stroke="#0284C7"
+                          strokeWidth="1.9"
+                          markerEnd="url(#pk-3comp-es-cerulean)"
+                        />
+                        <text
+                          x="482"
+                          y="231"
+                          textAnchor="start"
+                          fontSize="15"
+                          fontWeight="600"
+                          fill="#0369A1"
+                        >
+                          k
+                          <tspan dy="3.5" fontSize="11" fontWeight="600">
+                            1e
+                          </tspan>
+                        </text>
+
+                        {/* Effect Site Circle */}
+                        <circle
+                          cx="542"
+                          cy="285"
+                          r="46"
+                          fill="#F0F9FF"
+                          stroke="#0369A1"
+                          strokeWidth="2"
+                        />
+                        <text
+                          x="542"
+                          y="290"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="700"
+                          fill="#0C4A6E"
+                        >
+                          Effect Site
+                        </text>
+
+                        {/* ke0 arrow exiting left from Effect Site */}
+                        <line
+                          x1="496"
+                          y1="285"
+                          x2="408"
+                          y2="285"
+                          stroke="#0284C7"
+                          strokeWidth="1.9"
+                          markerEnd="url(#pk-3comp-es-cerulean)"
+                        />
+                        <text
+                          x="452"
+                          y="275"
+                          textAnchor="middle"
+                          fontSize="15"
+                          fontWeight="600"
+                          fill="#0369A1"
+                        >
+                          k
+                          <tspan dy="3.5" fontSize="11" fontWeight="600">
+                            e0
+                          </tspan>
                         </text>
                       </svg>
                     </div>
@@ -2379,7 +2853,7 @@ export function PharmacokineticsContent() {
                               markerHeight="6.5"
                               orient="auto-start-reverse"
                             >
-                              <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#231F20" />
+                              <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
                             </marker>
                           </defs>
 
@@ -2390,7 +2864,7 @@ export function PharmacokineticsContent() {
                             textAnchor="middle"
                             fontSize="16"
                             fontWeight="700"
-                            fill="#231F20"
+                            fill="#1E3A8A"
                           >
                             Three-compartment model
                           </text>
@@ -2401,7 +2875,7 @@ export function PharmacokineticsContent() {
                             y1="305"
                             x2="88"
                             y2="30"
-                            stroke="#231F20"
+                            stroke="#1E3A8A"
                             strokeWidth="2.2"
                           />
                           <line
@@ -2409,7 +2883,7 @@ export function PharmacokineticsContent() {
                             y1="305"
                             x2="485"
                             y2="305"
-                            stroke="#231F20"
+                            stroke="#1E3A8A"
                             strokeWidth="2.2"
                             markerEnd="url(#pk-3comp-curve-arrow)"
                           />
@@ -2421,7 +2895,7 @@ export function PharmacokineticsContent() {
                             textAnchor="middle"
                             fontSize="14.5"
                             fontWeight="600"
-                            fill="#231F20"
+                            fill="#1E3A8A"
                             transform="rotate(-90 54 170)"
                           >
                             Log concentration
@@ -2432,60 +2906,60 @@ export function PharmacokineticsContent() {
                             textAnchor="middle"
                             fontSize="14.5"
                             fontWeight="600"
-                            fill="#231F20"
+                            fill="#1E3A8A"
                           >
                             Time
                           </text>
 
                           {/* Extrapolated dashed exponential component lines */}
-                          {/* Line A (rapid distribution) */}
+                          {/* Line A (rapid distribution - Sky Blue) */}
                           <line
                             x1="88"
                             y1="57"
                             x2="195.7"
                             y2="300"
-                            stroke="#231F20"
-                            strokeWidth="1.8"
+                            stroke="#38BDF8"
+                            strokeWidth="1.9"
                             strokeDasharray="8 7"
                           />
                           <text
                             x="208"
                             y="296"
                             fontSize="15"
-                            fontWeight="600"
-                            fill="#231F20"
+                            fontWeight="700"
+                            fill="#0284C7"
                           >
                             A
                           </text>
 
-                          {/* Line C (intermediate / slow distribution) */}
+                          {/* Line C (intermediate / slow distribution - Cerulean Blue) */}
                           <line
                             x1="88"
                             y1="129.6"
                             x2="299"
                             y2="284.4"
-                            stroke="#231F20"
-                            strokeWidth="1.8"
+                            stroke="#0284C7"
+                            strokeWidth="1.9"
                             strokeDasharray="8 7"
                           />
                           <text
                             x="312"
                             y="287"
                             fontSize="15"
-                            fontWeight="600"
-                            fill="#231F20"
+                            fontWeight="700"
+                            fill="#0369A1"
                           >
                             C
                           </text>
 
-                          {/* Line B (terminal elimination) */}
+                          {/* Line B (terminal elimination - Royal Blue) */}
                           <line
                             x1="88"
                             y1="205.8"
                             x2="404"
                             y2="246"
-                            stroke="#231F20"
-                            strokeWidth="1.8"
+                            stroke="#2563EB"
+                            strokeWidth="1.9"
                             strokeDasharray="8 7"
                           />
                           <text
@@ -2493,18 +2967,18 @@ export function PharmacokineticsContent() {
                             y="266"
                             textAnchor="middle"
                             fontSize="15"
-                            fontWeight="600"
-                            fill="#231F20"
+                            fontWeight="700"
+                            fill="#1D4ED8"
                           >
                             B
                           </text>
 
-                          {/* Tri-exponential log concentration-time curve */}
+                          {/* Tri-exponential log concentration-time curve (Deep Navy Blue) */}
                           <path
                             d="M88.0,45.7 L94.8,58.5 L101.6,70.8 L108.4,82.6 L115.2,93.7 L122.0,104.2 L128.8,114.0 L139.0,127.3 L149.2,139.1 L162.8,152.5 L176.4,163.7 L190.0,173.1 L207.0,183.1 L224.0,191.5 L251.2,202.9 L285.2,214.4 L326.0,225.6 L377.0,236.8 L428.0,245.9"
                             fill="none"
-                            stroke="#231F20"
-                            strokeWidth="2.3"
+                            stroke="#1E3A8A"
+                            strokeWidth="2.5"
                             strokeLinecap="round"
                             strokeLinejoin="round"
                           />
@@ -2515,7 +2989,7 @@ export function PharmacokineticsContent() {
                             y="78"
                             fontSize="14.5"
                             fontWeight="600"
-                            fill="#231F20"
+                            fill="#0284C7"
                           >
                             Phase
                           </text>
@@ -2523,17 +2997,17 @@ export function PharmacokineticsContent() {
                             cx="207"
                             cy="73"
                             r="9.5"
-                            fill="#FFFFFF"
-                            stroke="#231F20"
-                            strokeWidth="1.4"
+                            fill="#E0F2FE"
+                            stroke="#0284C7"
+                            strokeWidth="1.5"
                           />
                           <text
                             x="207"
                             y="77.5"
                             textAnchor="middle"
                             fontSize="12.5"
-                            fontWeight="600"
-                            fill="#231F20"
+                            fontWeight="700"
+                            fill="#0369A1"
                           >
                             1
                           </text>
@@ -2544,7 +3018,7 @@ export function PharmacokineticsContent() {
                             y="156"
                             fontSize="14.5"
                             fontWeight="600"
-                            fill="#231F20"
+                            fill="#2563EB"
                           >
                             Phase
                           </text>
@@ -2552,17 +3026,17 @@ export function PharmacokineticsContent() {
                             cx="267"
                             cy="151"
                             r="9.5"
-                            fill="#FFFFFF"
-                            stroke="#231F20"
-                            strokeWidth="1.4"
+                            fill="#DBEAFE"
+                            stroke="#2563EB"
+                            strokeWidth="1.5"
                           />
                           <text
                             x="267"
                             y="155.5"
                             textAnchor="middle"
                             fontSize="12.5"
-                            fontWeight="600"
-                            fill="#231F20"
+                            fontWeight="700"
+                            fill="#1D4ED8"
                           >
                             2
                           </text>
@@ -2573,7 +3047,7 @@ export function PharmacokineticsContent() {
                             y="206"
                             fontSize="14.5"
                             fontWeight="600"
-                            fill="#231F20"
+                            fill="#1E3A8A"
                           >
                             Phase
                           </text>
@@ -2581,17 +3055,17 @@ export function PharmacokineticsContent() {
                             cx="407"
                             cy="201"
                             r="9.5"
-                            fill="#FFFFFF"
-                            stroke="#231F20"
-                            strokeWidth="1.4"
+                            fill="#EFF6FF"
+                            stroke="#1E3A8A"
+                            strokeWidth="1.5"
                           />
                           <text
                             x="407"
                             y="205.5"
                             textAnchor="middle"
                             fontSize="12.5"
-                            fontWeight="600"
-                            fill="#231F20"
+                            fontWeight="700"
+                            fill="#1E3A8A"
                           >
                             3
                           </text>
@@ -2650,7 +3124,7 @@ export function PharmacokineticsContent() {
               >
                 <defs>
                   <marker
-                    id="pk-hysteresis-arrow"
+                    id="pk-hysteresis-arrow-navy"
                     viewBox="0 0 10 10"
                     refX="8"
                     refY="5"
@@ -2658,29 +3132,41 @@ export function PharmacokineticsContent() {
                     markerHeight="6.5"
                     orient="auto-start-reverse"
                   >
-                    <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#231F20" />
+                    <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
+                  </marker>
+                  <marker
+                    id="pk-hysteresis-arrow-cerulean"
+                    viewBox="0 0 10 10"
+                    refX="8"
+                    refY="5"
+                    markerWidth="6.5"
+                    markerHeight="6.5"
+                    orient="auto-start-reverse"
+                  >
+                    <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#0284C7" />
                   </marker>
                 </defs>
 
-                {/* Shaded hysteresis region 1: Plasma > Effector site (light gray) */}
+                {/* Shaded hysteresis region 1: Plasma > Effector site (Ice Blue) */}
                 <path
                   d="M 86 315 C 98 265, 111 215, 124 172 C 138 126, 152 72, 168 72 C 182 72, 190 98, 198 122 C 186 130, 174 152, 164 196 C 152 248, 142 286, 124 304 C 119 309, 113 313, 106 315 L 86 315 Z"
-                  fill="#E4E5E7"
+                  fill="#DBEAFE"
                 />
 
-                {/* Shaded hysteresis region 2: Effector site > Plasma (medium gray) */}
+                {/* Shaded hysteresis region 2: Effector site > Plasma (Sky Blue tint) */}
                 <path
                   d="M 198 122 C 206 116.7, 212 114, 218 114 C 234 114, 246 138, 264 176 C 282 214, 302 232, 330 247 C 366 266, 420 296, 486 315 L 405 315 C 368 313, 332 306, 290 278 C 248 250, 232 200, 218 172 C 212 160, 206 146, 198 122 Z"
-                  fill="#B4B7BC"
+                  fill="#93C5FD"
+                  fillOpacity="0.6"
                 />
 
-                {/* Dotted reference lines for C, t1, and t2 */}
+                {/* Dotted reference lines for C, t1, and t2 (Royal Blue) */}
                 <line
                   x1="86"
                   y1="172"
                   x2="218"
                   y2="172"
-                  stroke="#231F20"
+                  stroke="#2563EB"
                   strokeWidth="1.5"
                   strokeDasharray="2.5 3.5"
                 />
@@ -2689,7 +3175,7 @@ export function PharmacokineticsContent() {
                   y1="172"
                   x2="124"
                   y2="315"
-                  stroke="#231F20"
+                  stroke="#2563EB"
                   strokeWidth="1.5"
                   strokeDasharray="2.5 3.5"
                 />
@@ -2698,56 +3184,56 @@ export function PharmacokineticsContent() {
                   y1="114"
                   x2="218"
                   y2="315"
-                  stroke="#231F20"
+                  stroke="#2563EB"
                   strokeWidth="1.5"
                   strokeDasharray="2.5 3.5"
                 />
 
-                {/* Plasma curve */}
+                {/* Plasma curve (Deep Navy Blue) */}
                 <path
                   d="M 86 315 C 98 265, 111 215, 124 172 C 138 126, 152 72, 168 72 C 182 72, 190 98, 198 122 C 206 146, 212 160, 218 172 C 232 200, 248 250, 290 278 C 332 306, 368 313, 405 315"
                   fill="none"
-                  stroke="#231F20"
-                  strokeWidth="2.1"
+                  stroke="#1E3A8A"
+                  strokeWidth="2.3"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
 
-                {/* Effector site curve */}
+                {/* Effector site curve (Cerulean Blue) */}
                 <path
                   d="M 106 315 C 113 313, 119 309, 124 304 C 142 286, 152 248, 164 196 C 174 152, 186 130, 198 122 C 206 116.7, 212 114, 218 114 C 234 114, 246 138, 264 176 C 282 214, 302 232, 330 247 C 366 266, 420 296, 486 315"
                   fill="none"
-                  stroke="#231F20"
-                  strokeWidth="2.1"
+                  stroke="#0284C7"
+                  strokeWidth="2.3"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
 
-                {/* Axes */}
+                {/* Axes (Deep Navy Blue) */}
                 <line
                   x1="86"
                   y1="315"
                   x2="86"
                   y2="24"
-                  stroke="#231F20"
+                  stroke="#1E3A8A"
                   strokeWidth="2.4"
-                  markerEnd="url(#pk-hysteresis-arrow)"
+                  markerEnd="url(#pk-hysteresis-arrow-navy)"
                 />
                 <line
                   x1="86"
                   y1="315"
                   x2="506"
                   y2="315"
-                  stroke="#231F20"
+                  stroke="#1E3A8A"
                   strokeWidth="2.4"
-                  markerEnd="url(#pk-hysteresis-arrow)"
+                  markerEnd="url(#pk-hysteresis-arrow-navy)"
                 />
 
-                {/* Marker points */}
-                <circle cx="124" cy="172" r="4.2" fill="#111111" />
-                <circle cx="124" cy="304" r="4.2" fill="#111111" />
-                <circle cx="218" cy="114" r="4.2" fill="#111111" />
-                <circle cx="218" cy="172" r="4.2" fill="#111111" />
+                {/* Marker points (Sky Blue fill with Navy stroke) */}
+                <circle cx="124" cy="172" r="4.4" fill="#38BDF8" stroke="#1E3A8A" strokeWidth="1.6" />
+                <circle cx="124" cy="304" r="4.4" fill="#38BDF8" stroke="#0369A1" strokeWidth="1.6" />
+                <circle cx="218" cy="114" r="4.4" fill="#38BDF8" stroke="#0369A1" strokeWidth="1.6" />
+                <circle cx="218" cy="172" r="4.4" fill="#38BDF8" stroke="#1E3A8A" strokeWidth="1.6" />
 
                 {/* Plasma label and arrow */}
                 <text
@@ -2755,8 +3241,8 @@ export function PharmacokineticsContent() {
                   y="27"
                   textAnchor="middle"
                   fontSize="15.5"
-                  fontWeight="600"
-                  fill="#231F20"
+                  fontWeight="700"
+                  fill="#1E3A8A"
                 >
                   Plasma
                 </text>
@@ -2765,9 +3251,9 @@ export function PharmacokineticsContent() {
                   y1="34"
                   x2="168"
                   y2="61"
-                  stroke="#231F20"
+                  stroke="#1E3A8A"
                   strokeWidth="2"
-                  markerEnd="url(#pk-hysteresis-arrow)"
+                  markerEnd="url(#pk-hysteresis-arrow-navy)"
                 />
 
                 {/* Effector site label and arrow */}
@@ -2776,8 +3262,8 @@ export function PharmacokineticsContent() {
                   y="194"
                   textAnchor="middle"
                   fontSize="15.5"
-                  fontWeight="600"
-                  fill="#231F20"
+                  fontWeight="700"
+                  fill="#0369A1"
                 >
                   Effector site
                 </text>
@@ -2786,9 +3272,9 @@ export function PharmacokineticsContent() {
                   y1="203"
                   x2="336"
                   y2="236"
-                  stroke="#231F20"
+                  stroke="#0284C7"
                   strokeWidth="2"
-                  markerEnd="url(#pk-hysteresis-arrow)"
+                  markerEnd="url(#pk-hysteresis-arrow-cerulean)"
                 />
 
                 {/* Point labels E1, E2, C, t1, t2 (no italics) */}
@@ -2798,7 +3284,7 @@ export function PharmacokineticsContent() {
                   textAnchor="middle"
                   fontSize="15"
                   fontWeight="600"
-                  fill="#231F20"
+                  fill="#0369A1"
                 >
                   E
                   <tspan dy="3.5" fontSize="11" fontWeight="600">
@@ -2810,7 +3296,7 @@ export function PharmacokineticsContent() {
                   y="101"
                   fontSize="15"
                   fontWeight="600"
-                  fill="#231F20"
+                  fill="#0369A1"
                 >
                   E
                   <tspan dy="3.5" fontSize="11" fontWeight="600">
@@ -2823,7 +3309,7 @@ export function PharmacokineticsContent() {
                   textAnchor="middle"
                   fontSize="15"
                   fontWeight="600"
-                  fill="#231F20"
+                  fill="#1E3A8A"
                 >
                   C
                 </text>
@@ -2833,7 +3319,7 @@ export function PharmacokineticsContent() {
                   textAnchor="middle"
                   fontSize="15"
                   fontWeight="600"
-                  fill="#231F20"
+                  fill="#1E3A8A"
                 >
                   t
                   <tspan dy="3.5" fontSize="11" fontWeight="600">
@@ -2846,7 +3332,7 @@ export function PharmacokineticsContent() {
                   textAnchor="middle"
                   fontSize="15"
                   fontWeight="600"
-                  fill="#231F20"
+                  fill="#1E3A8A"
                 >
                   t
                   <tspan dy="3.5" fontSize="11" fontWeight="600">
@@ -2861,7 +3347,7 @@ export function PharmacokineticsContent() {
                   textAnchor="middle"
                   fontSize="15.5"
                   fontWeight="600"
-                  fill="#231F20"
+                  fill="#1E3A8A"
                   transform="rotate(-90 34 172)"
                 >
                   Concentration [C]
@@ -2872,7 +3358,7 @@ export function PharmacokineticsContent() {
                   textAnchor="middle"
                   fontSize="15.5"
                   fontWeight="600"
-                  fill="#231F20"
+                  fill="#1E3A8A"
                 >
                   Time (t)
                 </text>
@@ -3090,43 +3576,787 @@ export function PharmacokineticsContent() {
       {/* SECTION 5 */}
       <section id="pk-sec-5" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          5. Infusion Kinetics, TCI &amp; Context-Sensitive Half-Time
+          5. Pharmacokinetic Reaction Orders
+        </h4>
+
+        <div className="space-y-4">
+          <p>
+            In pharmacokinetics, the order of a rate process reflects the number of participants (concentration or amount terms) controlling the rate of the reaction. Almost all pharmacokinetic processes (ADME) are described by zero-order or first-order kinetics, whereas second-order kinetics rarely governs systemic elimination and appears mainly in bimolecular drug&ndash;target interactions.
+          </p>
+
+          <div className="space-y-3">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+              A. Core Definitions &amp; Rate Laws
+            </h5>
+            <ul className="list-disc pl-5 space-y-3">
+              <li>
+                <strong>Zero-Order Kinetics (Saturation / Non-Linear Kinetics):</strong> The rate of drug input or elimination is constant and completely independent of drug concentration (<MathTex tex="C^0 = 1" />):
+                <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
+                  <MathTex tex="-\frac{dC}{dt} = k_0 \quad \Longrightarrow \quad C(t) = C_0 - k_0 t" display />
+                </div>
+                (Units of <MathTex tex="k_0" />: <MathTex tex="\text{amount/time}" /> or <MathTex tex="\text{concentration/time}" />). It occurs when elimination enzymes, transporters, or cofactors become saturated.
+
+                <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+                  <div className="w-full max-w-4xl grid grid-cols-1 md:grid-cols-3 gap-5">
+                    {/* Panel 1: Rate vs Concentration (Zero Order) */}
+                    <svg
+                      viewBox="0 0 360 280"
+                      className="w-full h-auto block font-sans not-italic"
+                      style={{ fontStyle: 'normal' }}
+                      role="img"
+                      aria-label="Zero-order kinetics graph of Rate versus Concentration showing a constant horizontal rate line"
+                    >
+                      {/* Axes */}
+                      <line
+                        x1="88"
+                        y1="26"
+                        x2="88"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+                      <line
+                        x1="88"
+                        y1="234"
+                        x2="338"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+
+                      {/* Constant Horizontal Rate Line (Cerulean Blue) */}
+                      <line
+                        x1="88"
+                        y1="118"
+                        x2="322"
+                        y2="118"
+                        stroke="#0284C7"
+                        strokeWidth="3.2"
+                        strokeLinecap="round"
+                      />
+
+                      {/* Axis Labels (upright, site font) */}
+                      <text
+                        x="74"
+                        y="123"
+                        textAnchor="end"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Rate
+                      </text>
+                      <text
+                        x="213"
+                        y="264"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Concentration
+                      </text>
+                    </svg>
+
+                    {/* Panel 2: Concentration vs Time (Zero Order) */}
+                    <svg
+                      viewBox="0 0 360 280"
+                      className="w-full h-auto block font-sans not-italic"
+                      style={{ fontStyle: 'normal' }}
+                      role="img"
+                      aria-label="Zero-order kinetics graph of Concentration versus Time showing a straight downward-sloping line"
+                    >
+                      {/* Axes */}
+                      <line
+                        x1="128"
+                        y1="26"
+                        x2="128"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+                      <line
+                        x1="128"
+                        y1="234"
+                        x2="342"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+
+                      {/* Linear Decay Line (Royal Blue) */}
+                      <line
+                        x1="128"
+                        y1="64"
+                        x2="318"
+                        y2="234"
+                        stroke="#2563EB"
+                        strokeWidth="3.2"
+                        strokeLinecap="round"
+                      />
+
+                      {/* Axis Labels (upright, site font) */}
+                      <text
+                        x="116"
+                        y="135"
+                        textAnchor="end"
+                        fontSize="16"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Concentration
+                      </text>
+                      <text
+                        x="235"
+                        y="264"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Time
+                      </text>
+                    </svg>
+
+                    {/* Panel 3: Natural Log Concentration ln[C] vs Time (Zero Order) */}
+                    <svg
+                      viewBox="0 0 360 280"
+                      className="w-full h-auto block font-sans not-italic"
+                      style={{ fontStyle: 'normal' }}
+                      role="img"
+                      aria-label="Zero-order kinetics graph of natural logarithm of concentration ln[C] versus Time showing a curve dropping steeply along the vertical axis and crossing below the time axis"
+                    >
+                      {/* Axes */}
+                      <line
+                        x1="88"
+                        y1="26"
+                        x2="88"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+                      <line
+                        x1="88"
+                        y1="234"
+                        x2="338"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+
+                      {/* Zero-Order ln[C] Curve Matching Reference (Deep Ocean Blue) */}
+                      <path
+                        d="M 88 42 C 89 138 104 176 146 202 C 180 223 225 236 276 248"
+                        fill="none"
+                        stroke="#0369A1"
+                        strokeWidth="3.2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+
+                      {/* Axis Labels (upright, site font) */}
+                      <text
+                        x="74"
+                        y="135"
+                        textAnchor="end"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        ln[C]
+                      </text>
+                      <text
+                        x="213"
+                        y="264"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Time
+                      </text>
+                    </svg>
+                  </div>
+                </figure>
+              </li>
+              <li>
+                <strong>First-Order Kinetics (Linear Kinetics):</strong> The rate of the process is directly proportional to the amount or concentration of drug present (<MathTex tex="C^1" />):
+                <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
+                  <MathTex tex="-\frac{dC}{dt} = k \cdot C \quad \Longrightarrow \quad C(t) = C_0 \cdot e^{-kt}" display />
+                </div>
+                (Units of <MathTex tex="k" />: <MathTex tex="\text{time}^{-1}" />). A constant proportion (fraction) of drug is eliminated per unit time because enzyme capacity exceeds drug concentration. Doubling the dose doubles the plasma concentration (principle of superposition).
+
+                <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+                  <div className="w-full max-w-4xl grid grid-cols-1 md:grid-cols-3 gap-5">
+                    {/* Panel 1: Rate vs Concentration (First Order) */}
+                    <svg
+                      viewBox="0 0 360 280"
+                      className="w-full h-auto block font-sans not-italic"
+                      style={{ fontStyle: 'normal' }}
+                      role="img"
+                      aria-label="First-order kinetics graph of Rate versus Concentration showing a straight upward-sloping line through the origin"
+                    >
+                      {/* Axes */}
+                      <line
+                        x1="88"
+                        y1="26"
+                        x2="88"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+                      <line
+                        x1="88"
+                        y1="234"
+                        x2="338"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+
+                      {/* Linear Proportional Rate Line from Origin (Cerulean Blue) */}
+                      <line
+                        x1="88"
+                        y1="234"
+                        x2="318"
+                        y2="36"
+                        stroke="#0284C7"
+                        strokeWidth="3.2"
+                        strokeLinecap="round"
+                      />
+
+                      {/* Axis Labels (upright, site font) */}
+                      <text
+                        x="74"
+                        y="135"
+                        textAnchor="end"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Rate
+                      </text>
+                      <text
+                        x="213"
+                        y="264"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Concentration
+                      </text>
+                    </svg>
+
+                    {/* Panel 2: Concentration vs Time (First Order) */}
+                    <svg
+                      viewBox="0 0 360 280"
+                      className="w-full h-auto block font-sans not-italic"
+                      style={{ fontStyle: 'normal' }}
+                      role="img"
+                      aria-label="First-order kinetics graph of Concentration versus Time showing an exponential decay curve"
+                    >
+                      {/* Axes */}
+                      <line
+                        x1="128"
+                        y1="26"
+                        x2="128"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+                      <line
+                        x1="128"
+                        y1="234"
+                        x2="342"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+
+                      {/* Exponential Decay Curve (Royal Blue) */}
+                      <path
+                        d="M 142.0 42.0 L 151.1 77.5 L 160.2 106.1 L 169.3 129.0 L 178.4 147.3 L 196.6 173.9 L 214.8 191.0 L 233.0 202.1 L 251.2 209.1 L 269.4 213.7 L 287.6 216.7 L 305.8 218.6 L 324.0 219.8"
+                        fill="none"
+                        stroke="#2563EB"
+                        strokeWidth="3.2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+
+                      {/* Axis Labels (upright, site font) */}
+                      <text
+                        x="116"
+                        y="135"
+                        textAnchor="end"
+                        fontSize="16"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Concentration
+                      </text>
+                      <text
+                        x="235"
+                        y="264"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Time
+                      </text>
+                    </svg>
+
+                    {/* Panel 3: Natural Log Concentration ln[C] vs Time (First Order) */}
+                    <svg
+                      viewBox="0 0 360 280"
+                      className="w-full h-auto block font-sans not-italic"
+                      style={{ fontStyle: 'normal' }}
+                      role="img"
+                      aria-label="First-order kinetics graph of natural logarithm of concentration ln[C] versus Time showing a straight downward-sloping line"
+                    >
+                      {/* Axes */}
+                      <line
+                        x1="88"
+                        y1="26"
+                        x2="88"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+                      <line
+                        x1="88"
+                        y1="234"
+                        x2="338"
+                        y2="234"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="square"
+                      />
+
+                      {/* Linear Semilog Decay Line (Deep Ocean Blue) */}
+                      <line
+                        x1="96"
+                        y1="36"
+                        x2="324"
+                        y2="224"
+                        stroke="#0369A1"
+                        strokeWidth="3.2"
+                        strokeLinecap="round"
+                      />
+
+                      {/* Axis Labels (upright, site font) */}
+                      <text
+                        x="74"
+                        y="135"
+                        textAnchor="end"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        ln[C]
+                      </text>
+                      <text
+                        x="213"
+                        y="264"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Time
+                      </text>
+                    </svg>
+                  </div>
+                </figure>
+              </li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+              B. Head-to-Head Comparison
+            </h5>
+            <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+              <table className="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                    <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[26%]">
+                      Feature
+                    </th>
+                    <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[37%]">
+                      Zero-Order Kinetics
+                    </th>
+                    <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[37%]">
+                      First-Order Kinetics
+                    </th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#D59F0F]/15">
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">Synonym</td>
+                    <td className="p-3.5 align-top">Saturation / Non-linear kinetics</td>
+                    <td className="p-3.5 align-top">Linear kinetics</td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">Differential Equation</td>
+                    <td className="p-3.5 align-top">
+                      <MathTex tex="-\frac{dC}{dt} = k_0" />
+                    </td>
+                    <td className="p-3.5 align-top">
+                      <MathTex tex="-\frac{dC}{dt} = k \cdot C" />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">Integrated Decay</td>
+                    <td className="p-3.5 align-top">
+                      <MathTex tex="C(t) = C_0 - k_0 t" />
+                    </td>
+                    <td className="p-3.5 align-top">
+                      <MathTex tex="C(t) = C_0 \cdot e^{-kt}" />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">
+                      Linear Plot (<MathTex tex="C" /> vs. <MathTex tex="t" />)
+                    </td>
+                    <td className="p-3.5 align-top">
+                      <strong>Straight line</strong> (slope <MathTex tex="= -k_0" />)
+                    </td>
+                    <td className="p-3.5 align-top">Exponential decay curve</td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">
+                      Semilog Plot (<MathTex tex="\ln C" /> vs. <MathTex tex="t" />)
+                    </td>
+                    <td className="p-3.5 align-top">
+                      <strong>Curved</strong> (steepening downward slope)
+                    </td>
+                    <td className="p-3.5 align-top">
+                      <strong>Straight line</strong> (slope <MathTex tex="= -k" />)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">Amount vs. Proportion</td>
+                    <td className="p-3.5 align-top">
+                      <strong>Constant</strong> amount eliminated per unit time
+                    </td>
+                    <td className="p-3.5 align-top">
+                      <strong>Constant</strong> proportion (%) eliminated per unit time
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">
+                      Half-Life (<MathTex tex="t_{1/2}" />)
+                    </td>
+                    <td className="p-3.5 align-top">
+                      Variable; depends on <MathTex tex="C_0" /> (<MathTex tex="t_{1/2} = \frac{C_0}{2k_0}" />)
+                    </td>
+                    <td className="p-3.5 align-top">
+                      <strong>Constant</strong>; independent of dose (<MathTex tex="t_{1/2} = \frac{0.693}{k} = \frac{0.693 \cdot V_d}{CL}" />)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">
+                      Clearance (<MathTex tex="CL" />)
+                    </td>
+                    <td className="p-3.5 align-top">
+                      Variable; inversely proportional to <MathTex tex="C" />
+                    </td>
+                    <td className="p-3.5 align-top">
+                      <strong>Constant</strong> (<MathTex tex="CL = k \cdot V_d" />)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">Time to Completion</td>
+                    <td className="p-3.5 align-top">
+                      <MathTex tex="C_0 / k_0" />
+                    </td>
+                    <td className="p-3.5 align-top">
+                      4&ndash;5 half-lives (96.9% at <MathTex tex="5\,t_{1/2}" />)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 font-semibold align-top">Clinical Examples</td>
+                    <td className="p-3.5 align-top">
+                      Ethanol, phenytoin (high therapeutic doses), salicylates (overdose), thiopental (prolonged infusion), theophylline, <strong>constant</strong>-rate IV infusions
+                    </td>
+                    <td className="p-3.5 align-top">
+                      Most drugs at therapeutic doses (e.g., propofol, morphine, gentamicin)
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="space-y-3">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+              C. The Michaelis&ndash;Menten Bridge (First-Order <MathTex tex="\rightarrow" /> Zero-Order)
+            </h5>
+            <p>
+              Drugs do not inherently &ldquo;belong&rdquo; to only one order; rather, metabolic capacity follows Michaelis&ndash;Menten kinetics:
+            </p>
+            <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+              <svg
+                viewBox="0 0 720 400"
+                className="w-full max-w-2xl h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Michaelis-Menten kinetics graph showing initial rate of reaction versus substrate concentration, linear at low concentrations and plateauing asymptotically at Vmax with half-maximal rate at Km"
+              >
+                {/* Y-axis & Arrowhead */}
+                <line
+                  x1="135"
+                  y1="345"
+                  x2="135"
+                  y2="38"
+                  stroke="#1E3A8A"
+                  strokeWidth="3.2"
+                  strokeLinecap="round"
+                />
+                <path
+                  d="M 128 49 L 135 36 L 142 49"
+                  fill="none"
+                  stroke="#1E3A8A"
+                  strokeWidth="3.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+
+                {/* X-axis & Arrowhead */}
+                <line
+                  x1="135"
+                  y1="345"
+                  x2="655"
+                  y2="345"
+                  stroke="#1E3A8A"
+                  strokeWidth="3.2"
+                  strokeLinecap="round"
+                />
+                <path
+                  d="M 644 338 L 657 345 L 644 352"
+                  fill="none"
+                  stroke="#1E3A8A"
+                  strokeWidth="3.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+
+                {/* Dashed Vmax Asymptote */}
+                <line
+                  x1="125"
+                  y1="115"
+                  x2="135"
+                  y2="115"
+                  stroke="#1E3A8A"
+                  strokeWidth="2.8"
+                  strokeLinecap="round"
+                />
+                <line
+                  x1="135"
+                  y1="115"
+                  x2="635"
+                  y2="115"
+                  stroke="#1E3A8A"
+                  strokeWidth="2.8"
+                  strokeDasharray="10 7"
+                  strokeLinecap="round"
+                />
+
+                {/* ½ Vmax & Km Orthogonal Guide Lines (Royal Blue) */}
+                <line
+                  x1="125"
+                  y1="230"
+                  x2="135"
+                  y2="230"
+                  stroke="#1E3A8A"
+                  strokeWidth="2.8"
+                  strokeLinecap="round"
+                />
+                <polyline
+                  points="135,230 193,230 193,345"
+                  fill="none"
+                  stroke="#2563EB"
+                  strokeWidth="3.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+
+                {/* Michaelis-Menten Hyperbolic Saturation Curve (Cerulean Blue) */}
+                <path
+                  d="M 135.0 345.0 L 150.0 307.3 L 165.0 275.7 L 180.0 249.3 L 193.0 230.0 L 210.0 208.8 L 230.0 188.9 L 255.0 169.8 L 285.0 153.3 L 320.0 140.2 L 360.0 130.6 L 405.0 124.1 L 455.0 120.0 L 515.0 117.4 L 580.0 116.1 L 635.0 115.6"
+                  fill="none"
+                  stroke="#0284C7"
+                  strokeWidth="3.4"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+
+                {/* Y-axis Top Title */}
+                <text
+                  x="122"
+                  y="36"
+                  textAnchor="end"
+                  fontSize="14"
+                  fontWeight="700"
+                  fill="#1E3A8A"
+                >
+                  <tspan x="122" dy="0">INITIAL</tspan>
+                  <tspan x="122" dy="18">RATE OF</tspan>
+                  <tspan x="122" dy="18">REACTION</tspan>
+                </text>
+
+                {/* Vmax and ½ Vmax Tick Labels */}
+                <text
+                  x="118"
+                  y="121"
+                  textAnchor="end"
+                  fontSize="22"
+                  fontWeight="700"
+                  fill="#1E3A8A"
+                >
+                  V<tspan fontSize="14" dy="5">max</tspan>
+                </text>
+                <text
+                  x="118"
+                  y="236"
+                  textAnchor="end"
+                  fontSize="20"
+                  fontWeight="700"
+                  fill="#1E3A8A"
+                >
+                  &frac12; V<tspan fontSize="13.5" dy="5">max</tspan>
+                </text>
+
+                {/* Km and Substrate Concentration Labels */}
+                <text
+                  x="193"
+                  y="376"
+                  textAnchor="middle"
+                  fontSize="22"
+                  fontWeight="700"
+                  fill="#1E3A8A"
+                >
+                  K<tspan fontSize="14" dy="5">m</tspan>
+                </text>
+                <text
+                  x="435"
+                  y="376"
+                  textAnchor="middle"
+                  fontSize="15.5"
+                  fontWeight="700"
+                  letterSpacing="0.04em"
+                  fill="#1E3A8A"
+                >
+                  SUBSTRATE CONCENTRATION
+                </text>
+
+                {/* Curved Callout Arrow to Linear Region (Sky Blue) */}
+                <path
+                  d="M 232 290 Q 202 296 172 292"
+                  fill="none"
+                  stroke="#0369A1"
+                  strokeWidth="2.6"
+                  strokeLinecap="round"
+                />
+                <path
+                  d="M 182 286 L 170 292 L 180 299"
+                  fill="none"
+                  stroke="#0369A1"
+                  strokeWidth="2.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+
+                {/* Annotation 1: Low Substrate Concentration */}
+                <text
+                  x="244"
+                  y="286"
+                  textAnchor="start"
+                  fontSize="14.5"
+                  fontWeight="600"
+                  fill="#1E3A8A"
+                >
+                  <tspan x="244" dy="0">At low substrate concentration, the</tspan>
+                  <tspan x="244" dy="21">reaction velocity is linear</tspan>
+                </text>
+
+                {/* Annotation 2: Plateau / Saturation Region */}
+                <text
+                  x="485"
+                  y="156"
+                  textAnchor="middle"
+                  fontSize="14.5"
+                  fontWeight="600"
+                  fill="#1E3A8A"
+                >
+                  <tspan x="485" dy="0">Any addition of substrate at this point</tspan>
+                  <tspan x="485" dy="21">will not increase the reaction velocity</tspan>
+                </text>
+              </svg>
+            </figure>
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 text-center">
+              <MathTex tex="V = \frac{V_{\max} \cdot [S]}{K_m + [S]}" display />
+            </div>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>
+                <strong>When <MathTex tex="[S] \ll K_m" /> (Low/Therapeutic Concentrations):</strong>{' '}
+                <MathTex tex="V \approx \left(\frac{V_{\max}}{K_m}\right)[S] \rightarrow" /> First-order kinetics.
+              </li>
+              <li>
+                <strong>When <MathTex tex="[S] \gg K_m" /> (High/Saturating Concentrations):</strong> Enzymes are saturated,{' '}
+                <MathTex tex="V \approx V_{\max} \rightarrow" /> Zero-order kinetics. Once plasma levels drop back below <MathTex tex="K_m" />, elimination reverts to first-order.
+              </li>
+            </ul>
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+              <p className="font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+                Why Zero-Order Kinetics Is Clinically Dangerous:
+              </p>
+              <ul className="list-disc pl-5 space-y-1.5">
+                <li>
+                  <strong>Disproportionate Toxicity:</strong> A small increase in dose produces a disproportionately large spike in plasma concentration (e.g., phenytoin near the top of its narrow therapeutic window).
+                </li>
+                <li>
+                  <strong>No True Steady State:</strong> If the rate of drug input exceeds <MathTex tex="V_{\max}" />, plasma concentrations rise inexorably until input stops or fatal toxicity occurs.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
+
+      {/* SECTION 6 */}
+      <section id="pk-sec-6" className="scroll-mt-6 space-y-6">
+        <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
+          6. Infusion Kinetics
         </h4>
 
         <div className="space-y-4">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            A. Zero-Order Constant-Rate Infusion Kinetics
-          </h5>
-          <p>
-            When a drug is infused at a constant zero-order rate (<MathTex tex="R_0" /> or <MathTex tex="k_0" />), systemic accumulation follows a mirror-image wash-in exponential equation:
-          </p>
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 text-center">
-            <MathTex tex="C_p(t) = \frac{R_0}{CL} \cdot \left(1 - e^{-k_e \cdot t}\right) = C_{\text{ss}} \cdot \left(1 - e^{-k_e \cdot t}\right)" display />
-          </div>
-          <ul className="list-disc pl-5 space-y-2">
-            <li>
-              <strong>Steady-State Plateau Concentration (<MathTex tex="C_{\text{ss}}" />):</strong>
-              <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
-                <MathTex tex="C_{\text{ss}} = \frac{\text{Infusion Rate } (R_0)}{\text{Clearance } (CL)}" display />
-              </div>
-            </li>
-            <li>
-              <em>Fundamental Rule:</em>{' '}
-              <strong>Clearance alone dictates the magnitude of <MathTex tex="C_{\text{ss}}" /></strong>.{' '}
-              <strong>The elimination half-life alone dictates the time required to reach <MathTex tex="C_{\text{ss}}" /></strong>. Increasing the infusion rate doubles <MathTex tex="C_{\text{ss}}" />, but does <em>not</em> shorten the time to reach steady state.
-            </li>
-          </ul>
-        </div>
-
-        <div className="space-y-4">
-          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            B. Designing Rational Dosing Regimens (Loading vs. Maintenance)
+            A. Designing Rational Dosing Regimens (Loading vs. Maintenance)
           </h5>
           <ul className="list-disc pl-5 space-y-3">
             <li>
               <strong>Loading Dose (<MathTex tex="LD" />):</strong> Required to attain immediate therapeutic plasma levels without waiting for 4–5 elimination half-lives:
               <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
                 <MathTex tex="\mathbf{LD = \frac{C_{\text{target}} \cdot V_d}{F}}" display />
+                <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                  where <MathTex tex="LD" /> is the loading dose (mass, e.g., mg), <MathTex tex="C_{\text{target}}" /> is the desired target plasma concentration (e.g., mg/L), <MathTex tex="V_d" /> is the apparent volume of distribution (L), and <MathTex tex="F" /> is bioavailability (fraction of administered dose reaching systemic circulation; <MathTex tex="F = 1" /> for IV administration).
+                </p>
               </div>
               <p className="text-xs italic text-[#5C5852] dark:text-[#A39E93]">
                 (Note: For rapid-acting IV drugs behaving in multi-compartment systems, <MathTex tex="LD" /> is initially calculated using the central volume <MathTex tex="V_1" /> to avoid lethal overshooting of biophase concentrations).
@@ -3136,6 +4366,9 @@ export function PharmacokineticsContent() {
               <strong>Maintenance Dose Rate (<MathTex tex="MD" />):</strong> Replaces drug lost strictly via irreversible clearance:
               <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
                 <MathTex tex="\mathbf{MD = \frac{C_{\text{target}} \cdot CL}{F}}" display />
+                <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                  where <MathTex tex="MD" /> is the maintenance dose rate (mass per unit time, e.g., mg/h), <MathTex tex="C_{\text{target}}" /> is the desired target steady-state plasma concentration (e.g., mg/L), <MathTex tex="CL" /> is total systemic clearance (e.g., L/h), and <MathTex tex="F" /> is bioavailability (fraction reaching systemic circulation; <MathTex tex="F = 1" /> for IV administration).
+                </p>
               </div>
             </li>
           </ul>
@@ -3143,7 +4376,7 @@ export function PharmacokineticsContent() {
 
         <div className="space-y-4">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            C. Target-Controlled Infusions (TCI)
+            B. Target-Controlled Infusions (TCI)
           </h5>
           <p>
             TCI systems utilize microprocessors programmed with three-compartment population PK models (e.g.,{' '}
@@ -3169,7 +4402,7 @@ export function PharmacokineticsContent() {
 
         <div className="space-y-4">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            D. Context-Sensitive Half-Time (CSHT)
+            C. Context-Sensitive Half-Time (CSHT)
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -3229,10 +4462,10 @@ export function PharmacokineticsContent() {
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* SECTION 6: MASTER EXAM PITFALLS */}
+      {/* SECTION 7: MASTER EXAM PITFALLS */}
       <section id="pk-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          6. Master Exam Pitfalls &amp; Tips Summary
+          7. Master Exam Pitfalls &amp; Tips Summary
         </h4>
 
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">

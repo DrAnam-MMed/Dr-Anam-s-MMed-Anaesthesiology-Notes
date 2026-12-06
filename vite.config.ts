@@ -58,17 +58,42 @@ export default defineConfig(({command}) => {
         },
         workbox: {
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
-          globPatterns: ['index.html', 'assets/hero/*.webp', '*.png', '*.ico'],
+          cleanupOutdatedCaches: true,
+          navigateFallback: null,
+          globPatterns: [
+            'assets/index-*.{js,css}',
+            'assets/jsx-*.js',
+            'assets/hero/*.webp',
+            '*.png',
+          ],
           globIgnores: ['**/assets/aistudio/**'],
           runtimeCaching: [
             {
+              urlPattern: ({request}) => request.mode === 'navigate',
+              handler: 'NetworkFirst',
+              options: {
+                cacheName: 'html-navigation-cache',
+                networkTimeoutSeconds: 3,
+                expiration: {
+                  maxEntries: 10,
+                  maxAgeSeconds: 60 * 60 * 24 * 30,
+                },
+                cacheableResponse: {
+                  statuses: [200],
+                },
+              },
+            },
+            {
               urlPattern: /\/assets\/.*\.(js|css|woff2)$/i,
-              handler: 'StaleWhileRevalidate',
+              handler: 'CacheFirst',
               options: {
                 cacheName: 'app-chunks-cache',
                 expiration: {
-                  maxEntries: 120,
+                  maxEntries: 150,
                   maxAgeSeconds: 60 * 60 * 24 * 30,
+                },
+                cacheableResponse: {
+                  statuses: [200],
                 },
               },
             },

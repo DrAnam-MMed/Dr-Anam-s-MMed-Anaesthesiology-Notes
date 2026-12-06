@@ -57,6 +57,7 @@ export function ICUModal({
   const [pendingSectionId, setPendingSectionId] = useState<string | null>(
     initialSectionId ?? null
   );
+  const [scrollNonce, setScrollNonce] = useState(0);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const activeSectionRef = useRef<HTMLElement | null>(null);
 
@@ -119,19 +120,11 @@ export function ICUModal({
       setSidebarCollapsed(true);
     }
 
-    if (isSame) {
-      const targetEl = activeSectionRef.current?.querySelector<HTMLElement>(
-        `#${CSS.escape(secId)}`
-      );
-      if (targetEl) {
-        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    } else {
-      if (scrollContainerRef.current) {
-        scrollContainerRef.current.scrollTop = 0;
-      }
-      setPendingSectionId(secId);
+    if (!isSame && scrollContainerRef.current) {
+      scrollContainerRef.current.scrollTop = 0;
     }
+    setPendingSectionId(secId);
+    setScrollNonce((prev) => prev + 1);
   };
 
   if (!isOpen) return null;
@@ -359,6 +352,7 @@ export function ICUModal({
                     activeId={activeSub.id}
                     tocItems={ICU_SECTION_TOC[activeSub.id] ?? []}
                     targetSecId={pendingSectionId}
+                    scrollNonce={scrollNonce}
                     scrollContainerRef={scrollContainerRef}
                     sectionRef={activeSectionRef}
                     onActiveSectionChange={setActiveSectionId}
