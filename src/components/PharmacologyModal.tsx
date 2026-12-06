@@ -395,7 +395,9 @@ export function PharmacologyModal({
                                   key={`${sub.id}-${sec.id}`}
                                   type="button"
                                   onClick={() => handleSelectSection(sub.id, sec.id)}
-                                  className={`w-full text-left px-2.5 py-1.5 rounded-md text-xs leading-snug transition-colors cursor-pointer ${
+                                  className={`w-full text-left py-1.5 rounded-md leading-snug transition-colors cursor-pointer ${
+                                    sec.isSubItem ? 'pl-5 pr-2.5 text-[11.5px]' : 'px-2.5 text-xs'
+                                  } ${
                                     isSecActive
                                       ? 'bg-[#D59F0F]/15 text-[#D59F0F] font-semibold'
                                       : 'text-[#5C5852] dark:text-[#A39E93] hover:text-[#231F20] dark:hover:text-[#FFFFFF] hover:bg-[#FFFFFF]/80 dark:hover:bg-[#231F20]/80'

@@ -1,12 +1,17 @@
 export interface PharmacologySectionTocItem {
   id: string;
   title: string;
+  isSubItem?: boolean;
 }
 
 export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem[]> = {
   'pharm-pharmacokinetics': [
     { id: 'pk-sec-1', title: '1. Definition' },
     { id: 'pk-sec-2', title: '2. Parameters' },
+    { id: 'pk-sec-2-absorption', title: 'I. Absorption Parameters', isSubItem: true },
+    { id: 'pk-sec-2-distribution', title: 'II. Distribution Parameters', isSubItem: true },
+    { id: 'pk-sec-2-metabolism', title: 'III. Metabolism Parameters', isSubItem: true },
+    { id: 'pk-sec-2-elimination', title: 'IV. Elimination Parameters', isSubItem: true },
     { id: 'pk-sec-3', title: '3. Special Populations' },
     { id: 'pk-sec-4', title: '4. Pharmacokinetic Modelling' },
     { id: 'pk-sec-5', title: '5. Infusion Kinetics, TCI & CSHT' },
