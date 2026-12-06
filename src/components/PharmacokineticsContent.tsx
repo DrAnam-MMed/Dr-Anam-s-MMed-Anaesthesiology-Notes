@@ -2879,6 +2879,209 @@ export function PharmacokineticsContent() {
               </svg>
             </div>
           </figure>
+
+          <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+            <div className="w-full max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-6">
+              {/* Panel A: Counter-clockwise hysteresis loop */}
+              <svg
+                viewBox="0 0 440 320"
+                className="w-full h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Panel A: Drug effect versus drug concentration showing a counter-clockwise hysteresis loop with two distinct effect levels at the same drug concentration"
+              >
+                <defs>
+                  <marker
+                    id="pk-hyst-loop-arrow-a"
+                    viewBox="0 0 10 10"
+                    refX="8"
+                    refY="5"
+                    markerWidth="6.5"
+                    markerHeight="6.5"
+                    orient="auto-start-reverse"
+                  >
+                    <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#0284C7" />
+                  </marker>
+                </defs>
+
+                {/* Panel label */}
+                <text
+                  x="20"
+                  y="30"
+                  fontSize="18"
+                  fontWeight="700"
+                  fill="#231F20"
+                >
+                  A
+                </text>
+
+                {/* Axes with outer end ticks */}
+                <line x1="64" y1="26" x2="64" y2="272" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="59" y1="26" x2="64" y2="26" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="59" y1="272" x2="64" y2="272" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="64" y1="272" x2="418" y2="272" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="64" y1="272" x2="64" y2="277" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="418" y1="272" x2="418" y2="277" stroke="#231F20" strokeWidth="1.8" />
+
+                {/* Axis Titles (no italics) */}
+                <text
+                  x="28"
+                  y="150"
+                  textAnchor="middle"
+                  fontSize="14.5"
+                  fontWeight="600"
+                  fill="#231F20"
+                  transform="rotate(-90 28 150)"
+                >
+                  Drug effect
+                </text>
+                <text
+                  x="241"
+                  y="304"
+                  textAnchor="middle"
+                  fontSize="14.5"
+                  fontWeight="600"
+                  fill="#231F20"
+                >
+                  Drug concentration
+                </text>
+
+                {/* Vertical dash-dot reference line (Royal Blue) */}
+                <line
+                  x1="200"
+                  y1="26"
+                  x2="200"
+                  y2="272"
+                  stroke="#2563EB"
+                  strokeWidth="1.8"
+                  strokeDasharray="10 3 2.5 3"
+                />
+
+                {/* Counter-clockwise hysteresis curve (Deep Navy Blue) */}
+                <path
+                  d="M 82 256 C 122 256, 162 252, 200 240 C 238 228, 274 206, 304 178 C 334 150, 362 110, 358 92 C 354 74, 336 74, 290 80 C 254 85, 224 94, 200 102 C 162 115, 124 146, 94 194"
+                  fill="none"
+                  stroke="#1E3A8A"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+
+                {/* Intersection dots (Sky Blue fill with Navy stroke) */}
+                <circle cx="200" cy="240" r="4.6" fill="#38BDF8" stroke="#1E3A8A" strokeWidth="1.6" />
+                <circle cx="200" cy="102" r="4.6" fill="#38BDF8" stroke="#1E3A8A" strokeWidth="1.6" />
+
+                {/* Directional arrows indicating counter-clockwise trajectory (Cerulean Blue) */}
+                <line x1="212" y1="254" x2="242" y2="243" stroke="#0284C7" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-a)" />
+                <line x1="280" y1="220" x2="306" y2="198" stroke="#0284C7" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-a)" />
+                <line x1="335" y1="164" x2="353" y2="136" stroke="#0284C7" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-a)" />
+                <line x1="342" y1="62" x2="310" y2="65" stroke="#0284C7" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-a)" />
+                <line x1="262" y1="71" x2="230" y2="80" stroke="#0284C7" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-a)" />
+                <line x1="176" y1="98" x2="146" y2="115" stroke="#0284C7" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-a)" />
+                <line x1="120" y1="138" x2="96" y2="164" stroke="#0284C7" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-a)" />
+              </svg>
+
+              {/* Panel B: Clockwise hysteresis loop */}
+              <svg
+                viewBox="0 0 440 320"
+                className="w-full h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Panel B: Drug effect versus drug concentration showing a clockwise hysteresis loop with two distinct effect levels at the same drug concentration"
+              >
+                <defs>
+                  <marker
+                    id="pk-hyst-loop-arrow-b"
+                    viewBox="0 0 10 10"
+                    refX="8"
+                    refY="5"
+                    markerWidth="6.5"
+                    markerHeight="6.5"
+                    orient="auto-start-reverse"
+                  >
+                    <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#2563EB" />
+                  </marker>
+                </defs>
+
+                {/* Panel label */}
+                <text
+                  x="20"
+                  y="30"
+                  fontSize="18"
+                  fontWeight="700"
+                  fill="#231F20"
+                >
+                  B
+                </text>
+
+                {/* Axes with outer end ticks */}
+                <line x1="64" y1="26" x2="64" y2="272" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="59" y1="26" x2="64" y2="26" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="59" y1="272" x2="64" y2="272" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="64" y1="272" x2="418" y2="272" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="64" y1="272" x2="64" y2="277" stroke="#231F20" strokeWidth="1.8" />
+                <line x1="418" y1="272" x2="418" y2="277" stroke="#231F20" strokeWidth="1.8" />
+
+                {/* Axis Titles (no italics) */}
+                <text
+                  x="28"
+                  y="150"
+                  textAnchor="middle"
+                  fontSize="14.5"
+                  fontWeight="600"
+                  fill="#231F20"
+                  transform="rotate(-90 28 150)"
+                >
+                  Drug effect
+                </text>
+                <text
+                  x="241"
+                  y="304"
+                  textAnchor="middle"
+                  fontSize="14.5"
+                  fontWeight="600"
+                  fill="#231F20"
+                >
+                  Drug concentration
+                </text>
+
+                {/* Vertical dash-dot reference line (Deep Ocean Blue) */}
+                <line
+                  x1="200"
+                  y1="26"
+                  x2="200"
+                  y2="272"
+                  stroke="#0369A1"
+                  strokeWidth="1.8"
+                  strokeDasharray="10 3 2.5 3"
+                />
+
+                {/* Clockwise hysteresis curve (Cobalt / Royal Blue) */}
+                <path
+                  d="M 76 248 C 96 190, 138 140, 200 114 C 248 94, 296 76, 332 74 C 356 73, 358 84, 350 110 C 338 148, 318 182, 294 198 C 266 216, 232 222, 200 226 C 164 231, 130 242, 102 254"
+                  fill="none"
+                  stroke="#1D4ED8"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+
+                {/* Intersection dots (Light Blue fill with Navy stroke) */}
+                <circle cx="200" cy="114" r="4.6" fill="#60A5FA" stroke="#1E3A8A" strokeWidth="1.6" />
+                <circle cx="200" cy="226" r="4.6" fill="#60A5FA" stroke="#1E3A8A" strokeWidth="1.6" />
+
+                {/* Directional arrows indicating clockwise trajectory (Royal Blue) */}
+                <line x1="74" y1="210" x2="88" y2="180" stroke="#2563EB" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-b)" />
+                <line x1="128" y1="138" x2="156" y2="122" stroke="#2563EB" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-b)" />
+                <line x1="224" y1="90" x2="254" y2="79" stroke="#2563EB" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-b)" />
+                <line x1="302" y1="64" x2="334" y2="62" stroke="#2563EB" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-b)" />
+                <line x1="364" y1="120" x2="351" y2="152" stroke="#2563EB" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-b)" />
+                <line x1="312" y1="204" x2="284" y2="220" stroke="#2563EB" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-b)" />
+                <line x1="248" y1="234" x2="216" y2="240" stroke="#2563EB" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-b)" />
+                <line x1="176" y1="246" x2="144" y2="255" stroke="#2563EB" strokeWidth="1.9" markerEnd="url(#pk-hyst-loop-arrow-b)" />
+              </svg>
+            </div>
+          </figure>
         </div>
       </section>
 
