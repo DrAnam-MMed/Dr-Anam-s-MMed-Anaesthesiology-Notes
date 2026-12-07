@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { BookOpen, Mail } from 'lucide-react';
+import { BookOpen, Mail, Users } from 'lucide-react';
 import { BrandCrest } from './BrandMark';
+import { useVisitorCounter } from '../hooks/useVisitorCounter';
 
 interface CountdownParts {
   days: number;
@@ -146,6 +147,7 @@ export function HeroSpotlight({ theme, isModalOpen = false }: HeroSpotlightProps
   const [imgError, setImgError] = useState(false);
   const [lightImgError, setLightImgError] = useState(false);
   const [hasFinePointer, setHasFinePointer] = useState(false);
+  const { visitorCount, loading: visitorLoading } = useVisitorCounter();
 
   const targetPos = useRef({ x: 0.54, y: 0.44 });
   const currentPos = useRef({ x: 0.54, y: 0.44 });
@@ -421,6 +423,24 @@ export function HeroSpotlight({ theme, isModalOpen = false }: HeroSpotlightProps
               <Mail className="w-4 h-4 text-[#9E6F00] dark:text-[#D59F0F]" />
               <span>Contact Me</span>
             </div>
+          </div>
+
+          <div
+            aria-label="Total site visitors"
+            className="mt-6 inline-flex items-center gap-2.5 rounded-lg border border-[#D59F0F]/40 dark:border-[#D59F0F]/35 bg-[#FFFFFF]/90 dark:bg-[#0D0804]/80 px-4 py-2 text-xs sm:text-sm shadow-[0_6px_20px_rgba(35,31,32,0.1)] dark:shadow-[0_6px_20px_rgba(0,0,0,0.3)] pointer-events-auto"
+          >
+            <Users className="w-4 h-4 text-[#9E6F00] dark:text-[#D59F0F] shrink-0" />
+            <span className="text-[#5C5852] dark:text-[#A39E93] font-medium">
+              Visitors
+            </span>
+            <span className="h-3.5 w-px bg-[#D59F0F]/35" aria-hidden="true" />
+            <span className="font-mono tabular-nums font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+              {visitorLoading
+                ? '—'
+                : visitorCount !== null
+                  ? visitorCount.toLocaleString()
+                  : '—'}
+            </span>
           </div>
         </div>
       </div>

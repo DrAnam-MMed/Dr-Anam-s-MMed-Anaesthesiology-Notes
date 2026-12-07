@@ -616,31 +616,702 @@ export function InhalationalAgentsContent() {
           The pharmacodynamic potency, stability, flammability, and metabolic degradation of inhalation agents are dictated by specific chemical substitutions on alkane and ether backbones:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     HALOGEN & STRUCTURAL FUNCTIONAL RELATIONSHIPS
-                                           │
-         ┌───────────────────┬─────────────┴───────┬───────────────────┐
-         ▼                   ▼                     ▼                   ▼
-HALOGENATION TYPE    HALOGEN ATOMIC WEIGHT     HYDROGEN CONTENT     ETHER VS. ALKANE
-• Fluorination (F):  • Cl and Br:              • Higher Hydrogen    • Ether Linkage (C–O–C):
-  - Decreases boiling  - Larger atomic weight    content increases    - Greatly reduces cardiac
-    point and raises     enhances molecular      potency and lipid    sensitization to catechol-
-    SVP.                 polarizability,         solubility, but      amines (arrhythmias rare
-  - Increases chemical   increasing potency      drastically raises   with isoflurane/sevoflurane
-    stability; reduces   and oil:gas partition   flammability.        vs. halothane).
-    flammability.        coefficient.          • Total halogen-     • Difluoromethyl Group (–CHF2):
-  - Decreases blood    - Introduces chemical     ation eliminates     - Present in isoflurane,
-    solubility.          instability and         flammability.        enflurane, and desflurane;
-  - Reduces metabolic    susceptibility to                            reacts with dry desiccated
-    degradation and      hepatic CYP oxidation                        absorbents to generate
-    potency.             (e.g., halothane 20%                         carbon monoxide (CO).
-                         vs. desflurane 0.02%).`}</pre>
+        <div className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 880 395"
+            className="w-full max-w-4xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Structure-activity relationship diagram comparing halogenation type, halogen atomic weight, hydrogen content, and ether versus alkane linkages for inhalational anaesthetics"
+          >
+            <defs>
+              <marker
+                id="inh-sar-arrow"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto"
+              >
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            {/* Root Banner */}
+            <rect x="200" y="14" width="480" height="40" rx="8" fill="#1E3A8A" />
+            <text
+              x="440"
+              y="39"
+              textAnchor="middle"
+              fontSize="14"
+              fontWeight="700"
+              fill="#FFFFFF"
+            >
+              HALOGEN &amp; STRUCTURAL FUNCTIONAL RELATIONSHIPS
+            </text>
+
+            {/* Branch Connectors */}
+            <line x1="440" y1="54" x2="440" y2="74" stroke="#1E3A8A" strokeWidth="2.2" />
+            <line x1="114" y1="74" x2="766" y2="74" stroke="#1E3A8A" strokeWidth="2.2" />
+            <line
+              x1="114"
+              y1="74"
+              x2="114"
+              y2="96"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#inh-sar-arrow)"
+            />
+            <line
+              x1="331"
+              y1="74"
+              x2="331"
+              y2="96"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#inh-sar-arrow)"
+            />
+            <line
+              x1="549"
+              y1="74"
+              x2="549"
+              y2="96"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#inh-sar-arrow)"
+            />
+            <line
+              x1="766"
+              y1="74"
+              x2="766"
+              y2="96"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#inh-sar-arrow)"
+            />
+
+            {/* Column 1: Halogenation Type */}
+            <rect
+              x="12"
+              y="100"
+              width="204"
+              height="36"
+              rx="7"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text
+              x="114"
+              y="122"
+              textAnchor="middle"
+              fontSize="12"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              HALOGENATION TYPE
+            </text>
+            <rect
+              x="12"
+              y="142"
+              width="204"
+              height="238"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#93C5FD"
+              strokeWidth="1.4"
+            />
+            <text x="23" y="166" fontSize="11.5" fill="#1E3A8A">
+              <tspan x="23" dy="0" fontWeight="700">&bull; Fluorination (F):</tspan>
+              <tspan x="29" dy="18">- Decreases boiling point</tspan>
+              <tspan x="37" dy="15">and raises SVP.</tspan>
+              <tspan x="29" dy="20">- Increases chemical</tspan>
+              <tspan x="37" dy="15">stability; cuts</tspan>
+              <tspan x="37" dy="15">flammability.</tspan>
+              <tspan x="29" dy="20">- Decreases blood</tspan>
+              <tspan x="37" dy="15">solubility.</tspan>
+              <tspan x="29" dy="20">- Reduces metabolic</tspan>
+              <tspan x="37" dy="15">degradation &amp; potency.</tspan>
+            </text>
+
+            {/* Column 2: Halogen Atomic Weight */}
+            <rect
+              x="229"
+              y="100"
+              width="204"
+              height="36"
+              rx="7"
+              fill="#DBEAFE"
+              stroke="#2563EB"
+              strokeWidth="1.8"
+            />
+            <text
+              x="331"
+              y="122"
+              textAnchor="middle"
+              fontSize="12"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              HALOGEN ATOMIC WEIGHT
+            </text>
+            <rect
+              x="229"
+              y="142"
+              width="204"
+              height="238"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#60A5FA"
+              strokeWidth="1.4"
+            />
+            <text x="240" y="166" fontSize="11.5" fill="#1E40AF">
+              <tspan x="240" dy="0" fontWeight="700">&bull; Cl and Br:</tspan>
+              <tspan x="246" dy="18">- Larger atomic weight</tspan>
+              <tspan x="254" dy="15">enhances molecular</tspan>
+              <tspan x="254" dy="15">polarizability, raising</tspan>
+              <tspan x="254" dy="15">potency &amp; oil:gas</tspan>
+              <tspan x="254" dy="15">partition coefficient.</tspan>
+              <tspan x="246" dy="22">- Introduces chemical</tspan>
+              <tspan x="254" dy="15">instability &amp; hepatic</tspan>
+              <tspan x="254" dy="15">CYP oxidation (halothane</tspan>
+              <tspan x="254" dy="15">20% vs. desflurane 0.02%).</tspan>
+            </text>
+
+            {/* Column 3: Hydrogen Content */}
+            <rect
+              x="447"
+              y="100"
+              width="204"
+              height="36"
+              rx="7"
+              fill="#E0F2FE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text
+              x="549"
+              y="122"
+              textAnchor="middle"
+              fontSize="12"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              HYDROGEN CONTENT
+            </text>
+            <rect
+              x="447"
+              y="142"
+              width="204"
+              height="238"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#38BDF8"
+              strokeWidth="1.4"
+            />
+            <text x="458" y="166" fontSize="11.5" fill="#0369A1">
+              <tspan x="458" dy="0" fontWeight="700">&bull; Higher Hydrogen Content:</tspan>
+              <tspan x="464" dy="18">Increases potency and</tspan>
+              <tspan x="464" dy="16">lipid solubility, but</tspan>
+              <tspan x="464" dy="16">drastically raises</tspan>
+              <tspan x="464" dy="16">flammability.</tspan>
+              <tspan x="458" dy="30" fontWeight="700">&bull; Total Halogenation:</tspan>
+              <tspan x="464" dy="18">Eliminates flammability.</tspan>
+            </text>
+
+            {/* Column 4: Ether vs. Alkane */}
+            <rect
+              x="664"
+              y="100"
+              width="204"
+              height="36"
+              rx="7"
+              fill="#BFDBFE"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text
+              x="766"
+              y="122"
+              textAnchor="middle"
+              fontSize="12"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              ETHER VS. ALKANE
+            </text>
+            <rect
+              x="664"
+              y="142"
+              width="204"
+              height="238"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#60A5FA"
+              strokeWidth="1.4"
+            />
+            <text x="675" y="166" fontSize="11.5" fill="#1E3A8A">
+              <tspan x="675" dy="0" fontWeight="700">&bull; Ether Linkage (C&ndash;O&ndash;C):</tspan>
+              <tspan x="681" dy="18">Greatly reduces cardiac</tspan>
+              <tspan x="681" dy="15">sensitization to</tspan>
+              <tspan x="681" dy="15">catecholamines (rare</tspan>
+              <tspan x="681" dy="15">with iso-/sevoflurane vs.</tspan>
+              <tspan x="681" dy="15">halothane).</tspan>
+              <tspan x="675" dy="24" fontWeight="700">&bull; Difluoromethyl (&ndash;CHF&#8322;):</tspan>
+              <tspan x="681" dy="18">Iso-/en-/desflurane;</tspan>
+              <tspan x="681" dy="15">reacts with dry absorbents</tspan>
+              <tspan x="681" dy="15">to generate CO.</tspan>
+            </text>
+          </svg>
         </div>
 
         <div className="space-y-3">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Specific Chemical Comparisons
           </h5>
+
+          <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 820 562"
+              className="w-full max-w-4xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Chemical structures of nitrous oxide, halothane, enflurane, isoflurane, desflurane, and sevoflurane arranged in a two-column comparison grid, with asterisks indicating chiral centres"
+            >
+              {/* ROW 1 LEFT: N2O */}
+              <rect
+                x="16"
+                y="12"
+                width="384"
+                height="156"
+                rx="10"
+                fill="#F8FAFC"
+                stroke="#93C5FD"
+                strokeWidth="1.5"
+              />
+              <rect x="16" y="12" width="384" height="32" rx="10" fill="#EFF6FF" />
+              <rect x="16" y="34" width="384" height="10" fill="#EFF6FF" />
+              <text x="32" y="33" fontSize="13.5" fontWeight="700" fill="#1E3A8A">
+                Nitrous Oxide (N&#8322;O)
+              </text>
+              <text
+                x="384"
+                y="33"
+                textAnchor="end"
+                fontSize="11.5"
+                fontWeight="600"
+                fill="#0284C7"
+              >
+                Inorganic Gas (Achiral)
+              </text>
+
+              {/* N2O Resonance Form 1 */}
+              <text x="64" y="110" textAnchor="middle" fontSize="15" fontWeight="700" fill="#1E3A8A">
+                N
+              </text>
+              <line x1="77" y1="100" x2="108" y2="100" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="77" y1="105" x2="108" y2="105" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="77" y1="110" x2="108" y2="110" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="122" y="110" textAnchor="middle" fontSize="15" fontWeight="700" fill="#1E3A8A">
+                N<tspan dy="-6" fontSize="11">+</tspan>
+              </text>
+              <line x1="138" y1="105" x2="167" y2="105" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="181" y="110" textAnchor="middle" fontSize="15" fontWeight="700" fill="#0284C7">
+                O<tspan dy="-6" fontSize="12">&minus;</tspan>
+              </text>
+
+              {/* Resonance Arrow */}
+              <text x="215" y="110" textAnchor="middle" fontSize="16" fontWeight="700" fill="#2563EB">
+                &harr;
+              </text>
+
+              {/* N2O Resonance Form 2 */}
+              <text x="249" y="110" textAnchor="middle" fontSize="15" fontWeight="700" fill="#1E3A8A">
+                N<tspan dy="-6" fontSize="12">&minus;</tspan>
+              </text>
+              <line x1="265" y1="102" x2="293" y2="102" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="265" y1="108" x2="293" y2="108" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="307" y="110" textAnchor="middle" fontSize="15" fontWeight="700" fill="#1E3A8A">
+                N<tspan dy="-6" fontSize="11">+</tspan>
+              </text>
+              <line x1="324" y1="102" x2="352" y2="102" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="324" y1="108" x2="352" y2="108" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="366" y="110" textAnchor="middle" fontSize="15" fontWeight="700" fill="#0284C7">
+                O
+              </text>
+
+              {/* ROW 1 RIGHT: HALOTHANE */}
+              <rect
+                x="420"
+                y="12"
+                width="384"
+                height="156"
+                rx="10"
+                fill="#F8FAFC"
+                stroke="#93C5FD"
+                strokeWidth="1.5"
+              />
+              <rect x="420" y="12" width="384" height="32" rx="10" fill="#EFF6FF" />
+              <rect x="420" y="34" width="384" height="10" fill="#EFF6FF" />
+              <text x="436" y="33" fontSize="13.5" fontWeight="700" fill="#1E3A8A">
+                Halothane
+              </text>
+              <text
+                x="788"
+                y="33"
+                textAnchor="end"
+                fontSize="11.5"
+                fontWeight="600"
+                fill="#0284C7"
+              >
+                Halogenated Alkane
+              </text>
+
+              {/* Halothane Backbone: Br(530) - C*(584) - C(638) - F(692), y=104 */}
+              <text x="530" y="109" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#0369A1">
+                Br
+              </text>
+              <line x1="544" y1="104" x2="570" y2="104" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="584" y="109" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C<tspan fill="#0284C7">*</tspan>
+              </text>
+              <line x1="598" y1="104" x2="624" y2="104" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="638" y="109" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C
+              </text>
+              <line x1="652" y1="104" x2="678" y2="104" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="692" y="109" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              {/* Halothane Verticals */}
+              <line x1="584" y1="91" x2="584" y2="73" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="584" y="67" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0369A1">
+                Cl
+              </text>
+              <line x1="584" y1="117" x2="584" y2="135" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="584" y="151" textAnchor="middle" fontSize="14" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              <line x1="638" y1="91" x2="638" y2="73" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="638" y="67" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="638" y1="117" x2="638" y2="135" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="638" y="151" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+
+              {/* ROW 2 LEFT: ENFLURANE */}
+              <rect
+                x="16"
+                y="182"
+                width="384"
+                height="164"
+                rx="10"
+                fill="#F8FAFC"
+                stroke="#60A5FA"
+                strokeWidth="1.5"
+              />
+              <rect x="16" y="182" width="384" height="32" rx="10" fill="#DBEAFE" />
+              <rect x="16" y="204" width="384" height="10" fill="#DBEAFE" />
+              <text x="32" y="203" fontSize="13.5" fontWeight="700" fill="#1E3A8A">
+                Enflurane
+              </text>
+              <text
+                x="384"
+                y="203"
+                textAnchor="end"
+                fontSize="11.5"
+                fontWeight="600"
+                fill="#1D4ED8"
+              >
+                Methyl Ethyl Ether (Isomer)
+              </text>
+
+              {/* Enflurane Backbone: H(88) - C(136) - O(184) - C(232) - C*(280) - F(328), y=278 */}
+              <text x="88" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              <line x1="101" y1="278" x2="123" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="136" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C
+              </text>
+              <line x1="149" y1="278" x2="171" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="184" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#0284C7">
+                O
+              </text>
+              <line x1="197" y1="278" x2="219" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="232" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C
+              </text>
+              <line x1="245" y1="278" x2="267" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="280" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C<tspan fill="#0284C7">*</tspan>
+              </text>
+              <line x1="294" y1="278" x2="315" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="328" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              {/* Enflurane Verticals */}
+              <line x1="136" y1="265" x2="136" y2="247" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="136" y="241" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="136" y1="291" x2="136" y2="309" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="136" y="325" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="232" y1="265" x2="232" y2="247" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="232" y="241" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="232" y1="291" x2="232" y2="309" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="232" y="325" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="280" y1="265" x2="280" y2="247" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="280" y="241" textAnchor="middle" fontSize="14" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              <line x1="280" y1="291" x2="280" y2="309" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="280" y="325" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0369A1">
+                Cl
+              </text>
+
+              {/* ROW 2 RIGHT: ISOFLURANE */}
+              <rect
+                x="420"
+                y="182"
+                width="384"
+                height="164"
+                rx="10"
+                fill="#F8FAFC"
+                stroke="#60A5FA"
+                strokeWidth="1.5"
+              />
+              <rect x="420" y="182" width="384" height="32" rx="10" fill="#DBEAFE" />
+              <rect x="420" y="204" width="384" height="10" fill="#DBEAFE" />
+              <text x="436" y="203" fontSize="13.5" fontWeight="700" fill="#1E3A8A">
+                Isoflurane
+              </text>
+              <text
+                x="788"
+                y="203"
+                textAnchor="end"
+                fontSize="11.5"
+                fontWeight="600"
+                fill="#1D4ED8"
+              >
+                Methyl Ethyl Ether (Isomer)
+              </text>
+
+              {/* Isoflurane Backbone: H(492) - C(540) - O(588) - C*(636) - C(684) - F(732), y=278 */}
+              <text x="492" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              <line x1="505" y1="278" x2="527" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="540" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C
+              </text>
+              <line x1="553" y1="278" x2="575" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="588" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#0284C7">
+                O
+              </text>
+              <line x1="601" y1="278" x2="623" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="636" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C<tspan fill="#0284C7">*</tspan>
+              </text>
+              <line x1="650" y1="278" x2="671" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="684" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C
+              </text>
+              <line x1="697" y1="278" x2="719" y2="278" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="732" y="283" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              {/* Isoflurane Verticals */}
+              <line x1="540" y1="265" x2="540" y2="247" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="540" y="241" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="540" y1="291" x2="540" y2="309" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="540" y="325" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="636" y1="265" x2="636" y2="247" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="636" y="241" textAnchor="middle" fontSize="14" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              <line x1="636" y1="291" x2="636" y2="309" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="636" y="325" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0369A1">
+                Cl
+              </text>
+              <line x1="684" y1="265" x2="684" y2="247" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="684" y="241" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="684" y1="291" x2="684" y2="309" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="684" y="325" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+
+              {/* ROW 3 LEFT: DESFLURANE */}
+              <rect
+                x="16"
+                y="360"
+                width="384"
+                height="164"
+                rx="10"
+                fill="#F8FAFC"
+                stroke="#38BDF8"
+                strokeWidth="1.5"
+              />
+              <rect x="16" y="360" width="384" height="32" rx="10" fill="#E0F2FE" />
+              <rect x="16" y="382" width="384" height="10" fill="#E0F2FE" />
+              <text x="32" y="381" fontSize="13.5" fontWeight="700" fill="#1E3A8A">
+                Desflurane
+              </text>
+              <text
+                x="384"
+                y="381"
+                textAnchor="end"
+                fontSize="11.5"
+                fontWeight="600"
+                fill="#0369A1"
+              >
+                Methyl Ethyl Ether (F replaces Cl)
+              </text>
+
+              {/* Desflurane Backbone: H(88) - C(136) - O(184) - C*(232) - C(280) - F(328), y=456 */}
+              <text x="88" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              <line x1="101" y1="456" x2="123" y2="456" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="136" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C
+              </text>
+              <line x1="149" y1="456" x2="171" y2="456" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="184" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#0284C7">
+                O
+              </text>
+              <line x1="197" y1="456" x2="219" y2="456" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="232" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C<tspan fill="#0284C7">*</tspan>
+              </text>
+              <line x1="246" y1="456" x2="267" y2="456" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="280" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C
+              </text>
+              <line x1="293" y1="456" x2="315" y2="456" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="328" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              {/* Desflurane Verticals */}
+              <line x1="136" y1="443" x2="136" y2="425" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="136" y="419" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="136" y1="469" x2="136" y2="487" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="136" y="503" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="232" y1="443" x2="232" y2="425" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="232" y="419" textAnchor="middle" fontSize="14" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              <line x1="232" y1="469" x2="232" y2="487" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="232" y="503" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="280" y1="443" x2="280" y2="425" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="280" y="419" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="280" y1="469" x2="280" y2="487" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="280" y="503" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+
+              {/* ROW 3 RIGHT: SEVOFLURANE */}
+              <rect
+                x="420"
+                y="360"
+                width="384"
+                height="164"
+                rx="10"
+                fill="#F8FAFC"
+                stroke="#38BDF8"
+                strokeWidth="1.5"
+              />
+              <rect x="420" y="360" width="384" height="32" rx="10" fill="#E0F2FE" />
+              <rect x="420" y="382" width="384" height="10" fill="#E0F2FE" />
+              <text x="436" y="381" fontSize="13.5" fontWeight="700" fill="#1E3A8A">
+                Sevoflurane
+              </text>
+              <text
+                x="788"
+                y="381"
+                textAnchor="end"
+                fontSize="11.5"
+                fontWeight="600"
+                fill="#0369A1"
+              >
+                Methyl Isopropyl Ether (Achiral)
+              </text>
+
+              {/* Sevoflurane Backbone: H(520) - C(570) - O(620) - C(670) - H(720), y=456 */}
+              <text x="520" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              <line x1="533" y1="456" x2="557" y2="456" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="570" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C
+              </text>
+              <line x1="583" y1="456" x2="607" y2="456" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="620" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#0284C7">
+                O
+              </text>
+              <line x1="633" y1="456" x2="657" y2="456" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="670" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E3A8A">
+                C
+              </text>
+              <line x1="683" y1="456" x2="707" y2="456" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="720" y="461" textAnchor="middle" fontSize="14.5" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              {/* Sevoflurane Verticals */}
+              <line x1="570" y1="443" x2="570" y2="425" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="570" y="419" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                F
+              </text>
+              <line x1="570" y1="469" x2="570" y2="487" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="570" y="503" textAnchor="middle" fontSize="14" fontWeight="700" fill="#1E40AF">
+                H
+              </text>
+              <line x1="670" y1="443" x2="670" y2="425" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="670" y="419" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                CF&#8323;
+              </text>
+              <line x1="670" y1="469" x2="670" y2="487" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="670" y="503" textAnchor="middle" fontSize="14" fontWeight="700" fill="#2563EB">
+                CF&#8323;
+              </text>
+
+              {/* Footer Caption */}
+              <text
+                x="410"
+                y="548"
+                textAnchor="middle"
+                fontSize="12.5"
+                fontWeight="600"
+                fill="#1E3A8A"
+              >
+                <tspan fill="#0284C7" fontWeight="700">*</tspan> Denotes a chiral centre (N&#8322;O and sevoflurane are achiral).
+              </text>
+            </svg>
+          </figure>
+
           <ol className="list-decimal pl-5 space-y-2.5">
             <li>
               <strong>Isoflurane vs. Enflurane (Structural Isomers):</strong> Both share the identical molecular formula (<MathTex tex="\text{C}_3\text{H}_2\text{ClF}_5\text{O}" />; MW 184.5). Isoflurane features a terminal <MathTex tex="-\text{CF}_3" /> on the ethyl group, conferring superior chemical stability, lower hepatic metabolism (0.2% vs. 2%), absence of epileptogenic potential, and lower blood:gas solubility (1.4 vs. 1.9).
@@ -689,19 +1360,275 @@ HALOGENATION TYPE    HALOGEN ATOMIC WEIGHT     HYDROGEN CONTENT     ETHER VS. AL
             </li>
           </ul>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                  LOG MAC VS. LOG OIL:GAS PARTITION COEFFICIENT
-       Log MAC (%)
-            ▲
-            │   Nitrous Oxide (105%)
-            │     ●
-            │        ● Desflurane (6.6%)
-            │           ● Sevoflurane (1.8%)
-            │              ● Enflurane (1.68%)
-            │                 ● Isoflurane (1.15%)
-            │                    ● Halothane (0.75%)
-            │                       ● Methoxyflurane (0.16%)
-            └────────────────────────────────────────► Log Oil:Gas`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 700 445"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Graph of log MAC versus log Oil:Gas partition coefficient showing a linear inverse correlation across nitrous oxide, xenon, desflurane, sevoflurane, enflurane, isoflurane, halothane, and methoxyflurane"
+            >
+              <defs>
+                <marker
+                  id="meyer-overton-axis-arrow"
+                  viewBox="0 0 10 10"
+                  refX="8"
+                  refY="5"
+                  markerWidth="7"
+                  markerHeight="7"
+                  orient="auto"
+                >
+                  <path d="M 0 1.2 L 9 5 L 0 8.8 L 2.2 5 Z" fill="#1E3A8A" />
+                </marker>
+              </defs>
+
+              {/* Header */}
+              <text
+                x="384"
+                y="24"
+                textAnchor="middle"
+                fontSize="13.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+                letterSpacing="0.4"
+              >
+                LOG MAC VS. LOG OIL:GAS PARTITION COEFFICIENT
+              </text>
+
+              {/* Subtle Plot Area Backdrop */}
+              <rect
+                x="120"
+                y="46"
+                width="516"
+                height="328"
+                fill="#F8FAFC"
+                rx="4"
+              />
+
+              {/* Subtle Blue Reference Grid */}
+              <g stroke="#E0F2FE" strokeWidth="1">
+                <line x1="120" y1="128" x2="636" y2="128" />
+                <line x1="120" y1="210" x2="636" y2="210" />
+                <line x1="120" y1="292" x2="636" y2="292" />
+                <line x1="249" y1="46" x2="249" y2="374" />
+                <line x1="378" y1="46" x2="378" y2="374" />
+                <line x1="507" y1="46" x2="507" y2="374" />
+              </g>
+
+              {/* Axes with Arrowheads */}
+              <line
+                x1="120"
+                y1="374"
+                x2="120"
+                y2="42"
+                stroke="#1E3A8A"
+                strokeWidth="2.2"
+                markerEnd="url(#meyer-overton-axis-arrow)"
+              />
+              <line
+                x1="120"
+                y1="374"
+                x2="646"
+                y2="374"
+                stroke="#1E3A8A"
+                strokeWidth="2.2"
+                markerEnd="url(#meyer-overton-axis-arrow)"
+              />
+
+              {/* Axis Labels */}
+              <text
+                x="64"
+                y="214"
+                textAnchor="middle"
+                fontSize="14.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+              >
+                log MAC
+              </text>
+              <text
+                x="384"
+                y="412"
+                textAnchor="middle"
+                fontSize="14.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+              >
+                log Oil:Gas partition coefficient
+              </text>
+
+              {/* Meyer-Overton Correlation Line */}
+              <line
+                x1="155"
+                y1="62"
+                x2="600"
+                y2="354"
+                stroke="#0284C7"
+                strokeWidth="2.4"
+                strokeLinecap="round"
+              />
+
+              {/* Data Points & Labels */}
+              {/* N2O */}
+              <circle
+                cx="158"
+                cy="48"
+                r="6.5"
+                fill="#DBEAFE"
+                stroke="#1D4ED8"
+                strokeWidth="2"
+              />
+              <text
+                x="172"
+                y="53"
+                textAnchor="start"
+                fontSize="14.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+              >
+                N&#8322;O
+              </text>
+
+              {/* Xe */}
+              <circle
+                cx="169"
+                cy="71"
+                r="6.5"
+                fill="#93C5FD"
+                stroke="#1E40AF"
+                strokeWidth="2"
+              />
+              <text
+                x="158"
+                y="89"
+                textAnchor="end"
+                fontSize="14"
+                fontWeight="700"
+                fill="#1E40AF"
+              >
+                Xe
+              </text>
+
+              {/* Desflurane */}
+              <circle
+                cx="315"
+                cy="118"
+                r="6.5"
+                fill="#BAE6FD"
+                stroke="#0369A1"
+                strokeWidth="2"
+              />
+              <text
+                x="329"
+                y="123"
+                textAnchor="start"
+                fontSize="14.5"
+                fontWeight="600"
+                fill="#1E3A8A"
+              >
+                Desflurane
+              </text>
+
+              {/* Sevoflurane */}
+              <circle
+                cx="345"
+                cy="172"
+                r="6.5"
+                fill="#93C5FD"
+                stroke="#1D4ED8"
+                strokeWidth="2"
+              />
+              <text
+                x="342"
+                y="156"
+                textAnchor="start"
+                fontSize="14.5"
+                fontWeight="600"
+                fill="#1E3A8A"
+              >
+                Sevoflurane
+              </text>
+
+              {/* Enflurane */}
+              <circle
+                cx="366"
+                cy="188"
+                r="6.5"
+                fill="#DBEAFE"
+                stroke="#2563EB"
+                strokeWidth="2"
+              />
+              <text
+                x="380"
+                y="193"
+                textAnchor="start"
+                fontSize="14.5"
+                fontWeight="600"
+                fill="#1E3A8A"
+              >
+                Enflurane
+              </text>
+
+              {/* Isoflurane */}
+              <circle
+                cx="345"
+                cy="228"
+                r="6.5"
+                fill="#93C5FD"
+                stroke="#1E40AF"
+                strokeWidth="2"
+              />
+              <text
+                x="331"
+                y="233"
+                textAnchor="end"
+                fontSize="14.5"
+                fontWeight="600"
+                fill="#1E3A8A"
+              >
+                Isoflurane
+              </text>
+
+              {/* Halothane */}
+              <circle
+                cx="426"
+                cy="240"
+                r="6.5"
+                fill="#60A5FA"
+                stroke="#1E3A8A"
+                strokeWidth="2"
+              />
+              <text
+                x="440"
+                y="245"
+                textAnchor="start"
+                fontSize="14.5"
+                fontWeight="600"
+                fill="#1E3A8A"
+              >
+                Halothane
+              </text>
+
+              {/* Methoxyflurane */}
+              <circle
+                cx="548"
+                cy="334"
+                r="6.5"
+                fill="#BFDBFE"
+                stroke="#1D4ED8"
+                strokeWidth="2"
+              />
+              <text
+                x="534"
+                y="339"
+                textAnchor="end"
+                fontSize="14.5"
+                fontWeight="600"
+                fill="#1E3A8A"
+              >
+                Methoxyflurane
+              </text>
+            </svg>
           </div>
         </div>
 

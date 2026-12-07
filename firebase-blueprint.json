@@ -1,0 +1,27 @@
+{
+  "entities": {
+    "VisitorStat": {
+      "title": "VisitorStat",
+      "description": "Tracks aggregate site visit count for the hero page without storing personally identifiable information.",
+      "type": "object",
+      "properties": {
+        "totalVisits": {
+          "type": "integer",
+          "description": "Cumulative number of recorded site visits."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the most recent recorded visit."
+        }
+      },
+      "required": ["totalVisits", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/siteStats/{statId}": {
+      "schema": { "$ref": "#/entities/VisitorStat" },
+      "description": "Public aggregate site statistics document (doc ID: visitors)."
+    }
+  }
+}
