@@ -9,7 +9,7 @@ export function InhalationalAgentsContent() {
       <header className="space-y-2 border-b border-[#D59F0F]/25 pb-6">
         <div className="flex items-center gap-2 text-xs text-[#5C5852] dark:text-[#A39E93]">
           <span className="font-mono tabular-nums font-semibold text-[#D59F0F]">
-            Subsection 04
+            Subsection 05
           </span>
           <span aria-hidden="true">·</span>
           <span>Pharmacology · Master of Medicine (Anaesthesiology)</span>
@@ -89,28 +89,213 @@ export function InhalationalAgentsContent() {
           <strong>physicochemical, pharmacokinetic, and pharmacodynamic</strong> domains:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     PROPERTIES OF THE IDEAL INHALATIONAL AGENT
-                                         │
-         ┌───────────────────────────────┼───────────────────────────────┐
-         ▼                               ▼                               ▼
-PHYSICOCHEMICAL PROPERTIES             PHARMACOKINETIC PROFILE             PHARMACODYNAMIC PROFILE
-• Liquid at ambient room temperature   • Low Blood:Gas partition           • High therapeutic index / wide
-  with a boiling point >20°C and         coefficient (rapid onset &          margin of safety.
-  moderate SVP (uses standard plenum     offset; rapid wash-in/wash-out).  • High Oil:Gas partition coefficient
-  vaporizer).                          • Low Tissue:Blood solubility         (high potency, low MAC).
-• Non-flammable and non-explosive in     (minimal accumulation in fat;     • Complete absence of myocardial
-  air, O2, or N2O.                       context-insensitive recovery).      depression, peripheral vasodilation,
-• Stable on storage; resistant to      • Completely resistant to hepatic     or arrhythmogenicity.
-  heat and light (requires no            biotransformation (zero toxic     • Non-irritant to airways; pleasant
-  preservatives such as thymol).         metabolites; zero organic or        smell; bronchodilator.
-• Chemically inert with breathing        inorganic fluoride; zero risk of  • Preserves autoregulation of CBF;
-  circuits: no reaction with metals,     immune hepatitis).                  decreases CMRO2 without seizure
-  plastics, rubber, or carbon dioxide  • Rapid, 100% pulmonary excretion     activity.
-  absorbents (no Compound A, CO, or      unchanged via exhalation.         • Provides intense analgesia, muscle
-  HF acid).                            • Does not partition into air-        relaxation, and antiemetic actions.
-• Minimal global warming potential;      filled closed gas cavities.       • Zero tocolytic activity; does not
-  zero ozone depletion.                                                      trigger Malignant Hyperthermia.`}</pre>
+        <div className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 840 500"
+            className="w-full max-w-4xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Diagram of properties of the ideal inhalational anaesthetic agent categorized into physicochemical properties, pharmacokinetic profile, and pharmacodynamic profile"
+          >
+            <defs>
+              <marker
+                id="inh-ideal-arrow"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto"
+              >
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            {/* Root Banner */}
+            <rect x="195" y="14" width="450" height="40" rx="8" fill="#1E3A8A" />
+            <text
+              x="420"
+              y="39"
+              textAnchor="middle"
+              fontSize="14.5"
+              fontWeight="700"
+              fill="#FFFFFF"
+            >
+              PROPERTIES OF THE IDEAL INHALATIONAL AGENT
+            </text>
+
+            {/* Connectors */}
+            <line x1="420" y1="54" x2="420" y2="74" stroke="#1E3A8A" strokeWidth="2.2" />
+            <line x1="142" y1="74" x2="698" y2="74" stroke="#1E3A8A" strokeWidth="2.2" />
+            <line
+              x1="142"
+              y1="74"
+              x2="142"
+              y2="96"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#inh-ideal-arrow)"
+            />
+            <line
+              x1="420"
+              y1="74"
+              x2="420"
+              y2="96"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#inh-ideal-arrow)"
+            />
+            <line
+              x1="698"
+              y1="74"
+              x2="698"
+              y2="96"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#inh-ideal-arrow)"
+            />
+
+            {/* Column 1: Physicochemical Properties */}
+            <rect
+              x="14"
+              y="100"
+              width="256"
+              height="34"
+              rx="7"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text
+              x="142"
+              y="122"
+              textAnchor="middle"
+              fontSize="12.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              PHYSICOCHEMICAL PROPERTIES
+            </text>
+            <rect
+              x="14"
+              y="140"
+              width="256"
+              height="346"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#93C5FD"
+              strokeWidth="1.4"
+            />
+            <text x="26" y="164" fontSize="11.5" fill="#1E3A8A">
+              <tspan x="26" dy="0" fontWeight="600">&bull; Liquid at ambient room temp;</tspan>
+              <tspan x="34" dy="16">boiling point &gt;20&deg;C &amp; moderate</tspan>
+              <tspan x="34" dy="16">SVP (standard plenum vaporizer).</tspan>
+              <tspan x="26" dy="24" fontWeight="600">&bull; Non-flammable &amp; non-explosive</tspan>
+              <tspan x="34" dy="16">in air, O&#8322;, or N&#8322;O.</tspan>
+              <tspan x="26" dy="24" fontWeight="600">&bull; Stable on storage; resistant to</tspan>
+              <tspan x="34" dy="16">heat/light (no thymol needed).</tspan>
+              <tspan x="26" dy="24" fontWeight="600">&bull; Chemically inert with circuits:</tspan>
+              <tspan x="34" dy="16">no reaction with metals, plastics,</tspan>
+              <tspan x="34" dy="16">rubber, or CO&#8322; absorbents (no</tspan>
+              <tspan x="34" dy="16">Compound A, CO, or HF acid).</tspan>
+              <tspan x="26" dy="24" fontWeight="600">&bull; Minimal global warming impact;</tspan>
+              <tspan x="34" dy="16">zero ozone depletion.</tspan>
+            </text>
+
+            {/* Column 2: Pharmacokinetic Profile */}
+            <rect
+              x="292"
+              y="100"
+              width="256"
+              height="34"
+              rx="7"
+              fill="#DBEAFE"
+              stroke="#2563EB"
+              strokeWidth="1.8"
+            />
+            <text
+              x="420"
+              y="122"
+              textAnchor="middle"
+              fontSize="12.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              PHARMACOKINETIC PROFILE
+            </text>
+            <rect
+              x="292"
+              y="140"
+              width="256"
+              height="346"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#60A5FA"
+              strokeWidth="1.4"
+            />
+            <text x="304" y="164" fontSize="11.5" fill="#1E40AF">
+              <tspan x="304" dy="0" fontWeight="600">&bull; Low Blood:Gas partition coeff.</tspan>
+              <tspan x="312" dy="16">(rapid onset &amp; offset; rapid</tspan>
+              <tspan x="312" dy="16">wash-in and wash-out).</tspan>
+              <tspan x="304" dy="24" fontWeight="600">&bull; Low Tissue:Blood solubility</tspan>
+              <tspan x="312" dy="16">(minimal fat accumulation;</tspan>
+              <tspan x="312" dy="16">context-insensitive recovery).</tspan>
+              <tspan x="304" dy="24" fontWeight="600">&bull; Resistant to hepatic metabolism</tspan>
+              <tspan x="312" dy="16">(zero toxic metabolites, fluoride,</tspan>
+              <tspan x="312" dy="16">or immune hepatitis).</tspan>
+              <tspan x="304" dy="24" fontWeight="600">&bull; Rapid, 100% pulmonary</tspan>
+              <tspan x="312" dy="16">excretion unchanged.</tspan>
+              <tspan x="304" dy="24" fontWeight="600">&bull; Does not partition into air-</tspan>
+              <tspan x="312" dy="16">filled closed gas cavities.</tspan>
+            </text>
+
+            {/* Column 3: Pharmacodynamic Profile */}
+            <rect
+              x="570"
+              y="100"
+              width="256"
+              height="34"
+              rx="7"
+              fill="#E0F2FE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text
+              x="698"
+              y="122"
+              textAnchor="middle"
+              fontSize="12.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              PHARMACODYNAMIC PROFILE
+            </text>
+            <rect
+              x="570"
+              y="140"
+              width="256"
+              height="346"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#38BDF8"
+              strokeWidth="1.4"
+            />
+            <text x="582" y="164" fontSize="11.5" fill="#0369A1">
+              <tspan x="582" dy="0" fontWeight="600">&bull; High therapeutic index / wide</tspan>
+              <tspan x="590" dy="16">margin of safety.</tspan>
+              <tspan x="582" dy="22" fontWeight="600">&bull; High Oil:Gas partition coeff.</tspan>
+              <tspan x="590" dy="16">(high potency, low MAC).</tspan>
+              <tspan x="582" dy="22" fontWeight="600">&bull; No myocardial depression,</tspan>
+              <tspan x="590" dy="16">vasodilation, or arrhythmias.</tspan>
+              <tspan x="582" dy="22" fontWeight="600">&bull; Non-irritant to airways;</tspan>
+              <tspan x="590" dy="16">pleasant smell; bronchodilator.</tspan>
+              <tspan x="582" dy="22" fontWeight="600">&bull; Preserves CBF autoregulation;</tspan>
+              <tspan x="590" dy="16">&darr; CMRO&#8322; without seizures.</tspan>
+              <tspan x="582" dy="22" fontWeight="600">&bull; Intense analgesia, relaxation &amp;</tspan>
+              <tspan x="590" dy="16">antiemesis; zero tocolysis;</tspan>
+              <tspan x="590" dy="16">no Malignant Hyperthermia.</tspan>
+            </text>
+          </svg>
         </div>
       </section>
 
@@ -119,26 +304,304 @@ PHYSICOCHEMICAL PROPERTIES             PHARMACOKINETIC PROFILE             PHARM
       {/* SECTION 3 */}
       <section id="inh-sec-3" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          3. Taxonomic Classification of Inhalation Agents
+          3. Classification of Inhalation Agents
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       CLASSIFICATION OF INHALATIONAL ANAESTHETICS
-                                           │
-         ┌─────────────────────────────────┴─────────────────────────────────┐
-         ▼                                                                   ▼
-VOLATILE LIQUIDS (Liquids at 20°C, 1 atm)                           GASEOUS AGENTS (Gases at 20°C, 1 atm)
-(Administered via specialized vaporizers)                           (Administered via gas flowmeters)
-• Halogenated Alkane:                                               • Inorganic Gases:
-  - Halothane (CF3–CHBrCl)                                            - Nitrous Oxide (N2O; N≡N=O)
-• Halogenated Methyl Ethyl Ethers:                                  • Elemental Noble Gases:
-  - Isoflurane (CHF2–O–CHCl–CF3)                                      - Xenon (Xe)
-  - Enflurane (CHF2–O–CF2–CHClF)
-  - Desflurane (CHF2–O–CHCF3–F)
-• Fluorinated Methyl Isopropyl Ethers:
-  - Sevoflurane (CH2F–O–CH[CF3]2)
-• Halogenated Methyl Ethers (Historical):
-  - Methoxyflurane (CHCl2–CF2–O–CH3)`}</pre>
+        <div className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 780 432"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Taxonomic classification diagram of inhalational anaesthetics divided into volatile liquids administered via vaporizers and gaseous agents administered via flowmeters"
+          >
+            <defs>
+              <marker
+                id="inh-class-arrow"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto"
+              >
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            {/* Root Banner */}
+            <rect x="155" y="14" width="470" height="40" rx="8" fill="#1E3A8A" />
+            <text
+              x="390"
+              y="39"
+              textAnchor="middle"
+              fontSize="14"
+              fontWeight="700"
+              fill="#FFFFFF"
+            >
+              CLASSIFICATION OF INHALATIONAL ANAESTHETICS
+            </text>
+
+            {/* Connectors */}
+            <line x1="390" y1="54" x2="390" y2="74" stroke="#1E3A8A" strokeWidth="2.2" />
+            <line x1="195" y1="74" x2="585" y2="74" stroke="#1E3A8A" strokeWidth="2.2" />
+            <line
+              x1="195"
+              y1="74"
+              x2="195"
+              y2="96"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#inh-class-arrow)"
+            />
+            <line
+              x1="585"
+              y1="74"
+              x2="585"
+              y2="96"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#inh-class-arrow)"
+            />
+
+            {/* LEFT COLUMN: VOLATILE LIQUIDS */}
+            <rect
+              x="24"
+              y="100"
+              width="342"
+              height="48"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text
+              x="195"
+              y="121"
+              textAnchor="middle"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              VOLATILE LIQUIDS (20&deg;C, 1 atm)
+            </text>
+            <text
+              x="195"
+              y="138"
+              textAnchor="middle"
+              fontSize="11.5"
+              fontWeight="600"
+              fill="#1D4ED8"
+            >
+              Administered via specialized vaporizers
+            </text>
+
+            {/* Volatile Spine & Connectors */}
+            <line x1="42" y1="148" x2="42" y2="392" stroke="#2563EB" strokeWidth="2" />
+            <line
+              x1="42"
+              y1="190"
+              x2="62"
+              y2="190"
+              stroke="#2563EB"
+              strokeWidth="2"
+              markerEnd="url(#inh-class-arrow)"
+            />
+            <line
+              x1="42"
+              y1="266"
+              x2="62"
+              y2="266"
+              stroke="#2563EB"
+              strokeWidth="2"
+              markerEnd="url(#inh-class-arrow)"
+            />
+            <line
+              x1="42"
+              y1="336"
+              x2="62"
+              y2="336"
+              stroke="#2563EB"
+              strokeWidth="2"
+              markerEnd="url(#inh-class-arrow)"
+            />
+            <line
+              x1="42"
+              y1="392"
+              x2="62"
+              y2="392"
+              stroke="#2563EB"
+              strokeWidth="2"
+              markerEnd="url(#inh-class-arrow)"
+            />
+
+            {/* Volatile 1 */}
+            <rect
+              x="66"
+              y="164"
+              width="300"
+              height="50"
+              rx="7"
+              fill="#F8FAFC"
+              stroke="#60A5FA"
+              strokeWidth="1.5"
+            />
+            <text x="80" y="184" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              Halogenated Alkane
+            </text>
+            <text x="86" y="202" fontSize="11.5" fill="#1E40AF">
+              &bull; Halothane (CF&#8323;&ndash;CHBrCl)
+            </text>
+
+            {/* Volatile 2 */}
+            <rect
+              x="66"
+              y="222"
+              width="300"
+              height="84"
+              rx="7"
+              fill="#F8FAFC"
+              stroke="#60A5FA"
+              strokeWidth="1.5"
+            />
+            <text x="80" y="242" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              Halogenated Methyl Ethyl Ethers
+            </text>
+            <text x="86" y="261" fontSize="11.5" fill="#1E40AF">
+              &bull; Isoflurane (CHF&#8322;&ndash;O&ndash;CHCl&ndash;CF&#8323;)
+            </text>
+            <text x="86" y="278" fontSize="11.5" fill="#1E40AF">
+              &bull; Enflurane (CHF&#8322;&ndash;O&ndash;CF&#8322;&ndash;CHClF)
+            </text>
+            <text x="86" y="295" fontSize="11.5" fill="#1E40AF">
+              &bull; Desflurane (CHF&#8322;&ndash;O&ndash;CHCF&#8323;&ndash;F)
+            </text>
+
+            {/* Volatile 3 */}
+            <rect
+              x="66"
+              y="314"
+              width="300"
+              height="48"
+              rx="7"
+              fill="#F8FAFC"
+              stroke="#60A5FA"
+              strokeWidth="1.5"
+            />
+            <text x="80" y="334" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              Fluorinated Methyl Isopropyl Ethers
+            </text>
+            <text x="86" y="352" fontSize="11.5" fill="#1E40AF">
+              &bull; Sevoflurane (CH&#8322;F&ndash;O&ndash;CH[CF&#8323;]&#8322;)
+            </text>
+
+            {/* Volatile 4 */}
+            <rect
+              x="66"
+              y="370"
+              width="300"
+              height="48"
+              rx="7"
+              fill="#F8FAFC"
+              stroke="#93C5FD"
+              strokeWidth="1.5"
+            />
+            <text x="80" y="390" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              Halogenated Methyl Ethers (Historical)
+            </text>
+            <text x="86" y="408" fontSize="11.5" fill="#1E40AF">
+              &bull; Methoxyflurane (CHCl&#8322;&ndash;CF&#8322;&ndash;O&ndash;CH&#8323;)
+            </text>
+
+            {/* RIGHT COLUMN: GASEOUS AGENTS */}
+            <rect
+              x="414"
+              y="100"
+              width="342"
+              height="48"
+              rx="8"
+              fill="#DBEAFE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text
+              x="585"
+              y="121"
+              textAnchor="middle"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              GASEOUS AGENTS (20&deg;C, 1 atm)
+            </text>
+            <text
+              x="585"
+              y="138"
+              textAnchor="middle"
+              fontSize="11.5"
+              fontWeight="600"
+              fill="#0369A1"
+            >
+              Administered via gas flowmeters
+            </text>
+
+            {/* Gaseous Spine & Connectors */}
+            <line x1="432" y1="148" x2="432" y2="262" stroke="#0284C7" strokeWidth="2" />
+            <line
+              x1="432"
+              y1="194"
+              x2="452"
+              y2="194"
+              stroke="#0284C7"
+              strokeWidth="2"
+              markerEnd="url(#inh-class-arrow)"
+            />
+            <line
+              x1="432"
+              y1="262"
+              x2="452"
+              y2="262"
+              stroke="#0284C7"
+              strokeWidth="2"
+              markerEnd="url(#inh-class-arrow)"
+            />
+
+            {/* Gaseous 1 */}
+            <rect
+              x="456"
+              y="164"
+              width="300"
+              height="56"
+              rx="7"
+              fill="#F8FAFC"
+              stroke="#38BDF8"
+              strokeWidth="1.5"
+            />
+            <text x="470" y="186" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              Inorganic Gases
+            </text>
+            <text x="476" y="206" fontSize="11.5" fill="#0369A1">
+              &bull; Nitrous Oxide (N&#8322;O; N&equiv;N=O)
+            </text>
+
+            {/* Gaseous 2 */}
+            <rect
+              x="456"
+              y="234"
+              width="300"
+              height="56"
+              rx="7"
+              fill="#F8FAFC"
+              stroke="#38BDF8"
+              strokeWidth="1.5"
+            />
+            <text x="470" y="256" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              Elemental Noble Gases
+            </text>
+            <text x="476" y="276" fontSize="11.5" fill="#0369A1">
+              &bull; Xenon (Xe)
+            </text>
+          </svg>
         </div>
       </section>
 

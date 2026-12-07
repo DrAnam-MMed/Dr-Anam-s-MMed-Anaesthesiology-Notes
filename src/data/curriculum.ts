@@ -704,8 +704,27 @@ export interface PharmacologySubsection {
 
 export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
-    id: 'pharm-pharmacokinetics',
+    id: 'pharm-drug-passages',
     number: '01',
+    title: 'Drug Passages Across Cell Membrane',
+    subtitle: 'Passive diffusion, lipid solubility, ionisation (Henderson–Hasselbalch), carrier transport, and barrier penetration',
+    summary:
+      'Drug movement across biological membranes governs absorption, distribution across the blood–brain and placental barriers, and renal reabsorption via passive lipid diffusion, aqueous channels, carrier-mediated transport, and vesicular mechanisms.',
+    keyPoints: [
+      {
+        heading: 'Core Transmembrane Transport Mechanisms',
+        items: [
+          'Passive lipid diffusion: Governed by Fick’s law, molecular weight, lipid solubility, and the unionised fraction determined by drug pKa and local pH.',
+          'Carrier-mediated transport (facilitated diffusion and active transport) and ion-trapping phenomena across physiological compartments (placenta, CSF, gastric mucosa, renal tubule).',
+        ],
+      },
+    ],
+    clinicalPearl:
+      'Weak acids and weak bases cross lipid bilayers predominantly in their unionised form; ion trapping occurs when a pH gradient across a membrane (such as maternal-to-foetal plasma during foetal acidosis) causes ionised drug to accumulate on one side.',
+  },
+  {
+    id: 'pharm-pharmacokinetics',
+    number: '02',
     title: 'Pharmacokinetics',
     subtitle: 'ADME, compartmental modelling, clearance, and context-sensitive half-time',
     summary:
@@ -757,7 +776,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-pharmacodynamics',
-    number: '02',
+    number: '03',
     title: 'Pharmacodynamics',
     subtitle: 'Receptor families, dose-response relationships, potency, efficacy, and antagonism',
     summary:
@@ -811,7 +830,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-hypnotic-agents',
-    number: '03',
+    number: '04',
     title: 'Hypnotic agents',
     subtitle: 'Propofol, Etomidate, Ketamine, Thiopentone, and Midazolam comparative profiles',
     summary:
@@ -857,7 +876,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-inhalational-agents',
-    number: '04',
+    number: '05',
     title: 'Inhalational agents',
     subtitle: 'MAC, partition coefficients, wash-in kinetics, and volatile organ toxicity',
     summary:
@@ -903,7 +922,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-muscle-relaxants',
-    number: '05',
+    number: '06',
     title: 'Muscle Relaxants',
     subtitle: 'Depolarising and non-depolarising NMBAs, neuromuscular junction physiology, reversal agents, and monitoring',
     summary:
@@ -923,7 +942,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-nmb-reversal-agents',
-    number: '06',
+    number: '07',
     title: 'NMB reversal agents',
     subtitle: 'Anticholinesterases (neostigmine, edrophonium), antimuscarinic co-agents, and sugammadex cyclodextrin encapsulation',
     summary:
@@ -942,7 +961,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-local-anaesthetics',
-    number: '07',
+    number: '08',
     title: 'Local anaesthetics',
     subtitle: 'Physicochemical determinants, amide vs ester metabolism, and LAST resuscitation',
     summary:
@@ -989,7 +1008,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-opioids',
-    number: '08',
+    number: '09',
     title: 'Opioids',
     subtitle: 'Opioid receptor pharmacology, phenylpiperidines, CSHT, and multimodal analgesia',
     summary:
@@ -1035,7 +1054,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-non-opioid-analgesics',
-    number: '09',
+    number: '10',
     title: 'Non-opioid analgesics',
     subtitle: 'Paracetamol, NSAIDs, COX-2 selective inhibitors, nefopam, ketamine, and multimodal adjuncts',
     summary:
@@ -1055,7 +1074,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-sympathomimetics',
-    number: '10',
+    number: '11',
     title: 'Sympathomimetics',
     subtitle: 'Adrenoceptor agonists, catecholamines, direct vs indirect vasopressors, and inotropes',
     summary:
@@ -1074,7 +1093,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antihypertensives',
-    number: '11',
+    number: '12',
     title: 'Antihypertensives',
     subtitle: 'ACE inhibitors, ARBs, calcium channel blockers, beta-blockers, alpha-2 agonists, and vasodilators',
     summary:
@@ -1094,7 +1113,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-anticoagulants-antiplatelets',
-    number: '12',
+    number: '13',
     title: 'Anticoagulants',
     subtitle: 'Heparins, warfarin, DOACs, antiplatelet agents, reversal protocols, and neuraxial timing guidelines',
     summary:
@@ -1113,7 +1132,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiplatelets',
-    number: '13',
+    number: '14',
     title: 'Antiplatelets',
     subtitle: 'COX-1 inhibitors, P2Y12 ADP receptor antagonists, GP IIb/IIIa inhibitors, and perioperative cessation windows',
     summary:
@@ -1133,7 +1152,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-glucose-regulation',
-    number: '14',
+    number: '15',
     title: 'Glucose-Regulating Drugs',
     subtitle: 'Insulin formulations, oral hypoglycaemics, SGLT2 inhibitors, GLP-1 agonists, and perioperative glycaemic control',
     summary:
@@ -1164,7 +1183,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antidepressants',
-    number: '15',
+    number: '16',
     title: 'Antidepressants',
     subtitle: 'SSRIs, SNRIs, TCAs, MAOIs, serotonin syndrome, and perioperative anaesthetic interactions',
     summary:
@@ -1193,7 +1212,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiemetics-prokinetics',
-    number: '16',
+    number: '17',
     title: 'Antiemetics & prokinetics',
     subtitle: 'CTZ & vomiting centre pathways, 5-HT3/D2/NK1/H1/M1 antagonists, and prokinetic agents',
     summary:
@@ -1213,7 +1232,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-acid-secretion-modulators',
-    number: '17',
+    number: '18',
     title: 'Acid & secretion modulators',
     subtitle: 'Non-particulate antacids, H2-receptor antagonists, proton pump inhibitors, and mucosal protectants',
     summary:
@@ -1233,7 +1252,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-asthma-treatment',
-    number: '18',
+    number: '19',
     title: 'Asthma treatment',
     subtitle: 'Bronchodilators, inhaled corticosteroids, leukotriene antagonists, methylxanthines, and acute bronchospasm therapy',
     summary:
@@ -1253,7 +1272,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-diuretics',
-    number: '19',
+    number: '20',
     title: 'Diuretics',
     subtitle: 'Loop diuretics, thiazides, potassium-sparing agents, carbonic anhydrase inhibitors, and osmotic diuretics',
     summary:
@@ -1273,7 +1292,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antithyroids',
-    number: '20',
+    number: '21',
     title: 'Antithyroids',
     subtitle: 'Thioamides, iodides, beta-blockers, radioactive iodine, and perioperative thyroid storm management',
     summary:
@@ -1293,7 +1312,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antiarrhythmics',
-    number: '21',
+    number: '22',
     title: 'Antiarrhythmics',
     subtitle: 'Vaughan Williams classification, sodium/potassium/calcium channel blockers, adenosine, amiodarone, and digoxin',
     summary:
@@ -1313,7 +1332,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-intravenous-fluids',
-    number: '22',
+    number: '23',
     title: 'Intravenous fluids',
     subtitle: 'Crystalloids, balanced salt solutions, colloids, tonicity, and Starling glycocalyx physiology',
     summary:
@@ -1333,7 +1352,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antimuscarinics',
-    number: '23',
+    number: '24',
     title: 'Antimuscarinics',
     subtitle: 'Atropine, glycopyrrolate, hyoscine, muscarinic receptor subtypes, and central anticholinergic syndrome',
     summary:
@@ -1352,7 +1371,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-uterotonics',
-    number: '24',
+    number: '25',
     title: 'Uterotonics',
     subtitle: 'Oxytocin, carbetocin, ergometrine, carboprost, misoprostol, and postpartum haemorrhage pharmacology',
     summary:
@@ -1372,7 +1391,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   },
   {
     id: 'pharm-antimicrobials',
-    number: '25',
+    number: '26',
     title: 'Antimicrobials',
     subtitle: 'Beta-lactams, glycopeptides, aminoglycosides, fluoroquinolones, surgical prophylaxis, and ICU sepsis stewardship',
     summary:

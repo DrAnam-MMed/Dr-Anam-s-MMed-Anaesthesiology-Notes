@@ -15,6 +15,9 @@ import { PHARMACOLOGY_SECTION_TOC } from '../data/pharmacologyToc';
 import { SectionScrollObserver } from './SectionScrollObserver';
 
 const CONTENT_COMPONENTS: Record<string, React.LazyExoticComponent<React.ComponentType>> = {
+  'pharm-drug-passages': lazy(() =>
+    import('./DrugPassagesContent').then((m) => ({ default: m.DrugPassagesContent }))
+  ),
   'pharm-pharmacokinetics': lazy(() =>
     import('./PharmacokineticsContent').then((m) => ({ default: m.PharmacokineticsContent }))
   ),

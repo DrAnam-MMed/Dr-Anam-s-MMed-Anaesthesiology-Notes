@@ -14,7 +14,7 @@ export function PharmacokineticsContent() {
       <header className="space-y-2 border-b border-[#D59F0F]/25 pb-6">
         <div className="flex items-center gap-2 text-xs text-[#5C5852] dark:text-[#A39E93]">
           <span className="font-mono tabular-nums font-semibold text-[#D59F0F]">
-            Subsection 01
+            Subsection 02
           </span>
           <span aria-hidden="true">·</span>
           <span>Pharmacology · Master of Medicine (Anaesthesiology)</span>
@@ -1276,17 +1276,383 @@ export function PharmacokineticsContent() {
                   Because major eliminating organs (kidneys and liver) operate in parallel, total body clearance is additive:{' '}
                   <MathTex tex="CL_{\text{total}} = CL_R + CL_H + CL_{\text{other}}" />.
                 </li>
-                <li>
-                  <strong>Elimination Half-Life (<MathTex tex="t_{1/2}" />):</strong> A secondary parameter governed by primary physiological parameters (<MathTex tex="V_d" /> and <MathTex tex="CL" />):
-                  <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
-                    <MathTex tex="t_{1/2} = \frac{0.693 \cdot V_d}{CL}" display />
-                    <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
-                      where <MathTex tex="t_{1/2}" /> is elimination half-life (time for plasma concentration to fall by 50%),{' '}
-                      <MathTex tex="0.693 \approx \ln(2)" /> is the natural logarithm of 2,{' '}
-                      <MathTex tex="V_d" /> is apparent volume of distribution, and{' '}
-                      <MathTex tex="CL" /> is total systemic clearance.
-                    </p>
+                <li className="space-y-3">
+                  <div>
+                    <strong>Elimination Half-Life (<MathTex tex="t_{1/2}" />):</strong> Elimination half-life (<MathTex tex="t_{1/2}" />) is the time required for the plasma drug concentration (or amount of drug in the body) to fall by 50% (one-half).
                   </div>
+                  <ul className="list-disc pl-5 space-y-2">
+                    <li>
+                      <strong>A Secondary (Derived) Parameter:</strong> In first-order (linear) kinetics, <MathTex tex="t_{1/2}" /> is governed entirely by two primary parameters&mdash;Volume of Distribution (<MathTex tex="V_d" />) and Clearance (<MathTex tex="CL" />)&mdash;and not vice versa:
+                      <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
+                        <MathTex tex="t_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{k} = \frac{0.693 \cdot V_d}{CL}" display />
+                        <p className="mt-2 text-xs text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                          where <MathTex tex="t_{1/2}" /> is elimination half-life (time for plasma concentration to fall by 50%),{' '}
+                          <MathTex tex="\ln 2 \approx 0.693" /> is the natural logarithm of 2,{' '}
+                          <MathTex tex="k = CL / V_d" /> is the first-order elimination rate constant (<MathTex tex="\text{time}^{-1}" />),{' '}
+                          <MathTex tex="V_d" /> is apparent volume of distribution (<MathTex tex="\text{L}" /> or <MathTex tex="\text{L/kg}" />), and{' '}
+                          <MathTex tex="CL" /> is total systemic clearance (<MathTex tex="\text{mL/min}" /> or <MathTex tex="\text{L/h}" />).
+                        </p>
+                      </div>
+                    </li>
+                    <li>
+                      <strong>Relation to Time Constant (<MathTex tex="\tau" />):</strong> <MathTex tex="t_{1/2} = 0.693 \cdot \tau" />. Because <MathTex tex="\tau = 1/k" /> and <MathTex tex="e > 2" />, one half-life is always shorter than one time constant.
+                    </li>
+                    <li>
+                      <strong>First-Order vs. Zero-Order:</strong>
+                      <ul className="list-disc pl-5 mt-1 space-y-1">
+                        <li>
+                          <strong>First-order:</strong> <MathTex tex="t_{1/2}" /> is constant and independent of dose.
+                        </li>
+                        <li>
+                          <strong>Zero-order (saturation):</strong> <MathTex tex="t_{1/2}" /> is variable and proportional to initial concentration (<MathTex tex="t_{1/2} = \frac{Y_0}{2k_0}" />), lengthening as concentration rises.
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+
+                  <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+                    <svg
+                      viewBox="0 0 460 320"
+                      className="w-full max-w-md h-auto block font-sans not-italic"
+                      style={{ fontStyle: 'normal' }}
+                      role="img"
+                      aria-label="First-order exponential decay graph showing plasma concentration falling from initial concentration C0 to half its value (C0/2) at elimination half-life t1/2 over time"
+                    >
+                      {/* Y-axis & X-axis */}
+                      <line
+                        x1="96"
+                        y1="275"
+                        x2="96"
+                        y2="24"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.6"
+                        strokeLinecap="round"
+                      />
+                      <line
+                        x1="96"
+                        y1="275"
+                        x2="424"
+                        y2="275"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.6"
+                        strokeLinecap="round"
+                      />
+
+                      {/* Dash-Dot Reference Lines to (t1/2, C0/2) */}
+                      <line
+                        x1="96"
+                        y1="156.5"
+                        x2="152"
+                        y2="156.5"
+                        stroke="#0284C7"
+                        strokeWidth="1.8"
+                        strokeDasharray="7 3.5 2 3.5"
+                      />
+                      <line
+                        x1="152"
+                        y1="156.5"
+                        x2="152"
+                        y2="275"
+                        stroke="#0284C7"
+                        strokeWidth="1.8"
+                        strokeDasharray="7 3.5 2 3.5"
+                      />
+
+                      {/* First-Order Exponential Decay Curve C(t) = C0 * 2^(-t/t1/2) */}
+                      <path
+                        d="M 96 38 L 110 75.7 L 124 107.4 L 138 134.1 L 152 156.5 L 180 191.2 L 208 215.8 L 236 233.1 L 264 245.4 L 292 254 L 320 260.2 L 348 264.5 L 376 267.6"
+                        fill="none"
+                        stroke="#1D4ED8"
+                        strokeWidth="3.4"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+
+                      {/* Point marker at (t1/2, C0/2) */}
+                      <circle cx="152" cy="156.5" r="3.6" fill="#1E3A8A" />
+
+                      {/* Y-axis Intercept Labels: C0 and C0/2 */}
+                      <text
+                        x="84"
+                        y="44"
+                        textAnchor="end"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        C<tspan dy="4" fontSize="12">0</tspan>
+                      </text>
+                      <text
+                        x="72"
+                        y="148"
+                        textAnchor="middle"
+                        fontSize="16"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        C<tspan dy="3.5" fontSize="11.5">0</tspan>
+                      </text>
+                      <line
+                        x1="60"
+                        y1="156.5"
+                        x2="84"
+                        y2="156.5"
+                        stroke="#1E3A8A"
+                        strokeWidth="1.8"
+                      />
+                      <text
+                        x="72"
+                        y="175"
+                        textAnchor="middle"
+                        fontSize="16"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        2
+                      </text>
+
+                      {/* Axis Titles & X-axis Half-Life Label (upright, site font) */}
+                      <text
+                        x="32"
+                        y="96"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                        transform="rotate(-90 32 96)"
+                      >
+                        Conc
+                      </text>
+                      <text
+                        x="152"
+                        y="299"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        t<tspan dy="4" fontSize="12">1/2</tspan>
+                      </text>
+                      <text
+                        x="372"
+                        y="299"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Time
+                      </text>
+                    </svg>
+                  </figure>
+
+                  <p>
+                    Because <MathTex tex="t_{1/2} = \frac{0.693 \cdot V_d}{CL}" />, half-life changes only when <MathTex tex="V_d" /> or <MathTex tex="CL" /> changes:
+                  </p>
+
+                  <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+                    <table className="w-full text-left border-collapse text-sm">
+                      <thead>
+                        <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                          <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[24%]">
+                            Determinant
+                          </th>
+                          <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-[24%]">
+                            Effect on <MathTex tex="t_{1/2}" />
+                          </th>
+                          <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
+                            Clinical Examples &amp; Mechanisms
+                          </th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-[#231F20]/10 dark:divide-[#FFFFFF]/10">
+                        <tr>
+                          <td className="p-3.5 font-medium align-top">
+                            <MathTex tex="\uparrow" /> Volume of Distribution (<MathTex tex="V_d" />)
+                          </td>
+                          <td className="p-3.5 align-top">
+                            <MathTex tex="\uparrow t_{1/2}" /> (directly proportional)
+                          </td>
+                          <td className="p-3.5 align-top">
+                            Large <MathTex tex="V_d" /> sequesters drug in tissues away from clearing organs. Felodipine and diltiazem have similar <MathTex tex="CL" /> (~800 mL/min), but felodipine&rsquo;s <MathTex tex="t_{1/2}" /> is ~4&times; longer due to a ~4&times; larger <MathTex tex="V_d" />. Amiodarone and chloroquine have month-long <MathTex tex="t_{1/2}" /> due to huge <MathTex tex="V_d" />. Fluid overload, ascites, burns, or increased body fat (elderly) expand <MathTex tex="V_d" />.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td className="p-3.5 font-medium align-top">
+                            <MathTex tex="\downarrow" /> Clearance (<MathTex tex="CL" />)
+                          </td>
+                          <td className="p-3.5 align-top">
+                            <MathTex tex="\uparrow t_{1/2}" /> (inversely proportional)
+                          </td>
+                          <td className="p-3.5 align-top">
+                            Renal impairment (e.g., ganciclovir), hepatic disease, low cardiac output, or CYP enzyme inhibition (for low-extraction drugs) reduce <MathTex tex="CL" /> and prolong <MathTex tex="t_{1/2}" />.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td className="p-3.5 font-medium align-top">
+                            <MathTex tex="\uparrow" /> Clearance (<MathTex tex="CL" />)
+                          </td>
+                          <td className="p-3.5 align-top">
+                            <MathTex tex="\downarrow t_{1/2}" />
+                          </td>
+                          <td className="p-3.5 align-top">
+                            CYP enzyme induction accelerates <MathTex tex="CL" /> and shortens <MathTex tex="t_{1/2}" /> for low hepatic extraction drugs (<MathTex tex="E_H < 0.3" />). High hepatic extraction drugs (<MathTex tex="E_H > 0.7" />) are flow-limited (<MathTex tex="CL \approx Q_H" />), so enzyme induction barely alters <MathTex tex="CL" /> or <MathTex tex="t_{1/2}" />.
+                          </td>
+                        </tr>
+                        <tr>
+                          <td className="p-3.5 font-medium align-top">
+                            Enzyme Saturation (Zero-Order)
+                          </td>
+                          <td className="p-3.5 align-top">
+                            <MathTex tex="\uparrow t_{1/2}" /> at high concentrations
+                          </td>
+                          <td className="p-3.5 align-top">
+                            Saturating metabolic pathways reduces <MathTex tex="CL" />. Salicylates have a <MathTex tex="t_{1/2}" /> of 2&ndash;3 h at low doses (300 mg) but ~24 h in overdose.
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <p>
+                    <strong>Important Nuance:</strong> In renal or hepatic failure, <MathTex tex="V_d" /> and <MathTex tex="CL" /> can change in the same direction, exerting opposing effects so <MathTex tex="t_{1/2}" /> may appear unchanged even when clearance is impaired.
+                  </p>
+                </li>
+                <li>
+                  <strong>Time Constant (<MathTex tex="\tau" />):</strong> The time constant (<MathTex tex="\tau" />) of a first-order exponential process is the time it would take for the process to reach completion (e.g., plasma concentration to fall to zero) if it continued at its initial rate of change.
+                  <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+                    <svg
+                      viewBox="0 0 460 355"
+                      className="w-full max-w-md h-auto block font-sans not-italic"
+                      style={{ fontStyle: 'normal' }}
+                      role="img"
+                      aria-label="First-order exponential washout graph showing concentration C decreasing over time t to 0.368 (1/e) of its initial value at one time constant tau, alongside the dash-dot initial rate tangent intersecting the time axis at tau"
+                    >
+                      {/* Y-axis & X-axis */}
+                      <line
+                        x1="90"
+                        y1="310"
+                        x2="90"
+                        y2="24"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.6"
+                        strokeLinecap="round"
+                      />
+                      <line
+                        x1="90"
+                        y1="310"
+                        x2="430"
+                        y2="310"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.6"
+                        strokeLinecap="round"
+                      />
+
+                      {/* Reference lines marking (tau, 0.368) */}
+                      <line
+                        x1="90"
+                        y1="212.9"
+                        x2="190"
+                        y2="212.9"
+                        stroke="#60A5FA"
+                        strokeWidth="1.5"
+                      />
+                      <line
+                        x1="190"
+                        y1="212.9"
+                        x2="190"
+                        y2="310"
+                        stroke="#60A5FA"
+                        strokeWidth="1.5"
+                      />
+
+                      {/* Initial Rate Tangent Line (Dash-Dot) */}
+                      <line
+                        x1="90"
+                        y1="46"
+                        x2="190"
+                        y2="310"
+                        stroke="#0284C7"
+                        strokeWidth="2"
+                        strokeDasharray="8 4 2 4"
+                        strokeLinecap="round"
+                      />
+
+                      {/* Exponential Decay Curve C(t) = C0 * e^(-t/tau) */}
+                      <path
+                        d="M 90 46 L 115 104.4 L 140 149.9 L 165 185.3 L 190 212.9 L 220 238.1 L 250 256.7 L 290 274.3 L 340 288.3 L 390 296.9 L 415 299.8"
+                        fill="none"
+                        stroke="#1D4ED8"
+                        strokeWidth="3.4"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+
+                      {/* Point marker at (tau, 1/e) */}
+                      <circle cx="190" cy="212.9" r="3.5" fill="#1E3A8A" />
+
+                      {/* Axis & Value Labels (upright, site font) */}
+                      <text
+                        x="76"
+                        y="56"
+                        textAnchor="end"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        c
+                      </text>
+                      <text
+                        x="80"
+                        y="217"
+                        textAnchor="end"
+                        fontSize="16"
+                        fontWeight="600"
+                        fill="#1E3A8A"
+                      >
+                        0.368
+                      </text>
+                      <text
+                        x="80"
+                        y="241"
+                        textAnchor="end"
+                        fontSize="16"
+                        fontWeight="600"
+                        fill="#2563EB"
+                      >
+                        (1/e)
+                      </text>
+                      <text
+                        x="190"
+                        y="334"
+                        textAnchor="middle"
+                        fontSize="18"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        &tau;
+                      </text>
+                      <text
+                        x="398"
+                        y="334"
+                        textAnchor="middle"
+                        fontSize="18"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        t
+                      </text>
+                    </svg>
+                  </figure>
+                  <p className="mt-1">
+                    Mathematically, it is the reciprocal of the first-order rate constant (<MathTex tex="k" />):
+                  </p>
+                  <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
+                    <MathTex tex="\tau = \frac{1}{k} = \frac{V_d}{CL}" display />
+                  </div>
+                  <p>
+                    <strong>Rule of Thumb:</strong> Both wash-in (approaching steady state) and wash-out (elimination) are considered virtually complete after 3 time constants (<MathTex tex="\approx 95\%" />) or 5 half-lives (<MathTex tex="\approx 96.9\%" />).
+                  </p>
                 </li>
               </ul>
             </div>
@@ -2539,471 +2905,204 @@ export function PharmacokineticsContent() {
                   Consists of a <strong>central compartment (<MathTex tex="V_1" />)</strong> (blood plus vessel-rich organs) linked reversibly via first-order rate constants (<MathTex tex="k_{12}, k_{21}" />) to a{' '}
                   <strong>peripheral compartment (<MathTex tex="V_2" />)</strong> (muscle and lean tissue), with elimination occurring from <MathTex tex="V_1" /> (<MathTex tex="k_{10}" />):
                   <figure className="my-3 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
-                    <div className="w-full max-w-xl space-y-5">
-                      {/* Panel 1: Loading Dose vs Maintenance Dose */}
-                      <svg
-                        viewBox="0 0 540 305"
-                        className="w-full h-auto block font-sans not-italic"
-                        style={{ fontStyle: 'normal' }}
-                        role="img"
-                        aria-label="Graph 1 comparing an isolated loading dose spike and decay with a rising maintenance dose infusion approaching steady state above the therapeutic level"
+                    <svg
+                      viewBox="0 0 460 385"
+                      className="w-full max-w-md h-auto block font-sans not-italic"
+                      style={{ fontStyle: 'normal' }}
+                      role="img"
+                      aria-label="Semi-logarithmic plasma concentration versus time curve for a two-compartment model showing Phase 1 rapid distribution and Phase 2 slower elimination, with intercepts C0, A, and B and extrapolated lines a and b"
+                    >
+                      <defs>
+                        <marker
+                          id="pk-2comp-semilog-axis"
+                          viewBox="0 0 10 10"
+                          refX="8"
+                          refY="5"
+                          markerWidth="6"
+                          markerHeight="6"
+                          orient="auto"
+                        >
+                          <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
+                        </marker>
+                      </defs>
+
+                      {/* Y-axis & X-axis */}
+                      <line
+                        x1="86"
+                        y1="330"
+                        x2="86"
+                        y2="22"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.4"
+                        markerEnd="url(#pk-2comp-semilog-axis)"
+                      />
+                      <line
+                        x1="86"
+                        y1="330"
+                        x2="424"
+                        y2="330"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.4"
+                        markerEnd="url(#pk-2comp-semilog-axis)"
+                      />
+
+                      {/* Y-axis Intercept Labels: C₀, A, B */}
+                      <text
+                        x="76"
+                        y="48"
+                        textAnchor="end"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#1E3A8A"
                       >
-                        <defs>
-                          <marker
-                            id="pk-2comp-bet-axis-1"
-                            viewBox="0 0 10 10"
-                            refX="8"
-                            refY="5"
-                            markerWidth="5.5"
-                            markerHeight="5.5"
-                            orient="auto"
-                          >
-                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
-                          </marker>
-                        </defs>
+                        C&#8320;
+                      </text>
+                      <text
+                        x="76"
+                        y="73"
+                        textAnchor="end"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#0284C7"
+                      >
+                        A
+                      </text>
+                      <text
+                        x="76"
+                        y="202"
+                        textAnchor="end"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#2563EB"
+                      >
+                        B
+                      </text>
 
-                        {/* Y-axis & X-axis */}
-                        <line
-                          x1="76"
-                          y1="264"
-                          x2="76"
-                          y2="16"
-                          stroke="#1E3A8A"
-                          strokeWidth="2.2"
-                          markerEnd="url(#pk-2comp-bet-axis-1)"
-                        />
-                        <line
-                          x1="76"
-                          y1="264"
-                          x2="508"
-                          y2="264"
-                          stroke="#1E3A8A"
-                          strokeWidth="2.2"
-                          markerEnd="url(#pk-2comp-bet-axis-1)"
-                        />
+                      {/* Line b: Dotted Terminal Elimination Extrapolation from B */}
+                      <line
+                        x1="86"
+                        y1="196.9"
+                        x2="352"
+                        y2="282"
+                        stroke="#3B82F6"
+                        strokeWidth="2.1"
+                        strokeDasharray="2.5 3.5"
+                        strokeLinecap="round"
+                      />
+                      <text
+                        x="126"
+                        y="194"
+                        textAnchor="middle"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#2563EB"
+                      >
+                        b
+                      </text>
 
-                        {/* Therapeutic Level Dotted Reference Line */}
-                        <line
-                          x1="76"
-                          y1="128"
-                          x2="500"
-                          y2="128"
-                          stroke="#60A5FA"
-                          strokeWidth="1.4"
-                          strokeDasharray="3 3"
-                        />
-                        <text
-                          x="496"
-                          y="144"
-                          textAnchor="end"
-                          fontSize="13"
-                          fontWeight="600"
-                          fill="#1E3A8A"
-                        >
-                          therapeutic level
-                        </text>
+                      {/* Line a: Dashed Residual Distribution Line from A to X-axis */}
+                      <line
+                        x1="86"
+                        y1="65.2"
+                        x2="212"
+                        y2="330"
+                        stroke="#0284C7"
+                        strokeWidth="2.1"
+                        strokeDasharray="7 5"
+                        strokeLinecap="round"
+                      />
+                      <text
+                        x="189"
+                        y="252"
+                        textAnchor="start"
+                        fontSize="17"
+                        fontWeight="700"
+                        fill="#0284C7"
+                      >
+                        a
+                      </text>
 
-                        {/* Loading Dose Curve (Bright Sky Blue) */}
+                      {/* Solid Biexponential Concentration Curve (C₀ -> Phase 1 -> Phase 2) */}
+                      <path
+                        d="M 86 44 L 111 85.8 L 136 123.4 L 161 156 L 186 183.5 L 211 206 L 236 224.5 L 266 242.4 L 296 256.9 L 336 273.5 L 366 284.7"
+                        fill="none"
+                        stroke="#1E3A8A"
+                        strokeWidth="2.8"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+
+                      {/* Phase 1 Curly Brace & Label */}
+                      <g transform="translate(132, 92) rotate(54)">
                         <path
-                          d="M 78 264 C 82 140 90 26 102 26 C 115 26 125 140 156 196 C 194 242 275 256 485 260"
+                          d="M -38 0 C -38 -7 -32 -9 -24 -9 L -8 -9 C -3 -9 0 -12 0 -16 C 0 -12 3 -9 8 -9 L 24 -9 C 32 -9 38 -7 38 0"
                           fill="none"
-                          stroke="#0EA5E9"
-                          strokeWidth="3.4"
-                          strokeLinecap="round"
-                        />
-                        <text
-                          x="120"
-                          y="24"
-                          textAnchor="start"
-                          fontSize="15"
-                          fontWeight="700"
-                          fill="#0284C7"
-                        >
-                          loading dose
-                        </text>
-                        {/* Curved Arrow Pointing to Loading Dose Peak */}
-                        <path
-                          d="M 138 33 Q 152 46 122 44"
-                          fill="none"
-                          stroke="#0EA5E9"
-                          strokeWidth="2.4"
-                          strokeLinecap="round"
-                        />
-                        <path
-                          d="M 129 39 L 120 44 L 128 49"
-                          fill="none"
-                          stroke="#0EA5E9"
-                          strokeWidth="2.4"
+                          stroke="#1D4ED8"
+                          strokeWidth="2"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
+                      </g>
+                      <text
+                        x="156"
+                        y="86"
+                        textAnchor="start"
+                        fontSize="17"
+                        fontWeight="600"
+                        fill="#1E3A8A"
+                      >
+                        Phase 1
+                      </text>
 
-                        {/* Maintenance Dose Curve (Vibrant Royal Blue) */}
+                      {/* Phase 2 Curly Brace & Label */}
+                      <g transform="translate(310, 248) rotate(22)">
                         <path
-                          d="M 78 264 C 98 184 134 114 235 104 C 310 100 400 100 485 100"
+                          d="M -46 0 C -46 -7 -40 -9 -32 -9 L -8 -9 C -3 -9 0 -12 0 -16 C 0 -12 3 -9 8 -9 L 32 -9 C 40 -9 46 -7 46 0"
                           fill="none"
                           stroke="#1D4ED8"
-                          strokeWidth="3.4"
+                          strokeWidth="2"
                           strokeLinecap="round"
+                          strokeLinejoin="round"
                         />
-                        <text
-                          x="404"
-                          y="84"
-                          textAnchor="middle"
-                          fontSize="15"
-                          fontWeight="700"
-                          fill="#1D4ED8"
-                        >
-                          maintenance dose
-                        </text>
-
-                        {/* Axis Titles (upright, site font) */}
-                        <text
-                          x="46"
-                          y="142"
-                          textAnchor="middle"
-                          fontSize="14"
-                          fontWeight="700"
-                          fill="#1E3A8A"
-                          transform="rotate(-90 46 142)"
-                        >
-                          Plasma Concentration (&mu;g/mL)
-                        </text>
-                        <text
-                          x="290"
-                          y="290"
-                          textAnchor="middle"
-                          fontSize="14.5"
-                          fontWeight="700"
-                          fill="#1E3A8A"
-                        >
-                          Time (min)
-                        </text>
-                      </svg>
-
-                      <div className="border-t border-[#D59F0F]/20" />
-
-                      {/* Panel 2: Combining Loading Dose and Maintenance Dose (Valley of No Effect) */}
-                      <svg
-                        viewBox="0 0 540 305"
-                        className="w-full h-auto block font-sans not-italic"
-                        style={{ fontStyle: 'normal' }}
-                        role="img"
-                        aria-label="Graph 2 showing that simply combining a loading dose and maintenance dose creates a subtherapeutic dip called the valley of no effect below the therapeutic level"
+                      </g>
+                      <text
+                        x="315"
+                        y="224"
+                        textAnchor="start"
+                        fontSize="17"
+                        fontWeight="600"
+                        fill="#1E3A8A"
                       >
-                        <defs>
-                          <marker
-                            id="pk-2comp-bet-axis-2"
-                            viewBox="0 0 10 10"
-                            refX="8"
-                            refY="5"
-                            markerWidth="6"
-                            markerHeight="6"
-                            orient="auto"
-                          >
-                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
-                          </marker>
-                        </defs>
+                        Phase 2
+                      </text>
 
-                        {/* Y-axis & X-axis */}
-                        <line
-                          x1="76"
-                          y1="264"
-                          x2="76"
-                          y2="18"
-                          stroke="#1E3A8A"
-                          strokeWidth="2.6"
-                          markerEnd="url(#pk-2comp-bet-axis-2)"
-                        />
-                        <line
-                          x1="76"
-                          y1="264"
-                          x2="508"
-                          y2="264"
-                          stroke="#1E3A8A"
-                          strokeWidth="2.6"
-                          markerEnd="url(#pk-2comp-bet-axis-2)"
-                        />
-
-                        {/* Banner */}
-                        <rect
-                          x="136"
-                          y="38"
-                          width="362"
-                          height="34"
-                          rx="4"
-                          fill="#EFF6FF"
-                          stroke="#BFDBFE"
-                          strokeWidth="1.2"
-                        />
-                        <text
-                          x="317"
-                          y="60"
-                          textAnchor="middle"
-                          fontSize="14.5"
-                          fontWeight="700"
-                          fill="#1E3A8A"
-                        >
-                          combining loading dose and maintenance dose
-                        </text>
-
-                        {/* Therapeutic Level Line */}
-                        <line
-                          x1="76"
-                          y1="146"
-                          x2="500"
-                          y2="146"
-                          stroke="#93C5FD"
-                          strokeWidth="1.4"
-                          strokeDasharray="3 3"
-                        />
-                        <text
-                          x="472"
-                          y="164"
-                          textAnchor="end"
-                          fontSize="13.5"
-                          fontWeight="600"
-                          fill="#2563EB"
-                        >
-                          therapeutic level
-                        </text>
-
-                        {/* Combined Curve with Valley of No Effect (Deep Royal Blue) */}
-                        <path
-                          d="M 76 264 C 82 140 92 48 106 48 C 122 48 128 168 152 168 C 176 168 188 122 222 122 L 485 122"
-                          fill="none"
-                          stroke="#1E40AF"
-                          strokeWidth="3.4"
-                          strokeLinecap="round"
-                        />
-
-                        {/* Callout Arrow & Label: Valley of No Effect (Cerulean Blue) */}
-                        <line
-                          x1="205"
-                          y1="234"
-                          x2="162"
-                          y2="182"
-                          stroke="#0284C7"
-                          strokeWidth="4"
-                          strokeLinecap="round"
-                        />
-                        <path
-                          d="M 160 192 L 158 177 L 171 183"
-                          fill="#0284C7"
-                        />
-                        <text
-                          x="248"
-                          y="254"
-                          textAnchor="middle"
-                          fontSize="15"
-                          fontWeight="700"
-                          fill="#0284C7"
-                        >
-                          valley of no effect
-                        </text>
-
-                        {/* Axis Titles (upright, site font) */}
-                        <text
-                          x="46"
-                          y="142"
-                          textAnchor="middle"
-                          fontSize="14"
-                          fontWeight="700"
-                          fill="#1E3A8A"
-                          transform="rotate(-90 46 142)"
-                        >
-                          Plasma Concentration (mcg/ml)
-                        </text>
-                        <text
-                          x="456"
-                          y="290"
-                          textAnchor="middle"
-                          fontSize="15"
-                          fontWeight="700"
-                          fill="#1E3A8A"
-                        >
-                          time
-                        </text>
-                      </svg>
-
-                      <div className="border-t border-[#D59F0F]/20" />
-
-                      {/* Panel 3: BET Regime (Transfer Dose) */}
-                      <svg
-                        viewBox="0 0 540 305"
-                        className="w-full h-auto block font-sans not-italic"
-                        style={{ fontStyle: 'normal' }}
-                        role="img"
-                        aria-label="Graph 3 illustrating the BET Regime where a transfer dose bridges the post-bolus valley between the loading dose and maintenance dose to sustain therapeutic plasma levels"
+                      {/* Axis Titles (upright, site font) */}
+                      <text
+                        x="32"
+                        y="182"
+                        textAnchor="middle"
+                        fontSize="18"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                        transform="rotate(-90 32 182)"
                       >
-                        <defs>
-                          <marker
-                            id="pk-2comp-bet-axis-3"
-                            viewBox="0 0 10 10"
-                            refX="8"
-                            refY="5"
-                            markerWidth="6"
-                            markerHeight="6"
-                            orient="auto"
-                          >
-                            <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1E3A8A" />
-                          </marker>
-                        </defs>
-
-                        {/* Shaded Transfer Dose Zone */}
-                        <rect
-                          x="112"
-                          y="102"
-                          width="88"
-                          height="162"
-                          rx="4"
-                          fill="#BAE6FD"
-                          fillOpacity="0.45"
-                          stroke="#7DD3FC"
-                          strokeWidth="1"
-                        />
-
-                        {/* Y-axis & X-axis */}
-                        <line
-                          x1="76"
-                          y1="264"
-                          x2="76"
-                          y2="18"
-                          stroke="#1E3A8A"
-                          strokeWidth="2.6"
-                          markerEnd="url(#pk-2comp-bet-axis-3)"
-                        />
-                        <line
-                          x1="76"
-                          y1="264"
-                          x2="508"
-                          y2="264"
-                          stroke="#1E3A8A"
-                          strokeWidth="2.6"
-                          markerEnd="url(#pk-2comp-bet-axis-3)"
-                        />
-
-                        {/* BET Regime Banner */}
-                        <rect
-                          x="264"
-                          y="24"
-                          width="166"
-                          height="34"
-                          rx="6"
-                          fill="#DBEAFE"
-                          stroke="#93C5FD"
-                          strokeWidth="1.3"
-                        />
-                        <text
-                          x="347"
-                          y="46"
-                          textAnchor="middle"
-                          fontSize="16"
-                          fontWeight="700"
-                          fill="#1E3A8A"
-                        >
-                          BET Regime
-                        </text>
-
-                        {/* Therapeutic Level Line */}
-                        <line
-                          x1="76"
-                          y1="152"
-                          x2="500"
-                          y2="152"
-                          stroke="#93C5FD"
-                          strokeWidth="1.4"
-                          strokeDasharray="3 3"
-                        />
-                        <text
-                          x="472"
-                          y="168"
-                          textAnchor="end"
-                          fontSize="13.5"
-                          fontWeight="600"
-                          fill="#2563EB"
-                        >
-                          therapeutic level
-                        </text>
-
-                        {/* BET Regime Curve (Deep Navy Blue) */}
-                        <path
-                          d="M 76 264 C 82 140 90 48 104 48 C 120 48 128 168 152 168 C 176 168 188 128 218 128 L 485 128"
-                          fill="none"
-                          stroke="#1E3A8A"
-                          strokeWidth="3.4"
-                          strokeLinecap="round"
-                        />
-
-                        {/* Component Labels */}
-                        <text
-                          x="140"
-                          y="42"
-                          textAnchor="middle"
-                          fontSize="14.5"
-                          fontWeight="700"
-                          fill="#2563EB"
-                        >
-                          <tspan x="140" dy="0">loading</tspan>
-                          <tspan x="140" dy="18">dose</tspan>
-                        </text>
-                        <text
-                          x="156"
-                          y="224"
-                          textAnchor="middle"
-                          fontSize="15"
-                          fontWeight="700"
-                          fill="#0369A1"
-                        >
-                          <tspan x="156" dy="0">transfer</tspan>
-                          <tspan x="156" dy="20">dose</tspan>
-                        </text>
-                        <text
-                          x="408"
-                          y="116"
-                          textAnchor="middle"
-                          fontSize="14.5"
-                          fontWeight="700"
-                          fill="#0284C7"
-                        >
-                          maintenance dose
-                        </text>
-
-                        {/* Axis Titles (upright, site font) */}
-                        <text
-                          x="46"
-                          y="142"
-                          textAnchor="middle"
-                          fontSize="14"
-                          fontWeight="700"
-                          fill="#1E3A8A"
-                          transform="rotate(-90 46 142)"
-                        >
-                          Plasma Concentration (mcg/ml)
-                        </text>
-                        <text
-                          x="456"
-                          y="290"
-                          textAnchor="middle"
-                          fontSize="15"
-                          fontWeight="700"
-                          fill="#1E3A8A"
-                        >
-                          time
-                        </text>
-                      </svg>
-                    </div>
+                        Concentration (ln)
+                      </text>
+                      <text
+                        x="254"
+                        y="366"
+                        textAnchor="middle"
+                        fontSize="18"
+                        fontWeight="700"
+                        fill="#1E3A8A"
+                      >
+                        Time (t)
+                      </text>
+                    </svg>
                   </figure>
-                  <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5 text-center">
-                    <MathTex tex="\frac{dX_1}{dt} = k_{21}X_2 - k_{12}X_1 - k_{10}X_1" display />
-                    <MathTex tex="\frac{dX_2}{dt} = k_{12}X_1 - k_{21}X_2" display />
-                  </div>
                 </li>
                 <li>
                   <em>Biexponential Integrated Solution:</em>
-                  <div className="my-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-3.5 text-center">
-                    <MathTex tex="C_p(t) = A \cdot e^{-\alpha \cdot t} + B \cdot e^{-\beta \cdot t}" display />
-                  </div>
                   <ul className="list-disc pl-5 mt-1.5 space-y-1">
                     <li>
                       <strong><MathTex tex="\alpha" /> (Fast Distribution Phase):</strong> Reflects rapid drug movement from <MathTex tex="V_1" /> into <MathTex tex="V_2" />.

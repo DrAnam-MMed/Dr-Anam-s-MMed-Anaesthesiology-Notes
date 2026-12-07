@@ -5,6 +5,12 @@ export interface PharmacologySectionTocItem {
 }
 
 export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem[]> = {
+  'pharm-drug-passages': [
+    { id: 'dp-sec-1', title: '1. Classification & Mechanisms' },
+    { id: 'dp-sec-2', title: '2. Factors Affecting Transfer' },
+    { id: 'dp-sec-pitfalls', title: '3. Master Exam Pitfalls & Tips' },
+    { id: 'dp-sec-pyq', title: 'Past Years Questions' },
+  ],
   'pharm-pharmacokinetics': [
     { id: 'pk-sec-1', title: '1. Definition' },
     { id: 'pk-sec-2', title: '2. Parameters' },

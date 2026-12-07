@@ -10,7 +10,7 @@ export function OpioidsContent() {
       <header className="space-y-2 border-b border-[#D59F0F]/25 pb-6">
         <div className="flex items-center gap-2 text-xs text-[#5C5852] dark:text-[#A39E93]">
           <span className="font-mono tabular-nums font-semibold text-[#D59F0F]">
-            Subsection 08
+            Subsection 09
           </span>
           <span aria-hidden="true">·</span>
           <span>Pharmacology · Master of Medicine (Anaesthesiology)</span>
