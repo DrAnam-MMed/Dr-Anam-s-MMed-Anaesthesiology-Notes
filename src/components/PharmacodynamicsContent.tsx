@@ -22,13 +22,10 @@ export function PharmacodynamicsContent() {
       {/* SECTION 1 */}
       <section id="pd-sec-1" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          1. Definition &amp; Foundations of Pharmacodynamics
+          1. Definition
         </h4>
 
         <div className="space-y-4">
-          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            A. Definition
-          </h5>
           <p>
             <strong>Pharmacodynamics (PD)</strong> is the quantitative and qualitative study of the biochemical, biophysical, and physiological effects of drugs on the body and their mechanisms of action at the molecular, cellular, tissue, and organ-system levels. In short:
           </p>
@@ -42,17 +39,228 @@ export function PharmacodynamicsContent() {
           </ul>
         </div>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`┌────────────────────────────────────────────────────────────────────────────────────────┐
-│                              THE COMPLETE PK / PD CASCADE                              │
-│                                                                                        │
-│     DOSE ──────► [ ABSORPTION & DISPOSITION (PK) ] ──────► PLASMA CONCENTRATION (Cp)   │
-│                                                                   │                    │
-│                                                     Equilibration (ke0) / Biophase     │
-│                                                                   ▼                    │
-│   CLINICAL EFFECT ◄─── [ INTRINSIC EFFICACY / α ] ◄──── RECEPTOR BINDING (Kd)          │
-│  (Transduction & Amplification)                         (Affinity & Fractional Occup.) │
-└────────────────────────────────────────────────────────────────────────────────────────┘`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 306"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="The Complete PK PD Cascade: Dose undergoes Absorption and Disposition (PK) to Plasma Concentration (Cp), equilibrates (ke0) into the biophase for Receptor Binding (Kd) with Affinity and Fractional Occupancy, drives Intrinsic Efficacy (alpha), and produces Clinical Effect via Transduction and Amplification"
+          >
+            <defs>
+              <marker
+                id="pkpd-arrow-pk"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto"
+              >
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+              <marker
+                id="pkpd-arrow-pd"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto"
+              >
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284C7" />
+              </marker>
+            </defs>
+
+            {/* Header Banner */}
+            <rect x="160" y="14" width="500" height="40" rx="8" fill="#1E3A8A" />
+            <text
+              x="410"
+              y="39"
+              textAnchor="middle"
+              fontSize="14"
+              fontWeight="700"
+              fill="#FFFFFF"
+              letterSpacing="0.5"
+            >
+              THE COMPLETE PK / PD CASCADE
+            </text>
+
+            {/* TOP ROW: PHARMACOKINETICS (Left to Right) */}
+            {/* Dose */}
+            <rect
+              x="24"
+              y="80"
+              width="130"
+              height="68"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="89" y="110" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#1E3A8A">
+              DOSE
+            </text>
+            <text x="89" y="130" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              Administered
+            </text>
+
+            <line
+              x1="154"
+              y1="114"
+              x2="195"
+              y2="114"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pkpd-arrow-pk)"
+            />
+
+            {/* Absorption & Disposition (PK) */}
+            <rect
+              x="202"
+              y="80"
+              width="286"
+              height="68"
+              rx="8"
+              fill="#DBEAFE"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="345" y="109" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              ABSORPTION &amp; DISPOSITION
+            </text>
+            <text x="345" y="130" textAnchor="middle" fontSize="12" fontWeight="600" fill="#1E40AF">
+              Pharmacokinetics (PK)
+            </text>
+
+            <line
+              x1="488"
+              y1="114"
+              x2="531"
+              y2="114"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pkpd-arrow-pk)"
+            />
+
+            {/* Plasma Concentration (Cp) */}
+            <rect
+              x="538"
+              y="80"
+              width="258"
+              height="68"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="667" y="109" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              PLASMA CONCENTRATION
+            </text>
+            <text x="667" y="130" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1D4ED8">
+              (Cp)
+            </text>
+
+            {/* VERTICAL CONNECTOR: Equilibration (ke0) / Biophase */}
+            <line x1="667" y1="148" x2="667" y2="167" stroke="#0284C7" strokeWidth="2" />
+            <rect
+              x="552"
+              y="167"
+              width="230"
+              height="26"
+              rx="6"
+              fill="#F0F9FF"
+              stroke="#0284C7"
+              strokeWidth="1.3"
+            />
+            <text x="667" y="184" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0369A1">
+              Equilibration (ke0) / Biophase
+            </text>
+            <line
+              x1="667"
+              y1="193"
+              x2="667"
+              y2="211"
+              stroke="#0284C7"
+              strokeWidth="2"
+              markerEnd="url(#pkpd-arrow-pd)"
+            />
+
+            {/* BOTTOM ROW: PHARMACODYNAMICS (Right to Left) */}
+            {/* Receptor Binding (Kd) */}
+            <rect
+              x="538"
+              y="218"
+              width="258"
+              height="70"
+              rx="8"
+              fill="#E0F2FE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text x="667" y="246" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              RECEPTOR BINDING (Kd)
+            </text>
+            <text x="667" y="268" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              Affinity &amp; Fractional Occupancy
+            </text>
+
+            <line
+              x1="538"
+              y1="253"
+              x2="495"
+              y2="253"
+              stroke="#0284C7"
+              strokeWidth="2"
+              markerEnd="url(#pkpd-arrow-pd)"
+            />
+
+            {/* Intrinsic Efficacy / alpha */}
+            <rect
+              x="274"
+              y="218"
+              width="214"
+              height="70"
+              rx="8"
+              fill="#E0F2FE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text x="381" y="246" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              INTRINSIC EFFICACY / &alpha;
+            </text>
+            <text x="381" y="268" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              Pharmacodynamics (PD)
+            </text>
+
+            <line
+              x1="274"
+              y1="253"
+              x2="235"
+              y2="253"
+              stroke="#0284C7"
+              strokeWidth="2"
+              markerEnd="url(#pkpd-arrow-pd)"
+            />
+
+            {/* Clinical Effect */}
+            <rect
+              x="24"
+              y="218"
+              width="204"
+              height="70"
+              rx="8"
+              fill="#1E3A8A"
+              stroke="#1E3A8A"
+              strokeWidth="1.8"
+            />
+            <text x="126" y="246" textAnchor="middle" fontSize="13" fontWeight="700" fill="#FFFFFF">
+              CLINICAL EFFECT
+            </text>
+            <text x="126" y="268" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#DBEAFE">
+              Transduction &amp; Amplification
+            </text>
+          </svg>
         </div>
       </section>
 
@@ -68,15 +276,216 @@ export function PharmacodynamicsContent() {
           Drugs induce physiological alterations through six distinct primary mechanisms, ranging from ultra-specific stereoselective macromolecular binding to non-specific chemical interactions:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                MECHANISMS OF DRUG ACTION
-                                            │
-       ┌──────────────────┬─────────────────┼─────────────────┬──────────────────┐
-       ▼                  ▼                 ▼                 ▼                  ▼
-  SPECIFIC            ION CHANNELS     ENZYMATIC       PHYSICOCHEMICAL     TRANSPORTERS
-  RECEPTORS           (Non-Receptor)   TARGETS         PROPERTIES          & CARRIERS
-  (Opioids,           (Local           (Neostigmine,   (Mannitol,          (SSRIs, TCAs,
-   β-Agonists)         Anaesthetics)    Aspirin)        Sugammadex)         Cocaine)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 880 246"
+            className="w-full max-w-4xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Mechanisms of Drug Action branching into Specific Receptors (Opioids, beta-Agonists), Ion Channels Non-Receptor (Local Anaesthetics), Enzymatic Targets (Neostigmine, Aspirin), Physicochemical Properties (Mannitol, Sugammadex), and Transporters and Carriers (SSRIs, TCAs, Cocaine)"
+          >
+            <defs>
+              <marker
+                id="pd-mech-arrow"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto"
+              >
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+            </defs>
+
+            {/* Root Banner */}
+            <rect x="230" y="14" width="420" height="42" rx="8" fill="#1E3A8A" />
+            <text
+              x="440"
+              y="40"
+              textAnchor="middle"
+              fontSize="14"
+              fontWeight="700"
+              fill="#FFFFFF"
+              letterSpacing="0.5"
+            >
+              MECHANISMS OF DRUG ACTION
+            </text>
+
+            {/* Branching Connectors */}
+            <line x1="440" y1="56" x2="440" y2="82" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="98" y1="82" x2="782" y2="82" stroke="#1D4ED8" strokeWidth="2" />
+            <line
+              x1="98"
+              y1="82"
+              x2="98"
+              y2="111"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-mech-arrow)"
+            />
+            <line
+              x1="269"
+              y1="82"
+              x2="269"
+              y2="111"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-mech-arrow)"
+            />
+            <line
+              x1="440"
+              y1="82"
+              x2="440"
+              y2="111"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-mech-arrow)"
+            />
+            <line
+              x1="611"
+              y1="82"
+              x2="611"
+              y2="111"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-mech-arrow)"
+            />
+            <line
+              x1="782"
+              y1="82"
+              x2="782"
+              y2="111"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-mech-arrow)"
+            />
+
+            {/* Box 1: Specific Receptors */}
+            <rect
+              x="20"
+              y="118"
+              width="156"
+              height="112"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="98" y="143" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              SPECIFIC
+            </text>
+            <text x="98" y="159" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              RECEPTORS
+            </text>
+            <line x1="42" y1="171" x2="154" y2="171" stroke="#BFDBFE" strokeWidth="1.2" />
+            <text x="98" y="191" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              Opioids,
+            </text>
+            <text x="98" y="209" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              &beta;-Agonists
+            </text>
+
+            {/* Box 2: Ion Channels */}
+            <rect
+              x="191"
+              y="118"
+              width="156"
+              height="112"
+              rx="8"
+              fill="#E0F2FE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text x="269" y="143" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              ION CHANNELS
+            </text>
+            <text x="269" y="159" textAnchor="middle" fontSize="11" fontWeight="600" fill="#0369A1">
+              (Non-Receptor)
+            </text>
+            <line x1="213" y1="171" x2="325" y2="171" stroke="#BAE6FD" strokeWidth="1.2" />
+            <text x="269" y="191" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              Local
+            </text>
+            <text x="269" y="209" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              Anaesthetics
+            </text>
+
+            {/* Box 3: Enzymatic Targets */}
+            <rect
+              x="362"
+              y="118"
+              width="156"
+              height="112"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="440" y="143" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              ENZYMATIC
+            </text>
+            <text x="440" y="159" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              TARGETS
+            </text>
+            <line x1="384" y1="171" x2="496" y2="171" stroke="#BFDBFE" strokeWidth="1.2" />
+            <text x="440" y="191" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              Neostigmine,
+            </text>
+            <text x="440" y="209" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              Aspirin
+            </text>
+
+            {/* Box 4: Physicochemical Properties */}
+            <rect
+              x="533"
+              y="118"
+              width="156"
+              height="112"
+              rx="8"
+              fill="#E0F2FE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text x="611" y="143" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+              PHYSICOCHEMICAL
+            </text>
+            <text x="611" y="159" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+              PROPERTIES
+            </text>
+            <line x1="555" y1="171" x2="667" y2="171" stroke="#BAE6FD" strokeWidth="1.2" />
+            <text x="611" y="191" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              Mannitol,
+            </text>
+            <text x="611" y="209" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              Sugammadex
+            </text>
+
+            {/* Box 5: Transporters & Carriers */}
+            <rect
+              x="704"
+              y="118"
+              width="156"
+              height="112"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="782" y="143" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              TRANSPORTERS
+            </text>
+            <text x="782" y="159" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              &amp; CARRIERS
+            </text>
+            <line x1="726" y1="171" x2="838" y2="171" stroke="#BFDBFE" strokeWidth="1.2" />
+            <text x="782" y="191" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              SSRIs, TCAs,
+            </text>
+            <text x="782" y="209" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              Cocaine
+            </text>
+          </svg>
         </div>
 
         <ol className="list-decimal pl-5 space-y-3">
@@ -125,7 +534,7 @@ export function PharmacodynamicsContent() {
       {/* SECTION 3 */}
       <section id="pd-sec-3" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          3. Taxonomic Classification of Receptors
+          3. Classification of Receptors
         </h4>
 
         <p>
@@ -237,19 +646,187 @@ export function PharmacodynamicsContent() {
           Drug-receptor engagement relies on structural complementarity (the &ldquo;lock-and-key&rdquo; or &ldquo;induced-fit&rdquo; model) mediated by intermolecular forces differing widely in bond strength and reversibility:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                CHEMICAL BONDS GOVERNING DRUG-RECEPTOR AFFINITY
-                                        │
-       ┌────────────────────────────────┼────────────────────────────────┐
-       ▼                                ▼                                ▼
-COVALENT BONDS                ELECTROSTATIC FORCES             HYDROGEN & VAN DER WAALS
-(~400 kJ/mol)                 (Ionic / Ion-Dipole,             (Hydrophobic Interactions)
-• Electron sharing             ~40 kJ/mol)                     • Dipole-dipole & London
-• Effectively IRREVERSIBLE    • Attraction between               dispersion forces (~1/r^6)
-• Clinically overcome only      oppositely charged groups      • Very weak (0.5–2 kJ/mol),
-  by de novo protein synthesis  (e.g., quaternary ammonium       requires strict 3D steric
-• Ex: Phenoxybenzamine,         of ACh/NMBs binding anionic      fit (multiple simultaneous
-      Aspirin, Organophosphates site on nAChR)                   bonds drive specificity)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 860 322"
+            className="w-full max-w-4xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Chemical Bonds Governing Drug-Receptor Affinity branching into Covalent Bonds (~400 kJ/mol, irreversible), Electrostatic Forces (Ionic and Ion-Dipole, ~40 kJ/mol), and Hydrogen and Van der Waals Hydrophobic Interactions (0.5 to 2 kJ/mol, strict 3D steric fit)"
+          >
+            <defs>
+              <marker
+                id="pd-bonds-arrow"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto"
+              >
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+            </defs>
+
+            {/* Root Banner */}
+            <rect x="160" y="14" width="540" height="40" rx="8" fill="#1E3A8A" />
+            <text
+              x="430"
+              y="39"
+              textAnchor="middle"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#FFFFFF"
+              letterSpacing="0.5"
+            >
+              CHEMICAL BONDS GOVERNING DRUG-RECEPTOR AFFINITY
+            </text>
+
+            {/* Tree Connectors */}
+            <line x1="430" y1="54" x2="430" y2="78" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="150" y1="78" x2="710" y2="78" stroke="#1D4ED8" strokeWidth="2" />
+            <line
+              x1="150"
+              y1="78"
+              x2="150"
+              y2="107"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-bonds-arrow)"
+            />
+            <line
+              x1="430"
+              y1="78"
+              x2="430"
+              y2="107"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-bonds-arrow)"
+            />
+            <line
+              x1="710"
+              y1="78"
+              x2="710"
+              y2="107"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-bonds-arrow)"
+            />
+
+            {/* Column 1: Covalent Bonds */}
+            <rect
+              x="22"
+              y="114"
+              width="256"
+              height="192"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="150" y="138" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">
+              COVALENT BONDS
+            </text>
+            <text x="150" y="155" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1D4ED8">
+              (~400 kJ/mol)
+            </text>
+            <line x1="38" y1="166" x2="262" y2="166" stroke="#BFDBFE" strokeWidth="1.2" />
+            <text x="36" y="186" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              &bull; Electron sharing
+            </text>
+            <text x="36" y="206" fontSize="11.5" fontWeight="700" fill="#1D4ED8">
+              &bull; Effectively IRREVERSIBLE
+            </text>
+            <text x="36" y="226" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              &bull; Overcome only by de novo
+            </text>
+            <text x="45" y="241" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              protein synthesis
+            </text>
+            <rect x="34" y="254" width="232" height="40" rx="6" fill="#DBEAFE" />
+            <text x="150" y="271" textAnchor="middle" fontSize="11" fontWeight="700" fill="#1E3A8A">
+              Ex: Phenoxybenzamine,
+            </text>
+            <text x="150" y="286" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+              Aspirin, Organophosphates
+            </text>
+
+            {/* Column 2: Electrostatic Forces */}
+            <rect
+              x="302"
+              y="114"
+              width="256"
+              height="192"
+              rx="8"
+              fill="#F0F9FF"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text x="430" y="138" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">
+              ELECTROSTATIC FORCES
+            </text>
+            <text x="430" y="155" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0284C7">
+              (Ionic / Ion-Dipole, ~40 kJ/mol)
+            </text>
+            <line x1="318" y1="166" x2="542" y2="166" stroke="#BAE6FD" strokeWidth="1.2" />
+            <text x="316" y="186" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              &bull; Attraction between oppositely
+            </text>
+            <text x="325" y="202" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              charged functional groups
+            </text>
+            <text x="316" y="222" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              &bull; Rapidly reversible equilibrium
+            </text>
+            <rect x="314" y="242" width="232" height="52" rx="6" fill="#E0F2FE" />
+            <text x="430" y="258" textAnchor="middle" fontSize="11" fontWeight="700" fill="#1E3A8A">
+              Ex: Quaternary ammonium of
+            </text>
+            <text x="430" y="273" textAnchor="middle" fontSize="11" fontWeight="600" fill="#0369A1">
+              ACh / NMBs binding anionic
+            </text>
+            <text x="430" y="287" textAnchor="middle" fontSize="11" fontWeight="600" fill="#0369A1">
+              site on nAChR
+            </text>
+
+            {/* Column 3: Hydrogen & Van der Waals */}
+            <rect
+              x="582"
+              y="114"
+              width="256"
+              height="192"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="710" y="138" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              HYDROGEN &amp; VAN DER WAALS
+            </text>
+            <text x="710" y="155" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1D4ED8">
+              (Hydrophobic Interactions)
+            </text>
+            <line x1="598" y1="166" x2="822" y2="166" stroke="#BFDBFE" strokeWidth="1.2" />
+            <text x="596" y="186" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              &bull; Dipole-dipole &amp; London
+            </text>
+            <text x="605" y="202" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              dispersion forces (~1/r&#x2076;)
+            </text>
+            <text x="596" y="222" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              &bull; Very weak (0.5&ndash;2 kJ/mol)
+            </text>
+            <text x="596" y="241" fontSize="11.5" fontWeight="500" fill="#1E3A8A">
+              &bull; Requires strict 3D steric fit
+            </text>
+            <rect x="594" y="254" width="232" height="40" rx="6" fill="#DBEAFE" />
+            <text x="710" y="271" textAnchor="middle" fontSize="11" fontWeight="700" fill="#1E3A8A">
+              Multiple simultaneous weak
+            </text>
+            <text x="710" y="286" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+              bonds drive drug specificity
+            </text>
+          </svg>
         </div>
 
         <p>
@@ -273,22 +850,338 @@ COVALENT BONDS                ELECTROSTATIC FORCES             HYDROGEN & VAN DE
           G-protein-coupled receptors (GPCRs) form the largest receptor superfamily in clinical anaesthesia. Upon agonist binding, a conformational shift activates the intracellular heterotrimeric G-protein (<MathTex tex="\alpha, \beta, \gamma" /> subunits), exchanging GDP for GTP on the <MathTex tex="\alpha" />-subunit and dissociating it into active <MathTex tex="\text{G}_\alpha\text{-GTP}" /> and <MathTex tex="\text{G}_{\beta\gamma}" /> effectors.
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     HETEROTRIMERIC G-PROTEIN SIGNAL TRANSDUCTION CASCADES
-                                              │
-          ┌───────────────────────────────────┼───────────────────────────────────┐
-          ▼                                   ▼                                   ▼
-   Gs (Stimulatory)                    Gi (Inhibitory)                      Gq (Phospholipase)
-  (β1, β2, H2, Glucagon)             (α2, μ-Opioid, M2, D2)               (α1, M1, M3, H1, AT1)
-          │                                   │                                   │
-          ▼                                   ▼                                   ▼
-   (+) Adenylyl Cyclase                (-) Adenylyl Cyclase               (+) Phospholipase C-β
-          │                             + Opens GIRK K+ channels                  │
-          ▼                             + Closes N-type Ca2+                      ▼
-     ▲ cAMP (from ATP)                        │                        Hydrolyzes PIP2 ──► IP3 + DAG
-          │                                   ▼                                   │
-          ▼                             ▼ cAMP & Hyperpolarization                ├──► IP3 ──► ER Ca2+ Release
-     (+) Protein Kinase A (PKA)                                                   └──► DAG ──► (+) Protein Kinase C`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 880 426"
+            className="w-full max-w-4xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Heterotrimeric G-Protein Signal Transduction Cascades showing Gs stimulating adenylyl cyclase to increase cAMP and activate PKA; Gi inhibiting adenylyl cyclase, opening GIRK potassium channels, and closing N-type calcium channels to decrease cAMP and hyperpolarize; and Gq activating phospholipase C-beta to hydrolyze PIP2 into IP3 for ER calcium release and DAG to activate Protein Kinase C"
+          >
+            <defs>
+              <marker
+                id="pd-gpcr-arrow-blue"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto"
+              >
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+              <marker
+                id="pd-gpcr-arrow-cyan"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto"
+              >
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284C7" />
+              </marker>
+            </defs>
+
+            {/* Root Banner */}
+            <rect x="130" y="14" width="620" height="40" rx="8" fill="#1E3A8A" />
+            <text
+              x="440"
+              y="39"
+              textAnchor="middle"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#FFFFFF"
+              letterSpacing="0.5"
+            >
+              HETEROTRIMERIC G-PROTEIN SIGNAL TRANSDUCTION CASCADES
+            </text>
+
+            {/* Root Branching */}
+            <line x1="440" y1="54" x2="440" y2="76" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="150" y1="76" x2="728" y2="76" stroke="#1D4ED8" strokeWidth="2" />
+            <line
+              x1="150"
+              y1="76"
+              x2="150"
+              y2="101"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-blue)"
+            />
+            <line
+              x1="440"
+              y1="76"
+              x2="440"
+              y2="101"
+              stroke="#0284C7"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-cyan)"
+            />
+            <line
+              x1="728"
+              y1="76"
+              x2="728"
+              y2="101"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-blue)"
+            />
+
+            {/* COLUMN 1: Gs (Stimulatory) */}
+            <rect
+              x="24"
+              y="108"
+              width="252"
+              height="54"
+              rx="8"
+              fill="#DBEAFE"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="150" y="131" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">
+              Gs (Stimulatory)
+            </text>
+            <text x="150" y="150" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              &beta;1, &beta;2, H2, Glucagon
+            </text>
+
+            <line
+              x1="150"
+              y1="162"
+              x2="150"
+              y2="185"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-blue)"
+            />
+
+            <rect
+              x="24"
+              y="192"
+              width="252"
+              height="48"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.5"
+            />
+            <text x="150" y="221" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              (+) Adenylyl Cyclase
+            </text>
+
+            <line
+              x1="150"
+              y1="240"
+              x2="150"
+              y2="263"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-blue)"
+            />
+
+            <rect
+              x="24"
+              y="270"
+              width="252"
+              height="48"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.5"
+            />
+            <text x="150" y="299" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              &uarr; cAMP (from ATP)
+            </text>
+
+            <line
+              x1="150"
+              y1="318"
+              x2="150"
+              y2="341"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-blue)"
+            />
+
+            <rect x="24" y="348" width="252" height="62" rx="8" fill="#1E3A8A" />
+            <text x="150" y="375" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">
+              (+) Protein Kinase A (PKA)
+            </text>
+            <text x="150" y="395" textAnchor="middle" fontSize="11" fontWeight="600" fill="#DBEAFE">
+              Target protein phosphorylation
+            </text>
+
+            {/* COLUMN 2: Gi (Inhibitory) */}
+            <rect
+              x="314"
+              y="108"
+              width="252"
+              height="54"
+              rx="8"
+              fill="#E0F2FE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text x="440" y="131" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">
+              Gi (Inhibitory)
+            </text>
+            <text x="440" y="150" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              &alpha;2, &mu;-Opioid, M2, D2
+            </text>
+
+            <line
+              x1="440"
+              y1="162"
+              x2="440"
+              y2="185"
+              stroke="#0284C7"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-cyan)"
+            />
+
+            <rect
+              x="314"
+              y="192"
+              width="252"
+              height="84"
+              rx="8"
+              fill="#F0F9FF"
+              stroke="#0284C7"
+              strokeWidth="1.5"
+            />
+            <text x="440" y="216" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              (&minus;) Adenylyl Cyclase
+            </text>
+            <text x="440" y="238" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              + Opens GIRK K+ channels
+            </text>
+            <text x="440" y="259" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              + Closes N-type Ca2+ channels
+            </text>
+
+            <line
+              x1="440"
+              y1="276"
+              x2="440"
+              y2="341"
+              stroke="#0284C7"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-cyan)"
+            />
+
+            <rect x="314" y="348" width="252" height="62" rx="8" fill="#0369A1" />
+            <text x="440" y="375" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">
+              &darr; cAMP &amp; Hyperpolarization
+            </text>
+            <text x="440" y="395" textAnchor="middle" fontSize="11" fontWeight="600" fill="#E0F2FE">
+              Inhibits neuronal firing / release
+            </text>
+
+            {/* COLUMN 3: Gq (Phospholipase) */}
+            <rect
+              x="598"
+              y="108"
+              width="260"
+              height="54"
+              rx="8"
+              fill="#DBEAFE"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="728" y="131" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">
+              Gq (Phospholipase)
+            </text>
+            <text x="728" y="150" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              &alpha;1, M1, M3, H1, AT1
+            </text>
+
+            <line
+              x1="728"
+              y1="162"
+              x2="728"
+              y2="185"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-blue)"
+            />
+
+            <rect
+              x="598"
+              y="192"
+              width="260"
+              height="48"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.5"
+            />
+            <text x="728" y="221" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              (+) Phospholipase C-&beta;
+            </text>
+
+            <line
+              x1="728"
+              y1="240"
+              x2="728"
+              y2="263"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-blue)"
+            />
+
+            <rect
+              x="598"
+              y="270"
+              width="260"
+              height="48"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.5"
+            />
+            <text x="728" y="299" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              Hydrolyzes PIP2 &rarr; IP3 + DAG
+            </text>
+
+            {/* Split from PIP2 hydrolysis to IP3 & DAG */}
+            <line x1="728" y1="318" x2="728" y2="331" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="660" y1="331" x2="796" y2="331" stroke="#1D4ED8" strokeWidth="2" />
+            <line
+              x1="660"
+              y1="331"
+              x2="660"
+              y2="342"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-blue)"
+            />
+            <line
+              x1="796"
+              y1="331"
+              x2="796"
+              y2="342"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#pd-gpcr-arrow-blue)"
+            />
+
+            <rect x="598" y="348" width="124" height="62" rx="8" fill="#1E3A8A" />
+            <text x="660" y="373" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#FFFFFF">
+              IP3
+            </text>
+            <text x="660" y="394" textAnchor="middle" fontSize="11" fontWeight="600" fill="#DBEAFE">
+              ER Ca2+ Release
+            </text>
+
+            <rect x="734" y="348" width="124" height="62" rx="8" fill="#1D4ED8" />
+            <text x="796" y="373" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#FFFFFF">
+              DAG
+            </text>
+            <text x="796" y="394" textAnchor="middle" fontSize="11" fontWeight="600" fill="#DBEAFE">
+              (+) Protein Kinase C
+            </text>
+          </svg>
         </div>
 
         <div className="space-y-4">

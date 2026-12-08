@@ -52,7 +52,7 @@ export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem
   'pharm-inhalational-agents': [
     { id: 'inh-sec-1', title: '1. Definition & Partial Pressure' },
     { id: 'inh-sec-2', title: '2. Ideal Inhalational Agent' },
-    { id: 'inh-sec-3', title: '3. Taxonomic Classification' },
+    { id: 'inh-sec-3', title: '3. Classification' },
     { id: 'inh-sec-4', title: '4. Structure-Activity Relationships' },
     { id: 'inh-sec-5', title: '5. Mechanism of Action' },
     { id: 'inh-sec-6', title: '6. Pharmacokinetics & Onset (FA/FI)' },
@@ -63,7 +63,8 @@ export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem
     { id: 'inh-sec-11', title: '11. Side Effects & Toxicities' },
     { id: 'inh-sec-mh', title: '12. Malignant Hyperthermia' },
     { id: 'inh-sec-12', title: '13. Drug Interactions' },
-    { id: 'inh-sec-pitfalls', title: '14. Master Exam Pitfalls & Tips' },
+    { id: 'inh-sec-master-table', title: '14. Master Comparison Table' },
+    { id: 'inh-sec-pitfalls', title: '15. Master Exam Pitfalls & Tips' },
     { id: 'inh-sec-pyq', title: 'Past Years Questions' },
   ],
   'pharm-muscle-relaxants': [

@@ -1349,7 +1349,7 @@ export function InhalationalAgentsContent() {
 
         <div className="space-y-4">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            A. Classical Historical Theories &amp; Their Limitations
+            A. Historical Theories
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -2334,7 +2334,7 @@ export function InhalationalAgentsContent() {
 
         <div className="space-y-4">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            A. Definition &amp; Rigorous Exam Criteria
+            A. Definition
           </h5>
           <p>
             <strong>Minimum Alveolar Concentration (MAC)</strong> is defined as the steady-state alveolar concentration of an inhalational agent, at 1 atmosphere (<MathTex tex="101.325\text{ kPa / }760\text{ mmHg}" />), in 100% oxygen, that prevents purposeful skeletal muscle movement in 50% of subjects exposed to a standard supramaximal noxious stimulus (a <MathTex tex="1\text{-cm}" /> surgical skin incision).
@@ -2900,95 +2900,26 @@ export function InhalationalAgentsContent() {
 
         <div className="space-y-4">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            C. Standard Physical Constants &amp; MAC Values (Adult 30–55 Years)
+            C. Oil:Gas Partition Coefficient
           </h5>
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
-            <table className="w-full text-left border-collapse text-sm">
-              <thead>
-                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
-                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Agent</th>
-                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">MW</th>
-                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">BP (&deg;C)</th>
-                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">SVP at 20&deg;C</th>
-                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">MAC (%)</th>
-                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Blood:Gas (<MathTex tex="\lambda" />)</th>
-                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Oil:Gas (<MathTex tex="\lambda" />)</th>
-                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Metabolism</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#D59F0F]/15">
-                <tr>
-                  <td className="p-3.5 font-semibold">Halothane</td>
-                  <td className="p-3.5 font-mono tabular-nums">197.4</td>
-                  <td className="p-3.5 font-mono tabular-nums">50.2</td>
-                  <td className="p-3.5 font-mono tabular-nums">32 kPa (244 mmHg)</td>
-                  <td className="p-3.5 font-mono tabular-nums">0.75</td>
-                  <td className="p-3.5 font-mono tabular-nums">2.40–2.54</td>
-                  <td className="p-3.5 font-mono tabular-nums">224</td>
-                  <td className="p-3.5 font-mono tabular-nums">~20%</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-semibold">Isoflurane</td>
-                  <td className="p-3.5 font-mono tabular-nums">184.5</td>
-                  <td className="p-3.5 font-mono tabular-nums">48.5</td>
-                  <td className="p-3.5 font-mono tabular-nums">32 kPa (240 mmHg)</td>
-                  <td className="p-3.5 font-mono tabular-nums">1.15</td>
-                  <td className="p-3.5 font-mono tabular-nums">1.40</td>
-                  <td className="p-3.5 font-mono tabular-nums">97–98</td>
-                  <td className="p-3.5 font-mono tabular-nums">0.2%</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-semibold">Enflurane</td>
-                  <td className="p-3.5 font-mono tabular-nums">184.5</td>
-                  <td className="p-3.5 font-mono tabular-nums">56.5</td>
-                  <td className="p-3.5 font-mono tabular-nums">23.3 kPa (175 mmHg)</td>
-                  <td className="p-3.5 font-mono tabular-nums">1.68</td>
-                  <td className="p-3.5 font-mono tabular-nums">1.90</td>
-                  <td className="p-3.5 font-mono tabular-nums">98</td>
-                  <td className="p-3.5 font-mono tabular-nums">2.0%</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-semibold">Sevoflurane</td>
-                  <td className="p-3.5 font-mono tabular-nums">200.1</td>
-                  <td className="p-3.5 font-mono tabular-nums">58.5</td>
-                  <td className="p-3.5 font-mono tabular-nums">22.7 kPa (170 mmHg)</td>
-                  <td className="p-3.5 font-mono tabular-nums">1.80–2.0</td>
-                  <td className="p-3.5 font-mono tabular-nums">0.65–0.69</td>
-                  <td className="p-3.5 font-mono tabular-nums">47–53</td>
-                  <td className="p-3.5 font-mono tabular-nums">3–5%</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-semibold">Desflurane</td>
-                  <td className="p-3.5 font-mono tabular-nums">168.0</td>
-                  <td className="p-3.5 font-mono tabular-nums">22.8–23.5</td>
-                  <td className="p-3.5 font-mono tabular-nums">88.5 kPa (669 mmHg)</td>
-                  <td className="p-3.5 font-mono tabular-nums">6.0–6.6</td>
-                  <td className="p-3.5 font-mono tabular-nums">0.42–0.45</td>
-                  <td className="p-3.5 font-mono tabular-nums">19–29</td>
-                  <td className="p-3.5 font-mono tabular-nums">0.02%</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-semibold">Nitrous Oxide</td>
-                  <td className="p-3.5 font-mono tabular-nums">44.0</td>
-                  <td className="p-3.5 font-mono tabular-nums">&minus;88.5</td>
-                  <td className="p-3.5 font-mono tabular-nums">5200 kPa (gas)</td>
-                  <td className="p-3.5 font-mono tabular-nums">104–105</td>
-                  <td className="p-3.5 font-mono tabular-nums">0.46–0.47</td>
-                  <td className="p-3.5 font-mono tabular-nums">1.4</td>
-                  <td className="p-3.5 font-mono tabular-nums">&lt;0.01%</td>
-                </tr>
-                <tr>
-                  <td className="p-3.5 font-semibold">Xenon</td>
-                  <td className="p-3.5 font-mono tabular-nums">131.3</td>
-                  <td className="p-3.5 font-mono tabular-nums">&minus;108.1</td>
-                  <td className="p-3.5 font-mono tabular-nums">5800 kPa (gas)</td>
-                  <td className="p-3.5 font-mono tabular-nums">63–71</td>
-                  <td className="p-3.5 font-mono tabular-nums">0.115–0.14</td>
-                  <td className="p-3.5 font-mono tabular-nums">1.9</td>
-                  <td className="p-3.5 font-mono tabular-nums">0% (inert)</td>
-                </tr>
-              </tbody>
-            </table>
+          <p>
+            The <strong>oil:gas partition coefficient (O:G)</strong> is the ratio of the concentration of an inhalational anaesthetic in oil (lipid) to its concentration in the gas phase when both phases are of equal volume and at equilibrium at standard temperature and pressure. It measures lipid solubility and primarily governs <strong>potency and tissue sequestration</strong>, rather than speed of induction.
+          </p>
+          <div className="space-y-2.5">
+            <h6 className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+              1. Pharmacodynamic Effect: Potency &amp; MAC
+            </h6>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>
+                <strong>Inverse Relationship with MAC:</strong> A high oil:gas partition coefficient indicates high lipid solubility, greater anaesthetic potency, and therefore a lower Minimum Alveolar Concentration (MAC).
+              </li>
+              <li>
+                <strong>Quantitative Approximation:</strong> Across many volatile agents, the product of O:G and MAC averages roughly 150, allowing MAC to be estimated as:
+                <div className="my-3 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 text-center">
+                  <MathTex tex="\text{Estimated MAC (\%)} \approx \frac{150}{\text{Oil:Gas Partition Coefficient}}" display />
+                </div>
+              </li>
+            </ul>
           </div>
         </div>
 
@@ -4184,10 +4115,107 @@ export function InhalationalAgentsContent() {
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* SECTION 14: MASTER EXAM PITFALLS */}
+      {/* SECTION 14: MASTER COMPARISON TABLE */}
+      <section id="inh-sec-master-table" className="scroll-mt-6 space-y-6">
+        <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
+          14. Master Comparison Table
+        </h4>
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Agent</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">MW</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">BP (&deg;C)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">SVP at 20&deg;C</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">MAC (%)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Blood:Gas (<MathTex tex="\lambda" />)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Oil:Gas (<MathTex tex="\lambda" />)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Metabolism</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[#D59F0F]/15">
+              <tr>
+                <td className="p-3.5 font-semibold">Halothane</td>
+                <td className="p-3.5 font-mono tabular-nums">197.4</td>
+                <td className="p-3.5 font-mono tabular-nums">50.2</td>
+                <td className="p-3.5 font-mono tabular-nums">32 kPa (244 mmHg)</td>
+                <td className="p-3.5 font-mono tabular-nums">0.75</td>
+                <td className="p-3.5 font-mono tabular-nums">2.40–2.54</td>
+                <td className="p-3.5 font-mono tabular-nums">224</td>
+                <td className="p-3.5 font-mono tabular-nums">~20%</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold">Isoflurane</td>
+                <td className="p-3.5 font-mono tabular-nums">184.5</td>
+                <td className="p-3.5 font-mono tabular-nums">48.5</td>
+                <td className="p-3.5 font-mono tabular-nums">32 kPa (240 mmHg)</td>
+                <td className="p-3.5 font-mono tabular-nums">1.15</td>
+                <td className="p-3.5 font-mono tabular-nums">1.40</td>
+                <td className="p-3.5 font-mono tabular-nums">97–98</td>
+                <td className="p-3.5 font-mono tabular-nums">0.2%</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold">Enflurane</td>
+                <td className="p-3.5 font-mono tabular-nums">184.5</td>
+                <td className="p-3.5 font-mono tabular-nums">56.5</td>
+                <td className="p-3.5 font-mono tabular-nums">23.3 kPa (175 mmHg)</td>
+                <td className="p-3.5 font-mono tabular-nums">1.68</td>
+                <td className="p-3.5 font-mono tabular-nums">1.90</td>
+                <td className="p-3.5 font-mono tabular-nums">98</td>
+                <td className="p-3.5 font-mono tabular-nums">2.0%</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold">Sevoflurane</td>
+                <td className="p-3.5 font-mono tabular-nums">200.1</td>
+                <td className="p-3.5 font-mono tabular-nums">58.5</td>
+                <td className="p-3.5 font-mono tabular-nums">22.7 kPa (170 mmHg)</td>
+                <td className="p-3.5 font-mono tabular-nums">1.80–2.0</td>
+                <td className="p-3.5 font-mono tabular-nums">0.65–0.69</td>
+                <td className="p-3.5 font-mono tabular-nums">47–53</td>
+                <td className="p-3.5 font-mono tabular-nums">3–5%</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold">Desflurane</td>
+                <td className="p-3.5 font-mono tabular-nums">168.0</td>
+                <td className="p-3.5 font-mono tabular-nums">22.8–23.5</td>
+                <td className="p-3.5 font-mono tabular-nums">88.5 kPa (669 mmHg)</td>
+                <td className="p-3.5 font-mono tabular-nums">6.0–6.6</td>
+                <td className="p-3.5 font-mono tabular-nums">0.42–0.45</td>
+                <td className="p-3.5 font-mono tabular-nums">19–29</td>
+                <td className="p-3.5 font-mono tabular-nums">0.02%</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold">Nitrous Oxide</td>
+                <td className="p-3.5 font-mono tabular-nums">44.0</td>
+                <td className="p-3.5 font-mono tabular-nums">&minus;88.5</td>
+                <td className="p-3.5 font-mono tabular-nums">5200 kPa (gas)</td>
+                <td className="p-3.5 font-mono tabular-nums">104–105</td>
+                <td className="p-3.5 font-mono tabular-nums">0.46–0.47</td>
+                <td className="p-3.5 font-mono tabular-nums">1.4</td>
+                <td className="p-3.5 font-mono tabular-nums">&lt;0.01%</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold">Xenon</td>
+                <td className="p-3.5 font-mono tabular-nums">131.3</td>
+                <td className="p-3.5 font-mono tabular-nums">&minus;108.1</td>
+                <td className="p-3.5 font-mono tabular-nums">5800 kPa (gas)</td>
+                <td className="p-3.5 font-mono tabular-nums">63–71</td>
+                <td className="p-3.5 font-mono tabular-nums">0.115–0.14</td>
+                <td className="p-3.5 font-mono tabular-nums">1.9</td>
+                <td className="p-3.5 font-mono tabular-nums">0% (inert)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
+
+      {/* SECTION 15: MASTER EXAM PITFALLS */}
       <section id="inh-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          14. Master Exam Pitfalls &amp; Tips Summary
+          15. Master Exam Pitfalls &amp; Tips Summary
         </h4>
 
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
