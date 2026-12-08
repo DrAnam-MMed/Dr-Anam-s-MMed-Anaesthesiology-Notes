@@ -61,8 +61,9 @@ export const PHARMACOLOGY_SECTION_TOC: Record<string, PharmacologySectionTocItem
     { id: 'inh-sec-9', title: '9. Elimination & Washout Kinetics' },
     { id: 'inh-sec-10', title: '10. Intended Organ Effects' },
     { id: 'inh-sec-11', title: '11. Side Effects & Toxicities' },
-    { id: 'inh-sec-12', title: '12. Drug Interactions' },
-    { id: 'inh-sec-pitfalls', title: '13. Master Exam Pitfalls & Tips' },
+    { id: 'inh-sec-mh', title: '12. Malignant Hyperthermia' },
+    { id: 'inh-sec-12', title: '13. Drug Interactions' },
+    { id: 'inh-sec-pitfalls', title: '14. Master Exam Pitfalls & Tips' },
     { id: 'inh-sec-pyq', title: 'Past Years Questions' },
   ],
   'pharm-muscle-relaxants': [

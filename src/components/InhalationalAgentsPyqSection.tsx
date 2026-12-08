@@ -1389,7 +1389,7 @@ export function InhalationalAgentsPyqSection() {
           <div className="p-5 sm:p-6 space-y-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
               <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-                High-Yield Cross-Topic Examination Touchpoints on Inhalation Agents
+                High-Yield Cross-Topic Examination
               </h5>
               <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
                 Oct 2013 · Apr 2015 · Oct 2015 · Apr 2018 · Apr 2022 · Oct 2025

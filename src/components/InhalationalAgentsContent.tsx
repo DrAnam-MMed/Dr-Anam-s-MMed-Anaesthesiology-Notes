@@ -51,7 +51,7 @@ export function InhalationalAgentsContent() {
 
         <div className="space-y-4">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            B. The Driving Force: Partial Pressure Gradients (<MathTex tex="\mathbf{P_A \rightleftharpoons P_a \rightleftharpoons P_{\text{brain}}}" />)
+            B. The Driving Force: Partial Pressure Gradients
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1324,6 +1324,17 @@ export function InhalationalAgentsContent() {
               <strong>Sevoflurane:</strong> A bulky, polyfluorinated methyl isopropyl ether (<MathTex tex="\text{C}_4\text{H}_3\text{F}_7\text{O}" />; MW 200) containing seven fluorine atoms. It possesses no asymmetric carbon atoms and is completely{' '}
               <strong>achiral</strong> (unlike isoflurane, desflurane, enflurane, and halothane, which exist as racemic mixtures of optical enantiomers).
             </li>
+            <li>
+              <strong>Difluoromethyl Group (<MathTex tex="-\text{CHF}_2" />), Carbon Monoxide &amp; Trifluoromethane:</strong>
+              <ul className="list-disc pl-5 mt-1.5 space-y-1">
+                <li>
+                  Agents containing a <strong>difluoromethyl (<MathTex tex="-\text{CHF}_2" />) group</strong>—most notably <strong>desflurane</strong>, as well as earlier halogenated ethers like <strong>isoflurane</strong> and <strong>enflurane</strong>—produce <strong>carbon monoxide (<MathTex tex="\text{CO}" />)</strong> in the presence of <strong>dry (desiccated) soda lime</strong>.
+                </li>
+                <li>
+                  <strong>Trifluoromethane (<MathTex tex="\text{CHF}_3" />):</strong> Produced alongside carbon monoxide during the degradation of isoflurane, enflurane, and desflurane, and can <strong>mimic enflurane</strong> (causing false-positive or misidentified agent readings on infrared anaesthetic gas analysers).
+                </li>
+              </ul>
+            </li>
           </ol>
         </div>
       </section>
@@ -1333,7 +1344,7 @@ export function InhalationalAgentsContent() {
       {/* SECTION 5 */}
       <section id="inh-sec-5" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          5. Mechanism of Action: The Quantum &amp; Molecular Paradigm
+          5. Mechanism of Action
         </h4>
 
         <div className="space-y-4">
@@ -1702,7 +1713,7 @@ export function InhalationalAgentsContent() {
       {/* SECTION 6 */}
       <section id="inh-sec-6" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          6. Factors Affecting Pharmacokinetics &amp; Speed of Onset (<MathTex tex="\mathbf{F_A/F_I}" /> Rise)
+          6. Factors Affecting Pharmacokinetics
         </h4>
         <p>
           The rate of rise of alveolar concentration (<MathTex tex="\mathbf{F_A}" />) relative to inspired concentration (<MathTex tex="\mathbf{F_I}" />) dictates the speed of induction. It reflects the mathematical equilibrium:
@@ -1712,21 +1723,288 @@ export function InhalationalAgentsContent() {
           <MathTex tex="\text{Rate of } F_A \text{ Rise} = \text{Delivery (Input to Alveoli)} - \text{Uptake (Loss from Alveoli into Blood)}" display />
         </div>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                   THE FA / FI WASH-IN PROFILE OVER TIME
-       FA / FI
-        1.0 ┌─────────────────────────────────────────────── N2O (0.47)
-            │                                  ─── - - - - - Desflurane (0.42)
-        0.8 │                         ────────
-            │               ─────────                        Sevoflurane (0.69)
-        0.6 │       ────────
-            │  ─────                                         Isoflurane (1.40)
-        0.4 │──
-            │                                                Halothane (2.50)
-        0.2 │
-            │
-          0 └───────────────────────────────────────────────► Time (min)
-            0        10        20        30        40`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 760 440"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="FA over FI wash-in curves over 40 minutes comparing nitrous oxide, desflurane, sevoflurane, isoflurane, and halothane"
+          >
+            <defs>
+              <marker
+                id="fa-fi-axis-arrow"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="7"
+                markerHeight="7"
+                orient="auto"
+              >
+                <path d="M 0 1.2 L 9 5 L 0 8.8 L 2.2 5 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            {/* Title */}
+            <text
+              x="350"
+              y="26"
+              textAnchor="middle"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+              letterSpacing="0.4"
+            >
+              THE FA / FI WASH-IN PROFILE OVER TIME
+            </text>
+
+            {/* Plot Area Backdrop */}
+            <rect x="96" y="65" width="460" height="300" fill="#F8FAFC" rx="4" />
+
+            {/* Reference Gridlines */}
+            <g stroke="#E0F2FE" strokeWidth="1">
+              <line x1="96" y1="125" x2="556" y2="125" />
+              <line x1="96" y1="185" x2="556" y2="185" />
+              <line x1="96" y1="245" x2="556" y2="245" />
+              <line x1="96" y1="305" x2="556" y2="305" />
+              <line x1="211" y1="65" x2="211" y2="365" />
+              <line x1="326" y1="65" x2="326" y2="365" />
+              <line x1="441" y1="65" x2="441" y2="365" />
+              <line x1="556" y1="65" x2="556" y2="365" />
+            </g>
+
+            {/* Asymptote FA/FI = 1.0 */}
+            <line
+              x1="96"
+              y1="65"
+              x2="556"
+              y2="65"
+              stroke="#93C5FD"
+              strokeWidth="1.5"
+              strokeDasharray="5 4"
+            />
+
+            {/* Axes */}
+            <line
+              x1="96"
+              y1="365"
+              x2="96"
+              y2="42"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#fa-fi-axis-arrow)"
+            />
+            <line
+              x1="96"
+              y1="365"
+              x2="585"
+              y2="365"
+              stroke="#1E3A8A"
+              strokeWidth="2.2"
+              markerEnd="url(#fa-fi-axis-arrow)"
+            />
+
+            {/* Y-Axis Ticks & Labels */}
+            <g stroke="#1E3A8A" strokeWidth="1.4">
+              <line x1="91" y1="65" x2="96" y2="65" />
+              <line x1="91" y1="125" x2="96" y2="125" />
+              <line x1="91" y1="185" x2="96" y2="185" />
+              <line x1="91" y1="245" x2="96" y2="245" />
+              <line x1="91" y1="305" x2="96" y2="305" />
+            </g>
+            <g fontSize="12.5" fontWeight="600" fill="#1E3A8A" textAnchor="end">
+              <text x="84" y="69">1.0</text>
+              <text x="84" y="129">0.8</text>
+              <text x="84" y="189">0.6</text>
+              <text x="84" y="249">0.4</text>
+              <text x="84" y="309">0.2</text>
+              <text x="84" y="369">0</text>
+            </g>
+
+            {/* X-Axis Ticks & Labels */}
+            <g stroke="#1E3A8A" strokeWidth="1.4">
+              <line x1="211" y1="365" x2="211" y2="371" />
+              <line x1="326" y1="365" x2="326" y2="371" />
+              <line x1="441" y1="365" x2="441" y2="371" />
+              <line x1="556" y1="365" x2="556" y2="371" />
+            </g>
+            <g fontSize="12.5" fontWeight="600" fill="#1E3A8A" textAnchor="middle">
+              <text x="96" y="388">0</text>
+              <text x="211" y="388">10</text>
+              <text x="326" y="388">20</text>
+              <text x="441" y="388">30</text>
+              <text x="556" y="388">40</text>
+            </g>
+
+            {/* Axis Titles */}
+            <text
+              x="32"
+              y="215"
+              textAnchor="middle"
+              fontSize="14.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+              transform="rotate(-90 32 215)"
+            >
+              FA / FI
+            </text>
+            <text
+              x="326"
+              y="420"
+              textAnchor="middle"
+              fontSize="14.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              Time (min)
+            </text>
+
+            {/* Wash-In Curves */}
+            {/* 1. N2O (0.47) */}
+            <path
+              d="M 96 365 C 110 210, 128 138, 175 112 C 245 84, 385 75, 556 71"
+              fill="none"
+              stroke="#1E3A8A"
+              strokeWidth="2.8"
+              strokeLinecap="round"
+            />
+            <circle cx="556" cy="71" r="4" fill="#1E3A8A" />
+            <text
+              x="570"
+              y="75"
+              textAnchor="start"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              N&#8322;O (0.47)
+            </text>
+
+            {/* 2. Desflurane (0.42) */}
+            <path
+              d="M 96 365 C 112 240, 134 166, 188 134 C 260 107, 395 99, 556 95"
+              fill="none"
+              stroke="#1D4ED8"
+              strokeWidth="2.5"
+              strokeDasharray="7 4"
+              strokeLinecap="round"
+            />
+            <circle cx="556" cy="95" r="4" fill="#1D4ED8" />
+            <text
+              x="570"
+              y="99"
+              textAnchor="start"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#1D4ED8"
+            >
+              Desflurane (0.42)
+            </text>
+
+            {/* 3. Sevoflurane (0.69) */}
+            <path
+              d="M 96 365 C 116 268, 142 204, 198 173 C 270 144, 400 129, 556 122"
+              fill="none"
+              stroke="#0284C7"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+            />
+            <circle cx="556" cy="122" r="4" fill="#0284C7" />
+            <text
+              x="570"
+              y="126"
+              textAnchor="start"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#0284C7"
+            >
+              Sevoflurane (0.69)
+            </text>
+
+            {/* 4. Isoflurane (1.40) */}
+            <path
+              d="M 96 365 C 120 302, 148 254, 211 228 C 295 198, 415 182, 556 173"
+              fill="none"
+              stroke="#3B82F6"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+            />
+            <circle cx="556" cy="173" r="4" fill="#3B82F6" />
+            <text
+              x="570"
+              y="177"
+              textAnchor="start"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#2563EB"
+            >
+              Isoflurane (1.40)
+            </text>
+
+            {/* 5. Halothane (2.50) */}
+            <path
+              d="M 96 365 C 124 324, 156 292, 220 271 C 308 245, 425 230, 556 221"
+              fill="none"
+              stroke="#60A5FA"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+            />
+            <circle cx="556" cy="221" r="4" fill="#60A5FA" />
+            <text
+              x="570"
+              y="225"
+              textAnchor="start"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#0369A1"
+            >
+              Halothane (2.50)
+            </text>
+
+            {/* Annotation Box Inside Lower-Right Plot Area */}
+            <rect
+              x="306"
+              y="282"
+              width="236"
+              height="64"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#93C5FD"
+              strokeWidth="1.4"
+            />
+            <text x="320" y="303" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+              Values in parentheses = &lambda; b:g
+            </text>
+            <text x="320" y="321" fontSize="11" fontWeight="500" fill="#1E40AF">
+              N&#8322;O rises fastest despite &lambda; 0.47 &gt; 0.42
+            </text>
+            <text x="320" y="336" fontSize="11" fontWeight="500" fill="#1E40AF">
+              via the Concentration Effect.
+            </text>
+          </svg>
+        </div>
+
+        <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
+          <p className="text-sm font-bold text-[#D59F0F]">
+            Mnemonic &mdash; Wash-In Order (Fastest to Slowest <MathTex tex="F_A/F_I" /> Rise): &ldquo;No Doctor Sleeps In Hospital&rdquo;
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <li>
+              <strong>N</strong>o &rarr; <strong>N&#8322;O</strong> (<MathTex tex="\lambda_{\text{b:g}} = 0.47" />)
+            </li>
+            <li>
+              <strong>D</strong>octor &rarr; <strong>Desflurane</strong> (<MathTex tex="\lambda_{\text{b:g}} = 0.42" />)
+            </li>
+            <li>
+              <strong>S</strong>leeps &rarr; <strong>Sevoflurane</strong> (<MathTex tex="\lambda_{\text{b:g}} = 0.69" />)
+            </li>
+            <li>
+              <strong>I</strong>n &rarr; <strong>Isoflurane</strong> (<MathTex tex="\lambda_{\text{b:g}} = 1.40" />)
+            </li>
+            <li>
+              <strong>H</strong>ospital &rarr; <strong>Halothane</strong> (<MathTex tex="\lambda_{\text{b:g}} = 2.50" />)
+            </li>
+          </ul>
         </div>
 
         <div className="space-y-4">
@@ -1834,8 +2112,215 @@ export function InhalationalAgentsContent() {
             <li>
               <strong>The Second Gas Effect:</strong> When a low-concentration volatile agent (e.g., 2% sevoflurane) is co-administered with a high concentration of a rapidly absorbed gas (e.g., 70% <MathTex tex="\text{N}_2\text{O}" />), the rapid uptake of <MathTex tex="\text{N}_2\text{O}" /> concentrates the volatile agent in the alveolus and augments total inspired gas inflow,{' '}
               <strong>accelerating the onset of the volatile agent</strong>.
+
+              <figure className="mt-4 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+                <svg
+                  viewBox="0 0 680 430"
+                  className="w-full max-w-2xl h-auto block font-sans not-italic"
+                  style={{ fontStyle: 'normal' }}
+                  role="img"
+                  aria-label="Epstein et al. graph showing higher FA over FI rise for 70 percent versus 10 percent nitrous oxide (concentration effect) and accelerated FA over FI rise for 0.5 percent halothane with 70 percent nitrous oxide versus 10 percent nitrous oxide (second gas effect)"
+                >
+                  {/* Title */}
+                  <text
+                    x="340"
+                    y="24"
+                    textAnchor="middle"
+                    fontSize="13.5"
+                    fontWeight="700"
+                    fill="#1E3A8A"
+                    letterSpacing="0.4"
+                  >
+                    CONCENTRATION EFFECT &amp; SECOND GAS EFFECT (FA / FI OVER TIME)
+                  </text>
+
+                  {/* Plot Backdrop */}
+                  <rect x="110" y="50" width="380" height="310" fill="#F8FAFC" rx="4" />
+
+                  {/* Subtle Blue Reference Grid */}
+                  <g stroke="#E0F2FE" strokeWidth="1">
+                    <line x1="110" y1="50" x2="490" y2="50" />
+                    <line x1="110" y1="112" x2="490" y2="112" />
+                    <line x1="110" y1="174" x2="490" y2="174" />
+                    <line x1="110" y1="236" x2="490" y2="236" />
+                    <line x1="110" y1="298" x2="490" y2="298" />
+                    <line x1="180" y1="50" x2="180" y2="360" />
+                    <line x1="250" y1="50" x2="250" y2="360" />
+                    <line x1="320" y1="50" x2="320" y2="360" />
+                    <line x1="390" y1="50" x2="390" y2="360" />
+                    <line x1="460" y1="50" x2="460" y2="360" />
+                  </g>
+
+                  {/* Axes */}
+                  <line x1="110" y1="48" x2="110" y2="360" stroke="#1E3A8A" strokeWidth="2.2" />
+                  <line x1="110" y1="360" x2="496" y2="360" stroke="#1E3A8A" strokeWidth="2.2" />
+
+                  {/* Y-Axis Ticks & Labels */}
+                  <g stroke="#1E3A8A" strokeWidth="1.5">
+                    <line x1="110" y1="50" x2="116" y2="50" />
+                    <line x1="110" y1="112" x2="116" y2="112" />
+                    <line x1="110" y1="174" x2="116" y2="174" />
+                    <line x1="110" y1="236" x2="116" y2="236" />
+                    <line x1="110" y1="298" x2="116" y2="298" />
+                  </g>
+                  <g fontSize="13.5" fontWeight="600" fill="#1E3A8A" textAnchor="end">
+                    <text x="98" y="55">1.0</text>
+                    <text x="98" y="117">0.8</text>
+                    <text x="98" y="179">0.6</text>
+                    <text x="98" y="241">0.4</text>
+                    <text x="98" y="303">0.2</text>
+                  </g>
+
+                  {/* X-Axis Ticks & Labels */}
+                  <g stroke="#1E3A8A" strokeWidth="1.5">
+                    <line x1="180" y1="354" x2="180" y2="360" />
+                    <line x1="250" y1="354" x2="250" y2="360" />
+                    <line x1="320" y1="354" x2="320" y2="360" />
+                    <line x1="390" y1="354" x2="390" y2="360" />
+                    <line x1="460" y1="354" x2="460" y2="360" />
+                  </g>
+                  <g fontSize="13.5" fontWeight="600" fill="#1E3A8A" textAnchor="middle">
+                    <text x="180" y="382">1</text>
+                    <text x="250" y="382">2</text>
+                    <text x="320" y="382">3</text>
+                    <text x="390" y="382">4</text>
+                    <text x="460" y="382">5</text>
+                  </g>
+
+                  {/* Axis Titles */}
+                  <text
+                    x="38"
+                    y="205"
+                    textAnchor="middle"
+                    fontSize="15"
+                    fontWeight="700"
+                    fill="#1E3A8A"
+                    transform="rotate(-90 38 205)"
+                  >
+                    FA / FI
+                  </text>
+                  <text
+                    x="303"
+                    y="412"
+                    textAnchor="middle"
+                    fontSize="15"
+                    fontWeight="700"
+                    fill="#1E3A8A"
+                  >
+                    Minutes
+                  </text>
+
+                  {/* Curve 1: 70% N2O */}
+                  <path
+                    d="M 180 93.4 C 202 82, 227 74.5, 250 70.2 C 273 65.9, 297 64.2, 320 63.0 C 343 61.8, 367 60.5, 390 59.9 C 413 59.3, 437 58.3, 460 57.8"
+                    fill="none"
+                    stroke="#1E3A8A"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                  />
+                  <g fill="#1E3A8A">
+                    <circle cx="180" cy="93.4" r="3.8" />
+                    <circle cx="250" cy="70.2" r="3.8" />
+                    <circle cx="320" cy="63.0" r="3.8" />
+                    <circle cx="390" cy="59.9" r="3.8" />
+                    <circle cx="460" cy="57.8" r="3.8" />
+                  </g>
+                  <text x="476" y="59" fontSize="13.5" fontWeight="700" fill="#1E3A8A">
+                    70% N&#8322;O
+                  </text>
+
+                  {/* Curve 2: 10% N2O */}
+                  <path
+                    d="M 180 124.4 C 202 110, 227 99, 250 93.4 C 273 87.8, 297 83.6, 320 81.0 C 343 78.4, 367 76.2, 390 74.8 C 413 73.4, 437 72.8, 460 72.3"
+                    fill="none"
+                    stroke="#0284C7"
+                    strokeWidth="2.4"
+                    strokeLinecap="round"
+                  />
+                  <g fill="#0284C7">
+                    <circle cx="180" cy="124.4" r="3.8" />
+                    <circle cx="250" cy="93.4" r="3.8" />
+                    <circle cx="320" cy="81.0" r="3.8" />
+                    <circle cx="390" cy="74.8" r="3.8" />
+                    <circle cx="460" cy="72.3" r="3.8" />
+                  </g>
+                  <text x="476" y="81" fontSize="13.5" fontWeight="700" fill="#0284C7">
+                    10% N&#8322;O
+                  </text>
+
+                  {/* Curve 3: 0.5% Halothane (70% N2O) */}
+                  <path
+                    d="M 145 265.4 C 156 258, 168 250, 180 245.3 C 203 236, 227 232.5, 250 229.8 C 273 227, 297 223, 320 220.5 C 343 218, 367 216, 390 214.3 C 413 212.5, 437 210.5, 460 208.7"
+                    fill="none"
+                    stroke="#1D4ED8"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                  />
+                  <g fill="#1D4ED8">
+                    <circle cx="145" cy="265.4" r="3.8" />
+                    <circle cx="180" cy="245.3" r="3.8" />
+                    <circle cx="250" cy="229.8" r="3.8" />
+                    <circle cx="320" cy="220.5" r="3.8" />
+                    <circle cx="390" cy="214.3" r="3.8" />
+                    <circle cx="460" cy="208.7" r="3.8" />
+                  </g>
+                  <text x="476" y="196" fontSize="13" fontWeight="700" fill="#1D4ED8">
+                    0.5% Halothane
+                  </text>
+                  <text x="476" y="212" fontSize="12.5" fontWeight="600" fill="#1D4ED8">
+                    (70% N&#8322;O)
+                  </text>
+
+                  {/* Curve 4: 0.5% Halothane (10% N2O) */}
+                  <path
+                    d="M 145 280.0 C 156 274, 168 268.5, 180 263.3 C 203 254, 227 248.5, 250 244.7 C 273 240.9, 297 235.8, 320 232.3 C 343 228.8, 367 226, 390 223.6 C 413 221.2, 437 219.2, 460 217.4"
+                    fill="none"
+                    stroke="#60A5FA"
+                    strokeWidth="2.4"
+                    strokeLinecap="round"
+                  />
+                  <g fill="#3B82F6">
+                    <circle cx="145" cy="280.0" r="3.8" />
+                    <circle cx="180" cy="263.3" r="3.8" />
+                    <circle cx="250" cy="244.7" r="3.8" />
+                    <circle cx="320" cy="232.3" r="3.8" />
+                    <circle cx="390" cy="223.6" r="3.8" />
+                    <circle cx="460" cy="217.4" r="3.8" />
+                  </g>
+                  <text x="476" y="242" fontSize="13" fontWeight="700" fill="#2563EB">
+                    0.5% Halothane
+                  </text>
+                  <text x="476" y="258" fontSize="12.5" fontWeight="600" fill="#2563EB">
+                    (10% N&#8322;O)
+                  </text>
+                </svg>
+
+                <figcaption className="mt-3 text-xs sm:text-sm text-[#1E3A8A] text-center max-w-2xl leading-relaxed not-italic">
+                  <strong>Concentration &amp; Second Gas Effects:</strong> Administering 70% N&#8322;O accelerates its own alveolar rise compared with 10% N&#8322;O (concentration effect) and simultaneously speeds the rise of co-administered 0.5% halothane toward inspired concentration (second gas effect; adapted from Epstein et al., 1964).
+                </figcaption>
+              </figure>
             </li>
           </ul>
+
+          <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
+            <p className="text-sm font-bold text-[#D59F0F]">
+              Clinical Tip &mdash; The Single Breath Induction Technique
+            </p>
+            <p className="text-sm">
+              The single breath induction is a specialized technique that exploits the pharmacokinetic principle of the <strong>&ldquo;overpressure&rdquo; effect</strong> (alongside low blood solubility and the second gas effect):
+            </p>
+            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+              <li>
+                <strong>The Technique:</strong> The breathing circuit is pre-filled with a highly concentrated, non-pungent volatile agent (e.g., <strong>7% to 8% sevoflurane</strong>), often combined with <strong>66% nitrous oxide (<MathTex tex="\text{N}_2\text{O}" />)</strong>. The patient is instructed to exhale maximally to residual volume, then take a single vital capacity breath from the circuit and hold it.
+              </li>
+              <li>
+                <strong>The Mechanism:</strong> A massive concentration gradient is immediately established between the alveoli and the pulmonary capillary blood. Because sevoflurane and nitrous oxide have extremely low blood:gas partition coefficients (<MathTex tex="0.69" /> and <MathTex tex="0.46" />, respectively), the alveolar partial pressure rapidly equilibrates with the brain.
+              </li>
+              <li>
+                <strong>The Result:</strong> This technique yields a loss of the eyelash reflex within seconds, providing an onset speed that closely rivals that of intravenous induction.
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -1844,7 +2329,7 @@ export function InhalationalAgentsContent() {
       {/* SECTION 7 */}
       <section id="inh-sec-7" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          7. Minimum Alveolar Concentration (MAC) &amp; Clinical Dosing
+          7. Minimum Alveolar Concentration (MAC)
         </h4>
 
         <div className="space-y-4">
@@ -1875,17 +2360,284 @@ export function InhalationalAgentsContent() {
             </li>
           </ul>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     LOG CONCENTRATION-RESPONSE RELATIONSHIP
-     % Immobile
-     100 ┌─────────────────────────────────────────────── ED95 (1.3 MAC)
-         │                                       /
-      50 │───────────────────────●──────────────/         ED50 (1.0 MAC)
-         │                     / │
-         │                    /  │                        MAC-awake (0.3–0.5 MAC)
-         │        ●──────────/   │
-       0 └────────┼──────────────┼──────────────────────► Alveolar Conc. (vol% / kPa)
-               MAC-awake        1.0 MAC`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 700 440"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Steep quantal log concentration-response sigmoid curve for inhalational anaesthetics showing MAC-awake at 0.3 to 0.5 MAC, ED50 at 1.0 MAC (50 percent immobile), and ED95 at 1.2 to 1.3 MAC (95 percent immobile)"
+            >
+              <defs>
+                <marker
+                  id="mac-dose-axis-arrow"
+                  viewBox="0 0 10 10"
+                  refX="8"
+                  refY="5"
+                  markerWidth="7"
+                  markerHeight="7"
+                  orient="auto"
+                >
+                  <path d="M 0 1.2 L 9 5 L 0 8.8 L 2.2 5 Z" fill="#1E3A8A" />
+                </marker>
+              </defs>
+
+              {/* Title */}
+              <text
+                x="355"
+                y="26"
+                textAnchor="middle"
+                fontSize="13.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+                letterSpacing="0.4"
+              >
+                LOG CONCENTRATION&ndash;RESPONSE RELATIONSHIP (INHALATIONAL AGENTS)
+              </text>
+
+              {/* Plot Area Backdrop */}
+              <rect x="104" y="50" width="470" height="305" fill="#F8FAFC" rx="4" />
+
+              {/* Subtle Blue Horizontal Gridlines */}
+              <g stroke="#E0F2FE" strokeWidth="1">
+                <line x1="104" y1="50" x2="574" y2="50" />
+                <line x1="104" y1="126.25" x2="574" y2="126.25" />
+                <line x1="104" y1="202.5" x2="574" y2="202.5" />
+                <line x1="104" y1="278.75" x2="574" y2="278.75" />
+              </g>
+
+              {/* Axes */}
+              <line
+                x1="104"
+                y1="355"
+                x2="104"
+                y2="36"
+                stroke="#1E3A8A"
+                strokeWidth="2.2"
+                markerEnd="url(#mac-dose-axis-arrow)"
+              />
+              <line
+                x1="104"
+                y1="355"
+                x2="594"
+                y2="355"
+                stroke="#1E3A8A"
+                strokeWidth="2.2"
+                markerEnd="url(#mac-dose-axis-arrow)"
+              />
+
+              {/* Y-Axis Ticks & Labels */}
+              <g stroke="#1E3A8A" strokeWidth="1.4">
+                <line x1="98" y1="50" x2="104" y2="50" />
+                <line x1="98" y1="65.25" x2="104" y2="65.25" />
+                <line x1="98" y1="202.5" x2="104" y2="202.5" />
+                <line x1="98" y1="355" x2="104" y2="355" />
+              </g>
+              <g fontSize="12.5" fontWeight="600" fill="#1E3A8A" textAnchor="end">
+                <text x="92" y="52">100%</text>
+                <text x="92" y="71" fontSize="11.5" fill="#0284C7">95%</text>
+                <text x="92" y="207">50%</text>
+                <text x="92" y="359">0%</text>
+              </g>
+
+              {/* Y-Axis Title */}
+              <text
+                x="32"
+                y="202"
+                textAnchor="middle"
+                fontSize="14.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+                transform="rotate(-90 32 202)"
+              >
+                % Immobile
+              </text>
+
+              {/* X-Axis Title */}
+              <text
+                x="339"
+                y="424"
+                textAnchor="middle"
+                fontSize="14.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+              >
+                Alveolar Concentration (Log Scale · vol% / kPa / MAC)
+              </text>
+
+              {/* Reference Drop Lines */}
+              {/* ED95 (1.3 MAC, 95%) */}
+              <line
+                x1="104"
+                y1="65.25"
+                x2="420"
+                y2="65.25"
+                stroke="#0284C7"
+                strokeWidth="1.6"
+                strokeDasharray="5 4"
+              />
+              <line
+                x1="420"
+                y1="65.25"
+                x2="420"
+                y2="355"
+                stroke="#0284C7"
+                strokeWidth="1.6"
+                strokeDasharray="5 4"
+              />
+
+              {/* ED50 (1.0 MAC, 50%) */}
+              <line
+                x1="104"
+                y1="202.5"
+                x2="345"
+                y2="202.5"
+                stroke="#1D4ED8"
+                strokeWidth="1.6"
+                strokeDasharray="5 4"
+              />
+              <line
+                x1="345"
+                y1="202.5"
+                x2="345"
+                y2="355"
+                stroke="#1D4ED8"
+                strokeWidth="1.6"
+                strokeDasharray="5 4"
+              />
+
+              {/* MAC-awake (0.3-0.5 MAC) */}
+              <line
+                x1="205"
+                y1="328"
+                x2="205"
+                y2="355"
+                stroke="#3B82F6"
+                strokeWidth="1.6"
+                strokeDasharray="4 4"
+              />
+
+              {/* Steep Sigmoidal Dose-Response Curve */}
+              <path
+                d="M 125 352 C 155 351, 182 343, 205 328 C 237 307, 308 267, 345 202.5 C 375 150, 392 88, 420 65.25 C 448 54, 492 51, 550 50.5"
+                fill="none"
+                stroke="#1E3A8A"
+                strokeWidth="3"
+                strokeLinecap="round"
+              />
+
+              {/* Landmark Points */}
+              {/* MAC-awake */}
+              <circle
+                cx="205"
+                cy="328"
+                r="6"
+                fill="#DBEAFE"
+                stroke="#2563EB"
+                strokeWidth="2.2"
+              />
+              <rect
+                x="118"
+                y="266"
+                width="138"
+                height="44"
+                rx="7"
+                fill="#EFF6FF"
+                stroke="#93C5FD"
+                strokeWidth="1.3"
+              />
+              <text x="187" y="284" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E40AF">
+                MAC-awake
+              </text>
+              <text x="187" y="301" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#2563EB">
+                (0.3&ndash;0.5 MAC)
+              </text>
+
+              {/* ED50 */}
+              <circle
+                cx="345"
+                cy="202.5"
+                r="6.5"
+                fill="#93C5FD"
+                stroke="#1D4ED8"
+                strokeWidth="2.4"
+              />
+              <rect
+                x="194"
+                y="162"
+                width="124"
+                height="34"
+                rx="7"
+                fill="#EFF6FF"
+                stroke="#60A5FA"
+                strokeWidth="1.3"
+              />
+              <text x="256" y="183" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+                ED&#8325;&#8320; (1.0 MAC)
+              </text>
+
+              {/* ED95 */}
+              <circle
+                cx="420"
+                cy="65.25"
+                r="6.5"
+                fill="#BAE6FD"
+                stroke="#0284C7"
+                strokeWidth="2.4"
+              />
+              <rect
+                x="434"
+                y="74"
+                width="134"
+                height="44"
+                rx="7"
+                fill="#E0F2FE"
+                stroke="#38BDF8"
+                strokeWidth="1.3"
+              />
+              <text x="501" y="93" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#0369A1">
+                ED&#8329;&#8325;
+              </text>
+              <text x="501" y="109" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0284C7">
+                (1.2&ndash;1.3 MAC)
+              </text>
+
+              {/* X-Axis Landmark Ticks */}
+              <g fontSize="12" fontWeight="700" textAnchor="middle">
+                <text x="205" y="376" fill="#2563EB">MAC-awake</text>
+                <text x="205" y="392" fontSize="11" fontWeight="600" fill="#3B82F6">(0.3&ndash;0.5)</text>
+
+                <text x="345" y="376" fill="#1D4ED8">1.0 MAC</text>
+                <text x="345" y="392" fontSize="11" fontWeight="600" fill="#1E40AF">(ED&#8325;&#8320;)</text>
+
+                <text x="420" y="376" fill="#0284C7">1.3 MAC</text>
+                <text x="420" y="392" fontSize="11" fontWeight="600" fill="#0369A1">(ED&#8329;&#8325;)</text>
+              </g>
+
+              {/* Key Teaching Callout */}
+              <rect
+                x="438"
+                y="230"
+                width="242"
+                height="86"
+                rx="9"
+                fill="#EFF6FF"
+                stroke="#93C5FD"
+                strokeWidth="1.5"
+              />
+              <text x="454" y="254" fontSize="12" fontWeight="700" fill="#1E3A8A">
+                Exceptionally Steep Slope
+              </text>
+              <text x="454" y="274" fontSize="11.5" fontWeight="500" fill="#1E40AF">
+                Only a small increment (+0.2 to +0.3 MAC)
+              </text>
+              <text x="454" y="291" fontSize="11.5" fontWeight="500" fill="#1E40AF">
+                raises immobility from 50% (ED&#8325;&#8320;)
+              </text>
+              <text x="454" y="308" fontSize="11.5" fontWeight="500" fill="#1E40AF">
+                to 95% (ED&#8329;&#8325;).
+              </text>
+            </svg>
           </div>
         </div>
 
@@ -1895,17 +2647,255 @@ export function InhalationalAgentsContent() {
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
-              <strong><MathTex tex="\mathbf{\text{MAC}_{\text{awake}}}" />:</strong> The alveolar concentration at which 50% of patients open their eyes or respond appropriately to verbal commands during emergence. For most volatile agents,{' '}
-              <MathTex tex="\text{MAC}_{\text{awake}} \approx \mathbf{0.3\text{ to }0.5\text{ MAC}}" />. (For <MathTex tex="\text{N}_2\text{O}" />, it is higher: <MathTex tex="\sim 0.65\text{ MAC}" />).
+              <strong><MathTex tex="\mathbf{\text{MAC}_{\text{amnesia}}}" />:</strong> The alveolar concentration required to cause loss of memory formation and prevent explicit recall (<MathTex tex="\approx \mathbf{0.06\text{ to }0.3\text{ MAC}}" />).
             </li>
             <li>
-              <strong><MathTex tex="\mathbf{\text{MAC}_{\text{BAR}}}" /> (Blockade of Autonomic Response):</strong> The alveolar concentration required to prevent adrenergic and cardiovascular responses (hypertension, tachycardia) to surgical incision in 50% of patients. Typically{' '}
-              <MathTex tex="\mathbf{1.5\text{ to }2.0\text{ MAC}}" /> (attenuated significantly by co-administered opioids).
+              <strong><MathTex tex="\mathbf{\text{MAC}_{\text{awake}}}" />:</strong> The alveolar concentration at which 50% of patients regain consciousness (open their eyes or respond appropriately to verbal commands) during emergence (<MathTex tex="\approx \mathbf{0.3\text{ to }0.6\text{ MAC}}" />, typically <MathTex tex="0.3\text{–}0.5\text{ MAC}" />; higher for <MathTex tex="\text{N}_2\text{O}" /> at <MathTex tex="\sim 0.65\text{ MAC}" />).
             </li>
             <li>
-              <strong><MathTex tex="\mathbf{\text{MAC}_{\text{intubation}}}" />:</strong> Alveolar concentration suppressing movement and laryngeal spasm during endotracheal intubation (<MathTex tex="\approx \mathbf{1.3\text{ to }1.5\text{ MAC}}" /> without neuromuscular blockade).
+              <strong><MathTex tex="\mathbf{\text{MAC}_{\text{unawake}}}" />:</strong> The alveolar concentration causing loss of verbal communication during induction; considered higher than <MathTex tex="\text{MAC}_{\text{awake}}" /> (<MathTex tex="\approx \mathbf{0.5\text{ MAC}}" />).
+            </li>
+            <li>
+              <strong><MathTex tex="\mathbf{\text{MAC}_{\text{painful stimuli}}}" /> (Standard MAC):</strong> The reference alveolar concentration preventing purposeful movement in response to a standard painful stimulus such as surgical skin incision (<MathTex tex="\mathbf{1.0\text{ MAC}}" />).
+            </li>
+            <li>
+              <strong><MathTex tex="\mathbf{\text{MAC}_{\text{intubation}}}" />:</strong> The alveolar concentration suppressing purposeful movement, cough reflex, and laryngeal spasm during endotracheal intubation (<MathTex tex="\approx \mathbf{1.3\text{ to }1.5\text{ MAC}}" /> without neuromuscular blockade).
+            </li>
+            <li>
+              <strong><MathTex tex="\mathbf{\text{MAC}_{\text{BAR}}}" /> (Blockade of Autonomic Response):</strong> The alveolar concentration required to prevent catecholamine surge and adrenergic/cardiovascular responses (hypertension, tachycardia) to surgical incision in 50% of patients (<MathTex tex="\approx \mathbf{1.5\text{ to }2.0\text{ MAC}}" />; attenuated significantly by co-administered opioids).
             </li>
           </ul>
+
+          <figure className="mt-4 rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 780 430"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Probability of effect versus MAC fraction showing six parallel sigmoidal curves from left to right: MAC amnesia, MAC awake, MAC unawake, MAC at 1.0, MAC intubation, and MAC BAR at 2.0"
+            >
+              {/* Title */}
+              <text
+                x="410"
+                y="24"
+                textAnchor="middle"
+                fontSize="13.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+                letterSpacing="0.4"
+              >
+                PROBABILITY OF EFFECT ACROSS CLINICAL MAC FRACTIONS
+              </text>
+
+              {/* Plot Backdrop */}
+              <rect x="86" y="48" width="650" height="300" fill="#F8FAFC" rx="4" />
+
+              {/* Horizontal 50% Reference Line */}
+              <line
+                x1="86"
+                y1="198"
+                x2="736"
+                y2="198"
+                stroke="#64748B"
+                strokeWidth="1.5"
+                strokeDasharray="4 4"
+              />
+
+              {/* Vertical 50% Drop Lines for MAC (1.0) and MAC BAR (2.0) */}
+              <line
+                x1="346"
+                y1="198"
+                x2="346"
+                y2="348"
+                stroke="#1D4ED8"
+                strokeWidth="1.6"
+                strokeDasharray="4 4"
+              />
+              <line
+                x1="606"
+                y1="198"
+                x2="606"
+                y2="348"
+                stroke="#0369A1"
+                strokeWidth="1.6"
+                strokeDasharray="4 4"
+              />
+
+              {/* Axes */}
+              <line x1="86" y1="36" x2="86" y2="358" stroke="#1E3A8A" strokeWidth="2.2" />
+              <line x1="76" y1="348" x2="738" y2="348" stroke="#1E3A8A" strokeWidth="2.2" />
+
+              {/* Y-Axis Ticks & Labels */}
+              <g stroke="#1E3A8A" strokeWidth="1.5">
+                <line x1="76" y1="48" x2="96" y2="48" />
+                <line x1="76" y1="198" x2="86" y2="198" />
+              </g>
+              <g fontSize="13.5" fontWeight="600" fill="#1E3A8A" textAnchor="end">
+                <text x="68" y="53">100</text>
+                <text x="68" y="203">50</text>
+              </g>
+
+              {/* Y-Axis Title */}
+              <text
+                x="28"
+                y="198"
+                textAnchor="middle"
+                fontSize="14.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+                transform="rotate(-90 28 198)"
+              >
+                Probability of effect (%)
+              </text>
+
+              {/* X-Axis Ticks & Labels */}
+              <g stroke="#1E3A8A" strokeWidth="1.5">
+                <line x1="186" y1="348" x2="186" y2="355" />
+                <line x1="346" y1="348" x2="346" y2="355" />
+                <line x1="606" y1="348" x2="606" y2="355" />
+              </g>
+              <g fontSize="13.5" fontWeight="600" fill="#1E3A8A" textAnchor="middle">
+                <text x="186" y="374">0.5</text>
+                <text x="346" y="374">1.0</text>
+                <text x="606" y="374">2.0</text>
+              </g>
+
+              {/* X-Axis Title */}
+              <text
+                x="410"
+                y="406"
+                textAnchor="middle"
+                fontSize="14.5"
+                fontWeight="700"
+                fill="#1E3A8A"
+              >
+                MAC fraction
+              </text>
+
+              {/* Six Parallel Sigmoidal Curves */}
+              {/* 1. MAC amnesia (x50 = 152) */}
+              <path
+                d="M 86 346 C 110 340, 128 268, 152 198 C 176 128, 194 52, 242 49"
+                fill="none"
+                stroke="#1E3A8A"
+                strokeWidth="2.8"
+                strokeLinecap="round"
+              />
+              <text
+                x="146"
+                y="138"
+                textAnchor="middle"
+                fontSize="13"
+                fontWeight="700"
+                fill="#1E3A8A"
+                transform="rotate(-68 146 138)"
+              >
+                MAC amnesia
+              </text>
+
+              {/* 2. MAC awake (x50 = 198) */}
+              <path
+                d="M 108 347 C 156 344, 174 268, 198 198 C 222 128, 240 52, 288 49"
+                fill="none"
+                stroke="#2563EB"
+                strokeWidth="2.8"
+                strokeLinecap="round"
+              />
+              <text
+                x="234"
+                y="156"
+                textAnchor="middle"
+                fontSize="13"
+                fontWeight="700"
+                fill="#2563EB"
+                transform="rotate(-68 234 156)"
+              >
+                MAC awake
+              </text>
+
+              {/* 3. MAC unawake (x50 = 262) */}
+              <path
+                d="M 172 347 C 220 344, 238 268, 262 198 C 286 128, 304 52, 352 49"
+                fill="none"
+                stroke="#0284C7"
+                strokeWidth="2.8"
+                strokeLinecap="round"
+              />
+              <text
+                x="298"
+                y="150"
+                textAnchor="middle"
+                fontSize="13"
+                fontWeight="700"
+                fill="#0284C7"
+                transform="rotate(-68 298 150)"
+              >
+                MAC unawake
+              </text>
+
+              {/* 4. MAC (x50 = 346, centered on 1.0) */}
+              <path
+                d="M 256 347 C 304 344, 322 268, 346 198 C 370 128, 388 52, 436 49"
+                fill="none"
+                stroke="#1D4ED8"
+                strokeWidth="3.2"
+                strokeLinecap="round"
+              />
+              <circle cx="346" cy="198" r="4.5" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="2" />
+              <text
+                x="380"
+                y="154"
+                textAnchor="middle"
+                fontSize="13.5"
+                fontWeight="700"
+                fill="#1D4ED8"
+                transform="rotate(-68 380 154)"
+              >
+                MAC
+              </text>
+
+              {/* 5. MAC intubation (x50 = 460) */}
+              <path
+                d="M 370 347 C 418 344, 436 268, 460 198 C 484 128, 502 52, 550 49"
+                fill="none"
+                stroke="#0EA5E9"
+                strokeWidth="2.8"
+                strokeLinecap="round"
+              />
+              <text
+                x="452"
+                y="144"
+                textAnchor="middle"
+                fontSize="13"
+                fontWeight="700"
+                fill="#0284C7"
+                transform="rotate(-68 452 144)"
+              >
+                MAC intubation
+              </text>
+
+              {/* 6. MAC BAR (x50 = 606, centered on 2.0) */}
+              <path
+                d="M 516 347 C 564 344, 582 268, 606 198 C 630 128, 648 52, 696 49"
+                fill="none"
+                stroke="#0369A1"
+                strokeWidth="2.8"
+                strokeLinecap="round"
+              />
+              <circle cx="606" cy="198" r="4.5" fill="#E0F2FE" stroke="#0369A1" strokeWidth="2" />
+              <text
+                x="598"
+                y="144"
+                textAnchor="middle"
+                fontSize="13"
+                fontWeight="700"
+                fill="#0369A1"
+                transform="rotate(-68 598 144)"
+              >
+                MAC BAR
+              </text>
+            </svg>
+          </figure>
         </div>
 
         <div className="space-y-4">
@@ -2152,22 +3142,277 @@ export function InhalationalAgentsContent() {
           While the lung is the primary route of volatile elimination, hepatic microsomal biotransformation produces critical toxicological sequelae:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       HEPATIC CYTOCHROME P450 METABOLISM (CYP2E1)
-                                            │
-         ┌──────────────────────────────────┴──────────────────────────────────┐
-         ▼                                                                     ▼
-OXIDATIVE DEHALOGENATION                                          REDUCTIVE PATHWAY (HYPOXIA)
-(Halothane 20%, Isoflurane 0.2%, Desflurane 0.02%)                (Halothane under severe hepatic hypoxia)
-• Catalyzed by CYP2E1:                                            • Produces chlorofluorocarbons:
-  R–CF3  ──>  Trifluoroacetyl (TFA) Halide                        • Forms reactive free radical intermediates
-• TFA reacts covalently with hepatic microsomal                    that attack lipid membranes, driving
-  proteins:                                                        centrilobular necrosis.
-  TFA + Lysine  ──>  TFA-Protein Adduct (Neoantigen)
-• Susceptible individuals form anti-TFA antibodies:
-  Re-exposure triggers massive immune-mediated
-  Type II T-cell necroinflammatory destruction
-  = Fulminant Halothane Hepatitis (50–75% mortality)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-5 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 880 452"
+            className="w-full max-w-4xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Hepatic cytochrome P450 CYP2E1 metabolism flowchart comparing oxidative dehalogenation leading to TFA-protein neoantigen and fulminant halothane hepatitis versus reductive hypoxic pathway leading to free radicals and centrilobular necrosis"
+          >
+            <defs>
+              <marker
+                id="cyp2e1-arrow-left"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="6.5"
+                markerHeight="6.5"
+                orient="auto"
+              >
+                <path d="M 0 1 L 9 5 L 0 9 L 2.2 5 Z" fill="#1D4ED8" />
+              </marker>
+              <marker
+                id="cyp2e1-arrow-right"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="6.5"
+                markerHeight="6.5"
+                orient="auto"
+              >
+                <path d="M 0 1 L 9 5 L 0 9 L 2.2 5 Z" fill="#0284C7" />
+              </marker>
+            </defs>
+
+            {/* Root Header */}
+            <rect
+              x="190"
+              y="12"
+              width="500"
+              height="44"
+              rx="9"
+              fill="#EFF6FF"
+              stroke="#1E3A8A"
+              strokeWidth="2"
+            />
+            <text
+              x="440"
+              y="39"
+              textAnchor="middle"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+              letterSpacing="0.4"
+            >
+              HEPATIC CYTOCHROME P450 METABOLISM (CYP2E1)
+            </text>
+
+            {/* Trunk & Branch Connectors */}
+            <line x1="440" y1="56" x2="440" y2="78" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="221" y1="78" x2="659" y2="78" stroke="#1E3A8A" strokeWidth="2" />
+            <line
+              x1="221"
+              y1="78"
+              x2="221"
+              y2="102"
+              stroke="#1D4ED8"
+              strokeWidth="2"
+              markerEnd="url(#cyp2e1-arrow-left)"
+            />
+            <line
+              x1="659"
+              y1="78"
+              x2="659"
+              y2="102"
+              stroke="#0284C7"
+              strokeWidth="2"
+              markerEnd="url(#cyp2e1-arrow-right)"
+            />
+
+            {/* LEFT COLUMN: OXIDATIVE DEHALOGENATION */}
+            <rect
+              x="16"
+              y="108"
+              width="410"
+              height="50"
+              rx="8"
+              fill="#DBEAFE"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="221" y="130" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">
+              OXIDATIVE DEHALOGENATION
+            </text>
+            <text x="221" y="148" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">
+              (Halothane 20%, Isoflurane 0.2%, Desflurane 0.02%)
+            </text>
+
+            {/* Left Step 1 */}
+            <rect
+              x="28"
+              y="174"
+              width="386"
+              height="56"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#60A5FA"
+              strokeWidth="1.4"
+            />
+            <text x="221" y="197" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              Catalyzed by CYP2E1
+            </text>
+            <text x="221" y="216" textAnchor="middle" fontSize="12" fontWeight="600" fill="#1D4ED8">
+              R&ndash;CF&#8323; &rarr; Trifluoroacetyl (TFA) Halide
+            </text>
+
+            <line
+              x1="221"
+              y1="230"
+              x2="221"
+              y2="248"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+              markerEnd="url(#cyp2e1-arrow-left)"
+            />
+
+            {/* Left Step 2 */}
+            <rect
+              x="28"
+              y="254"
+              width="386"
+              height="60"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#60A5FA"
+              strokeWidth="1.4"
+            />
+            <text x="221" y="278" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              TFA Reacts Covalently with Hepatic Microsomal Proteins
+            </text>
+            <text x="221" y="298" textAnchor="middle" fontSize="12" fontWeight="600" fill="#1D4ED8">
+              TFA + Lysine &rarr; TFA&ndash;Protein Adduct (Neoantigen)
+            </text>
+
+            <line
+              x1="221"
+              y1="314"
+              x2="221"
+              y2="332"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+              markerEnd="url(#cyp2e1-arrow-left)"
+            />
+
+            {/* Left Step 3 (Outcome) */}
+            <rect
+              x="28"
+              y="338"
+              width="386"
+              height="98"
+              rx="8"
+              fill="#EFF6FF"
+              stroke="#1D4ED8"
+              strokeWidth="1.8"
+            />
+            <text x="221" y="361" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              Susceptible Individuals Form Anti-TFA Antibodies
+            </text>
+            <text x="221" y="381" textAnchor="middle" fontSize="11.5" fontWeight="500" fill="#1E40AF">
+              Re-exposure triggers massive immune-mediated
+            </text>
+            <text x="221" y="398" textAnchor="middle" fontSize="11.5" fontWeight="500" fill="#1E40AF">
+              Type II T-cell necroinflammatory destruction
+            </text>
+            <text x="221" y="420" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1D4ED8">
+              = Fulminant Halothane Hepatitis (50&ndash;75% mortality)
+            </text>
+
+            {/* RIGHT COLUMN: REDUCTIVE PATHWAY (HYPOXIA) */}
+            <rect
+              x="454"
+              y="108"
+              width="410"
+              height="50"
+              rx="8"
+              fill="#E0F2FE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text x="659" y="130" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">
+              REDUCTIVE PATHWAY (HYPOXIA)
+            </text>
+            <text x="659" y="148" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#0369A1">
+              (Halothane under severe hepatic hypoxia)
+            </text>
+
+            {/* Right Step 1 */}
+            <rect
+              x="466"
+              y="174"
+              width="386"
+              height="56"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#38BDF8"
+              strokeWidth="1.4"
+            />
+            <text x="659" y="197" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              Anaerobic Reductive Metabolism
+            </text>
+            <text x="659" y="216" textAnchor="middle" fontSize="12" fontWeight="600" fill="#0369A1">
+              Produces chlorofluorocarbon metabolites
+            </text>
+
+            <line
+              x1="659"
+              y1="230"
+              x2="659"
+              y2="248"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+              markerEnd="url(#cyp2e1-arrow-right)"
+            />
+
+            {/* Right Step 2 */}
+            <rect
+              x="466"
+              y="254"
+              width="386"
+              height="60"
+              rx="8"
+              fill="#F8FAFC"
+              stroke="#38BDF8"
+              strokeWidth="1.4"
+            />
+            <text x="659" y="278" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              Reactive Free Radical Intermediates
+            </text>
+            <text x="659" y="298" textAnchor="middle" fontSize="12" fontWeight="600" fill="#0369A1">
+              Directly attack hepatocyte lipid membranes
+            </text>
+
+            <line
+              x1="659"
+              y1="314"
+              x2="659"
+              y2="332"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+              markerEnd="url(#cyp2e1-arrow-right)"
+            />
+
+            {/* Right Step 3 (Outcome) */}
+            <rect
+              x="466"
+              y="338"
+              width="386"
+              height="98"
+              rx="8"
+              fill="#E0F2FE"
+              stroke="#0284C7"
+              strokeWidth="1.8"
+            />
+            <text x="659" y="365" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+              Direct Lipid Peroxidation &amp; Tissue Damage
+            </text>
+            <text x="659" y="388" textAnchor="middle" fontSize="11.5" fontWeight="500" fill="#0369A1">
+              Non-immune hypoxic hepatotoxicity driving
+            </text>
+            <text x="659" y="414" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#0284C7">
+              = Centrilobular Hepatocellular Necrosis
+            </text>
+          </svg>
         </div>
 
         <div className="space-y-4">
@@ -2243,18 +3488,264 @@ OXIDATIVE DEHALOGENATION                                          REDUCTIVE PATH
         </h4>
         <p>Recovery from inhalational anaesthesia is governed by alveolar wash-out dynamics.</p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                 ALVEOLAR ELIMINATION WASHOUT CURVES (FA / FA0)
-     FA / FA0
-     1.0 ┌───────────────────────────────────────────────────────────
-         │ \
-         │  \                 Rapid Phase: Clearing of vessel-rich lung/brain
-     0.1 │   \                compartments (governed by λ b:g)
-         │    \─────
-         │          \         Knee: Transition to muscle clearance
-    0.01 │           ───────  Tail: Slow release from adipose stores
-         │
-       0 └──────────────────────────────────────────────────────────► Time (min)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 620 440"
+            className="w-full max-w-2xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Semi-logarithmic alveolar elimination graph of FA over FA0 across 120 minutes showing fastest washout for desflurane and sevoflurane, early rapid decline for nitrous oxide, and slower washout for isoflurane and halothane"
+          >
+            <defs>
+              <marker
+                id="washout-leader-navy"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="6"
+                markerHeight="6"
+                orient="auto"
+              >
+                <path d="M 0 1 L 9 5 L 0 9 L 2.2 5 Z" fill="#1E3A8A" />
+              </marker>
+              <marker
+                id="washout-leader-blue"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="6"
+                markerHeight="6"
+                orient="auto"
+              >
+                <path d="M 0 1 L 9 5 L 0 9 L 2.2 5 Z" fill="#1D4ED8" />
+              </marker>
+              <marker
+                id="washout-leader-sky"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="6"
+                markerHeight="6"
+                orient="auto"
+              >
+                <path d="M 0 1 L 9 5 L 0 9 L 2.2 5 Z" fill="#0284C7" />
+              </marker>
+            </defs>
+
+            {/* Title */}
+            <text
+              x="310"
+              y="24"
+              textAnchor="middle"
+              fontSize="13.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+              letterSpacing="0.4"
+            >
+              ALVEOLAR ELIMINATION WASHOUT CURVES (FA / FA0)
+            </text>
+
+            {/* Plot Backdrop */}
+            <rect x="110" y="48" width="360" height="330" fill="#F8FAFC" rx="4" />
+
+            {/* Subtle Blue Reference Grid */}
+            <g stroke="#E0F2FE" strokeWidth="1">
+              <line x1="110" y1="48" x2="470" y2="48" />
+              <line x1="110" y1="158" x2="470" y2="158" />
+              <line x1="110" y1="268" x2="470" y2="268" />
+              <line x1="200" y1="48" x2="200" y2="378" />
+              <line x1="290" y1="48" x2="290" y2="378" />
+              <line x1="380" y1="48" x2="380" y2="378" />
+              <line x1="470" y1="48" x2="470" y2="378" />
+            </g>
+
+            {/* Axes */}
+            <line x1="110" y1="46" x2="110" y2="378" stroke="#1E3A8A" strokeWidth="2.2" />
+            <line x1="110" y1="378" x2="495" y2="378" stroke="#1E3A8A" strokeWidth="2.2" />
+
+            {/* Y-Axis Ticks & Log Labels */}
+            <g stroke="#1E3A8A" strokeWidth="1.5">
+              <line x1="104" y1="48" x2="110" y2="48" />
+              <line x1="104" y1="158" x2="110" y2="158" />
+              <line x1="104" y1="268" x2="110" y2="268" />
+              <line x1="104" y1="378" x2="110" y2="378" />
+            </g>
+            <g fontSize="13" fontWeight="600" fill="#1E3A8A" textAnchor="end">
+              <text x="96" y="53">1.0</text>
+              <text x="96" y="163">0.1</text>
+              <text x="96" y="273">0.01</text>
+              <text x="96" y="383">0.001</text>
+            </g>
+
+            {/* X-Axis Ticks & Labels */}
+            <g stroke="#1E3A8A" strokeWidth="1.5">
+              <line x1="110" y1="372" x2="110" y2="378" />
+              <line x1="200" y1="372" x2="200" y2="378" />
+              <line x1="290" y1="372" x2="290" y2="378" />
+              <line x1="380" y1="372" x2="380" y2="378" />
+              <line x1="470" y1="372" x2="470" y2="378" />
+            </g>
+            <g fontSize="13" fontWeight="600" fill="#1E3A8A" textAnchor="middle">
+              <text x="110" y="399">0</text>
+              <text x="290" y="399">60</text>
+              <text x="470" y="399">120</text>
+            </g>
+
+            {/* Axis Titles */}
+            <text
+              x="36"
+              y="213"
+              textAnchor="middle"
+              fontSize="14.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+              transform="rotate(-90 36 213)"
+            >
+              FA / FA0
+            </text>
+            <text
+              x="290"
+              y="426"
+              textAnchor="middle"
+              fontSize="14.5"
+              fontWeight="700"
+              fill="#1E3A8A"
+            >
+              Minutes of elimination
+            </text>
+
+            {/* CURVE 1: Halothane (Light Steel Blue + Filled Triangles) */}
+            <path
+              d="M 110 48 L 111.5 83.1 C 117 104, 127 122, 140 134.1 C 151 143.5, 160 148.5, 170 153.5 C 190 164, 210 174, 230 184.0 C 250 192.5, 270 197.5, 290 203.0 C 320 211, 350 218.5, 380 224.2 C 410 229.8, 440 234.0, 470 237.3"
+              fill="none"
+              stroke="#60A5FA"
+              strokeWidth="2.3"
+              strokeLinecap="round"
+            />
+            <g fill="#3B82F6">
+              <polygon points="111.5,78 107.2,86 115.8,86" />
+              <polygon points="140,129 135.7,137 144.3,137" />
+              <polygon points="170,148.5 165.7,156.5 174.3,156.5" />
+              <polygon points="230,179 225.7,187 234.3,187" />
+              <polygon points="290,198 285.7,206 294.3,206" />
+              <polygon points="380,219.2 375.7,227.2 384.3,227.2" />
+              <polygon points="470,232.3 465.7,240.3 474.3,240.3" />
+            </g>
+
+            {/* CURVE 2: Isoflurane (Royal Blue + Open White Squares) */}
+            <path
+              d="M 110 48 L 111.5 88.3 C 117 109, 127 127, 140 138.6 C 151 148, 160 153.5, 170 159.0 C 190 169.5, 210 179, 230 188.3 C 250 196.5, 270 201.5, 290 206.8 C 320 214.8, 350 222.2, 380 228.2 C 410 233.8, 440 238, 470 241.3"
+              fill="none"
+              stroke="#1D4ED8"
+              strokeWidth="2.3"
+              strokeLinecap="round"
+            />
+            <g fill="#FFFFFF" stroke="#1D4ED8" strokeWidth="1.8">
+              <rect x="107.8" y="84.6" width="7.4" height="7.4" />
+              <rect x="136.3" y="134.9" width="7.4" height="7.4" />
+              <rect x="166.3" y="155.3" width="7.4" height="7.4" />
+              <rect x="226.3" y="184.6" width="7.4" height="7.4" />
+              <rect x="286.3" y="203.1" width="7.4" height="7.4" />
+              <rect x="376.3" y="224.5" width="7.4" height="7.4" />
+              <rect x="466.3" y="237.6" width="7.4" height="7.4" />
+            </g>
+
+            {/* CURVE 3: N2O (Early Rapid Washout Filled Navy Squares) */}
+            <g fill="#1E3A8A">
+              <rect x="115.3" y="113.5" width="7.4" height="7.4" />
+              <rect x="121.3" y="122.4" width="7.4" height="7.4" />
+              <rect x="127.3" y="129.0" width="7.4" height="7.4" />
+              <rect x="136.3" y="136.6" width="7.4" height="7.4" />
+            </g>
+
+            {/* CURVE 4: Sevoflurane (Cerulean Blue + Filled Circles) */}
+            <path
+              d="M 110 48 L 111.5 95.5 C 117 120, 127 141, 140 155.7 C 151 167, 160 176, 170 184.0 C 190 197, 210 207, 230 215.5 C 250 223, 270 228.5, 290 233.7 C 320 241, 350 247, 380 252.6 C 410 258.5, 440 263.5, 470 268.0"
+              fill="none"
+              stroke="#0284C7"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+            />
+            <g fill="#0284C7">
+              <circle cx="111.5" cy="95.5" r="4" />
+              <circle cx="140" cy="155.7" r="4" />
+              <circle cx="170" cy="184.0" r="4" />
+              <circle cx="230" cy="215.5" r="4" />
+              <circle cx="290" cy="233.7" r="4" />
+              <circle cx="380" cy="252.6" r="4" />
+              <circle cx="470" cy="268.0" r="4" />
+            </g>
+
+            {/* CURVE 5: Desflurane (Deep Ocean Blue + Open White Circles) */}
+            <path
+              d="M 110 48 L 111.5 99.5 C 117 126, 127 149, 140 165.8 C 151 178, 160 186.5, 170 194.1 C 190 207, 210 216.5, 230 224.2 C 250 231, 270 236.2, 290 241.3 C 320 249.5, 350 256.5, 380 262.6 C 410 269.5, 440 275.8, 470 281.1"
+              fill="none"
+              stroke="#0369A1"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+            />
+            <g fill="#FFFFFF" stroke="#0369A1" strokeWidth="2">
+              <circle cx="111.5" cy="99.5" r="4" />
+              <circle cx="140" cy="165.8" r="4" />
+              <circle cx="170" cy="194.1" r="4" />
+              <circle cx="230" cy="224.2" r="4" />
+              <circle cx="290" cy="241.3" r="4" />
+              <circle cx="380" cy="262.6" r="4" />
+              <circle cx="470" cy="281.1" r="4" />
+            </g>
+
+            {/* Shared Initial Point at (0, 1.0) */}
+            <circle cx="110" cy="48" r="4.5" fill="#1E3A8A" />
+
+            {/* Leader Arrows & Curve Labels */}
+            {/* N2O */}
+            <polyline
+              points="216,80 182,80 132,118"
+              fill="none"
+              stroke="#1E3A8A"
+              strokeWidth="1.5"
+              markerEnd="url(#washout-leader-navy)"
+            />
+            <text x="224" y="84" fontSize="13.5" fontWeight="700" fill="#1E3A8A">
+              N&#8322;O
+            </text>
+
+            {/* Halothane */}
+            <polyline
+              points="242,126 204,126 175,147"
+              fill="none"
+              stroke="#0284C7"
+              strokeWidth="1.5"
+              markerEnd="url(#washout-leader-sky)"
+            />
+            <text x="250" y="130" fontSize="13.5" fontWeight="700" fill="#2563EB">
+              Halothane
+            </text>
+
+            {/* Isoflurane */}
+            <polyline
+              points="242,152 212,152 178,160"
+              fill="none"
+              stroke="#1D4ED8"
+              strokeWidth="1.5"
+              markerEnd="url(#washout-leader-blue)"
+            />
+            <text x="250" y="156" fontSize="13.5" fontWeight="700" fill="#1D4ED8">
+              Isoflurane
+            </text>
+
+            {/* Sevoflurane & Desflurane right-aligned labels at t = 120 */}
+            <text x="484" y="272" fontSize="13.5" fontWeight="700" fill="#0284C7">
+              Sevoflurane
+            </text>
+            <text x="484" y="293" fontSize="13.5" fontWeight="700" fill="#0369A1">
+              Desflurane
+            </text>
+          </svg>
+
+          <figcaption className="mt-3 text-xs sm:text-sm text-[#1E3A8A] text-center max-w-2xl leading-relaxed not-italic">
+            <strong>Elimination of Inhaled Anaesthetics (FA / FA0):</strong> Rate of alveolar decrease (awakening) is most rapid with the least blood-soluble agents (N&#8322;O, desflurane, sevoflurane) and slowest with higher-solubility agents (isoflurane, halothane; adapted from Yasuda et al., 1991).
+          </figcaption>
         </div>
 
         <div className="space-y-4">
@@ -2462,10 +3953,208 @@ OXIDATIVE DEHALOGENATION                                          REDUCTIVE PATH
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* SECTION 12 */}
+      {/* SECTION 12: MALIGNANT HYPERTHERMIA */}
+      <section id="inh-sec-mh" className="scroll-mt-6 space-y-6">
+        <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
+          12. Malignant Hyperthermia
+        </h4>
+        <p>
+          <strong>Malignant Hyperthermia (MH)</strong> (or malignant hyperpyrexia) is a rare, life-threatening,{' '}
+          <strong>autosomal dominant pharmacogenetic disorder of skeletal muscle</strong> triggered by specific anaesthetic agents.
+        </p>
+
+        <div className="space-y-4">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            1. Mechanism (Pathophysiology)
+          </h5>
+          <ul className="list-disc pl-5 space-y-2.5">
+            <li>
+              <strong>Genetic Defect:</strong> Over 15 causative mutations exist, most commonly on{' '}
+              <strong>chromosome 19</strong> affecting the skeletal muscle{' '}
+              <strong>ryanodine receptor isoform 1 (RYR1)</strong> on the sarcoplasmic reticulum (SR) membrane (and less commonly{' '}
+              <strong>CACNA1S</strong> dihydropyridine <MathTex tex="\text{Ca}^{2+}" /> channels).
+            </li>
+            <li>
+              <strong>Triggers:</strong> All volatile inhalational agents (halothane, enflurane, isoflurane, sevoflurane, desflurane) and depolarising neuromuscular blockers (suxamethonium). (<MathTex tex="\text{N}_2\text{O}" /> and xenon do not trigger MH).
+            </li>
+            <li>
+              <strong>Biochemical Cascade:</strong>
+              <ol className="list-decimal pl-5 mt-1.5 space-y-1.5">
+                <li>
+                  Trigger exposure causes defective RYR1 channels to remain open, flooding the cytoplasm with stored SR{' '}
+                  <MathTex tex="\text{Ca}^{2+}" /> (up to a <strong>500-fold increase</strong>).
+                </li>
+                <li>
+                  Sustained actin&ndash;myosin interaction produces generalised muscle contraction and rigidity.
+                </li>
+                <li>
+                  Massive ATP consumption by SR <MathTex tex="\text{Ca}^{2+}\text{-ATPase}" /> pumps attempting to re-sequester{' '}
+                  <MathTex tex="\text{Ca}^{2+}" /> drives extreme <MathTex tex="\text{CO}_2" />, lactate, and heat production.
+                </li>
+                <li>
+                  Hypermetabolism exhausts <MathTex tex="\text{O}_2" /> reserves (causing hypoxaemia and metabolic acidosis), while rising{' '}
+                  <MathTex tex="\text{CO}_2" /> produces respiratory acidosis.
+                </li>
+                <li>
+                  Ongoing ATP depletion leads to sarcolemmal breakdown (rhabdomyolysis), releasing potassium (<MathTex tex="\text{K}^+" />), creatine kinase (CK), and myoglobin into the circulation.
+                </li>
+              </ol>
+            </li>
+          </ul>
+        </div>
+
+        <div className="space-y-4">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            2. Clinical Presentation
+          </h5>
+          <p>MH presents along a spectrum of hypermetabolism and excessive muscle rigidity:</p>
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+            <table className="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-36">Stage</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
+                    Key Clinical &amp; Biochemical Features
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#D59F0F]/15">
+                <tr>
+                  <td className="p-3.5 font-semibold align-top">Early</td>
+                  <td className="p-3.5 align-top">
+                    <ul className="list-disc pl-4 space-y-1">
+                      <li>Unexplained tachycardia and arrhythmias</li>
+                      <li>
+                        Rising end-tidal <MathTex tex="\text{CO}_2" /> (<MathTex tex="\text{ETCO}_2" />) despite adequate ventilation
+                      </li>
+                      <li>Tachypnoea (if breathing spontaneously)</li>
+                      <li>Masseter spasm following suxamethonium</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold align-top">Intermediate</td>
+                  <td className="p-3.5 align-top">
+                    <ul className="list-disc pl-4 space-y-1">
+                      <li>
+                        Rapidly rising temperature (up to <MathTex tex="1^\circ\text{C}" /> every 10 minutes) and sweating
+                      </li>
+                      <li>
+                        Generalised muscle rigidity (may present as high airway pressures / difficult ventilation)
+                      </li>
+                      <li>
+                        Falling <MathTex tex="\text{PaO}_2" /> / cyanosis and combined metabolic + respiratory acidosis
+                      </li>
+                      <li>Hyperkalaemia</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold align-top">Late</td>
+                  <td className="p-3.5 align-top">
+                    <ul className="list-disc pl-4 space-y-1">
+                      <li>Rhabdomyolysis, myoglobinuria, and markedly elevated CK</li>
+                      <li>Coagulopathy / DIC</li>
+                      <li>Acute renal failure, ventricular arrhythmias, and cardiac arrest</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="p-4 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-sm">
+            <strong>Key Differentials:</strong> Anaphylaxis, thyroid storm, neuroleptic malignant syndrome (NMS), serotonin syndrome, and phaeochromocytoma. Unlike cytokine-mediated fever, MH is a{' '}
+            <strong>true hyperthermia</strong> (excessive peripheral heat production with a normal hypothalamic set-point).
+          </div>
+        </div>
+
+        <div className="space-y-4">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            3. Management
+          </h5>
+
+          <div className="space-y-2.5">
+            <h6 className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+              A. Immediate Crisis Protocol
+            </h6>
+            <ul className="list-disc pl-5 space-y-1.5">
+              <li>
+                Declare an emergency &amp; call for senior help/ODPs; aim to finish surgery as soon as possible.
+              </li>
+              <li>
+                <strong>Remove all triggers:</strong> Turn off volatile agents, disconnect from the anaesthetic machine, and hyperventilate with 100% <MathTex tex="\text{O}_2" /> via a clean, vapour-free breathing circuit (or dedicated vapour-free machine / activated charcoal filters) at high fresh gas flows to wash out <MathTex tex="\text{CO}_2" /> and volatiles.
+              </li>
+              <li>
+                <strong>Switch to TIVA:</strong> Maintain anaesthesia with propofol (safe agents also include opioids, thiopental, etomidate, ketamine, benzodiazepines, <MathTex tex="\text{N}_2\text{O}" />, local anaesthetics, and non-depolarising neuromuscular blockers).
+              </li>
+            </ul>
+          </div>
+
+          <div className="space-y-2.5">
+            <h6 className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+              B. Definitive Therapy: Dantrolene Sodium
+            </h6>
+            <ul className="list-disc pl-5 space-y-1.5">
+              <li>
+                <strong>Mechanism:</strong> Binds directly to RYR1 to inhibit further <MathTex tex="\text{Ca}^{2+}" /> release from the sarcoplasmic reticulum without altering neuromuscular junction transmission.
+              </li>
+              <li>
+                <strong>Preparation:</strong> Supplied as <strong>20 mg</strong> vials (containing <strong>3 g mannitol</strong> and sodium hydroxide) reconstituted in <strong>60 mL sterile water</strong> ONLY (alkaline pH ~9.5; avoid saline or dextrose as they cause precipitation).
+              </li>
+              <li>
+                <strong>Dosing:</strong> Initial bolus of <strong>2&ndash;3 mg/kg</strong> (typically <strong>2.5 mg/kg</strong>; ~200 mg for a 70&ndash;80 kg adult), repeating <strong>1 mg/kg every 5&ndash;10 minutes</strong> until signs resolve (<MathTex tex="\text{ETCO}_2 < 6\text{ kPa}" /> and temperature <MathTex tex="< 38.5^\circ\text{C}" />). If cumulative doses <MathTex tex="> 10\text{ mg/kg}" /> are required without response, reconsider the diagnosis.
+              </li>
+              <li>
+                <strong>Recrudescence:</strong> Occurs in ~25% of cases; continue maintenance dosing (<strong>1 mg/kg IV every 4&ndash;6 hours</strong> for 24&ndash;48 hours).
+              </li>
+              <li>
+                <strong>Critical Interaction:</strong> Strictly avoid calcium channel blockers (especially verapamil), as co-administration with dantrolene can precipitate severe hyperkalaemia and myocardial depression.
+              </li>
+            </ul>
+          </div>
+
+          <div className="space-y-2.5">
+            <h6 className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+              C. Supportive Care &amp; Follow-Up
+            </h6>
+            <ul className="list-disc pl-5 space-y-1.5">
+              <li>
+                <strong>Active Cooling:</strong> Administer cold IV fluids (<MathTex tex="4^\circ\text{C}" />), apply surface ice packs (axillae, groin, neck), and consider body cavity lavage; stop active cooling at <MathTex tex="38.5^\circ\text{C}" /> to prevent rebound hypothermia.
+              </li>
+              <li>
+                <strong>Treat Complications:</strong>
+                <ul className="list-disc pl-5 mt-1 space-y-1">
+                  <li>
+                    <em>Hyperkalaemia:</em> IV calcium chloride/gluconate, insulin&ndash;dextrose, and sodium bicarbonate.
+                  </li>
+                  <li>
+                    <em>Acidosis:</em> Hyperventilation and IV sodium bicarbonate guided by arterial blood gases.
+                  </li>
+                  <li>
+                    <em>Rhabdomyolysis &amp; AKI:</em> Aggressive IV fluid hydration and mannitol/furosemide diuresis targeting urine output <MathTex tex="\ge 2\text{ mL/kg/h}" />.
+                  </li>
+                  <li>
+                    <em>Arrhythmias &amp; DIC:</em> Amiodarone or <MathTex tex="\beta" />-blockers for arrhythmias (avoid CCBs); blood products as guided by coagulation studies.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>ICU Transfer:</strong> Admit for invasive monitoring (core temperature, arterial line, urinary catheter) and serial blood gases, CK, <MathTex tex="\text{K}^+" />, and coagulation profiling.
+              </li>
+              <li>
+                <strong>Post-Crisis Diagnosis &amp; Counselling:</strong> Refer the patient and first-degree relatives to a specialist MH centre for genetic screening (RYR1/CACNA1S) and gold-standard <strong>In Vitro Contracture Testing (IVCT)</strong> on fresh vastus muscle biopsy exposed to <strong>2% halothane</strong> and <strong>2 mmol/L caffeine</strong>, classified as <strong>MHS</strong> (susceptible: abnormal contracture to both), <strong>MHE</strong> (equivocal: abnormal contracture to one), or <strong>MHN</strong> (normal: no abnormal contracture).
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
+
+      {/* SECTION 13 */}
       <section id="inh-sec-12" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          12. Important Drug Interactions
+          13. Important Drug Interactions
         </h4>
         <ol className="list-decimal pl-5 space-y-2.5">
           <li>
@@ -2495,10 +4184,10 @@ OXIDATIVE DEHALOGENATION                                          REDUCTIVE PATH
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* SECTION 13: MASTER EXAM PITFALLS */}
+      {/* SECTION 14: MASTER EXAM PITFALLS */}
       <section id="inh-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          13. Master Exam Pitfalls &amp; Tips Summary
+          14. Master Exam Pitfalls &amp; Tips Summary
         </h4>
 
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
