@@ -1,6 +1,11 @@
 import React from 'react';
 import { MathTex } from './MathTex';
 import { EquipBloodPressurePyqSection } from './EquipBloodPressurePyqSection';
+import penazVolumeClampDiagram from '../assets/images/penaz_volume_clamp_diagram_1796740242705.jpg';
+import dopplerBpDiagram from '../assets/images/doppler_bp_diagram_1796740535532.jpg';
+import rivaRocciDiagram from '../assets/images/riva_rocci_final_1796740818814.jpg';
+import vonRecklinghausenDiagram from '../assets/images/von_recklinghausen_diagram_1796741140648.jpg';
+import dinamapDiagram from '../assets/images/dinamap_diagram_1796741141189.jpg';
 
 export function EquipBloodPressureContent() {
   return (
@@ -33,13 +38,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_5c4d1362.png`}
-              alt="CNAP continuous non-invasive arterial pressure setup showing upper arm calibration cuff, wrist controller, and dual finger volume-clamp cuff"
+              src={penazVolumeClampDiagram}
+              alt="Sagittal cross-section medical textbook diagram of the Penaz volume-clamp technique showing a finger cuff, IR LED emitting beams across the digital artery to a photodetector, and a microprocessor-controlled servo valve feedback loop generating a continuous arterial pressure waveform"
               referrerPolicy="no-referrer"
-              className="w-full max-w-md h-auto object-contain rounded-lg"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              CNAP volume-clamp system with dual finger cuffs for continuous beat-to-beat plethysmographic pressure tracking and an upper arm oscillometric cuff for periodic calibration.
+              Sagittal schematic of the Penaz volume-clamp method showing the IR LED and photodetector within the finger cuff linked via a microprocessor and rapid servo valve loop to track arterial pressure continuously.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -66,13 +71,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_e2b0b25e.png`}
-              alt="Doppler ultrasound systolic blood pressure measurement over the brachial, dorsalis pedis, and posterior tibial arteries using an occlusive cuff"
+              src={dopplerBpDiagram}
+              alt="Sagittal cross-section medical textbook diagram of Doppler ultrasound blood pressure measurement showing an occlusive cuff, manometer, angled Doppler probe with piezoelectric crystal over the brachial artery, and amplifier with speaker"
               referrerPolicy="no-referrer"
-              className="w-full max-w-md h-auto object-contain rounded-lg"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Handheld Doppler ultrasound probe detecting the return of arterial blood flow during blood pressure cuff deflation to determine systolic pressure.
+              Sagittal schematic of Doppler ultrasound systolic pressure measurement showing the piezoelectric crystal probe angled (&lt; 90&deg;) over the brachial artery distal to the occlusive cuff, connected to an amplifier and speaker.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -108,13 +113,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_e81b6908.png`}
-              alt="Manual blood pressure cuff placement with stethoscope diaphragm positioned over the brachial artery in the antecubital fossa"
+              src={rivaRocciDiagram}
+              alt="Sagittal cross-section medical textbook diagram of the Riva-Rocci manual occlusive cuff method showing the inflatable cuff over the humerus, brachial artery, stethoscope diaphragm detecting Korotkoff sounds, aneroid manometer, and inflation bulb with bleed valve"
               referrerPolicy="no-referrer"
-              className="w-full max-w-md h-auto object-contain rounded-lg"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Manual occlusive cuff (Riva-Rocci) technique: stethoscope diaphragm placed over the brachial artery in the antecubital fossa just distal to the cuff to auscultate Korotkoff sounds.
+              Sagittal schematic of the manual occlusive cuff (Riva-Rocci) technique showing the inflatable cuff, manometer, bulb and bleed valve, and stethoscope diaphragm detecting Korotkoff sounds over the brachial artery.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -141,13 +146,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_9d135ee0.png`}
-              alt="Von Recklinghausen oscillotonometer with dual-tubing cuff, inflation bulb, bleed valve, control lever, and aneroid dial"
+              src={vonRecklinghausenDiagram}
+              alt="Sagittal cross-section medical textbook diagram of the Von Recklinghausen oscillotonometer showing upper occluding cuff and lower sensing cuff over the brachial artery connected to dual aneroid bellows, control lever, and inflation bulb with bleed valve"
               referrerPolicy="no-referrer"
-              className="w-full max-w-md h-auto object-contain rounded-lg"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Von Recklinghausen oscillotonometer featuring dual overlapping cuffs, inflation bulb with adjustable bleed valve, control lever, and mechanical aneroid dial.
+              Sagittal schematic of the Von Recklinghausen oscillotonometer showing overlapping upper occluding and lower sensing cuffs linked to dual aneroid bellows, a control lever, and an inflation bulb with bleed valve.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -174,13 +179,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_1e674822.png`}
-              alt="DINAMAP Pro automated oscillometric blood pressure monitor with pneumatic cuff and connecting tubing"
+              src={dinamapDiagram}
+              alt="Sagittal cross-section medical textbook diagram of DINAMAP automated oscillometry showing a single occluding and sensing cuff around the upper arm connected to a pneumatic pump, solenoid valve, pressure transducer, and microprocessor displaying the MAP oscillation peak"
               referrerPolicy="no-referrer"
-              className="w-full max-w-md h-auto object-contain rounded-lg"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              DINAMAP automated oscillometry monitor with single occluding/sensing cuff and pneumatic tubing.
+              Sagittal schematic of DINAMAP automated oscillometry showing a single cuff linked to a pneumatic pump, stepped-deflation solenoid valve, pressure transducer, and microprocessor detecting peak oscillations at Mean Arterial Pressure (MAP).
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">

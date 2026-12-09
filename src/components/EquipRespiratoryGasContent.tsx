@@ -30,13 +30,13 @@ export function EquipRespiratoryGasContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_bebb1c85.png`}
-              alt="Pulse oximeter monitor showing SpO2 percentage, plethysmograph waveform, pulse rate, and finger clip probe"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Pulse_Oximeter_Works_1min_985490e7.gif`}
+              alt="Animated diagram demonstrating how a pulse oximeter works using red (660 nm) and infrared (940 nm) light transmission through a pulsatile fingertip vascular bed to a photodetector"
               referrerPolicy="no-referrer"
-              className="w-full max-w-md h-auto object-contain rounded-lg"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Pulse oximeter unit with peripheral finger clip probe displaying continuous SpO₂, plethysmographic waveform, and pulse rate.
+              Animated illustration of pulse oximetry demonstrating 660 nm red and 940 nm infrared light absorption across a pulsatile arterial bed.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-3">
@@ -85,13 +85,13 @@ export function EquipRespiratoryGasContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_b1e00c9a.png`}
-              alt="Bedside and handheld capnography monitors displaying EtCO2 waveform, numeric values, respiratory rate, and sidestream sampling tubing"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Capnograph_Works_8ba8b96a.gif`}
+              alt="Animated diagram demonstrating how a capnograph works using infrared absorption spectroscopy to measure respiratory CO2 and display the capnogram waveform"
               referrerPolicy="no-referrer"
-              className="w-full max-w-md h-auto object-contain rounded-lg"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Bedside and handheld capnography monitors displaying continuous EtCO₂ values, capnogram waveform, respiratory rate, and sidestream sampling line.
+              Animated illustration of capnography demonstrating infrared absorption spectroscopy and real-time CO₂ waveform generation.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-3">
