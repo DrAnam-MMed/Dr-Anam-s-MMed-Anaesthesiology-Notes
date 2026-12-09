@@ -23,7 +23,7 @@ export function ChronicPostSurgicalPainContent() {
           <span>Pain · Master of Medicine (Anaesthesiology)</span>
         </div>
         <h3 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#231F20] dark:text-[#FFFFFF]">
-          Chronic post surgical pain
+          Chronic Post-Surgical Pain
         </h3>
       </header>
 
@@ -41,7 +41,7 @@ export function ChronicPostSurgicalPainContent() {
             <p className="font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               According to ICD-11, chronic post-surgical pain (CPSP) is pain that:
             </p>
-            <ol className="list-decimal pl-5 space-y-1.5 text-sm sm:text-[15px]">
+            <ol className="list-decimal pl-5 space-y-2">
               <li>Develops or increases in intensity after a surgical procedure</li>
               <li>Has been present for <strong>at least 3 months</strong></li>
               <li>
@@ -99,11 +99,11 @@ export function ChronicPostSurgicalPainContent() {
 
         {/* Structured Risk Factors Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Surgical Factors
             </h5>
-            <ul className="list-disc pl-5 space-y-1">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Increased duration of surgery</li>
               <li>Low (vs high) volume surgical unit</li>
               <li>Open (vs laparoscopic) approach</li>
@@ -113,11 +113,11 @@ export function ChronicPostSurgicalPainContent() {
             </ul>
           </div>
 
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Psychosocial Factors
             </h5>
-            <ul className="list-disc pl-5 space-y-1">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Preoperative state anxiety</li>
               <li>Preoperative trait anxiety</li>
               <li>Preoperative pain catastrophizing</li>
@@ -127,21 +127,21 @@ export function ChronicPostSurgicalPainContent() {
             </ul>
           </div>
 
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Social &amp; Environmental Factors
             </h5>
-            <ul className="list-disc pl-5 space-y-1">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Solicitous responses</li>
               <li>Social support</li>
             </ul>
           </div>
 
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Patient-Related Factors
             </h5>
-            <ul className="list-disc pl-5 space-y-1">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Concurrent or past pain</li>
               <li>Presence, intensity, or duration of preoperative pain</li>
               <li>Younger age</li>
@@ -153,33 +153,33 @@ export function ChronicPostSurgicalPainContent() {
         {/* Recreated Radial Risk Factors & Evidence Diagram */}
         <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 sm:p-5 space-y-3">
           <div className="space-y-1">
-            <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Risk Factor Domains &amp; Consistency of Evidence
             </h5>
             <p className="text-xs text-[#5C5852] dark:text-[#A39E93]">
-              Four clinical domains contributing to CPSP &mdash; darker bands denote consistent evidence, lighter bands denote mixed evidence or limited data, and highlighted risk-score variables indicate factors included in predictive risk scores.
+              Four clinical domains contributing to CPSP &mdash; darker labels denote consistent evidence, lighter labels denote mixed evidence or limited data, and gold-highlighted variables indicate factors included in predictive risk scores.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {/* Patients Domain */}
-            <div className="rounded-xl border border-amber-500/35 bg-amber-500/[0.05] dark:bg-amber-500/[0.08] p-4 space-y-2.5">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#FFFFFF] dark:bg-[#0D0804] p-4 space-y-2.5">
               <div className="flex items-center justify-between gap-2">
-                <p className="font-serif text-base font-bold text-amber-700 dark:text-amber-300">
+                <p className="font-serif text-base font-bold text-[#D59F0F]">
                   Patients
                 </p>
-                <span className="text-[11px] font-medium px-2 py-0.5 rounded-md border border-amber-500/30 bg-[#FFFFFF]/70 dark:bg-[#0D0804]/60 text-amber-700 dark:text-amber-300">
+                <span className="text-[11px] font-medium px-2 py-0.5 rounded-md border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-[#D59F0F]">
                   Demographic &amp; Psychological
                 </span>
               </div>
-              <ul className="space-y-1.5 text-xs sm:text-sm">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>
-                  <strong className="text-amber-800 dark:text-amber-200">Consistent evidence:</strong>{' '}
-                  Higher BMI, <span className="font-semibold text-blue-600 dark:text-blue-400">Young age (adults)*</span>, Female sex, Comorbidities (previous disability, addiction),{' '}
-                  <span className="font-semibold text-blue-600 dark:text-blue-400">Psychological factors*</span> (fear/anxiety, depression, pain catastrophising)
+                  <strong>Consistent evidence:</strong>{' '}
+                  Higher BMI, <span className="font-semibold text-[#D59F0F]">Young age (adults)*</span>, Female sex, Comorbidities (previous disability, addiction),{' '}
+                  <span className="font-semibold text-[#D59F0F]">Psychological factors*</span> (fear/anxiety, depression, pain catastrophising)
                 </li>
                 <li>
-                  <strong className="text-amber-700 dark:text-amber-300">Mixed evidence:</strong>{' '}
+                  <strong className="text-[#5C5852] dark:text-[#A39E93]">Mixed evidence:</strong>{' '}
                   Single / living alone, Lower education level, Smoking
                 </li>
                 <li>
@@ -190,41 +190,41 @@ export function ChronicPostSurgicalPainContent() {
             </div>
 
             {/* Anaesthesia Domain */}
-            <div className="rounded-xl border border-sky-500/35 bg-sky-500/[0.05] dark:bg-sky-500/[0.08] p-4 space-y-2.5">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#FFFFFF] dark:bg-[#0D0804] p-4 space-y-2.5">
               <div className="flex items-center justify-between gap-2">
-                <p className="font-serif text-base font-bold text-sky-700 dark:text-sky-300">
+                <p className="font-serif text-base font-bold text-[#D59F0F]">
                   Anaesthesia
                 </p>
-                <span className="text-[11px] font-medium px-2 py-0.5 rounded-md border border-sky-500/30 bg-[#FFFFFF]/70 dark:bg-[#0D0804]/60 text-sky-700 dark:text-sky-300">
+                <span className="text-[11px] font-medium px-2 py-0.5 rounded-md border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-[#D59F0F]">
                   Perioperative Technique
                 </span>
               </div>
-              <ul className="space-y-1.5 text-xs sm:text-sm">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>
-                  <strong className="text-sky-700 dark:text-sky-300">Mixed / emerging evidence:</strong>{' '}
+                  <strong className="text-[#5C5852] dark:text-[#A39E93]">Mixed / emerging evidence:</strong>{' '}
                   Systemic reactive vs spinal preventive analgesia, General vs regional anaesthesia, Perioperative opioid dose
                 </li>
               </ul>
             </div>
 
             {/* Surgery Domain */}
-            <div className="rounded-xl border border-emerald-500/35 bg-emerald-500/[0.05] dark:bg-emerald-500/[0.08] p-4 space-y-2.5">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#FFFFFF] dark:bg-[#0D0804] p-4 space-y-2.5">
               <div className="flex items-center justify-between gap-2">
-                <p className="font-serif text-base font-bold text-emerald-700 dark:text-emerald-300">
+                <p className="font-serif text-base font-bold text-[#D59F0F]">
                   Surgery
                 </p>
-                <span className="text-[11px] font-medium px-2 py-0.5 rounded-md border border-emerald-500/30 bg-[#FFFFFF]/70 dark:bg-[#0D0804]/60 text-emerald-700 dark:text-emerald-300">
+                <span className="text-[11px] font-medium px-2 py-0.5 rounded-md border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-[#D59F0F]">
                   Operative Profile
                 </span>
               </div>
-              <ul className="space-y-1.5 text-xs sm:text-sm">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>
-                  <strong className="text-emerald-800 dark:text-emerald-200">Consistent evidence:</strong>{' '}
+                  <strong>Consistent evidence:</strong>{' '}
                   Longer duration, Complications,{' '}
-                  <span className="font-semibold text-blue-600 dark:text-blue-400">Surgical procedure*</span>, Nerve injury, Open vs laparoscopic approach
+                  <span className="font-semibold text-[#D59F0F]">Surgical procedure*</span>, Nerve injury, Open vs laparoscopic approach
                 </li>
                 <li>
-                  <strong className="text-emerald-700 dark:text-emerald-300">Mixed evidence:</strong>{' '}
+                  <strong className="text-[#5C5852] dark:text-[#A39E93]">Mixed evidence:</strong>{' '}
                   Repeated surgery
                 </li>
                 <li>
@@ -235,23 +235,23 @@ export function ChronicPostSurgicalPainContent() {
             </div>
 
             {/* Pain Domain */}
-            <div className="rounded-xl border border-rose-500/35 bg-rose-500/[0.05] dark:bg-rose-500/[0.08] p-4 space-y-2.5">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#FFFFFF] dark:bg-[#0D0804] p-4 space-y-2.5">
               <div className="flex items-center justify-between gap-2">
-                <p className="font-serif text-base font-bold text-rose-700 dark:text-rose-300">
+                <p className="font-serif text-base font-bold text-[#D59F0F]">
                   Pain
                 </p>
-                <span className="text-[11px] font-medium px-2 py-0.5 rounded-md border border-rose-500/30 bg-[#FFFFFF]/70 dark:bg-[#0D0804]/60 text-rose-700 dark:text-rose-300">
+                <span className="text-[11px] font-medium px-2 py-0.5 rounded-md border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] text-[#D59F0F]">
                   Nociceptive Phenotype
                 </span>
               </div>
-              <ul className="space-y-1.5 text-xs sm:text-sm">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>
-                  <strong className="text-rose-800 dark:text-rose-200">Consistent evidence:</strong>{' '}
-                  <span className="font-semibold text-blue-600 dark:text-blue-400">Preoperative pain*</span> (intensity, duration, multiple painful sites),{' '}
-                  <span className="font-semibold text-blue-600 dark:text-blue-400">Acute postoperative pain*</span> (intensity, duration), Type of pain
+                  <strong>Consistent evidence:</strong>{' '}
+                  <span className="font-semibold text-[#D59F0F]">Preoperative pain*</span> (intensity, duration, multiple painful sites),{' '}
+                  <span className="font-semibold text-[#D59F0F]">Acute postoperative pain*</span> (intensity, duration), Type of pain
                 </li>
                 <li>
-                  <strong className="text-rose-700 dark:text-rose-300">Mixed evidence:</strong>{' '}
+                  <strong className="text-[#5C5852] dark:text-[#A39E93]">Mixed evidence:</strong>{' '}
                   Altered pain processing (increased pain sensitivity, reduced endogenous inhibition, pain trajectories)
                 </li>
               </ul>
@@ -259,7 +259,7 @@ export function ChronicPostSurgicalPainContent() {
           </div>
 
           <p className="text-xs text-[#5C5852] dark:text-[#A39E93] pt-1">
-            <span className="font-semibold text-blue-600 dark:text-blue-400">*Blue highlighted factors</span> represent variables commonly incorporated into validated CPSP predictive risk scores.
+            <span className="font-semibold text-[#D59F0F]">*Gold-highlighted factors</span> represent variables commonly incorporated into validated CPSP predictive risk scores.
           </p>
         </div>
       </section>
@@ -273,7 +273,7 @@ export function ChronicPostSurgicalPainContent() {
         </h4>
 
         <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-3">
-          <ol className="list-decimal pl-5 space-y-2.5 text-sm sm:text-[15px]">
+          <ol className="list-decimal pl-5 space-y-2.5">
             <li>
               <strong>Intraoperative nerve damage</strong>
             </li>
@@ -334,10 +334,10 @@ export function ChronicPostSurgicalPainContent() {
         </div>
 
         <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-3">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Transitional Pain Service (TPS)
           </h5>
-          <ul className="list-disc pl-5 space-y-2 text-sm sm:text-[15px]">
+          <ul className="list-disc pl-5 space-y-2">
             <li>
               <strong>Aim:</strong> To offer timely and effective treatment for high-risk patients scheduled for surgical procedures.
             </li>

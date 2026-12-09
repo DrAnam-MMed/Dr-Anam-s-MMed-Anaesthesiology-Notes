@@ -15,7 +15,7 @@ export function NmbReversalAgentsContent() {
           <span>Pharmacology · Master of Medicine (Anaesthesiology)</span>
         </div>
         <h3 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#231F20] dark:text-[#FFFFFF]">
-          NMB reversal agents
+          NMB Reversal Agents
         </h3>
       </header>
 
@@ -60,16 +60,16 @@ ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING A
   - Organophosphates (toxicological)`}</pre>
         </div>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Pharmacological Metric</th>
-                <th className="p-3.5 font-semibold">Anticholinesterases (e.g., Neostigmine)</th>
-                <th className="p-3.5 font-semibold">Selective Relaxant Binding Agents (Sugammadex)</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Pharmacological Metric</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Anticholinesterases (e.g., Neostigmine)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Selective Relaxant Binding Agents (Sugammadex)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">Molecular Target</td>
                 <td className="p-3.5 align-top">Synaptic acetylcholinesterase (AChE) enzyme</td>
@@ -132,14 +132,14 @@ ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING A
         {/* CLASS I */}
         <div className="space-y-6">
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 px-5 py-3.5">
-            <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Class I: Acetylcholinesterase Inhibitors (Anticholinesterases)
             </h5>
           </div>
 
           {/* A. Neostigmine */}
           <div className="space-y-5">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               A. Neostigmine Methylsulfate
             </h6>
 
@@ -256,10 +256,10 @@ ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING A
             </ul>
 
             <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-              <p className="text-sm font-bold text-[#D59F0F]">
+              <p className="font-semibold text-[#D59F0F]">
                 Anticholinesterase Muscarinic Side Effects: &ldquo;SLUDGE-B&rdquo;
               </p>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm pl-4 list-disc">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 pl-4 list-disc">
                 <li><strong>S</strong> – <strong>S</strong>alivation (sialorrhoea)</li>
                 <li><strong>L</strong> – <strong>L</strong>acrimation</li>
                 <li><strong>U</strong> – <strong>U</strong>rination (detrusor spasm)</li>
@@ -293,7 +293,7 @@ ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING A
 
           {/* B. Edrophonium */}
           <div className="space-y-4 pt-5 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               B. Edrophonium Chloride
             </h6>
             <ul className="list-disc pl-5 space-y-2.5">
@@ -359,13 +359,13 @@ ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING A
         {/* CLASS II */}
         <div className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 px-5 py-3.5">
-            <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Class II: Selective Relaxant Binding Agents (SRBAs)
             </h5>
           </div>
 
           <div className="space-y-5">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               Sugammadex Sodium
             </h6>
 
@@ -509,17 +509,17 @@ ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING A
           4. Master Comparison Matrix
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Metric / Property</th>
-                <th className="p-3.5 font-semibold">Neostigmine Methylsulfate</th>
-                <th className="p-3.5 font-semibold">Edrophonium Chloride</th>
-                <th className="p-3.5 font-semibold">Sugammadex Sodium</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Metric / Property</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Neostigmine Methylsulfate</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Edrophonium Chloride</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Sugammadex Sodium</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">Chemical Class</td>
                 <td className="p-3.5 align-top">Quaternary carbamic ester</td>
@@ -557,9 +557,11 @@ ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING A
                   <strong>0.5 to 0.7 mg/kg IV</strong> (Tensilon: 2 mg + 8 mg)
                 </td>
                 <td className="p-3.5 align-top">
-                  • Moderate (<MathTex tex="\text{T}_2" />): 2 mg/kg<br />
-                  • Deep (PTC 1–2): 4 mg/kg<br />
-                  • Rescue RSI: 16 mg/kg
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>Moderate (<MathTex tex="\text{T}_2" />): 2 mg/kg</li>
+                    <li>Deep (PTC 1–2): 4 mg/kg</li>
+                    <li>Rescue RSI: 16 mg/kg</li>
+                  </ul>
                 </td>
               </tr>
               <tr>

@@ -82,10 +82,10 @@ PHYSICOCHEMICAL PROPERTIES             PHARMACOKINETIC PROFILE             PHARM
         </div>
 
         <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-          <p className="text-sm font-bold text-[#D59F0F]">
+          <p className="font-semibold text-[#D59F0F]">
             Ideal Induction Agent Checklist: &ldquo;P-H-A-R-M-A-C-O-N&rdquo;
           </p>
-          <ul className="list-disc pl-5 space-y-1.5 text-sm">
+          <ul className="list-disc pl-5 space-y-1.5">
             <li>
               <strong>P</strong> &ndash; <strong>P</strong>ainless on injection; water-soluble; non-irritant to veins or arteries.
             </li>
@@ -155,7 +155,7 @@ PHYSICOCHEMICAL PROPERTIES             PHARMACOKINETIC PROFILE             PHARM
 
         {/* DRUG 1: PROPOFOL */}
         <article className="space-y-6">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Drug 1: Propofol (Diprivan / 2,6-Diisopropylphenol)
           </h5>
 
@@ -343,10 +343,10 @@ Direct conjugation via hepatic UGT1A9                              Hepatic CYP2B
             </ul>
 
             <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-              <p className="text-sm font-bold text-[#D59F0F]">
+              <p className="font-semibold text-[#D59F0F]">
                 Propofol Infusion Syndrome (PRIS) Features: &ldquo;B-A-R-M-H&rdquo;
               </p>
-              <ul className="list-disc pl-5 space-y-1.5 text-sm">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>
                   <strong>B</strong> &ndash; <strong>B</strong>radycardia (refractory, leading to asystole).
                 </li>
@@ -386,7 +386,7 @@ Direct conjugation via hepatic UGT1A9                              Hepatic CYP2B
 
         {/* DRUG 2: THIOPENTAL */}
         <article className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Drug 2: Thiopental Sodium (Thiopentone Sodium / Intraval)
           </h5>
 
@@ -540,10 +540,10 @@ Na2CO3 + H2O → NaHCO3 + NaOH (↑OH-)                                Shifts fr
             </ul>
 
             <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-              <p className="text-sm font-bold text-[#D59F0F]">
+              <p className="font-semibold text-[#D59F0F]">
                 Acute Porphyria Inducers (Contraindicated): &ldquo;E-T-H-E-R-S&rdquo;
               </p>
-              <ul className="list-disc pl-5 space-y-1.5 text-sm">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>
                   <strong>E</strong> &ndash; <strong>E</strong>tomidate
                 </li>
@@ -594,7 +594,7 @@ Na2CO3 + H2O → NaHCO3 + NaOH (↑OH-)                                Shifts fr
 
         {/* DRUG 3: ETOMIDATE */}
         <article className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Drug 3: Etomidate (Hypnomidate)
           </h5>
 
@@ -710,7 +710,7 @@ CARDIAC HEMODYNAMIC STABILITY                                     ADRENAL CORTIC
 
         {/* DRUG 4: KETAMINE */}
         <article className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Drug 4: Ketamine (Ketalar)
           </h5>
 
@@ -865,7 +865,7 @@ NMDA RECEPTOR ANTAGONISM            CENTRAL SYMPATHOMIMETIC OUTFLOW    OFF-TARGE
 
         {/* DRUG 5: MIDAZOLAM */}
         <article className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Drug 5: Midazolam (Hypnovel)
           </h5>
 
@@ -971,7 +971,7 @@ The Imidazole Ring is OPENED                                     The Imidazole R
 
         {/* DRUG 6: DEXMEDETOMIDINE */}
         <article className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Drug 6: Dexmedetomidine (Precedex)
           </h5>
 
@@ -1090,20 +1090,20 @@ CENTRAL LOCUS COERULEUS (PONS)                              PERIPHERAL VASCULATU
           5. Master Comparative Pharmacological Matrix
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Pharmacological Property</th>
-                <th className="p-3.5 font-semibold">Propofol (Alkylphenol)</th>
-                <th className="p-3.5 font-semibold">Thiopental Sodium (Thiobarbiturate)</th>
-                <th className="p-3.5 font-semibold">Etomidate (Imidazole Ester)</th>
-                <th className="p-3.5 font-semibold">Ketamine (Phencyclidine)</th>
-                <th className="p-3.5 font-semibold">Midazolam (Benzodiazepine)</th>
-                <th className="p-3.5 font-semibold">Dexmedetomidine (Selective <MathTex tex="\alpha_2" />-Agonist)</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Pharmacological Property</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Propofol (Alkylphenol)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Thiopental Sodium (Thiobarbiturate)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Etomidate (Imidazole Ester)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Ketamine (Phencyclidine)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Midazolam (Benzodiazepine)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Dexmedetomidine (Selective <MathTex tex="\alpha_2" />-Agonist)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">Molecular Target</td>
                 <td className="p-3.5 align-top"><MathTex tex="\text{GABA}_A" /> Receptor (<MathTex tex="\beta_3" />) &amp; Glycine Receptor</td>

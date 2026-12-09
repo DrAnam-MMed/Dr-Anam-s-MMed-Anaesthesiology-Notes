@@ -13,7 +13,7 @@ export function LowBackPainContent() {
           <span>Pain · Master of Medicine (Anaesthesiology)</span>
         </div>
         <h3 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#231F20] dark:text-[#FFFFFF]">
-          Low back pain
+          Low Back Pain
         </h3>
       </header>
 
@@ -28,19 +28,19 @@ export function LowBackPainContent() {
             Definitions
           </h5>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-1.5">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
               <p className="font-serif text-lg font-semibold text-[#D59F0F]">
                 Back Pain
               </p>
-              <p className="text-sm leading-relaxed">
+              <p className="leading-relaxed">
                 Pain in the <strong>lumbosacral region, buttocks, and/or thighs</strong>, which varies with physical activity.
               </p>
             </div>
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-1.5">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
               <p className="font-serif text-lg font-semibold text-[#D59F0F]">
                 Nerve Root Pain / Sciatica
               </p>
-              <p className="text-sm leading-relaxed">
+              <p className="leading-relaxed">
                 Pain in the back associated with <strong>leg pain</strong>, which radiates to the{' '}
                 <strong>calf, foot, or toes</strong> and may be associated with numbness and/or muscle weakness.
               </p>
@@ -53,7 +53,7 @@ export function LowBackPainContent() {
             Classification
           </h5>
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4">
-            <p className="text-sm">
+            <p>
               <strong className="text-[#D59F0F]">1. Non-specific back pain</strong> &mdash; mechanical musculoskeletal low back pain without an identifiable serious spinal pathology or radicular syndrome.
             </p>
           </div>
@@ -64,8 +64,8 @@ export function LowBackPainContent() {
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-                <p className="font-serif text-base font-semibold text-[#D59F0F]">Disc</p>
-                <ul className="list-disc pl-5 space-y-1 text-sm">
+                <p className="font-serif text-lg font-semibold text-[#D59F0F]">Disc</p>
+                <ul className="list-disc pl-5 space-y-1.5">
                   <li>Degeneration</li>
                   <li>Prolapse</li>
                   <li>Tear</li>
@@ -74,10 +74,10 @@ export function LowBackPainContent() {
               </div>
 
               <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-                <p className="font-serif text-base font-semibold text-[#D59F0F]">
+                <p className="font-serif text-lg font-semibold text-[#D59F0F]">
                   Bone &amp; Joints
                 </p>
-                <ul className="list-disc pl-5 space-y-1 text-sm">
+                <ul className="list-disc pl-5 space-y-1.5">
                   <li>Traumatic fracture</li>
                   <li>Pathological fracture</li>
                   <li>Infection</li>
@@ -87,8 +87,8 @@ export function LowBackPainContent() {
               </div>
 
               <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-                <p className="font-serif text-base font-semibold text-[#D59F0F]">Soft Tissue</p>
-                <ul className="list-disc pl-5 space-y-1 text-sm">
+                <p className="font-serif text-lg font-semibold text-[#D59F0F]">Soft Tissue</p>
+                <ul className="list-disc pl-5 space-y-1.5">
                   <li>Ligaments</li>
                   <li>Muscle</li>
                 </ul>
@@ -199,35 +199,35 @@ export function LowBackPainContent() {
             Non-Vertebral Causes (Referred Visceral &amp; Vascular Pain)
           </h5>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-1.5">
-              <p className="font-serif font-semibold text-[#D59F0F]">GIT</p>
-              <ul className="list-disc pl-5 text-sm">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">GIT</p>
+              <ul className="list-disc pl-5 space-y-1">
                 <li>Posterior stomach ulcer</li>
               </ul>
             </div>
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-1.5">
-              <p className="font-serif font-semibold text-[#D59F0F]">Pancreas</p>
-              <ul className="list-disc pl-5 text-sm space-y-0.5">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">Pancreas</p>
+              <ul className="list-disc pl-5 space-y-1">
                 <li>Tumour</li>
                 <li>Pancreatitis</li>
               </ul>
             </div>
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-1.5">
-              <p className="font-serif font-semibold text-[#D59F0F]">Renal</p>
-              <ul className="list-disc pl-5 text-sm">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">Renal</p>
+              <ul className="list-disc pl-5 space-y-1">
                 <li>Renal and ureteric stones</li>
               </ul>
             </div>
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-1.5">
-              <p className="font-serif font-semibold text-[#D59F0F]">Vascular</p>
-              <ul className="list-disc pl-5 text-sm space-y-0.5">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">Vascular</p>
+              <ul className="list-disc pl-5 space-y-1">
                 <li>Abdominal aortic aneurysm (AAA)</li>
                 <li>Thrombus, embolus</li>
               </ul>
             </div>
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-1.5 sm:col-span-2 lg:col-span-2">
-              <p className="font-serif font-semibold text-[#D59F0F]">Gynaecological</p>
-              <ul className="list-disc pl-5 text-sm space-y-0.5">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 sm:col-span-2 lg:col-span-2">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">Gynaecological</p>
+              <ul className="list-disc pl-5 space-y-1">
                 <li>Ovarian / pelvic tumours</li>
                 <li>Normal ovulation</li>
               </ul>
@@ -244,14 +244,14 @@ export function LowBackPainContent() {
           3. Clinical Evaluation: History &amp; Examination
         </h4>
 
-        <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+        <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
           <p className="font-serif font-semibold text-[#D59F0F]">
             Primary Aim of Evaluation
           </p>
-          <p className="text-sm">
+          <p>
             The main aim is to <strong>differentiate Red Flags from benign musculoskeletal pain</strong> while assessing:
           </p>
-          <ul className="list-disc pl-5 space-y-1 text-sm">
+          <ul className="list-disc pl-5 space-y-1.5">
             <li>Degree of disability</li>
             <li>Patient&rsquo;s expectation</li>
             <li>Response to treatment</li>
@@ -266,13 +266,13 @@ export function LowBackPainContent() {
             History
           </h5>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
-              <p className="font-serif font-semibold text-[#D59F0F]">Pain &amp; Mechanical Profile</p>
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">Pain &amp; Mechanical Profile</p>
               <ul className="list-disc pl-5 space-y-1.5">
                 <li><strong>Age</strong> &amp; <strong>Pain History:</strong> Duration and location</li>
                 <li>
                   <strong>Character &amp; Radiation:</strong>
-                  <ul className="list-disc pl-5 mt-1 space-y-0.5">
+                  <ul className="list-disc pl-5 mt-1 space-y-1">
                     <li>Buttock, thigh</li>
                     <li>Calf, foot (<strong>sciatica*</strong>)</li>
                   </ul>
@@ -285,8 +285,8 @@ export function LowBackPainContent() {
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
-              <p className="font-serif font-semibold text-[#D59F0F]">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">
                 Neurological, Constitutional &amp; Background
               </p>
               <ul className="list-disc pl-5 space-y-1.5">
@@ -312,9 +312,9 @@ export function LowBackPainContent() {
             Physical Examination (by Patient Position)
           </h5>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
               <p className="font-serif text-lg font-semibold text-[#D59F0F]">Standing</p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Inspect the back for deformities (e.g., stooping)</li>
                 <li>Palpate for muscle guarding and trigger points</li>
                 <li>Lumbar excursion* and range of motion</li>
@@ -325,9 +325,9 @@ export function LowBackPainContent() {
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
               <p className="font-serif text-lg font-semibold text-[#D59F0F]">Supine</p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Hip joint range of motion</li>
                 <li>
                   <strong>FABER* test</strong> (Flexion, Abduction, and External Rotation) of the hip
@@ -336,7 +336,7 @@ export function LowBackPainContent() {
                 <li><strong>Cross SLR*</strong></li>
                 <li>
                   <strong>Neurological examination:</strong>
-                  <ul className="list-disc pl-5 mt-1 space-y-0.5">
+                  <ul className="list-disc pl-5 mt-1 space-y-1">
                     <li>Muscle atrophy</li>
                     <li>Muscle strength</li>
                     <li>Deep tendon reflexes (knee and ankle)</li>
@@ -346,17 +346,17 @@ export function LowBackPainContent() {
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
               <p className="font-serif text-lg font-semibold text-[#D59F0F]">Prone</p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Palpate for muscle guarding and trigger points</li>
                 <li><strong>Femoral Extension Test</strong></li>
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
               <p className="font-serif text-lg font-semibold text-[#D59F0F]">Sitting</p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li><strong>Straight Leg Raising Test* (SLR)</strong> (seated distraction check)</li>
               </ul>
             </div>
@@ -373,15 +373,15 @@ export function LowBackPainContent() {
         </h4>
 
         <div className="space-y-4">
-          <div className="rounded-xl border border-red-500/35 bg-red-500/[0.04] dark:bg-red-500/[0.08] p-4 space-y-2">
-            <h5 className="font-serif text-xl font-bold text-red-700 dark:text-red-400">
+          <div className="rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 p-5 space-y-3">
+            <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
               Red Flags (Serious Spinal Pathology)
             </h5>
-            <p className="text-sm">
+            <p>
               Indicates <strong>possible serious spinal pathology</strong> requiring{' '}
               <strong>early referral to a specialist</strong>. Core categories include:
             </p>
-            <ul className="list-disc pl-5 space-y-1 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li><strong>Cauda equina syndrome</strong></li>
               <li><strong>Possible serious spinal pathology &mdash; trauma or tumour</strong></li>
               <li><strong>Infection</strong></li>
@@ -389,11 +389,11 @@ export function LowBackPainContent() {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-            <div className="rounded-xl border border-red-500/35 bg-red-500/[0.03] dark:bg-red-500/[0.06] p-4 space-y-2.5">
-              <h6 className="font-serif text-base font-bold text-red-700 dark:text-red-400">
+            <div className="rounded-xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 p-4 space-y-2.5">
+              <h6 className="font-serif text-lg font-semibold text-red-600 dark:text-red-400">
                 Red Flag Criteria &mdash; History
               </h6>
-              <ol className="list-decimal pl-5 space-y-1.5 text-sm">
+              <ol className="list-decimal pl-5 space-y-1.5">
                 <li>
                   History of trauma, cancer (present or past), osteoporosis, significant loss of weight, use of systemic steroids, HIV infection, drug or alcohol abuse
                 </li>
@@ -411,11 +411,11 @@ export function LowBackPainContent() {
               </ol>
             </div>
 
-            <div className="rounded-xl border border-red-500/35 bg-red-500/[0.03] dark:bg-red-500/[0.06] p-4 space-y-2.5">
-              <h6 className="font-serif text-base font-bold text-red-700 dark:text-red-400">
+            <div className="rounded-xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 p-4 space-y-2.5">
+              <h6 className="font-serif text-lg font-semibold text-red-600 dark:text-red-400">
                 Red Flag Criteria &mdash; Physical Examination
               </h6>
-              <ol className="list-decimal pl-5 space-y-1.5 text-sm">
+              <ol className="list-decimal pl-5 space-y-1.5">
                 <li>Fever &ge; 38&deg;C</li>
                 <li>Structural spinal deformity</li>
                 <li>Severe restriction of lumbar flexion</li>
@@ -427,11 +427,11 @@ export function LowBackPainContent() {
         </div>
 
         <div className="space-y-4">
-          <div className="rounded-xl border border-amber-500/40 bg-amber-500/[0.05] dark:bg-amber-500/[0.09] p-4 space-y-2">
-            <h5 className="font-serif text-xl font-bold text-amber-700 dark:text-amber-300">
+          <div className="rounded-xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-5 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Yellow Flags (Psychosocial Risk Factors)
             </h5>
-            <p className="text-sm">
+            <p>
               Psychosocial factors that increase the risk of individuals with acute back pain developing{' '}
               <strong>long-term disability and work loss</strong>.
             </p>
@@ -439,10 +439,10 @@ export function LowBackPainContent() {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
             <div className="lg:col-span-2 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
-              <h6 className="font-serif text-base font-bold text-[#D59F0F]">
+              <h6 className="font-serif text-lg font-semibold text-[#D59F0F]">
                 Psychosocial Factors Predicting Poor Outcomes
               </h6>
-              <ol className="list-decimal pl-5 space-y-1.5 text-sm">
+              <ol className="list-decimal pl-5 space-y-1.5">
                 <li>A belief that back pain is harmful or potentially disabling</li>
                 <li>Fear avoidance behaviour and reduced activity levels</li>
                 <li>Tendency to low mood and withdrawal from social interaction</li>
@@ -458,10 +458,10 @@ export function LowBackPainContent() {
             </div>
 
             <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
-              <h6 className="font-serif text-base font-bold text-[#D59F0F]">
+              <h6 className="font-serif text-lg font-semibold text-[#D59F0F]">
                 Action on Yellow Flags
               </h6>
-              <ul className="list-disc pl-5 space-y-2 text-sm">
+              <ul className="list-disc pl-5 space-y-2">
                 <li>Decision on detailed assessment need</li>
                 <li>Identify factors that can be addressed by specific interventions</li>
                 <li>Secondary prevention of chronic back pain</li>
@@ -479,11 +479,11 @@ export function LowBackPainContent() {
           5. Management Algorithm, Acute &amp; Chronic Care
         </h4>
 
-        <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
+        <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
           <p className="font-serif font-semibold text-[#D59F0F]">
             Management Goals
           </p>
-          <ul className="list-disc pl-5 space-y-1 text-sm">
+          <ul className="list-disc pl-5 space-y-1.5">
             <li>Aims to provide the best possible relief of pain</li>
             <li>Prevent or minimize disability</li>
             <li>
@@ -495,7 +495,7 @@ export function LowBackPainContent() {
         {/* Recreated Clinical Algorithm Flowchart (Page 6) */}
         <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 sm:p-5 space-y-3">
           <div className="space-y-1">
-            <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Clinical Assessment &amp; Referral Algorithm
             </h5>
             <p className="text-xs text-[#5C5852] dark:text-[#A39E93]">
@@ -949,11 +949,11 @@ export function LowBackPainContent() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Acute Low Back Pain
             </h5>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Rule out Red Flags</li>
               <li>Reassurance</li>
               <li>Symptomatic pain relief</li>
@@ -963,19 +963,19 @@ export function LowBackPainContent() {
             </ul>
           </div>
 
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Chronic Low Back Pain &mdash; Multidisciplinary
             </h5>
-            <div className="grid grid-cols-2 gap-x-3 text-sm">
-              <ul className="list-disc pl-5 space-y-1">
+            <div className="grid grid-cols-2 gap-x-3">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Activity modification</li>
                 <li>Medication</li>
                 <li>Physiotherapy</li>
                 <li>Occupational therapy</li>
                 <li>Patient education</li>
               </ul>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Prevention programme</li>
                 <li>Psychological approaches</li>
                 <li>Smoking cessation</li>
@@ -990,7 +990,7 @@ export function LowBackPainContent() {
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Preventing Chronicity
           </h5>
-          <ul className="list-disc pl-5 space-y-2 text-sm sm:text-[15px]">
+          <ul className="list-disc pl-5 space-y-2">
             <li>Identify and address specifically the patient&rsquo;s worries and anxieties</li>
             <li>Give clear explanations about why exercise and activity are both safe and necessary</li>
             <li>Reinforce and support patients&rsquo; efforts for self-care</li>
@@ -1040,9 +1040,9 @@ export function LowBackPainContent() {
                 <tr>
                   <td rowSpan={5} className="p-3.5 align-top border-r border-[#D59F0F]/15">
                     <strong className="block mb-1">Nociceptive / Somatic</strong>
-                    <span className="text-xs text-[#5C5852] dark:text-[#A39E93]">
-                      • Back pain with or without referred pain
-                    </span>
+                    <ul className="list-disc pl-4 space-y-0.5 text-xs text-[#5C5852] dark:text-[#A39E93]">
+                      <li>Back pain with or without referred pain</li>
+                    </ul>
                   </td>
                   <td className="p-3.5 align-top font-medium">Simple analgesics</td>
                   <td className="p-3.5 align-top">Paracetamol</td>
@@ -1107,28 +1107,28 @@ export function LowBackPainContent() {
             Physical Therapy &amp; Rehabilitation
           </h5>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
-              <p className="font-serif font-semibold text-[#D59F0F]">Goals &amp; Modalities</p>
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">Goals &amp; Modalities</p>
               <p className="font-semibold">Goals of rehabilitation:</p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Return to normal functional activity</li>
                 <li>Prevention of further injury</li>
                 <li>Optimal strength, endurance, coordination</li>
                 <li>Improve range of movement</li>
               </ul>
               <p className="font-semibold pt-1">Types:</p>
-              <ul className="list-disc pl-5 space-y-0.5">
+              <ul className="list-disc pl-5 space-y-1">
                 <li>Passive</li>
                 <li>Active</li>
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
-              <p className="font-serif font-semibold text-[#D59F0F]">Acute Back Pain Phases</p>
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">Acute Back Pain Phases</p>
               <ul className="list-disc pl-5 space-y-1.5">
                 <li>
                   <strong>Acute phase:</strong>
-                  <ul className="list-disc pl-5 mt-1 space-y-0.5">
+                  <ul className="list-disc pl-5 mt-1 space-y-1">
                     <li>Passive physiotherapy</li>
                     <li>Heat, cold, electrotherapy</li>
                     <li>Superficial heat (e.g., heat packs)</li>
@@ -1139,7 +1139,7 @@ export function LowBackPainContent() {
                 </li>
                 <li>
                   <strong>Recovery phase:</strong>
-                  <ul className="list-disc pl-5 mt-1 space-y-0.5">
+                  <ul className="list-disc pl-5 mt-1 space-y-1">
                     <li>Begins as soon as the initial pain is under control</li>
                     <li>Active physiotherapy</li>
                     <li>Occupational therapy: backcare education &amp; activity modification</li>
@@ -1149,13 +1149,13 @@ export function LowBackPainContent() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
-            <p className="font-serif font-semibold text-[#D59F0F]">Chronic Back Pain Rehabilitation</p>
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <p className="font-serif text-lg font-semibold text-[#D59F0F]">Chronic Back Pain Rehabilitation</p>
             <ul className="list-disc pl-5 space-y-1.5">
               <li>Active physiotherapy to aim for functional restoration</li>
               <li>
                 <strong>Exercises:</strong>
-                <ul className="list-disc pl-5 mt-1 space-y-0.5">
+                <ul className="list-disc pl-5 mt-1 space-y-1">
                   <li><strong>Stretching:</strong> improve flexibility</li>
                   <li><strong>Strengthening:</strong> improve muscle strength and stabilization of joints</li>
                   <li><strong>Aerobic:</strong> improve endurance</li>
@@ -1175,7 +1175,7 @@ export function LowBackPainContent() {
             Indications for Surgery
           </h5>
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4">
-            <ul className="list-disc pl-5 grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm">
+            <ul className="list-disc pl-5 grid grid-cols-1 sm:grid-cols-2 gap-1.5">
               <li><strong>Cauda equina syndrome</strong></li>
               <li><strong>Spinal and/or lateral canal stenosis</strong></li>
               <li><strong>Spine infections</strong></li>

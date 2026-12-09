@@ -22,7 +22,7 @@ export function EquipBloodPressureContent() {
       {/* SECTION A: NON-INVASIVE CONTINUOUS BP */}
       <section id="bp-sec-1" className="scroll-mt-6 space-y-8">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          A. Non-Invasive Continuous BP
+          1. Non-Invasive Continuous BP
         </h4>
 
         <div className="space-y-4">
@@ -97,7 +97,7 @@ export function EquipBloodPressureContent() {
       {/* SECTION B: NON-INVASIVE DISCONTINUOUS BP */}
       <section id="bp-sec-2" className="scroll-mt-6 space-y-8">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          B. Non-Invasive Discontinuous BP
+          2. Non-Invasive Discontinuous BP
         </h4>
 
         <div className="space-y-4">
@@ -205,7 +205,7 @@ export function EquipBloodPressureContent() {
       {/* SECTION C: INVASIVE BP */}
       <section id="bp-sec-3" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          C. Invasive BP
+          3. Invasive BP
         </h4>
 
         <div className="space-y-4">

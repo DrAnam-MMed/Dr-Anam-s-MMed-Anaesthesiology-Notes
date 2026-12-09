@@ -32,7 +32,7 @@ export function GlucoseRegulationContent() {
         </p>
         <div className="p-4 sm:p-5 rounded-xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] text-[#231F20] dark:text-[#FFFFFF]">
           <p>
-            <strong className="text-[#D59F0F]">💡 Examiner Tip:</strong> In postgraduate examinations, avoid defining these agents purely as &ldquo;drugs that lower blood sugar.&rdquo; Modern curricula emphasize that these medications are <strong>glucose-regulating drugs</strong> with pleiotropic cardiometabolic, renal, and weight-modulating effects, rather than mere &ldquo;hypoglycaemics&rdquo;.
+            <strong className="text-[#D59F0F]">Examiner Tip:</strong> In postgraduate examinations, avoid defining these agents purely as &ldquo;drugs that lower blood sugar.&rdquo; Modern curricula emphasize that these medications are <strong>glucose-regulating drugs</strong> with pleiotropic cardiometabolic, renal, and weight-modulating effects, rather than mere &ldquo;hypoglycaemics&rdquo;.
           </p>
         </div>
       </section>
@@ -294,18 +294,18 @@ Sulfonyl-  Meglitinides        Biguanides    TZDs       GLP-1  DPP-4  SGLT2
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Class</th>
-                <th className="p-3.5 font-semibold">Target / Site</th>
-                <th className="p-3.5 font-semibold">Cellular Mechanism</th>
-                <th className="p-3.5 font-semibold">Key Examples</th>
-                <th className="p-3.5 font-semibold">Primary Route</th>
-                <th className="p-3.5 font-semibold">Major Adverse Effects / Exam Warnings</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Class</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Target / Site</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Cellular Mechanism</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Key Examples</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary Route</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Major Adverse Effects / Exam Warnings</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/70 dark:bg-[#171310]">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold text-[#231F20] dark:text-[#FFFFFF]">Insulin Analogues</td>
                 <td className="p-3.5">Insulin Receptor (<MathTex tex="\alpha/\beta" />)</td>
@@ -388,7 +388,7 @@ Sulfonyl-  Meglitinides        Biguanides    TZDs       GLP-1  DPP-4  SGLT2
       {/* MASTER EXAM PITFALLS */}
       <section id="gr-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Tips
+          4. Master Exam Pitfalls &amp; Tips
         </h4>
         <div className="rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-6 sm:p-8 space-y-5">
           <ol className="list-decimal pl-5 space-y-5">
@@ -396,7 +396,7 @@ Sulfonyl-  Meglitinides        Biguanides    TZDs       GLP-1  DPP-4  SGLT2
               <strong>The &ldquo;Gliptin&rdquo; vs. &ldquo;Glutide&rdquo; Classification Confusion:</strong>
               <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
                 <li>
-                  <strong>The Fatal Error:</strong> Examiners noted that candidates frequently confused GLP-1 Receptor Agonists with DPP-4 Inhibitors, incorrectly listing &ldquo;gliptins&rdquo; under GLP-1 mimetics.
+                  <strong>Common Mistake:</strong> Examiners noted that candidates frequently confused GLP-1 Receptor Agonists with DPP-4 Inhibitors, incorrectly listing &ldquo;gliptins&rdquo; under GLP-1 mimetics.
                 </li>
                 <li>
                   <strong className="text-[#D59F0F]">Mnemonic:</strong>
@@ -415,7 +415,7 @@ Sulfonyl-  Meglitinides        Biguanides    TZDs       GLP-1  DPP-4  SGLT2
               <strong>SGLT2 Inhibitors and Euglycaemic DKA (EDKA):</strong>
               <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
                 <li>
-                  <strong>The Pitfall:</strong> Candidates in the examination repeatedly misattributed lactic acidosis (which is metformin-related) to SGLT2 inhibitors. SGLT2 inhibitors cause <strong>Euglycaemic Diabetic Ketoacidosis (EDKA)</strong> during periods of fasting or surgical stress. Because blood glucose levels remain normal or minimally elevated due to ongoing urinary glucose excretion, diagnosis is frequently delayed.
+                  Candidates in the examination repeatedly misattributed lactic acidosis (which is metformin-related) to SGLT2 inhibitors. SGLT2 inhibitors cause <strong>Euglycaemic Diabetic Ketoacidosis (EDKA)</strong> during periods of fasting or surgical stress. Because blood glucose levels remain normal or minimally elevated due to ongoing urinary glucose excretion, diagnosis is frequently delayed.
                 </li>
               </ul>
             </li>
@@ -423,7 +423,7 @@ Sulfonyl-  Meglitinides        Biguanides    TZDs       GLP-1  DPP-4  SGLT2
               <strong>GLP-1 Agonists and Pulmonary Aspiration Risk:</strong>
               <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
                 <li>
-                  <strong>The Pitfall:</strong> Candidates regularly miss the crucial clinical correlation that GLP-1 receptor agonists cause <strong>delayed gastric emptying</strong>, predisposing patients to large volumes of retained gastric contents and <strong>pulmonary aspiration under anaesthesia</strong>, even after standard fasting intervals.
+                  Candidates regularly miss the crucial clinical correlation that GLP-1 receptor agonists cause <strong>delayed gastric emptying</strong>, predisposing patients to large volumes of retained gastric contents and <strong>pulmonary aspiration under anaesthesia</strong>, even after standard fasting intervals.
                 </li>
               </ul>
             </li>
@@ -431,7 +431,7 @@ Sulfonyl-  Meglitinides        Biguanides    TZDs       GLP-1  DPP-4  SGLT2
               <strong>Listing Physiological Actions as &ldquo;Side Effects&rdquo; of Insulin:</strong>
               <ul className="list-disc pl-5 mt-1.5 space-y-1.5">
                 <li>
-                  <strong>The Pitfall:</strong> In the October 2022 SAQ on insulin, candidates lost marks by writing normal physiological actions (e.g., &ldquo;causes glycogenesis,&rdquo; &ldquo;inhibits lipolysis&rdquo;) when asked for complications/side effects. Marks are allocated strictly for <strong>adverse complications of exogenous therapy</strong> (hypoglycaemia, lipodystrophy, hypokalaemia, weight gain, allergic reactions).
+                  In the October 2022 SAQ on insulin, candidates lost marks by writing normal physiological actions (e.g., &ldquo;causes glycogenesis,&rdquo; &ldquo;inhibits lipolysis&rdquo;) when asked for complications/side effects. Marks are allocated strictly for <strong>adverse complications of exogenous therapy</strong> (hypoglycaemia, lipodystrophy, hypokalaemia, weight gain, allergic reactions).
                 </li>
               </ul>
             </li>
@@ -449,19 +449,7 @@ Sulfonyl-  Meglitinides        Biguanides    TZDs       GLP-1  DPP-4  SGLT2
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* PAST YEARS QUESTIONS */}
-      <section id="gr-sec-pyq" className="scroll-mt-6 space-y-6">
-        <div className="space-y-2 border-b border-[#D59F0F]/25 pb-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
-            Examination Archive · Glucose-Regulating Drugs
-          </p>
-          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            Past Years Questions
-          </h4>
-        </div>
-
-        <GlucoseRegulationPyqSection />
-      </section>
+      <GlucoseRegulationPyqSection />
     </div>
   );
 }

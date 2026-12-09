@@ -275,14 +275,14 @@ export function SympathomimeticsPyqSection() {
   };
 
   return (
-    <section id="sym-sec-10" className="scroll-mt-6 space-y-6">
+    <section id="sym-sec-pyq" className="scroll-mt-6 space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
         <div className="space-y-1.5">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
             Examination Archive · Sympathomimetics
           </p>
           <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            10. Past Years Questions
+            Past Years Questions
           </h4>
         </div>
         <button

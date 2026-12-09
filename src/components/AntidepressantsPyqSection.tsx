@@ -13,7 +13,7 @@ interface PyqItem {
 export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'ad-pyq-oct-2017-q2d',
-    title: 'October 2017 – Question 2 (Part d)',
+    title: '1. October 2017 — Question 2 (Part d)',
     marksAllocated: (
       <span>
         <strong>4 marks</strong>{' '}
@@ -86,11 +86,16 @@ export function AntidepressantsPyqSection() {
   const isTouchpointsOpen = Boolean(openIds[CROSS_TOPIC_ID]);
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
-          Past Year Conjoint Examination Questions on Antidepressants
-        </h5>
+    <section id="ad-sec-pyq" className="scroll-mt-6 space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Antidepressants
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
         <button
           type="button"
           onClick={toggleAll}
@@ -100,7 +105,7 @@ export function AntidepressantsPyqSection() {
         </button>
       </div>
 
-      <div className="space-y-5">
+      <div className="space-y-6">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(openIds[item.id]);
           return (
@@ -109,26 +114,23 @@ export function AntidepressantsPyqSection() {
               className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 overflow-hidden"
             >
               <div className="p-5 sm:p-6 space-y-4">
-                <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-                  {item.title}
-                </h6>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+                  <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                    {item.title}
+                  </h5>
+                  <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                    Marks allocated: {item.marksAllocated}
+                  </span>
+                </div>
 
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
                   <li>
-                    <strong className="text-[#D59F0F]">Marks allocated:</strong>
-                    <ul className="list-disc pl-5 mt-1 space-y-1">
-                      <li>{item.marksAllocated}</li>
-                    </ul>
-                  </li>
-                  <li>
                     <strong className="text-[#D59F0F]">Question:</strong>
-                    <div className="pl-5 mt-1">{item.questionContent}</div>
+                    <div className="mt-1">{item.questionContent}</div>
                   </li>
                   <li>
-                    <strong className="text-[#D59F0F]">Candidate Performance:</strong>
-                    <ul className="list-disc pl-5 mt-1 space-y-1">
-                      <li>{item.performance}</li>
-                    </ul>
+                    <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
+                    {item.performance}
                   </li>
                 </ul>
 
@@ -171,15 +173,20 @@ export function AntidepressantsPyqSection() {
         {/* Important Antidepressant Touchpoints in Other Conjoint SAQs */}
         <article className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 overflow-hidden">
           <div className="p-5 sm:p-6 space-y-4">
-            <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-              Important Antidepressant Touchpoints in Other Conjoint SAQs
-            </h6>
+            <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+              <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                Important Antidepressant Touchpoints in Other Conjoint SAQs
+              </h5>
+              <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                Apr 2015 · Oct 2017 · Apr 2021 · Oct 2021
+              </span>
+            </div>
 
             <p className="text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
               While no other dedicated essay has been set purely on antidepressants, examiners expect candidates to cite antidepressant pharmacology across other core SAQs:
             </p>
 
-            <div className="pt-2">
+            <div className="pt-1">
               <button
                 type="button"
                 onClick={() => toggleItem(CROSS_TOPIC_ID)}
@@ -247,6 +254,6 @@ export function AntidepressantsPyqSection() {
           )}
         </article>
       </div>
-    </div>
+    </section>
   );
 }

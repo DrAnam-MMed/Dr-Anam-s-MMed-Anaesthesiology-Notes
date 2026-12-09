@@ -8,7 +8,7 @@ export const ANAESTHESIOLOGY_SECTION_TOC: Record<string, AnaesthesiologySectionT
     { id: 'dm-sec-1', title: '1. Issues' },
     { id: 'dm-sec-2', title: '2. Preoperative Assessment' },
     { id: 'dm-sec-3', title: '3. Perioperative Management Strategy' },
-    { id: 'dm-sec-pitfalls', title: '4. Exam Pitfalls' },
-    { id: 'dm-sec-pyq', title: '5. Past Years Questions' },
+    { id: 'dm-sec-pitfalls', title: '4. Master Exam Pitfalls & Tips' },
+    { id: 'dm-sec-pyq', title: 'Past Years Questions' },
   ],
 };

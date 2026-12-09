@@ -73,7 +73,7 @@ RAAS INHIBITORS         SYMPATHOLYTICS        CALCIUM CHANNEL          DIRECT & 
 
         {/* B-A-N-D-V-O Mnemonic Box */}
         <div className="rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-5 sm:p-6 space-y-3">
-          <h5 className="font-serif text-lg sm:text-xl font-bold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Intraoperative Hypertensive Crisis Agents: The &ldquo;B-A-N-D-V-O&rdquo; Stepladder:
           </h5>
           <ul className="list-disc pl-5 space-y-1.5">
@@ -472,21 +472,21 @@ RAAS INHIBITORS         SYMPATHOLYTICS        CALCIUM CHANNEL          DIRECT & 
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Drug Class</th>
-                <th className="p-3.5 font-semibold">Prototype Agent</th>
-                <th className="p-3.5 font-semibold">Receptor / Molecular Target</th>
-                <th className="p-3.5 font-semibold">
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Drug Class</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Prototype Agent</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Receptor / Molecular Target</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
                   Hemodynamic Profile (<MathTex tex="\Delta" /> CO / <MathTex tex="\Delta" /> SVR)
                 </th>
-                <th className="p-3.5 font-semibold">Onset &amp; Duration</th>
-                <th className="p-3.5 font-semibold">Primary Clinical Indications</th>
-                <th className="p-3.5 font-semibold">Major Side Effects / Toxicities</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Onset &amp; Duration</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary Clinical Indications</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Major Side Effects / Toxicities</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/70 dark:bg-[#171310]/70">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">ACE Inhibitor</td>
                 <td className="p-3.5">Ramipril</td>
@@ -622,13 +622,13 @@ RAAS INHIBITORS         SYMPATHOLYTICS        CALCIUM CHANNEL          DIRECT & 
       {/* MASTER EXAM PITFALLS */}
       <section id="ah-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Examiner Tips Summary
+          4. Master Exam Pitfalls &amp; Examiner Tips Summary
         </h4>
 
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Confusing General Antihypertensives with Acute Intraoperative Agents
+            1. Confusing General Antihypertensives with Acute Intraoperative Agents
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -678,7 +678,7 @@ RAAS INHIBITORS         SYMPATHOLYTICS        CALCIUM CHANNEL          DIRECT & 
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Superficial Descriptions of Calcium Channel Blockers
+            2. Superficial Descriptions of Calcium Channel Blockers
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -708,7 +708,7 @@ RAAS INHIBITORS         SYMPATHOLYTICS        CALCIUM CHANNEL          DIRECT & 
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Incomplete Mechanism of ACE Inhibitors
+            3. Incomplete Mechanism of ACE Inhibitors
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -737,7 +737,7 @@ RAAS INHIBITORS         SYMPATHOLYTICS        CALCIUM CHANNEL          DIRECT & 
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Misattributing Vasodilatory Mechanisms to <MathTex tex="\beta" />-Blockers
+            4. Misattributing Vasodilatory Mechanisms to <MathTex tex="\beta" />-Blockers
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -763,7 +763,7 @@ RAAS INHIBITORS         SYMPATHOLYTICS        CALCIUM CHANNEL          DIRECT & 
         {/* Pitfall 5 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 5: Vasodilator Selection in Severe Pre-eclampsia / Obstetric Hypertension
+            5. Vasodilator Selection in Severe Pre-eclampsia / Obstetric Hypertension
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -796,19 +796,7 @@ RAAS INHIBITORS         SYMPATHOLYTICS        CALCIUM CHANNEL          DIRECT & 
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* PAST YEARS QUESTIONS */}
-      <section id="ah-sec-pyq" className="scroll-mt-6 space-y-6">
-        <div className="space-y-2 border-b border-[#D59F0F]/25 pb-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
-            Examination Archive · Antihypertensives
-          </p>
-          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            Past Years Questions
-          </h4>
-        </div>
-
-        <AntihypertensivesPyqSection />
-      </section>
+      <AntihypertensivesPyqSection />
     </div>
   );
 }

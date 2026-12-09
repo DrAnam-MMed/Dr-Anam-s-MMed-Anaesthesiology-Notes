@@ -14,7 +14,7 @@ interface PyqItem {
 export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'ivf-pyq-oct-2023-q5b',
-    title: 'October 2023 — Question 5 (Part b)',
+    title: '1. October 2023 — Question 5 (Part b)',
     marksAllocated: (
       <span>
         5 marks{' '}
@@ -35,7 +35,7 @@ export const PYQ_ITEMS: PyqItem[] = [
       </span>
     ),
     reportContent: (
-      <ul className="list-disc pl-5 space-y-2.5 text-sm text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+      <ul className="list-disc pl-5 space-y-2.5">
         <li>
           <strong className="text-[#231F20] dark:text-[#E6E2DA]">
             Failure to Use a System-Based Approach:
@@ -132,7 +132,7 @@ export function IntravenousFluidsPyqSection() {
   const isCrossTopicOpen = Boolean(openIds[CROSS_TOPIC_ID]);
 
   return (
-    <section id="ivf-sec-7" className="scroll-mt-6 space-y-6">
+    <section id="ivf-sec-pyq" className="scroll-mt-6 space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
         <div className="space-y-1.5">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
@@ -206,7 +206,9 @@ export function IntravenousFluidsPyqSection() {
                 <h6 className="font-serif text-base sm:text-lg font-semibold text-[#D59F0F]">
                   Examiners&apos; Report Summary &amp; Critical Takeaways:
                 </h6>
-                {item.reportContent}
+                <div className="text-sm text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
+                  {item.reportContent}
+                </div>
               </div>
             )}
           </article>
@@ -215,16 +217,16 @@ export function IntravenousFluidsPyqSection() {
 
       {/* Cross-Topic Examination Questions Involving Intravenous Fluid */}
       <div className="space-y-4 pt-2">
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           Cross-Topic Examination Questions Involving Intravenous Fluid
         </h5>
 
         <article className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 overflow-hidden">
           <div className="p-5 sm:p-6 space-y-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
-              <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+              <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
                 1. Low vs. High Volume of Distribution &amp; Colloid Sequestration
-              </h6>
+              </h5>
               <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
                 April 2022, Question 1 (Part b){' '}
                 <em>(4 marks; pass rate 73%)</em>

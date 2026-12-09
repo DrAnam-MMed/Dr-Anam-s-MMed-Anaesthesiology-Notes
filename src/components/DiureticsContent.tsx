@@ -518,25 +518,25 @@ Inhibitors          (Inhibit NKCC2)      (Inhibit NCC)         Diuretics        
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Diuretic Class</th>
-                <th className="p-3.5 font-semibold">Prototype Drug</th>
-                <th className="p-3.5 font-semibold">Anatomical Site of Action</th>
-                <th className="p-3.5 font-semibold">Molecular Target / Transporter</th>
-                <th className="p-3.5 font-semibold">Relative Efficacy</th>
-                <th className="p-3.5 font-semibold">
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Diuretic Class</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Prototype Drug</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Anatomical Site of Action</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Molecular Target / Transporter</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Relative Efficacy</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
                   Effect on Urinary <MathTex tex="\text{K}^+" />
                 </th>
-                <th className="p-3.5 font-semibold">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
                   Effect on Urinary <MathTex tex="\text{Ca}^{2+}" />
                 </th>
-                <th className="p-3.5 font-semibold">Systemic Acid-Base Disturbance</th>
-                <th className="p-3.5 font-semibold">Major Clinical Side Effects</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Systemic Acid-Base Disturbance</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Major Clinical Side Effects</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">Carbonic Anhydrase Inhibitor</td>
                 <td className="p-3.5">Acetazolamide</td>
@@ -660,13 +660,13 @@ Inhibitors          (Inhibit NKCC2)      (Inhibit NCC)         Diuretics        
       {/* SECTION 4: MASTER EXAM PITFALLS */}
       <section id="diu-sec-4" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Examiner Tips Summary
+          4. Master Exam Pitfalls &amp; Examiner Tips Summary
         </h4>
 
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Claiming Osmotic Diuretics Act at the Glomerulus
+            1. Claiming Osmotic Diuretics Act at the Glomerulus
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -681,7 +681,7 @@ Inhibitors          (Inhibit NKCC2)      (Inhibit NCC)         Diuretics        
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Confusing Calcium Handling Between Loop and Thiazide Diuretics
+            2. Confusing Calcium Handling Between Loop and Thiazide Diuretics
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -704,7 +704,7 @@ Inhibitors          (Inhibit NKCC2)      (Inhibit NCC)         Diuretics        
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Failing to Name Specific Transporters and Co-Transporters
+            3. Failing to Name Specific Transporters and Co-Transporters
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -733,7 +733,7 @@ Inhibitors          (Inhibit NKCC2)      (Inhibit NCC)         Diuretics        
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Overlooking the Pre-Diuretic Vascular Action of Furosemide
+            4. Overlooking the Pre-Diuretic Vascular Action of Furosemide
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -745,7 +745,7 @@ Inhibitors          (Inhibit NKCC2)      (Inhibit NCC)         Diuretics        
         {/* Pitfall 5 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 5: Misunderstanding Mannitol&apos;s Cardiovascular Dynamics
+            5. Misunderstanding Mannitol&apos;s Cardiovascular Dynamics
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -760,19 +760,7 @@ Inhibitors          (Inhibit NKCC2)      (Inhibit NCC)         Diuretics        
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* PAST YEARS QUESTIONS */}
-      <section id="diu-sec-pyq" className="scroll-mt-6 space-y-6">
-        <div className="space-y-2 border-b border-[#D59F0F]/25 pb-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
-            Examination Archive · Diuretics
-          </p>
-          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            Past Years Questions
-          </h4>
-        </div>
-
-        <DiureticsPyqSection />
-      </section>
+      <DiureticsPyqSection />
     </div>
   );
 }

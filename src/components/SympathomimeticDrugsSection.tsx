@@ -10,7 +10,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 1. Adrenaline */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           1. Adrenaline (Epinephrine)
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -121,7 +121,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 2. Noradrenaline */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           2. Noradrenaline (Norepinephrine)
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -224,7 +224,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 3. Dopamine */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           3. Dopamine
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -317,7 +317,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 4. Dobutamine */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           4. Dobutamine
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -407,7 +407,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 5. Isoproterenol */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           5. Isoproterenol (Isoprenaline)
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -498,7 +498,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 6. Ephedrine */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           6. Ephedrine
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -603,7 +603,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 7. Phenylephrine */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           7. Phenylephrine
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -700,7 +700,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 8. Vasopressin */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           8. Vasopressin (Arginine Vasopressin / ADH)
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -794,7 +794,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 9. Milrinone */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           9. Milrinone
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -908,7 +908,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 10. Levosimendan */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           10. Levosimendan
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -1018,7 +1018,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 11. Methylene Blue */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           11. Methylene Blue (Methylthioninium Chloride)
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -1121,7 +1121,7 @@ export function SympathomimeticDrugsSection() {
 
       {/* 12. Calcium */}
       <article className="p-5 sm:p-6 rounded-2xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           12. Calcium (Calcium Chloride vs. Calcium Gluconate)
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -1234,23 +1234,23 @@ export function SympathomimeticDrugsSection() {
 
       {/* Master Comparative Pharmacology Matrix */}
       <div className="space-y-4 pt-2">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F]">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           Master Comparative Pharmacology Matrix
         </h5>
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Drug</th>
-                <th className="p-3.5 font-semibold">Primary Functional Classification</th>
-                <th className="p-3.5 font-semibold">Dominant Receptor / Cellular Target</th>
-                <th className="p-3.5 font-semibold">Primary Haemodynamic Profile</th>
-                <th className="p-3.5 font-semibold">Onset &amp; Duration</th>
-                <th className="p-3.5 font-semibold">Elimination Pathway</th>
-                <th className="p-3.5 font-semibold">Distinctive Toxicity / Exam Flag</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Drug</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary Functional Classification</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Dominant Receptor / Cellular Target</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary Haemodynamic Profile</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Onset &amp; Duration</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Elimination Pathway</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Distinctive Toxicity / Exam Flag</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">Adrenaline</td>
                 <td className="p-3.5">Natural Catecholamine</td>

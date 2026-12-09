@@ -280,8 +280,8 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
           id="aa-vw-mnemonics"
           className="scroll-mt-6 rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-6 sm:p-7 space-y-4"
         >
-          <h5 className="font-serif text-xl font-bold text-[#D59F0F]">
-            🧠 Mnemonics for the Vaughan-Williams Classification
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            Mnemonics for the Vaughan-Williams Classification
           </h5>
           <ol className="list-decimal pl-5 space-y-4">
             <li>
@@ -421,14 +421,14 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Indication</th>
-                <th className="p-3.5 font-semibold">Examples</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Indication</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Examples</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">SVT</td>
                 <td className="p-3.5">
@@ -462,7 +462,7 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
 
         {/* Amiodarone */}
         <div id="aa-drug-amiodarone" className="scroll-mt-6 space-y-6">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Amiodarone
           </h5>
 
@@ -645,7 +645,7 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
 
         {/* Digoxin */}
         <div id="aa-drug-digoxin" className="scroll-mt-6 space-y-6">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Digoxin
           </h5>
 
@@ -880,7 +880,7 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
 
         {/* Adenosine */}
         <div id="aa-drug-adenosine" className="scroll-mt-6 space-y-6">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Adenosine
           </h5>
 
@@ -1068,19 +1068,19 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Drug &amp; Class</th>
-                <th className="p-3.5 font-semibold">Molecular Target / Receptor</th>
-                <th className="p-3.5 font-semibold">
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Drug &amp; Class</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Molecular Target / Receptor</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
                   Electrophysiological Action &amp; Action Potential Changes
                 </th>
-                <th className="p-3.5 font-semibold">Clinical Indications</th>
-                <th className="p-3.5 font-semibold">Major Side Effects &amp; Toxicities</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Clinical Indications</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Major Side Effects &amp; Toxicities</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">Quinidine (Class Ia)</td>
                 <td className="p-3.5">
@@ -1233,13 +1233,13 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
       {/* MASTER EXAM PITFALLS */}
       <section id="aa-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Examiner Tips Summary
+          7. Master Exam Pitfalls &amp; Examiner Tips Summary
         </h4>
 
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Confusing Drug Classes in Tachyarrhythmia Management
+            1. Confusing Drug Classes in Tachyarrhythmia Management
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1257,7 +1257,7 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Superficial Action Potential Explanations
+            2. Superficial Action Potential Explanations
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1278,7 +1278,7 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Failing to Differentiate Adenosine vs. Amiodarone Kinetics
+            3. Failing to Differentiate Adenosine vs. Amiodarone Kinetics
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1298,7 +1298,7 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Verapamil in Pre-Excited Atrial Fibrillation (Wolff-Parkinson-White)
+            4. Verapamil in Pre-Excited Atrial Fibrillation (Wolff-Parkinson-White)
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1313,7 +1313,7 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
         {/* Pitfall 5 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 5: Digoxin, Potassium, and Toxicity Mechanics
+            5. Digoxin, Potassium, and Toxicity Mechanics
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1333,19 +1333,7 @@ Ic         Slow (τ > 10 s)                      Marked depression     Unchanged
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* PAST YEARS QUESTIONS */}
-      <section id="aa-sec-pyq" className="scroll-mt-6 space-y-6">
-        <div className="space-y-2 border-b border-[#D59F0F]/25 pb-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
-            Examination Archive · Antiarrhythmics
-          </p>
-          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            Past Years Questions
-          </h4>
-        </div>
-
-        <AntiarrhythmicsPyqSection />
-      </section>
+      <AntiarrhythmicsPyqSection />
     </div>
   );
 }

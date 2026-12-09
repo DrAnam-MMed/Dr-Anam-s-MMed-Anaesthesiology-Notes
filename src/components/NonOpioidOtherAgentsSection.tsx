@@ -135,7 +135,7 @@ export function NonOpioidOtherAgentsSection() {
         </div>
 
         <div className="rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-5 sm:p-6 space-y-4">
-          <h5 className="font-serif text-xl font-bold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Paracetamol Toxicity
           </h5>
           <ul className="list-disc pl-5 space-y-3">
@@ -1037,26 +1037,26 @@ export function NonOpioidOtherAgentsSection() {
         </h4>
 
         {/* Comparison Table */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold w-36">Feature</th>
-                <th className="p-3.5 font-semibold">
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-36">Feature</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
                   Tricyclic Antidepressants (TCAs)
-                  <span className="block text-[11px] font-normal text-[#E5B83B]/80">(e.g., Amitriptyline)</span>
+                  <span className="block text-xs font-normal text-[#5C5852] dark:text-[#A39E93] mt-0.5">(e.g., Amitriptyline)</span>
                 </th>
-                <th className="p-3.5 font-semibold">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
                   Serotonin-Noradrenaline Reuptake Inhibitors (SNRIs)
-                  <span className="block text-[11px] font-normal text-[#E5B83B]/80">(e.g., Duloxetine)</span>
+                  <span className="block text-xs font-normal text-[#5C5852] dark:text-[#A39E93] mt-0.5">(e.g., Duloxetine)</span>
                 </th>
-                <th className="p-3.5 font-semibold">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
                   Selective Serotonin Reuptake Inhibitors (SSRIs)
-                  <span className="block text-[11px] font-normal text-[#E5B83B]/80">(e.g., Fluoxetine, Paroxetine)</span>
+                  <span className="block text-xs font-normal text-[#5C5852] dark:text-[#A39E93] mt-0.5">(e.g., Fluoxetine, Paroxetine)</span>
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">Class &amp; Selectivity</td>
                 <td className="p-3.5 align-top">
@@ -1376,17 +1376,17 @@ export function NonOpioidOtherAgentsSection() {
       {/* MASTER EXAM PITFALLS */}
       <section id="noa-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Feedback
+          12. Master Exam Pitfalls &amp; Feedback
         </h4>
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+        <p className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           Examiner Traps &amp; Common Failures
-        </h5>
+        </p>
 
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
-          <h6 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+          <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
             1. Paracetamol Metabolism &amp; Overdose Errors
-          </h6>
+          </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
               <strong>The Trap:</strong> Candidates frequently misspell or misidentify the toxic metabolite. It is{' '}
@@ -1404,9 +1404,9 @@ export function NonOpioidOtherAgentsSection() {
 
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
-          <h6 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+          <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
             2. Misrepresenting Gabapentinoid Targets
-          </h6>
+          </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
               <strong>The Fatal Mistake:</strong> Stating that gabapentin or pregabalin binds to <MathTex tex="\text{GABA}_A" /> or <MathTex tex="\text{GABA}_B" /> receptors.
@@ -1420,9 +1420,9 @@ export function NonOpioidOtherAgentsSection() {
 
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
-          <h6 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
+          <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
             3. Ketamine Mechanisms: The Missing Non-NMDA Actions
-          </h6>
+          </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
               <strong>Examiners&apos; Feedback:</strong> Candidates focused solely on NMDA blockade and failed to mention secondary targets, losing easy marks.

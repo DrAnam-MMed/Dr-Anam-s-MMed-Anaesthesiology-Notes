@@ -564,9 +564,9 @@ Adjuncts:        • Conservative fluids  • Early NMBA (≤ 48 h)      • APR
           6. Master Exam Pitfalls &amp; Tips
         </h4>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 1: The Actual vs. Predicted Body Weight Trap
+            1. The Actual vs. Predicted Body Weight Trap
           </h5>
           <p>
             Calculating tidal volumes using total (actual) body weight instead of{' '}
@@ -574,9 +574,9 @@ Adjuncts:        • Conservative fluids  • Early NMBA (≤ 48 h)      • APR
           </p>
         </div>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 2: The Inspiratory vs. Expiratory Pause Confusion
+            2. The Inspiratory vs. Expiratory Pause Confusion
           </h5>
           <p>
             Candidates often confuse <strong>inspiratory hold</strong> (used to measure static{' '}
@@ -585,9 +585,9 @@ Adjuncts:        • Conservative fluids  • Early NMBA (≤ 48 h)      • APR
           </p>
         </div>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 3: Tunnel Vision on Ventilator Settings
+            3. Tunnel Vision on Ventilator Settings
           </h5>
           <p>
             When asked to &ldquo;optimize management of an ARDS patient&rdquo;, weaker candidates write exclusively about{' '}
@@ -599,18 +599,18 @@ Adjuncts:        • Conservative fluids  • Early NMBA (≤ 48 h)      • APR
           </p>
         </div>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 4: Misinterpreting PEEP Hemodynamics
+            4. Misinterpreting PEEP Hemodynamics
           </h5>
           <p>
             Stating that PEEP &ldquo;improves cardiac output&rdquo; is incorrect. High PEEP reduces systemic venous return, increases right ventricular afterload, and can precipitate hemodynamic collapse in hypovolemic patients.
           </p>
         </div>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 5: APRV Weaning Failure
+            5. APRV Weaning Failure
           </h5>
           <p>
             Describing weaning from APRV as simple pressure support reduction rather than the correct protocol:{' '}

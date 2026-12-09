@@ -14,7 +14,7 @@ export function CancerPainContent() {
           <span>Pain · Master of Medicine (Anaesthesiology)</span>
         </div>
         <h3 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#231F20] dark:text-[#FFFFFF]">
-          Cancer pain
+          Cancer Pain
         </h3>
       </header>
 
@@ -104,12 +104,12 @@ export function CancerPainContent() {
         </h4>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Aim of Assessment
             </h5>
-            <p className="text-sm">Determine:</p>
-            <ul className="list-disc pl-5 space-y-1 text-sm">
+            <p>Determine:</p>
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Nature and pathophysiology of pain</li>
               <li>Severity of pain</li>
               <li>Impact of pain on physical function and quality of life</li>
@@ -117,11 +117,11 @@ export function CancerPainContent() {
             </ul>
           </div>
 
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Classification by Pathophysiology
             </h5>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>
                 <strong>Nociceptive:</strong>
                 <ul className="list-disc pl-5 mt-1 space-y-1">
@@ -242,11 +242,11 @@ export function CancerPainContent() {
           3. Pharmacological Treatment
         </h4>
 
-        <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-          <p className="font-serif font-semibold text-[#D59F0F]">
+        <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Core Rule: &ldquo;By the Mouth, By the Clock, By the Ladder&rdquo;
-          </p>
-          <ul className="list-disc pl-5 space-y-1 text-sm">
+          </h5>
+          <ul className="list-disc pl-5 space-y-1.5">
             <li>
               <strong>By the mouth:</strong> The route of administration should be oral as far as possible.
             </li>
@@ -474,11 +474,11 @@ export function CancerPainContent() {
             </li>
           </ul>
 
-          <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm">
+          <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
             <p className="font-serif font-semibold text-[#D59F0F]">
               Worked Example: Converting Oral Morphine to Oral Oxycodone
             </p>
-            <ol className="list-decimal pl-5 space-y-1">
+            <ol className="list-decimal pl-5 space-y-1.5">
               <li>
                 Current oral morphine total: <MathTex tex="20\text{ mg 4-hourly} = 120\text{ mg/day}" />
               </li>
@@ -569,11 +569,11 @@ export function CancerPainContent() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Renal &amp; Liver Impairment
             </h5>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>
                 <strong>Morphine:</strong> Active metabolite <strong>M6G</strong> accumulates in renal impairment; use lower doses at longer intervals and <strong>avoid SR preparations</strong>.
               </li>
@@ -586,11 +586,11 @@ export function CancerPainContent() {
             </ul>
           </div>
 
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Tolerance
             </h5>
-            <p className="text-sm">
+            <p>
               True pharmacological tolerance is <strong>rarely observed</strong> in the management of chronic cancer pain (escalating dose requirements usually reflect progressive disease rather than tolerance).
             </p>
           </div>
@@ -637,11 +637,11 @@ export function CancerPainContent() {
         </h4>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Psychosocial Interventions
             </h5>
-            <ul className="list-disc pl-5 space-y-1 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Patient and family education</li>
               <li>Cognitive behavioural interventions</li>
               <li>Psychoeducational interventions</li>
@@ -649,11 +649,11 @@ export function CancerPainContent() {
             </ul>
           </div>
 
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Physical &amp; Complementary Therapy
             </h5>
-            <ul className="list-disc pl-5 space-y-1 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>
                 <strong>Exercise:</strong> Maintains muscle strength and endurance while reducing joint stiffness
               </li>
@@ -701,11 +701,11 @@ export function CancerPainContent() {
         </h4>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div className="rounded-xl border border-red-500/35 bg-red-500/[0.04] dark:bg-red-500/[0.08] p-5 space-y-3">
-            <h5 className="font-serif text-lg font-bold text-red-700 dark:text-red-400">
+          <div className="rounded-xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 p-5 space-y-3">
+            <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
               Barriers to Effective Pain Relief
             </h5>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Fear of addiction to opioids</li>
               <li>Fear of drug tolerance</li>
               <li>Fear of adverse effects from analgesics, including respiratory depression</li>
@@ -721,10 +721,10 @@ export function CancerPainContent() {
           </div>
 
           <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-3">
-            <h5 className="font-serif text-lg font-bold text-[#D59F0F]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Educational Strategies
             </h5>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Understanding cancer pain and its mechanisms</li>
               <li>Understanding disease processes and their relation to pain</li>
               <li>Learning how to describe and document pain assessment appropriately</li>

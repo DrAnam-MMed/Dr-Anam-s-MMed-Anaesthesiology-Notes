@@ -106,7 +106,7 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
 
           {/* A. UFH */}
           <div className="space-y-4">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               A. Unfractionated Heparin (UFH)
             </h6>
             <ul className="list-disc pl-5 space-y-3">
@@ -284,7 +284,7 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
 
           {/* B. LMWH */}
           <div className="space-y-4 pt-4 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               B. Low-Molecular-Weight Heparins (LMWH: Enoxaparin, Dalteparin, Tinzaparin)
             </h6>
             <ul className="list-disc pl-5 space-y-3">
@@ -401,7 +401,7 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
 
           {/* C. Fondaparinux */}
           <div className="space-y-4 pt-4 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               C. Synthetic Pentasaccharide: Fondaparinux
             </h6>
             <ul className="list-disc pl-5 space-y-3">
@@ -655,7 +655,7 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
 
           {/* A. Direct Factor Xa Inhibitors */}
           <div className="space-y-4">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               A. Direct Factor Xa Inhibitors (Rivaroxaban, Apixaban, Edoxaban)
             </h6>
             <ul className="list-disc pl-5 space-y-3">
@@ -779,7 +779,7 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
 
           {/* B. Dabigatran */}
           <div className="space-y-4 pt-4 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               B. Direct Thrombin Inhibitor: Dabigatran Etexilate
             </h6>
             <ul className="list-disc pl-5 space-y-3">
@@ -896,19 +896,19 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
           3. Master Comparative Anticoagulant Matrix
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Pharmacological Parameter</th>
-                <th className="p-3.5 font-semibold">Unfractionated Heparin (UFH)</th>
-                <th className="p-3.5 font-semibold">Low-Molecular-Weight Heparin (LMWH)</th>
-                <th className="p-3.5 font-semibold">Warfarin (VKA)</th>
-                <th className="p-3.5 font-semibold">Direct Factor Xa Inhibitors (Xabans)</th>
-                <th className="p-3.5 font-semibold">Dabigatran (DTI)</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Pharmacological Parameter</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Unfractionated Heparin (UFH)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Low-Molecular-Weight Heparin (LMWH)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Warfarin (VKA)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Direct Factor Xa Inhibitors (Xabans)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Dabigatran (DTI)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">Primary Target</td>
                 <td className="p-3.5">
@@ -1053,13 +1053,13 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
       {/* MASTER EXAM PITFALLS */}
       <section id="ac-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Examiner Tips Summary
+          4. Master Exam Pitfalls &amp; Examiner Tips Summary
         </h4>
 
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Confusing Anticoagulants with Antiplatelet Agents
+            1. Confusing Anticoagulants with Antiplatelet Agents
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1075,7 +1075,7 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Omitting the Paradoxical Procoagulant State of Warfarin
+            2. Omitting the Paradoxical Procoagulant State of Warfarin
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1092,7 +1092,7 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: The Protamine Anticoagulation Paradox
+            3. The Protamine Anticoagulation Paradox
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1110,7 +1110,7 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Misconceptions Regarding DOAC Bridging &amp; Monitoring
+            4. Misconceptions Regarding DOAC Bridging &amp; Monitoring
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1131,7 +1131,7 @@ FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')
         {/* Pitfall 5 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 5: Removing Indwelling Epidural Catheters During Anticoagulation (ESAIC/ESRA Guidelines)
+            5. Removing Indwelling Epidural Catheters During Anticoagulation (ESAIC/ESRA Guidelines)
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>

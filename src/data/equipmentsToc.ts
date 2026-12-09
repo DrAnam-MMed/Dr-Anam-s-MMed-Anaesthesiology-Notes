@@ -10,15 +10,15 @@ export const EQUIPMENTS_SECTION_TOC: Record<string, EquipmentsSectionTocItem[]> 
     { id: 'rgo-sec-pyq', title: 'Past Years Questions' },
   ],
   'equip-blood-pressure': [
-    { id: 'bp-sec-1', title: 'A. Non-Invasive Continuous BP' },
-    { id: 'bp-sec-2', title: 'B. Non-Invasive Discontinuous BP' },
-    { id: 'bp-sec-3', title: 'C. Invasive BP' },
+    { id: 'bp-sec-1', title: '1. Non-Invasive Continuous BP' },
+    { id: 'bp-sec-2', title: '2. Non-Invasive Discontinuous BP' },
+    { id: 'bp-sec-3', title: '3. Invasive BP' },
     { id: 'bp-sec-pyq', title: 'Past Years Questions' },
   ],
   'equip-cardiac-output': [
-    { id: 'co-sec-1', title: 'A. Non-Invasive' },
-    { id: 'co-sec-2', title: 'B. Invasive' },
-    { id: 'co-sec-3', title: 'C. Fick’s Principle' },
+    { id: 'co-sec-1', title: '1. Non-Invasive' },
+    { id: 'co-sec-2', title: '2. Invasive' },
+    { id: 'co-sec-3', title: '3. Fick’s Principle' },
     { id: 'co-sec-pyq', title: 'Past Years Questions' },
   ],
   'equip-ecg': [
@@ -32,13 +32,13 @@ export const EQUIPMENTS_SECTION_TOC: Record<string, EquipmentsSectionTocItem[]> 
     { id: 'nmm-sec-3', title: '3. Clinical Benefits & Limitations' },
   ],
   'equip-depth-of-anesthesia': [
-    { id: 'doa-sec-1', title: 'A. Clinical Monitors' },
-    { id: 'doa-sec-2', title: 'B. EEG-Based Monitors' },
-    { id: 'doa-sec-3', title: 'C. Pharmacologic Indicator (MAC)' },
+    { id: 'doa-sec-1', title: '1. Clinical Monitors' },
+    { id: 'doa-sec-2', title: '2. EEG-Based Monitors' },
+    { id: 'doa-sec-3', title: '3. Pharmacologic Indicator' },
   ],
   'equip-temperature': [
-    { id: 'temp-sec-1', title: 'A. Electrical Thermometers' },
-    { id: 'temp-sec-2', title: 'B. Non-Electrical Thermometers' },
+    { id: 'temp-sec-1', title: '1. Electrical Thermometers' },
+    { id: 'temp-sec-2', title: '2. Non-Electrical Thermometers' },
     { id: 'temp-sec-pyq', title: 'Past Years Questions' },
   ],
 };

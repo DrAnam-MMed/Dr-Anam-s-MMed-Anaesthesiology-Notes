@@ -14,7 +14,7 @@ interface PyqItem {
 export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'antithy-pyq-apr-2014-q6',
-    title: 'April 2014 – Question 6',
+    title: '1. April 2014 — Question 6',
     marksAllocated: <span>10 marks</span>,
     questionContent: (
       <p>
@@ -43,7 +43,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'antithy-pyq-oct-2016-q5',
-    title: 'October 2016 – Question 5',
+    title: '2. October 2016 — Question 5',
     marksAllocated: (
       <span>
         10 marks <em>(Part a: 2 marks, Part b: 8 marks)</em>
@@ -81,7 +81,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'antithy-pyq-oct-2013-q4b',
-    title: 'October 2013 – Question 4 (Part b)',
+    title: '3. October 2013 — Question 4 (Part b)',
     marksAllocated: (
       <span>
         5 marks <em>(out of 10 marks total; Part a covered antiarrhythmic classification for 5 marks)</em>
@@ -114,7 +114,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'antithy-pyq-apr-2022-q1b',
-    title: 'April 2022 – Question 1 (Part b)',
+    title: '4. April 2022 — Question 1 (Part b)',
     marksAllocated: (
       <span>
         4 marks <em>(out of 10 marks total; Part a evaluated the definition of <MathTex tex="V_d" /> for 1 mark, and Part c covered obesity pharmacokinetics for 5 marks)</em>
@@ -163,7 +163,25 @@ export function AntithyroidsPyqSection() {
   };
 
   return (
-    <div className="space-y-6">
+    <section id="antithy-sec-pyq" className="scroll-mt-6 space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Antithyroid Drugs
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
+        <button
+          type="button"
+          onClick={toggleAll}
+          className="px-3.5 py-2 rounded-lg border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] text-xs font-semibold text-[#D59F0F] hover:bg-[#D59F0F] hover:text-[#0D0804] transition-colors cursor-pointer whitespace-nowrap shrink-0"
+        >
+          {allExpanded ? 'Collapse All Reports' : 'Expand All Reports'}
+        </button>
+      </div>
+
       <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 sm:p-5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA] space-y-2">
         <p>
           A thorough review of all past year examination papers from October 2013 through April 2026 confirms that{' '}
@@ -174,20 +192,7 @@ export function AntithyroidsPyqSection() {
         </p>
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
-          Past Year Conjoint Examination Touchpoints on Thyroid Pharmacotherapy
-        </h5>
-        <button
-          type="button"
-          onClick={toggleAll}
-          className="px-3.5 py-2 rounded-lg border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] text-xs font-semibold text-[#D59F0F] hover:bg-[#D59F0F] hover:text-[#0D0804] transition-colors cursor-pointer whitespace-nowrap shrink-0"
-        >
-          {allExpanded ? 'Collapse All Reports' : 'Expand All Reports'}
-        </button>
-      </div>
-
-      <div className="space-y-5">
+      <div className="space-y-6">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(openIds[item.id]);
           return (
@@ -197,24 +202,23 @@ export function AntithyroidsPyqSection() {
             >
               {/* Question Header & Stem */}
               <div className="p-5 sm:p-6 space-y-4">
-                <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-                  {item.title}
-                </h6>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+                  <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                    {item.title}
+                  </h5>
+                  <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                    Marks allocated: {item.marksAllocated}
+                  </span>
+                </div>
 
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
                   <li>
-                    <strong className="text-[#D59F0F]">Marks allocated:</strong>{' '}
-                    <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.marksAllocated}</span>
-                  </li>
-                  <li>
                     <strong className="text-[#D59F0F]">Question:</strong>
-                    <div className="mt-1.5 pl-4 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.questionContent}
-                    </div>
+                    <div className="mt-1">{item.questionContent}</div>
                   </li>
                   <li>
-                    <strong className="text-[#D59F0F]">Candidate Performance:</strong>{' '}
-                    <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.candidatePerformance}</span>
+                    <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
+                    {item.candidatePerformance}
                   </li>
                 </ul>
 
@@ -255,6 +259,6 @@ export function AntithyroidsPyqSection() {
           );
         })}
       </div>
-    </div>
+    </section>
   );
 }

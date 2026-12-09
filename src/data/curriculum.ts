@@ -831,7 +831,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
     id: 'pharm-hypnotic-agents',
     number: '04',
-    title: 'Hypnotic agents',
+    title: 'Hypnotic Agents',
     subtitle: 'Propofol, Etomidate, Ketamine, Thiopentone, and Midazolam comparative profiles',
     summary:
       'Intravenous induction agents achieve rapid loss of consciousness within one arm-brain circulation time (~30 s) by crossing the blood-brain barrier down a steep lipid-solubility gradient.',
@@ -877,7 +877,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
     id: 'pharm-inhalational-agents',
     number: '05',
-    title: 'Inhalational agents',
+    title: 'Inhalational Agents',
     subtitle: 'MAC, partition coefficients, wash-in kinetics, and volatile organ toxicity',
     summary:
       'Volatile anaesthetics modulate GABA-A, glycine, and two-pore-domain potassium (K₂P) channels in the CNS and spinal cord. Speed of induction is governed inversely by blood:gas solubility, while potency correlates with oil:gas solubility (Meyer-Overton rule).',
@@ -943,7 +943,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
     id: 'pharm-nmb-reversal-agents',
     number: '07',
-    title: 'NMB reversal agents',
+    title: 'NMB Reversal Agents',
     subtitle: 'Anticholinesterases (neostigmine, edrophonium), antimuscarinic co-agents, and sugammadex cyclodextrin encapsulation',
     summary:
       'Neuromuscular blockade reversal agents restore synaptic transmission at the neuromuscular junction either indirectly by inhibiting acetylcholinesterase (neostigmine, edrophonium) or directly by encapsulating steroidal NMBAs in plasma (sugammadex).',
@@ -962,7 +962,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
     id: 'pharm-local-anaesthetics',
     number: '08',
-    title: 'Local anaesthetics',
+    title: 'Local Anaesthetics',
     subtitle: 'Physicochemical determinants, amide vs ester metabolism, and LAST resuscitation',
     summary:
       'Local anaesthetics are weak bases consisting of a lipophilic aromatic ring, an intermediate ester or amide link, and a hydrophilic tertiary amine. They diffuse across the axonal membrane in their unionised form and block voltage-gated Na⁺ channels from the intracellular side in their ionised form.',
@@ -1055,7 +1055,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
     id: 'pharm-non-opioid-analgesics',
     number: '10',
-    title: 'Non-opioid analgesics',
+    title: 'Non-Opioid Analgesics',
     subtitle: 'Paracetamol, NSAIDs, COX-2 selective inhibitors, nefopam, ketamine, and multimodal adjuncts',
     summary:
       'Non-opioid analgesics provide opioid-sparing multimodal analgesia by targeting peripheral and central cyclooxygenase (COX-1/COX-2) pathways, descending serotonergic/noradrenergic modulation, NMDA receptors, and voltage-gated calcium channel α₂δ subunits.',
@@ -1213,7 +1213,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
     id: 'pharm-antiemetics-prokinetics',
     number: '17',
-    title: 'Antiemetics & prokinetics',
+    title: 'Antiemetics & Prokinetics',
     subtitle: 'CTZ & vomiting centre pathways, 5-HT3/D2/NK1/H1/M1 antagonists, and prokinetic agents',
     summary:
       'Perioperative antiemetics and prokinetics target the chemoreceptor trigger zone (area postrema), nucleus tractus solitarius, vestibular apparatus, and enteric cholinergic/dopaminergic receptors to prevent PONV and reduce gastric residual volume.',
@@ -1233,7 +1233,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
     id: 'pharm-acid-secretion-modulators',
     number: '18',
-    title: 'Acid & secretion modulators',
+    title: 'Acid & Secretion Modulators',
     subtitle: 'Non-particulate antacids, H2-receptor antagonists, proton pump inhibitors, and mucosal protectants',
     summary:
       'Gastric acid and secretion modulators modify intragastric pH and secretory volume to reduce the severity of pulmonary acid aspiration pneumonitis (Mendelson syndrome) and manage perioperative stress-related mucosal injury.',
@@ -1253,7 +1253,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
     id: 'pharm-asthma-treatment',
     number: '19',
-    title: 'Asthma treatment',
+    title: 'Asthma Treatment',
     subtitle: 'Bronchodilators, inhaled corticosteroids, leukotriene antagonists, methylxanthines, and acute bronchospasm therapy',
     summary:
       'Asthma pharmacotherapy targets bronchial smooth muscle tone and airway inflammation via β2-adrenoceptor agonists, antimuscarinics, inhaled and systemic corticosteroids, methylxanthines, leukotriene modifiers, and acute rescue adjuncts such as magnesium sulphate.',
@@ -1333,7 +1333,7 @@ export const PHARMACOLOGY_SUBSECTIONS: PharmacologySubsection[] = [
   {
     id: 'pharm-intravenous-fluids',
     number: '23',
-    title: 'Intravenous fluids',
+    title: 'Intravenous Fluids',
     subtitle: 'Crystalloids, balanced salt solutions, colloids, tonicity, and Starling glycocalyx physiology',
     summary:
       'Intravenous fluid therapy restores intravascular volume, preload, and electrolyte homeostasis using isotonic, hypotonic, and hypertonic crystalloids alongside synthetic and natural colloids governed by endothelial glycocalyx dynamics.',
@@ -1481,7 +1481,7 @@ export const ANAESTHESIOLOGY_SUBSECTIONS: AnaesthesiologySubsection[] = [
   {
     id: 'anaes-diabetes-mellitus',
     number: '01',
-    title: 'Diabetes mellitus',
+    title: 'Diabetes Mellitus',
     subtitle:
       'Perioperative glycaemic management, variable rate intravenous insulin infusion, oral hypoglycaemic withholding, autonomic neuropathy, and DKA/HHS',
   },
@@ -1515,21 +1515,21 @@ export const PAIN_SUBSECTIONS: PainSubsection[] = [
   {
     id: 'pain-cancer-pain',
     number: '01',
-    title: 'Cancer pain',
+    title: 'Cancer Pain',
     subtitle:
       'Epidemiology, total pain assessment, WHO analgesic ladder, opioid titration & switching, adjuvants, and interventional techniques',
   },
   {
     id: 'pain-low-back-pain',
     number: '02',
-    title: 'Low back pain',
+    title: 'Low Back Pain',
     subtitle:
       'Definitions, vertebral vs non-vertebral classification, red & yellow flags, clinical algorithm, pharmacotherapy, rehabilitation, surgery, and interventions',
   },
   {
     id: 'pain-chronic-post-surgical-pain',
     number: '03',
-    title: 'Chronic post surgical pain',
+    title: 'Chronic Post-Surgical Pain',
     subtitle:
       'ICD-11 definition, surgical incidence epidemiology, patient/surgical/psychosocial risk factors, sensitization processes, and transitional pain service',
   },

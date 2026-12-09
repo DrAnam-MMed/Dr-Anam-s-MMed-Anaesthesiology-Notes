@@ -43,7 +43,7 @@ export function AcidSecretionModulatorsContent() {
         </ol>
         <div className="p-4 sm:p-5 rounded-xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] text-[#231F20] dark:text-[#FFFFFF]">
           <p>
-            <strong className="text-[#D59F0F]">💡 Examiner Tip for Postgraduates:</strong> Never define these agents purely by their clinical indications (e.g., &ldquo;anti-ulcer medications&rdquo;). Define them mechanistically based on whether they <strong>physicochemically buffer luminal <MathTex tex="\text{H}^+" /></strong> (antacids) or <strong>inhibit cellular secretagogue/pump pathways</strong> on the basolateral and apical membranes of the gastric parietal cell.
+            <strong className="text-[#D59F0F]">Examiner Tip for Postgraduates:</strong> Never define these agents purely by their clinical indications (e.g., &ldquo;anti-ulcer medications&rdquo;). Define them mechanistically based on whether they <strong>physicochemically buffer luminal <MathTex tex="\text{H}^+" /></strong> (antacids) or <strong>inhibit cellular secretagogue/pump pathways</strong> on the basolateral and apical membranes of the gastric parietal cell.
           </p>
         </div>
       </section>
@@ -294,21 +294,21 @@ Citrate]`}</pre>
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Drug Class</th>
-                <th className="p-3.5 font-semibold">Prototype Drug</th>
-                <th className="p-3.5 font-semibold">Molecular Target</th>
-                <th className="p-3.5 font-semibold">Mechanism of Action</th>
-                <th className="p-3.5 font-semibold">Speed of Onset</th>
-                <th className="p-3.5 font-semibold">Duration of Action</th>
-                <th className="p-3.5 font-semibold">Effect on Lower Oesophageal Sphincter</th>
-                <th className="p-3.5 font-semibold">Effect on Gastric Emptying</th>
-                <th className="p-3.5 font-semibold">Key Adverse Effects &amp; Interactions</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Drug Class</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Prototype Drug</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Molecular Target</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Mechanism of Action</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Speed of Onset</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Duration of Action</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Effect on Lower Oesophageal Sphincter</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Effect on Gastric Emptying</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Key Adverse Effects &amp; Interactions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/70 dark:bg-[#171310]">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold text-[#231F20] dark:text-[#FFFFFF]">Non-Particulate Antacid</td>
                 <td className="p-3.5">0.3 M Sodium Citrate (30 mL)</td>
@@ -374,7 +374,7 @@ Citrate]`}</pre>
       {/* SECTION 4: MASTER EXAM PITFALLS */}
       <section id="asm-sec-4" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls and Tips Summary
+          4. Master Exam Pitfalls and Tips Summary
         </h4>
         <p>
           Examiner reports from the Primary Conjoint Examination (Specialty Committee in Anaesthesiology &amp; Intensive Care) emphasize specific recurring errors on gastric acid pharmacology:
@@ -383,7 +383,7 @@ Citrate]`}</pre>
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Confusing Acid Aspiration Prophylaxis with Antiemetics
+            1. Confusing Acid Aspiration Prophylaxis with Antiemetics
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -412,7 +412,7 @@ Citrate]`}</pre>
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Recommending Particulate Antacids for Aspiration Prophylaxis
+            2. Recommending Particulate Antacids for Aspiration Prophylaxis
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -430,7 +430,7 @@ Citrate]`}</pre>
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Claiming Metoclopramide Alters Gastric Acidity or Volume
+            3. Claiming Metoclopramide Alters Gastric Acidity or Volume
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -442,10 +442,10 @@ Citrate]`}</pre>
           </ul>
         </div>
 
-        {/* Pitfall 5 */}
+        {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall: Cardiovascular Toxicity of Rapid Intravenous <MathTex tex="H_2" /> Blockers
+            4. Cardiovascular Toxicity of Rapid Intravenous <MathTex tex="H_2" /> Blockers
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -480,19 +480,7 @@ Citrate]`}</pre>
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* PAST YEARS QUESTIONS */}
-      <section id="asm-sec-pyq" className="scroll-mt-6 space-y-6">
-        <div className="space-y-2 border-b border-[#D59F0F]/25 pb-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
-            Examination Archive · Acid &amp; Secretion Modulators
-          </p>
-          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            Past Years Questions
-          </h4>
-        </div>
-
-        <AcidSecretionModulatorsPyqSection />
-      </section>
+      <AcidSecretionModulatorsPyqSection />
     </div>
   );
 }

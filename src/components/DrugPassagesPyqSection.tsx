@@ -482,7 +482,7 @@ export function DrugPassagesPyqSection() {
 
       {/* Related Past-Year Questions */}
       <div className="space-y-4 pt-2">
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           Related Past-Year Questions on Drug Passage Across Biological Membranes &amp; Barriers
         </h5>
         <div className="space-y-6">{RELATED_PYQ_ITEMS.map(renderPyqCard)}</div>

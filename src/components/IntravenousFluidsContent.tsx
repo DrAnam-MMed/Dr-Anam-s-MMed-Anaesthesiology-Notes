@@ -92,22 +92,22 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
           </p>
 
           {/* Crystalloids Table */}
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm whitespace-nowrap">
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+            <table className="w-full text-left border-collapse text-sm whitespace-nowrap">
               <thead>
-                <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                  <th className="p-3 font-semibold">Fluid Parameter (mmol/L)</th>
-                  <th className="p-3 font-semibold">Na⁺ (mmol/L)</th>
-                  <th className="p-3 font-semibold">Cl⁻ (mmol/L)</th>
-                  <th className="p-3 font-semibold">K⁺ (mmol/L)</th>
-                  <th className="p-3 font-semibold">Ca²⁺ (mmol/L)</th>
-                  <th className="p-3 font-semibold">Mg²⁺ (mmol/L)</th>
-                  <th className="p-3 font-semibold">Buffer / Anion</th>
-                  <th className="p-3 font-semibold">Osmolarity (mOsm/L)</th>
-                  <th className="p-3 font-semibold">In Vivo Tonicity</th>
+                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Fluid Parameter (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Na⁺ (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Cl⁻ (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">K⁺ (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Ca²⁺ (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Mg²⁺ (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Buffer / Anion</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Osmolarity (mOsm/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">In Vivo Tonicity</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 font-mono text-xs">
+              <tbody className="divide-y divide-[#D59F0F]/15 font-mono text-xs">
                 <tr>
                   <td className="p-3 font-sans font-semibold">Human Plasma</td>
                   <td className="p-3">135–145</td>
@@ -231,21 +231,21 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
           </p>
 
           {/* Colloids Table */}
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm whitespace-nowrap">
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+            <table className="w-full text-left border-collapse text-sm whitespace-nowrap">
               <thead>
-                <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                  <th className="p-3 font-semibold">Colloid Prototype</th>
-                  <th className="p-3 font-semibold">Na⁺ (mmol/L)</th>
-                  <th className="p-3 font-semibold">Cl⁻ (mmol/L)</th>
-                  <th className="p-3 font-semibold">K⁺ (mmol/L)</th>
-                  <th className="p-3 font-semibold">Ca²⁺ (mmol/L)</th>
-                  <th className="p-3 font-semibold">Oncotic Solute / Concentration</th>
-                  <th className="p-3 font-semibold">Weight Avg MW (Da)</th>
-                  <th className="p-3 font-semibold">In Vivo Half-Life</th>
+                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Colloid Prototype</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Na⁺ (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Cl⁻ (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">K⁺ (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Ca²⁺ (mmol/L)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Oncotic Solute / Concentration</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">Weight Avg MW (Da)</th>
+                  <th className="p-3 font-serif font-semibold text-[#D59F0F]">In Vivo Half-Life</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 font-mono text-xs">
+              <tbody className="divide-y divide-[#D59F0F]/15 font-mono text-xs">
                 <tr>
                   <td className="p-3 font-sans font-semibold">Human Albumin (4.5% or 5% Solution)</td>
                   <td className="p-3">130–160</td>
@@ -360,8 +360,8 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
         </h4>
 
         <div className="space-y-2.5">
-          <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
-            Intravascular Resuscitation (Hypovolaemic / Distributive Shock):
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            Intravascular Resuscitation (Hypovolaemic / Distributive Shock)
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -377,8 +377,8 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
         </div>
 
         <div className="space-y-2.5 pt-2">
-          <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
-            Maintenance Fluid Therapy:
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            Maintenance Fluid Therapy
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -410,8 +410,8 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
         </div>
 
         <div className="space-y-2.5 pt-2">
-          <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
-            Replacement of Ongoing Pathological Losses:
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            Replacement of Ongoing Pathological Losses
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -427,8 +427,8 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
         </div>
 
         <div className="space-y-2.5 pt-2">
-          <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
-            Specialized / Niche Clinical Indications:
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            Specialized / Niche Clinical Indications
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -465,7 +465,7 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
 
         {/* 5A */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             A. General Complications of Overtransfusion
           </h5>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -486,7 +486,7 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
 
         {/* 5B */}
         <div className="space-y-5 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             B. Fluid-Specific Adverse Profiles
           </h5>
 
@@ -590,7 +590,7 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Confusing Osmolarity, Osmolality, and In Vivo Tonicity
+            1. Confusing Osmolarity, Osmolality, and In Vivo Tonicity
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -613,7 +613,7 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Administering Balanced Crystalloids in Traumatic Brain Injury
+            2. Administering Balanced Crystalloids in Traumatic Brain Injury
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -628,7 +628,7 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Blood Products and Calcium-Containing Fluids
+            3. Blood Products and Calcium-Containing Fluids
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -643,7 +643,7 @@ RESUSCITATION                                     HUMAN DERIVATIVES       COLLOI
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Misunderstanding the Metabolism of Hartmann&apos;s Lactate
+            4. Misunderstanding the Metabolism of Hartmann&apos;s Lactate
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>

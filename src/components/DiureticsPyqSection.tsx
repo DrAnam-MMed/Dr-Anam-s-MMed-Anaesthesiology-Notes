@@ -14,7 +14,7 @@ interface PyqItem {
 export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'diu-pyq-oct-2017-q6b',
-    title: 'October 2017 – Question 6 (Part b)',
+    title: '1. October 2017 — Question 6 (Part b)',
     marksAllocated: (
       <span>
         5 marks <em>(out of 10 marks total; Part a evaluated drugs commonly used to treat acute exacerbations of bronchial asthma for 5 marks)</em>
@@ -74,7 +74,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'diu-pyq-oct-2023-q5',
-    title: 'October 2023 – Question 5',
+    title: '2. October 2023 — Question 5',
     marksAllocated: (
       <span>
         Part a: 5 marks · Part b: 5 marks <em>(Total: 10 marks)</em>
@@ -173,11 +173,16 @@ export function DiureticsPyqSection() {
   const isCrossTopicOpen = Boolean(openIds['diu-pyq-cross-topic']);
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
-          Past Year Conjoint Examination Questions on Diuretics
-        </h5>
+    <section id="diu-sec-pyq" className="scroll-mt-6 space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Diuretics
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
         <button
           type="button"
           onClick={toggleAll}
@@ -187,7 +192,7 @@ export function DiureticsPyqSection() {
         </button>
       </div>
 
-      <div className="space-y-5">
+      <div className="space-y-6">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(openIds[item.id]);
           return (
@@ -197,24 +202,23 @@ export function DiureticsPyqSection() {
             >
               {/* Question Header & Stem */}
               <div className="p-5 sm:p-6 space-y-4">
-                <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-                  {item.title}
-                </h6>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+                  <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                    {item.title}
+                  </h5>
+                  <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                    Marks allocated: {item.marksAllocated}
+                  </span>
+                </div>
 
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
                   <li>
-                    <strong className="text-[#D59F0F]">Marks allocated:</strong>{' '}
-                    <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.marksAllocated}</span>
-                  </li>
-                  <li>
                     <strong className="text-[#D59F0F]">Question:</strong>
-                    <div className="mt-1.5 pl-4 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.questionContent}
-                    </div>
+                    <div className="mt-1">{item.questionContent}</div>
                   </li>
                   <li>
-                    <strong className="text-[#D59F0F]">Candidate Performance:</strong>{' '}
-                    <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.candidatePerformance}</span>
+                    <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
+                    {item.candidatePerformance}
                   </li>
                 </ul>
 
@@ -258,15 +262,20 @@ export function DiureticsPyqSection() {
         {/* High-Yield Cross-Topic Touchpoints for Diuretics in Conjoint SAQs */}
         <article className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 overflow-hidden">
           <div className="p-5 sm:p-6 space-y-4">
-            <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-              High-Yield Cross-Topic Touchpoints for Diuretics in Conjoint SAQs
-            </h6>
+            <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+              <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                High-Yield Cross-Topic Touchpoints for Diuretics in Conjoint SAQs
+              </h5>
+              <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                Oct 2015 · Apr 2017 · Oct 2019 · Oct 2024 · Oct 2025
+              </span>
+            </div>
 
             <p className="text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
               In addition to dedicated questions on renal diuretics, the examiners frequently test diuretic pharmacology across other written examination topics:
             </p>
 
-            <div className="pt-2">
+            <div className="pt-1">
               <button
                 type="button"
                 onClick={() => toggleItem('diu-pyq-cross-topic')}
@@ -350,6 +359,6 @@ export function DiureticsPyqSection() {
           )}
         </article>
       </div>
-    </div>
+    </section>
   );
 }

@@ -479,20 +479,20 @@ Tertiary Amines  Secondary    Irreversible    Reversible           SSRIs   SNRIs
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Antidepressant Class</th>
-                <th className="p-3.5 font-semibold">Representative Drug</th>
-                <th className="p-3.5 font-semibold">Primary Transporter Target</th>
-                <th className="p-3.5 font-semibold">Major Off-Target Receptor Affinity</th>
-                <th className="p-3.5 font-semibold">Sedation Potential</th>
-                <th className="p-3.5 font-semibold">Anticholinergic Load</th>
-                <th className="p-3.5 font-semibold">Haemodynamic Impact</th>
-                <th className="p-3.5 font-semibold">Pre-Op Withholding Rule</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Antidepressant Class</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Representative Drug</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary Transporter Target</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Major Off-Target Receptor Affinity</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Sedation Potential</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Anticholinergic Load</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Haemodynamic Impact</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Pre-Op Withholding Rule</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/70 dark:bg-[#171310]">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold text-[#231F20] dark:text-[#FFFFFF]">TCA (Tertiary)</td>
                 <td className="p-3.5">Amitriptyline</td>
@@ -582,7 +582,7 @@ Tertiary Amines  Secondary    Irreversible    Reversible           SSRIs   SNRIs
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Failing to Distinguish the Two Distinct Forms of MAOI–Pethidine Interaction
+            1. Failing to Distinguish the Two Distinct Forms of MAOI–Pethidine Interaction
           </h5>
           <p>
             Examiner reports specifically highlight that candidates fail to delineate the two completely different clinical presentations of this lethal drug interaction:
@@ -615,7 +615,7 @@ Tertiary Amines  Secondary    Irreversible    Reversible           SSRIs   SNRIs
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Choice of Sympathomimetic Vasopressors in MAOI Therapy
+            2. Choice of Sympathomimetic Vasopressors in MAOI Therapy
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -630,7 +630,7 @@ Tertiary Amines  Secondary    Irreversible    Reversible           SSRIs   SNRIs
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: The Hunter Diagnostic Criteria for Serotonin Syndrome
+            3. The Hunter Diagnostic Criteria for Serotonin Syndrome
           </h5>
           <p>
             Serotonin syndrome is an adverse, predictable drug-interaction toxidrome (not an idiosyncratic reaction).
@@ -658,7 +658,7 @@ Tertiary Amines  Secondary    Irreversible    Reversible           SSRIs   SNRIs
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Management of Acute TCA Overdose
+            4. Management of Acute TCA Overdose
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -689,7 +689,7 @@ Tertiary Amines  Secondary    Irreversible    Reversible           SSRIs   SNRIs
         {/* Pitfall 5 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 5: Preoperative Continuation vs. Cessation Decisions
+            5. Preoperative Continuation vs. Cessation Decisions
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -706,8 +706,8 @@ Tertiary Amines  Secondary    Irreversible    Reversible           SSRIs   SNRIs
 
         {/* High-Yield Mnemonics */}
         <div className="rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-6 sm:p-8 space-y-4">
-          <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#D59F0F]">
-            🧠 High-Yield Mnemonics for Viva Voce
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            High-Yield Mnemonics for Viva Voce
           </h5>
           <ul className="list-disc pl-5 space-y-3">
             <li>
@@ -738,19 +738,7 @@ Tertiary Amines  Secondary    Irreversible    Reversible           SSRIs   SNRIs
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* PAST YEARS QUESTIONS */}
-      <section id="ad-sec-pyq" className="scroll-mt-6 space-y-6">
-        <div className="space-y-2 border-b border-[#D59F0F]/25 pb-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
-            Examination Archive · Antidepressants
-          </p>
-          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            Past Years Questions
-          </h4>
-        </div>
-
-        <AntidepressantsPyqSection />
-      </section>
+      <AntidepressantsPyqSection />
     </div>
   );
 }

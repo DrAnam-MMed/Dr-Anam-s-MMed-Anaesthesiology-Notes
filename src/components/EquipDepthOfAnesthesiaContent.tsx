@@ -21,7 +21,7 @@ export function EquipDepthOfAnesthesiaContent() {
       {/* SECTION A: CLINICAL MONITORS */}
       <section id="doa-sec-1" className="scroll-mt-6 space-y-8">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          A. Clinical Monitors
+          1. Clinical Monitors
         </h4>
 
         <div className="space-y-4">
@@ -90,7 +90,7 @@ export function EquipDepthOfAnesthesiaContent() {
       {/* SECTION B: EEG-BASED MONITORS */}
       <section id="doa-sec-2" className="scroll-mt-6 space-y-8">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          B. EEG-Based Monitors
+          2. EEG-Based Monitors
         </h4>
 
         <div className="space-y-4">
@@ -187,6 +187,19 @@ export function EquipDepthOfAnesthesiaContent() {
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             6. Auditory Evoked Potential (AEP)
           </h5>
+          <figure className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+            <img
+              loading="lazy"
+              decoding="async"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Auditory_Evoked_Potential_Works_4e2625da.gif`}
+              alt="Animated diagram demonstrating Auditory Evoked Potential (AEP) monitoring, showing auditory click stimuli via earphones, EEG signal averaging to isolate mid-latency cortical waves (10 to 100 ms), and increased latency with decreased amplitude under deeper anaesthesia"
+              referrerPolicy="no-referrer"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
+            />
+            <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+              Animated illustration of Auditory Evoked Potential (AEP) monitoring showing auditory click stimulation, signal averaging of the Mid-Latency AEP (<MathTex tex="10\text{–}100\text{ ms}" />), and progressive latency prolongation with amplitude reduction as anaesthetic depth increases.
+            </figcaption>
+          </figure>
           <ul className="list-disc pl-5 space-y-2.5">
             <li>
               <strong>Principle:</strong> Auditory clicks are delivered via earphones, and the brain&rsquo;s electrical response is extracted from the background EEG using signal averaging. The Mid-Latency AEP (MLAEP) waves (<MathTex tex="10\text{–}100\text{ ms}" /> post-stimulus) originate in the primary auditory cortex. Increasing anaesthetic depth increases the <em>latency</em> and decreases the <em>amplitude</em> of these waves.
@@ -204,21 +217,40 @@ export function EquipDepthOfAnesthesiaContent() {
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
       {/* SECTION C: PHARMACOLOGIC INDICATOR */}
-      <section id="doa-sec-3" className="scroll-mt-6 space-y-4">
+      <section id="doa-sec-3" className="scroll-mt-6 space-y-8">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          C. Pharmacologic Indicator: MAC (Minimum Alveolar Concentration)
+          3. Pharmacologic Indicator
         </h4>
-        <ul className="list-disc pl-5 space-y-2.5">
-          <li>
-            <strong>Principle:</strong> Measures the end-tidal concentration of a volatile anaesthetic using infrared gas analysis. By definition, <MathTex tex="1.0\text{ MAC}" /> prevents movement in response to surgical incision in 50% of patients. It acts as an indirect, population-based surrogate for the partial pressure of anaesthetic in the brain.
-          </li>
-          <li>
-            <strong>Pros:</strong> Universally available on modern gas benches; no additional patient sensors required.
-          </li>
-          <li>
-            <strong>Cons / Footnotes:</strong> Represents a population average, entirely ignoring profound individual pharmacodynamic variability, extreme ages, and synergism with IV opioids and sedatives.
-          </li>
-        </ul>
+
+        <div className="space-y-4">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            7. MAC (Minimum Alveolar Concentration)
+          </h5>
+          <figure className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+            <img
+              loading="lazy"
+              decoding="async"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_MAC_for_Depth_of_Anaesthesia_Works_6830c022.gif`}
+              alt="Animated diagram demonstrating Minimum Alveolar Concentration (MAC) monitoring, showing infrared end-tidal volatile anaesthetic gas analysis, equilibration between alveolar, arterial, and brain partial pressures, and the 1.0 MAC ED50 movement threshold"
+              referrerPolicy="no-referrer"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
+            />
+            <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+              Animated illustration of Minimum Alveolar Concentration (MAC) monitoring showing end-tidal infrared gas analysis as a surrogate for brain volatile anaesthetic partial pressure, where <MathTex tex="1.0\text{ MAC}" /> abolishes movement to surgical incision in 50% of patients.
+            </figcaption>
+          </figure>
+          <ul className="list-disc pl-5 space-y-2.5">
+            <li>
+              <strong>Principle:</strong> Measures the end-tidal concentration of a volatile anaesthetic using infrared gas analysis. By definition, <MathTex tex="1.0\text{ MAC}" /> prevents movement in response to surgical incision in 50% of patients. It acts as an indirect, population-based surrogate for the partial pressure of anaesthetic in the brain.
+            </li>
+            <li>
+              <strong>Pros:</strong> Universally available on modern gas benches; no additional patient sensors required.
+            </li>
+            <li>
+              <strong>Cons / Footnotes:</strong> Represents a population average, entirely ignoring profound individual pharmacodynamic variability, extreme ages, and synergism with IV opioids and sedatives.
+            </li>
+          </ul>
+        </div>
       </section>
     </div>
   );

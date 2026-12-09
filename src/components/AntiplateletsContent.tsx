@@ -222,7 +222,7 @@ INHIBITORS          RECEPTOR          IIb/IIIa INHIBITORS INHIBITORS /         R
 
           {/* A. Thienopyridines */}
           <div className="space-y-4">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               A. Thienopyridines (Clopidogrel, Prasugrel, Ticlopidine)
             </h6>
             <ul className="list-disc pl-5 space-y-3">
@@ -386,7 +386,7 @@ INHIBITORS          RECEPTOR          IIb/IIIa INHIBITORS INHIBITORS /         R
 
           {/* B. Non-Thienopyridines */}
           <div className="space-y-4 pt-4 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               B. Non-Thienopyridines (Ticagrelor, Cangrelor)
             </h6>
             <ul className="list-disc pl-5 space-y-3">
@@ -829,23 +829,23 @@ INHIBITORS          RECEPTOR          IIb/IIIa INHIBITORS INHIBITORS /         R
           3. Master Comparative Antiplatelet Pharmacology Matrix
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Antiplatelet Agent</th>
-                <th className="p-3.5 font-semibold">Specific Molecular Target</th>
-                <th className="p-3.5 font-semibold">Reversibility at Receptor</th>
-                <th className="p-3.5 font-semibold">Onset of Action</th>
-                <th className="p-3.5 font-semibold">
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Antiplatelet Agent</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Specific Molecular Target</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Reversibility at Receptor</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Onset of Action</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">
                   Elimination Half-Life (<MathTex tex="t_{1/2}" />)
                 </th>
-                <th className="p-3.5 font-semibold">Biological Recovery of Platelets</th>
-                <th className="p-3.5 font-semibold">Pre-Neuraxial Stop Time (ESAIC 2022)</th>
-                <th className="p-3.5 font-semibold">Emergency Reversal Strategy</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Biological Recovery of Platelets</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Pre-Neuraxial Stop Time (ESAIC 2022)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Emergency Reversal Strategy</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">Aspirin</td>
                 <td className="p-3.5">COX-1 (Ser-529)</td>
@@ -1082,7 +1082,7 @@ INHIBITORS          RECEPTOR          IIb/IIIa INHIBITORS INHIBITORS /         R
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Confusing Primary vs. Secondary Haemostasis
+            1. Confusing Primary vs. Secondary Haemostasis
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1098,7 +1098,7 @@ INHIBITORS          RECEPTOR          IIb/IIIa INHIBITORS INHIBITORS /         R
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Stating that Aspirin Inhibits Platelets Reversibly
+            2. Stating that Aspirin Inhibits Platelets Reversibly
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1114,7 +1114,7 @@ INHIBITORS          RECEPTOR          IIb/IIIa INHIBITORS INHIBITORS /         R
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Claiming Transfused Platelets Reverse Ticagrelor
+            3. Claiming Transfused Platelets Reverse Ticagrelor
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1129,7 +1129,7 @@ INHIBITORS          RECEPTOR          IIb/IIIa INHIBITORS INHIBITORS /         R
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Mismanaging Indwelling Epidural Catheters in Patients on DAPT (ESAIC/ESRA 2022 Guidelines)
+            4. Mismanaging Indwelling Epidural Catheters in Patients on DAPT (ESAIC/ESRA 2022 Guidelines)
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1147,7 +1147,7 @@ INHIBITORS          RECEPTOR          IIb/IIIa INHIBITORS INHIBITORS /         R
         {/* Pitfall 5 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 5: Stopping Low-Dose Aspirin Electively Before Spine or Arthroplasty Surgery
+            5. Stopping Low-Dose Aspirin Electively Before Spine or Arthroplasty Surgery
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>

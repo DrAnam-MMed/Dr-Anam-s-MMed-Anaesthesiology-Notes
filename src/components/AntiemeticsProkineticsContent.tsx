@@ -388,19 +388,19 @@ export function AntiemeticsProkineticsContent() {
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Drug Class</th>
-                <th className="p-3.5 font-semibold">Prototype Agent</th>
-                <th className="p-3.5 font-semibold">Primary Receptor / Target</th>
-                <th className="p-3.5 font-semibold">Prokinetic Activity?</th>
-                <th className="p-3.5 font-semibold">Lower Oesophageal Sphincter (LOS) Tone</th>
-                <th className="p-3.5 font-semibold">Gastric Emptying Rate</th>
-                <th className="p-3.5 font-semibold">Major Adverse Effects &amp; Exam Highlights</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Drug Class</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Prototype Agent</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary Receptor / Target</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Prokinetic Activity?</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Lower Oesophageal Sphincter (LOS) Tone</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Gastric Emptying Rate</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Major Adverse Effects &amp; Exam Highlights</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/70 dark:bg-[#171310]">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold text-[#231F20] dark:text-[#FFFFFF]">Benzamide</td>
                 <td className="p-3.5">Metoclopramide</td>
@@ -474,7 +474,7 @@ export function AntiemeticsProkineticsContent() {
       {/* SECTION 4: MASTER EXAM PITFALLS */}
       <section id="ap-sec-4" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls and Tips Summary
+          4. Master Exam Pitfalls and Tips Summary
         </h4>
         <p>
           Examiner reports from primary and conjoint Master of Medicine / Specialty Committee in Anaesthesiology examinations repeatedly reveal major candidate errors across emesis and motility pharmacology:
@@ -483,7 +483,7 @@ export function AntiemeticsProkineticsContent() {
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Confusing Acid Aspiration Prophylaxis with Antiemesis
+            1. Confusing Acid Aspiration Prophylaxis with Antiemesis
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -512,7 +512,7 @@ export function AntiemeticsProkineticsContent() {
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Claiming Metoclopramide Alters Gastric Acidity or Volume
+            2. Claiming Metoclopramide Alters Gastric Acidity or Volume
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -527,7 +527,7 @@ export function AntiemeticsProkineticsContent() {
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Failing to Systematically Compare Metoclopramide vs. Ondansetron
+            3. Failing to Systematically Compare Metoclopramide vs. Ondansetron
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -559,7 +559,7 @@ export function AntiemeticsProkineticsContent() {
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Misattributing Receptors and Anatomical Sites
+            4. Misattributing Receptors and Anatomical Sites
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -582,7 +582,7 @@ export function AntiemeticsProkineticsContent() {
         {/* Pitfall 5 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 5: Ineffective Settings for Ondansetron
+            5. Ineffective Settings for Ondansetron
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -597,19 +597,7 @@ export function AntiemeticsProkineticsContent() {
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* PAST YEARS QUESTIONS */}
-      <section id="ap-sec-pyq" className="scroll-mt-6 space-y-6">
-        <div className="space-y-2 border-b border-[#D59F0F]/25 pb-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
-            Examination Archive · Antiemetics &amp; Prokinetics
-          </p>
-          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            Past Years Questions
-          </h4>
-        </div>
-
-        <AntiemeticsProkineticsPyqSection />
-      </section>
+      <AntiemeticsProkineticsPyqSection />
     </div>
   );
 }

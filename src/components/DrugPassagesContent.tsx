@@ -342,7 +342,7 @@ export function DrugPassagesContent() {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#231F20]/10 dark:divide-[#FFFFFF]/10">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">
                   Simple Passive Diffusion (Transcellular)

@@ -30,21 +30,21 @@ export function FibromyalgiaContent() {
         </h4>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Demographic Profile
             </h5>
-            <p className="text-sm">
+            <p>
               Prevalence <strong>increases with age</strong>, peaking in the{' '}
               <strong>fifth to seventh decade</strong> of life.
             </p>
           </div>
 
-          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-            <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+          <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Associated Conditions
             </h5>
-            <ul className="list-disc pl-5 space-y-1 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>Other rheumatic disorders</li>
               <li>Inflammatory bowel disease (IBD)</li>
               <li>Thyroid disease</li>
@@ -57,11 +57,11 @@ export function FibromyalgiaContent() {
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             Pathophysiology
           </h5>
-          <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2 text-sm sm:text-[15px]">
+          <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
             <p className="font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               Neurobiological Findings (Not Fully Understood)
             </p>
-            <ul className="list-disc pl-5 space-y-1">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>
                 Elevated levels of pain biomarkers, especially <strong>glutamate</strong> and{' '}
                 <strong>substance P</strong>
@@ -72,12 +72,12 @@ export function FibromyalgiaContent() {
             </ul>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-              <p className="font-serif text-base font-semibold text-[#D59F0F]">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">
                 Genetic Polymorphisms
               </p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Serotonin 5-HT2A receptor polymorphism</li>
                 <li>T/T phenotype</li>
                 <li>Serotonin transporter</li>
@@ -86,31 +86,31 @@ export function FibromyalgiaContent() {
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-              <p className="font-serif text-base font-semibold text-[#D59F0F]">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">
                 Mechanical &amp; Lifestyle Factors
               </p>
               <p className="font-semibold text-xs uppercase tracking-wider text-[#5C5852] dark:text-[#A39E93]">
                 Mechanical
               </p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Uncomfortable posture at work</li>
                 <li>Monotonous work</li>
               </ul>
               <p className="font-semibold text-xs uppercase tracking-wider text-[#5C5852] dark:text-[#A39E93] pt-1">
                 Lifestyle
               </p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Smoking</li>
                 <li>Overweight</li>
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-              <p className="font-serif text-base font-semibold text-[#D59F0F]">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">
                 Psychological Factors
               </p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Complaints and illness behaviour</li>
                 <li>Low physical activity</li>
                 <li>Sleep disorders</li>
@@ -121,11 +121,11 @@ export function FibromyalgiaContent() {
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-              <p className="font-serif text-base font-semibold text-[#D59F0F]">
+            <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2.5">
+              <p className="font-serif text-lg font-semibold text-[#D59F0F]">
                 Childhood &amp; Socioeconomic Factors
               </p>
-              <ul className="list-disc pl-5 space-y-1">
+              <ul className="list-disc pl-5 space-y-1.5">
                 <li>Hospitalization after traffic accident</li>
                 <li>Institutionalization</li>
                 <li>Maternal death</li>
@@ -145,7 +145,7 @@ export function FibromyalgiaContent() {
         </h4>
 
         <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-5">
-          <ul className="list-disc pl-5 space-y-2.5 text-sm sm:text-[15px]">
+          <ul className="list-disc pl-5 space-y-2.5">
             <li>
               <strong>Widespread Pain:</strong> Pain present in at least <strong>7 of 19</strong> body areas where the diagnosis can be made.
             </li>
@@ -174,13 +174,13 @@ export function FibromyalgiaContent() {
         </h4>
 
         <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-4">
-          <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             The 2010 American College of Rheumatology (ACR) Diagnostic Criteria
           </h5>
-          <p className="text-sm font-medium">
+          <p className="font-medium">
             A patient satisfies diagnostic criteria for fibromyalgia if <strong>all 3 conditions</strong> are met:
           </p>
-          <ol className="list-decimal pl-5 space-y-1.5 text-sm">
+          <ol className="list-decimal pl-5 space-y-2">
             <li>
               <strong>Widespread Pain Index (WPI) &ge; 7</strong> and{' '}
               <strong>Symptom Severity (SS) scale score &ge; 5</strong>, <strong>OR</strong>{' '}
@@ -199,23 +199,23 @@ export function FibromyalgiaContent() {
           {/* WPI Ascertainment */}
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 sm:p-5 space-y-3">
             <div className="flex items-baseline justify-between gap-2">
-              <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+              <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
                 1. Widespread Pain Index (WPI)
               </h5>
               <span className="font-mono tabular-nums text-xs font-semibold text-[#D59F0F]">
                 Score: 0&ndash;19
               </span>
             </div>
-            <p className="text-xs sm:text-sm text-[#5C5852] dark:text-[#A39E93]">
+            <p className="text-sm text-[#5C5852] dark:text-[#A39E93]">
               Count the number of areas (out of 19) in which the patient has experienced pain over the past week:
             </p>
-            <div className="space-y-2.5 text-sm">
+            <div className="space-y-2.5">
               {WPI_REGIONS.map((item) => (
                 <div key={item.group}>
                   <p className="font-semibold text-xs uppercase tracking-wider text-[#D59F0F]">
                     {item.group}
                   </p>
-                  <ul className="list-disc pl-5 mt-0.5 space-y-0.5 text-xs sm:text-sm">
+                  <ul className="list-disc pl-5 mt-0.5 space-y-1">
                     {item.areas.map((a) => (
                       <li key={a}>{a}</li>
                     ))}
@@ -228,18 +228,18 @@ export function FibromyalgiaContent() {
           {/* SS Scale Score Ascertainment */}
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4 sm:p-5 space-y-3">
             <div className="flex items-baseline justify-between gap-2">
-              <h5 className="font-serif text-lg font-semibold text-[#D59F0F]">
+              <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
                 2. Symptom Severity (SS) Scale Score
               </h5>
               <span className="font-mono tabular-nums text-xs font-semibold text-[#D59F0F]">
                 Score: 0&ndash;12
               </span>
             </div>
-            <div className="space-y-2 text-xs sm:text-sm">
+            <div className="space-y-2.5">
               <p className="font-semibold">
                 Core Symptom Domains (score 0&ndash;3 each over the past week):
               </p>
-              <ul className="list-disc pl-5 space-y-0.5">
+              <ul className="list-disc pl-5 space-y-1">
                 <li>Fatigue</li>
                 <li>Waking unrefreshed</li>
                 <li>Cognitive symptoms</li>
@@ -271,7 +271,7 @@ export function FibromyalgiaContent() {
             Investigations
           </h5>
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-4">
-            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-[15px]">
+            <ul className="list-disc pl-5 space-y-2">
               <li>
                 <strong>No specific diagnostic test</strong> &mdash; fibromyalgia is a{' '}
                 <strong>diagnosis of exclusion</strong>.
@@ -292,10 +292,10 @@ export function FibromyalgiaContent() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-3">
-            <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Non-Pharmacological Management
             </h5>
-            <ul className="list-disc pl-5 space-y-2 text-sm sm:text-[15px]">
+            <ul className="list-disc pl-5 space-y-2">
               <li>
                 <strong>Patient education</strong>
               </li>
@@ -312,10 +312,10 @@ export function FibromyalgiaContent() {
           </div>
 
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-3">
-            <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Pharmacological Management
             </h5>
-            <ul className="list-disc pl-5 space-y-2 text-sm sm:text-[15px]">
+            <ul className="list-disc pl-5 space-y-2">
               <li>
                 <strong>Anticonvulsants:</strong> Pregabalin, Gabapentin
               </li>

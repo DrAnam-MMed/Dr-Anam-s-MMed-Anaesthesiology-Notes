@@ -269,7 +269,7 @@ DEPOLARIZING NMBAs                                            NON-DEPOLARIZING N
           </p>
 
           <div className="space-y-3">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               1. Aminosteroidal Compounds (Rocuronium, Vecuronium, Pancuronium)
             </h6>
             <ul className="list-disc pl-5 space-y-2">
@@ -292,7 +292,7 @@ DEPOLARIZING NMBAs                                            NON-DEPOLARIZING N
           </div>
 
           <div className="space-y-3 pt-2">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               2. Benzylisoquinolinium Compounds (Atracurium, Cisatracurium, Mivacurium)
             </h6>
             <ul className="list-disc pl-5 space-y-2">
@@ -317,16 +317,16 @@ DEPOLARIZING NMBAs                                            NON-DEPOLARIZING N
             C. Electrophysiological Distinction: Phase I vs. Phase II Blockade
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+            <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                  <th className="p-3.5 font-semibold">Electrophysiological Parameter</th>
-                  <th className="p-3.5 font-semibold">Phase I Block (Depolarizing)</th>
-                  <th className="p-3.5 font-semibold">Phase II Block (Desensitization)</th>
+                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Electrophysiological Parameter</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Phase I Block (Depolarizing)</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Phase II Block (Desensitization)</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+              <tbody className="divide-y divide-[#D59F0F]/15">
                 <tr>
                   <td className="p-3.5 font-semibold align-top">Mechanism</td>
                   <td className="p-3.5 align-top">
@@ -468,16 +468,16 @@ DEPOLARIZING NMBAs                                            NON-DEPOLARIZING N
           6. Factors Affecting and Modifying Neuromuscular Activity
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Modifying Factor</th>
-                <th className="p-3.5 font-semibold">Impact on NDMR Blockade</th>
-                <th className="p-3.5 font-semibold">Precise Pathophysiological Mechanism</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Modifying Factor</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Impact on NDMR Blockade</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Precise Pathophysiological Mechanism</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">
                   <strong>Volatile Anesthetics</strong>
@@ -989,18 +989,18 @@ DEPOLARIZING NMBAs                                            NON-DEPOLARIZING N
             </li>
           </ol>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+            <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                  <th className="p-3.5 font-semibold">Genotype</th>
-                  <th className="p-3.5 font-semibold">Population Frequency</th>
-                  <th className="p-3.5 font-semibold">Dibucaine Number (DN) (% Inhibition)</th>
-                  <th className="p-3.5 font-semibold">Fluoride Number (FN) (% Inhibition)</th>
-                  <th className="p-3.5 font-semibold">Clinical Apnoea Duration</th>
+                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Genotype</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Population Frequency</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Dibucaine Number (DN) (% Inhibition)</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Fluoride Number (FN) (% Inhibition)</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Clinical Apnoea Duration</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+              <tbody className="divide-y divide-[#D59F0F]/15">
                 <tr>
                   <td className="p-3.5 font-semibold">
                     <MathTex tex="E_1^u : E_1^u" /> (Normal)
@@ -1279,18 +1279,18 @@ EARLY SIGNS (Minutes)                      INTERMEDIATE SIGNS (15–30 min)     
           11. Master Comparison Matrix
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Metric / Property</th>
-                <th className="p-3.5 font-semibold">Suxamethonium</th>
-                <th className="p-3.5 font-semibold">Rocuronium</th>
-                <th className="p-3.5 font-semibold">Atracurium</th>
-                <th className="p-3.5 font-semibold">Cisatracurium</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Metric / Property</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Suxamethonium</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Rocuronium</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Atracurium</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Cisatracurium</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">Chemical Class</td>
                 <td className="p-3.5 align-top">Dicholine ester</td>
@@ -1391,7 +1391,7 @@ EARLY SIGNS (Minutes)                      INTERMEDIATE SIGNS (15–30 min)     
       {/* PITFALLS */}
       <section id="mr-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Tips Summary
+          12. Master Exam Pitfalls &amp; Tips Summary
         </h4>
 
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">

@@ -10,7 +10,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 1. Morphine */}
       <div id="op-drug-1" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           1. Morphine
         </h5>
 
@@ -129,7 +129,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 2. Fentanyl */}
       <div id="op-drug-2" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           2. Fentanyl
         </h5>
 
@@ -231,7 +231,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 3. Tramadol */}
       <div id="op-drug-3" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           3. Tramadol
         </h5>
 
@@ -367,7 +367,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 4. Alfentanil */}
       <div id="op-drug-4" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           4. Alfentanil
         </h5>
 
@@ -481,7 +481,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 5. Remifentanil */}
       <div id="op-drug-5" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           5. Remifentanil
         </h5>
 
@@ -595,7 +595,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 6. Oxycodone */}
       <div id="op-drug-6" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           6. Oxycodone
         </h5>
 
@@ -697,7 +697,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 7. Methadone */}
       <div id="op-drug-7" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           7. Methadone
         </h5>
 
@@ -808,7 +808,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 8. Naloxone */}
       <div id="op-drug-8" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           8. Naloxone
         </h5>
 
@@ -908,7 +908,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 9. Buprenorphine */}
       <div id="op-drug-9" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           9. Buprenorphine
         </h5>
 
@@ -1007,7 +1007,7 @@ export function OpioidsKeyDrugsSection() {
 
       {/* 10. Pethidine */}
       <div id="op-drug-10" className="scroll-mt-6 space-y-5 rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/50 dark:bg-[#171310]/50 p-5 sm:p-6">
-        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F] border-b border-[#D59F0F]/20 pb-2">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           10. Pethidine
         </h5>
 
@@ -1164,24 +1164,24 @@ export function OpioidsKeyDrugsSection() {
           11. Master Comparative Opioids Pharmacology Matrix
         </h5>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full min-w-[1220px] text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full min-w-[1220px] text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3 font-semibold">Pharmacological Parameter</th>
-                <th className="p-3 font-semibold">Morphine</th>
-                <th className="p-3 font-semibold">Fentanyl</th>
-                <th className="p-3 font-semibold">Tramadol</th>
-                <th className="p-3 font-semibold">Alfentanil</th>
-                <th className="p-3 font-semibold">Remifentanil</th>
-                <th className="p-3 font-semibold">Oxycodone</th>
-                <th className="p-3 font-semibold">Methadone</th>
-                <th className="p-3 font-semibold">Naloxone</th>
-                <th className="p-3 font-semibold">Buprenorphine</th>
-                <th className="p-3 font-semibold">Pethidine</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Pharmacological Parameter</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Morphine</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Fentanyl</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Tramadol</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Alfentanil</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Remifentanil</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Oxycodone</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Methadone</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Naloxone</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Buprenorphine</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Pethidine</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60 align-top">
+            <tbody className="divide-y divide-[#D59F0F]/15 align-top">
               <tr>
                 <td className="p-3 font-semibold">Origin &amp; Chemical Class</td>
                 <td className="p-3">Natural phenanthrene</td>

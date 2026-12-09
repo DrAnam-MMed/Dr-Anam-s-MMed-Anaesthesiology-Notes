@@ -14,7 +14,7 @@ interface PyqItem {
 export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'asm-pyq-apr-2014-q5',
-    title: 'April 2014 – Question 5',
+    title: '1. April 2014 — Question 5',
     marksAllocated: <span>10 marks</span>,
     questionContent: (
       <p>
@@ -55,7 +55,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'asm-pyq-oct-2021-q5a',
-    title: 'October 2021 – Question 5 (Part a)',
+    title: '2. October 2021 — Question 5 (Part a)',
     marksAllocated: (
       <span>
         4 marks <em>(out of 10 marks total; Part b evaluated disadvantages and side effects of metoclopramide as a sole antiemetic for 6 marks)</em>
@@ -106,7 +106,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'asm-pyq-apr-2025-q6a',
-    title: 'April 2025 – Question 6 (Part a)',
+    title: '3. April 2025 — Question 6 (Part a)',
     marksAllocated: (
       <span>
         3 marks <em>(out of 10 marks total; Part b evaluated midazolam as a premedication for 4 marks, and Part c covered the disadvantages of glycopyrrolate for 3 marks)</em>
@@ -159,11 +159,16 @@ export function AcidSecretionModulatorsPyqSection() {
   const isCrossTopicOpen = Boolean(openIds['asm-pyq-cross-topic']);
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
-          Past Year Conjoint Examination Questions on Acid &amp; Secretion Modulators
-        </h5>
+    <section id="asm-sec-pyq" className="scroll-mt-6 space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Acid &amp; Secretion Modulators
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
         <button
           type="button"
           onClick={toggleAll}
@@ -173,7 +178,7 @@ export function AcidSecretionModulatorsPyqSection() {
         </button>
       </div>
 
-      <div className="space-y-5">
+      <div className="space-y-6">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(openIds[item.id]);
           return (
@@ -183,24 +188,23 @@ export function AcidSecretionModulatorsPyqSection() {
             >
               {/* Question Header & Stem */}
               <div className="p-5 sm:p-6 space-y-4">
-                <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-                  {item.title}
-                </h6>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+                  <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                    {item.title}
+                  </h5>
+                  <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                    Marks allocated: {item.marksAllocated}
+                  </span>
+                </div>
 
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
                   <li>
-                    <strong className="text-[#D59F0F]">Marks allocated:</strong>{' '}
-                    <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.marksAllocated}</span>
-                  </li>
-                  <li>
                     <strong className="text-[#D59F0F]">Question:</strong>
-                    <div className="mt-1.5 pl-4 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.questionContent}
-                    </div>
+                    <div className="mt-1">{item.questionContent}</div>
                   </li>
                   <li>
-                    <strong className="text-[#D59F0F]">Candidate Performance:</strong>{' '}
-                    <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.candidatePerformance}</span>
+                    <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
+                    {item.candidatePerformance}
                   </li>
                 </ul>
 
@@ -244,15 +248,20 @@ export function AcidSecretionModulatorsPyqSection() {
         {/* High-Yield Cross-Topic Touchpoints in the Examinations */}
         <article className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 overflow-hidden">
           <div className="p-5 sm:p-6 space-y-4">
-            <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-              High-Yield Cross-Topic Touchpoints in the Examinations
-            </h6>
+            <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+              <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                High-Yield Cross-Topic Touchpoints in the Examinations
+              </h5>
+              <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                Apr 2015 · Apr 2016 · Oct 2017
+              </span>
+            </div>
 
             <p className="text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
               While the above SAQs represent direct questions on acid and secretion modulators, examiners frequently evaluate concepts relating to gastric acid and antisecretory agents across other examination questions:
             </p>
 
-            <div className="pt-2">
+            <div className="pt-1">
               <button
                 type="button"
                 onClick={() => toggleItem('asm-pyq-cross-topic')}
@@ -323,6 +332,6 @@ export function AcidSecretionModulatorsPyqSection() {
           )}
         </article>
       </div>
-    </div>
+    </section>
   );
 }

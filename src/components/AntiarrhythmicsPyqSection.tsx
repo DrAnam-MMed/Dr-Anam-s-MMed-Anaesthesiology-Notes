@@ -13,7 +13,7 @@ interface PyqItem {
 export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'aa-pyq-oct-2013-q4',
-    title: 'A. October 2013 — Question 4',
+    title: '1. October 2013 — Question 4',
     questionContent: (
       <ul className="list-disc pl-5 space-y-1">
         <li>
@@ -48,7 +48,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'aa-pyq-oct-2016-q4',
-    title: 'B. October 2016 — Question 4',
+    title: '2. October 2016 — Question 4',
     questionContent: (
       <ul className="list-disc pl-5 space-y-1">
         <li>(a) Describe the Vaughan-Williams classification of anti-arrhythmic drugs giving examples.</li>
@@ -86,7 +86,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'aa-pyq-oct-2019-q6',
-    title: 'C. October 2019 — Question 6',
+    title: '3. October 2019 — Question 6',
     questionContent: (
       <ul className="list-disc pl-5 space-y-1">
         <li>
@@ -119,7 +119,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'aa-pyq-apr-2026-q5',
-    title: 'D. April 2026 — Question 5',
+    title: '4. April 2026 — Question 5',
     questionContent: (
       <div className="space-y-1.5">
         <p>
@@ -188,11 +188,16 @@ export function AntiarrhythmicsPyqSection() {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
-          Past Year Conjoint Examination Questions on Antiarrhythmics
-        </h5>
+    <section id="aa-sec-pyq" className="scroll-mt-6 space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Antiarrhythmics
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
         <button
           type="button"
           onClick={toggleAll}
@@ -202,7 +207,7 @@ export function AntiarrhythmicsPyqSection() {
         </button>
       </div>
 
-      <div className="space-y-5">
+      <div className="space-y-6">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(openIds[item.id]);
           return (
@@ -211,20 +216,20 @@ export function AntiarrhythmicsPyqSection() {
               className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 overflow-hidden"
             >
               <div className="p-5 sm:p-6 space-y-4">
-                <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-                  {item.title}
-                </h6>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+                  <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                    {item.title}
+                  </h5>
+                </div>
 
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
                   <li>
                     <strong className="text-[#D59F0F]">Question:</strong>
-                    <div className="mt-1.5 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.questionContent}
-                    </div>
+                    <div className="mt-1">{item.questionContent}</div>
                   </li>
                   <li>
-                    <strong className="text-[#D59F0F]">Performance:</strong>{' '}
-                    <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.performance}</span>
+                    <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
+                    {item.performance}
                   </li>
                 </ul>
 
@@ -238,8 +243,8 @@ export function AntiarrhythmicsPyqSection() {
                     <FileCheck2 className="w-3.5 h-3.5" />
                     <span>
                       {isOpen
-                        ? 'Hide Examiner Feedback & Performance Analysis'
-                        : 'Show Examiner Feedback & Performance Analysis'}
+                        ? "Hide Examiners' Report Summary & Critical Takeaways"
+                        : "Show Examiners' Report Summary & Critical Takeaways"}
                     </span>
                     <ChevronDown
                       className={`w-3.5 h-3.5 transition-transform duration-200 ${
@@ -253,7 +258,7 @@ export function AntiarrhythmicsPyqSection() {
               {isOpen && (
                 <div className="px-5 sm:px-6 pb-6 pt-5 border-t border-[#D59F0F]/20 bg-[#FFFFFF] dark:bg-[#0D0804]/60 space-y-3">
                   <h6 className="font-serif text-base sm:text-lg font-semibold text-[#D59F0F]">
-                    Examiner Feedback &amp; Performance Analysis:
+                    Examiners&apos; Report Summary &amp; Critical Takeaways:
                   </h6>
                   <div className="text-sm text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
                     {item.reportContent}
@@ -264,6 +269,6 @@ export function AntiarrhythmicsPyqSection() {
           );
         })}
       </div>
-    </div>
+    </section>
   );
 }

@@ -15,7 +15,7 @@ export function DiabetesMellitusContent() {
           <span>Anaesthesiology · Master of Medicine (Anaesthesiology)</span>
         </div>
         <h3 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#231F20] dark:text-[#FFFFFF]">
-          Diabetes mellitus
+          Diabetes Mellitus
         </h3>
       </header>
 
@@ -533,12 +533,12 @@ export function DiabetesMellitusContent() {
       {/* SECTION 4 */}
       <section id="dm-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          4. Exam Pitfalls
+          4. Master Exam Pitfalls &amp; Tips
         </h4>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 1: Missing Euglycaemic DKA (The SGLT2 Inhibitor Trap)
+            1. Missing Euglycaemic DKA (The SGLT2 Inhibitor Trap)
           </h5>
           <p>
             Candidates often believe that DKA requires massive hyperglycemia (&gt; 20 mmol/L). In patients taking{' '}
@@ -548,18 +548,18 @@ export function DiabetesMellitusContent() {
           </p>
         </div>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 2: Discontinuing Basal Insulin in Type 1 Diabetes
+            2. Discontinuing Basal Insulin in Type 1 Diabetes
           </h5>
           <p>
             Stopping basal insulin simply because the patient is nil-by-mouth will cause rapid ketoacidosis within hours due to uninhibited lipolysis, even if glucose is within normal limits.
           </p>
         </div>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 3: Hypoglycemia Under General Anaesthesia
+            3. Hypoglycemia Under General Anaesthesia
           </h5>
           <p>
             Neuroglycopenic symptoms (dizziness, confusion, diaphoresis) are{' '}
@@ -568,9 +568,9 @@ export function DiabetesMellitusContent() {
           </p>
         </div>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 4: Treating Autonomic Vasoplegia with Ephedrine
+            4. Treating Autonomic Vasoplegia with Ephedrine
           </h5>
           <p>
             Cardiovascular autonomic neuropathy exhausts endogenous norepinephrine stores and impairs adrenergic receptor responsiveness. Administering repeated boluses of indirect-acting ephedrine leads to refractory hypotension; use{' '}
@@ -578,9 +578,9 @@ export function DiabetesMellitusContent() {
           </p>
         </div>
 
-        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-2">
+        <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            Pitfall 5: Assuming Fasting Equals an Empty Stomach
+            5. Assuming Fasting Equals an Empty Stomach
           </h5>
           <p>
             Gastroparesis renders fasting intervals unreliable. Failing to consider a rapid sequence induction (RSI) in an unoptimized, symptomatic diabetic is an automatic point deduction.

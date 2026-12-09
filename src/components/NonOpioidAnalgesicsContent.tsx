@@ -35,7 +35,7 @@ export function NonOpioidAnalgesicsContent() {
 
           {/* 1A */}
           <div id="noa-sec-1a" className="scroll-mt-6 space-y-5">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               A. Group and Systematic Classification
             </h6>
           <p>
@@ -142,7 +142,7 @@ export function NonOpioidAnalgesicsContent() {
 
         {/* 1B */}
         <div id="noa-sec-1b" className="scroll-mt-6 space-y-4 pt-4 border-t border-[#D59F0F]/15">
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+          <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
             B. Commercial Preparations
           </h6>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -169,7 +169,7 @@ export function NonOpioidAnalgesicsContent() {
 
         {/* 1C */}
         <div id="noa-sec-1c" className="scroll-mt-6 space-y-4 pt-4 border-t border-[#D59F0F]/15">
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+          <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
             C. Clinical Usage and Dosing
           </h6>
           <ul className="list-disc pl-5 space-y-4">
@@ -272,66 +272,74 @@ export function NonOpioidAnalgesicsContent() {
           </h5>
 
         {/* PK Summary Table */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold w-36">Phase</th>
-                <th className="p-3.5 font-semibold">Distinctive Pharmacokinetic Features Across the NSAID Class</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F] w-36">Phase</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Distinctive Pharmacokinetic Features Across the NSAID Class</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">
                   <strong>Absorption</strong>
                 </td>
-                <td className="p-3.5 space-y-1.5">
-                  <p>• Weak organic acids (pKa 3.0–5.0); unionized in gastric acid, but predominantly absorbed across the large surface area of the upper small intestine.</p>
-                  <p>• High oral bioavailability (ibuprofen ~80%, diclofenac ~60%, celecoxib &gt;90%).</p>
+                <td className="p-3.5">
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>Weak organic acids (pKa 3.0–5.0); unionized in gastric acid, but predominantly absorbed across the large surface area of the upper small intestine.</li>
+                    <li>High oral bioavailability (ibuprofen ~80%, diclofenac ~60%, celecoxib &gt;90%).</li>
+                  </ul>
                 </td>
               </tr>
               <tr>
                 <td className="p-3.5 font-semibold align-top">
                   <strong>Distribution</strong>
                 </td>
-                <td className="p-3.5 space-y-1.5">
-                  <p>
-                    • <strong>Extensive plasma protein binding (&gt;90% to 99.5%)</strong>, almost exclusively to Site I and Site II on human serum albumin.
-                  </p>
-                  <p>
-                    • <strong>Low volume of distribution (Vd = 0.1 to 0.3 L/kg)</strong> approximating extracellular fluid volume.{' '}
-                    <em>Exception:</em> Celecoxib (lipophilic, Vd ~5.7 L/kg). Rapid penetration into inflamed synovial fluid.
-                  </p>
+                <td className="p-3.5">
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>
+                      <strong>Extensive plasma protein binding (&gt;90% to 99.5%)</strong>, almost exclusively to Site I and Site II on human serum albumin.
+                    </li>
+                    <li>
+                      <strong>Low volume of distribution (Vd = 0.1 to 0.3 L/kg)</strong> approximating extracellular fluid volume.{' '}
+                      <em>Exception:</em> Celecoxib (lipophilic, Vd ~5.7 L/kg). Rapid penetration into inflamed synovial fluid.
+                    </li>
+                  </ul>
                 </td>
               </tr>
               <tr>
                 <td className="p-3.5 font-semibold align-top">
                   <strong>Metabolism</strong>
                 </td>
-                <td className="p-3.5 space-y-1.5">
-                  <p>
-                    • Extensive hepatic biotransformation via <strong>CYP2C9, CYP2C8, and CYP3A4</strong> followed by glucuronide and sulfate conjugation.
-                  </p>
-                  <p>
-                    • <em>Chiral Inversion:</em> Inactive (R)-enantiomer of ibuprofen inverts in vivo to active (S)-dexibuprofen.
-                  </p>
-                  <p>
-                    • <em>Prodrug Activations:</em> Parecoxib cleaved to valdecoxib by hepatic esterases; aspirin de-acetylated to salicylic acid.
-                  </p>
-                  <p>
-                    • <em>Non-linear kinetics:</em> Salicylate displays Michaelis-Menten capacity-limited metabolism, shifting from 1st-order to zero-order elimination at high doses.
-                  </p>
+                <td className="p-3.5">
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>
+                      Extensive hepatic biotransformation via <strong>CYP2C9, CYP2C8, and CYP3A4</strong> followed by glucuronide and sulfate conjugation.
+                    </li>
+                    <li>
+                      <em>Chiral Inversion:</em> Inactive (R)-enantiomer of ibuprofen inverts in vivo to active (S)-dexibuprofen.
+                    </li>
+                    <li>
+                      <em>Prodrug Activations:</em> Parecoxib cleaved to valdecoxib by hepatic esterases; aspirin de-acetylated to salicylic acid.
+                    </li>
+                    <li>
+                      <em>Non-linear kinetics:</em> Salicylate displays Michaelis-Menten capacity-limited metabolism, shifting from 1st-order to zero-order elimination at high doses.
+                    </li>
+                  </ul>
                 </td>
               </tr>
               <tr>
                 <td className="p-3.5 font-semibold align-top">
                   <strong>Elimination</strong>
                 </td>
-                <td className="p-3.5 space-y-1.5">
-                  <p>• Inactive polar conjugates cleared primarily by glomerular filtration and tubular secretion in urine (60–90%); biliary excretion contributes (e.g., diclofenac ~35%) with enterohepatic recirculation.</p>
-                  <p>
-                    • <em>Elimination Half-Lives:</em> Ultra-short (aspirin 15–20 min); short (diclofenac 1–2 h, ibuprofen 2 h, ketorolac 3–6 h); intermediate (celecoxib 8–12 h, naproxen 12–17 h); long (meloxicam 20 h, tenoxicam 72 h).
-                  </p>
+                <td className="p-3.5">
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>Inactive polar conjugates cleared primarily by glomerular filtration and tubular secretion in urine (60–90%); biliary excretion contributes (e.g., diclofenac ~35%) with enterohepatic recirculation.</li>
+                    <li>
+                      <em>Elimination Half-Lives:</em> Ultra-short (aspirin 15–20 min); short (diclofenac 1–2 h, ibuprofen 2 h, ketorolac 3–6 h); intermediate (celecoxib 8–12 h, naproxen 12–17 h); long (meloxicam 20 h, tenoxicam 72 h).
+                    </li>
+                  </ul>
                 </td>
               </tr>
             </tbody>
@@ -340,7 +348,7 @@ export function NonOpioidAnalgesicsContent() {
 
         {/* 2A */}
         <div className="space-y-3">
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">A. Absorption</h6>
+          <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">A. Absorption</h6>
           <p>
             All traditional NSAIDs are <strong>weak organic acids</strong> with low dissociation constants (<MathTex tex="\text{p}K_a" /> ranging between 3.0 and 5.0; e.g., aspirin{' '}
             <MathTex tex="\text{p}K_a \approx 3.0" />, ibuprofen <MathTex tex="\text{p}K_a \approx 4.9" />). In the acidic milieu of the stomach (pH 1.5–2.5), they exist largely in their non-ionized, lipid-diffusible state. While limited passive transmucosal diffusion occurs in the stomach,{' '}
@@ -351,7 +359,7 @@ export function NonOpioidAnalgesicsContent() {
 
         {/* 2B */}
         <div className="space-y-3 pt-2">
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">B. Distribution</h6>
+          <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">B. Distribution</h6>
           <ul className="list-disc pl-5 space-y-2.5">
             <li>
               <strong>Plasma Protein Binding:</strong> Traditional NSAIDs display{' '}
@@ -378,7 +386,7 @@ export function NonOpioidAnalgesicsContent() {
 
         {/* 2C */}
         <div className="space-y-3 pt-2">
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">C. Metabolism (Biotransformation)</h6>
+          <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">C. Metabolism (Biotransformation)</h6>
           <ul className="list-disc pl-5 space-y-3">
             <li>
               <strong>Hepatic Pathways:</strong> Extensively biotransformed in the liver via Phase I cytochrome P450 oxidation (predominantly{' '}
@@ -424,7 +432,7 @@ export function NonOpioidAnalgesicsContent() {
 
         {/* 2D */}
         <div className="space-y-3 pt-2">
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">D. Elimination</h6>
+          <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">D. Elimination</h6>
           <p>
             Polar, water-soluble inactive metabolites are cleared primarily by{' '}
             <strong>glomerular filtration and active organic anion tubular secretion in the kidneys (60% to 90%)</strong>. A significant fraction of certain agents is excreted in the bile (e.g.,{' '}
@@ -463,7 +471,7 @@ export function NonOpioidAnalgesicsContent() {
 
           {/* 3A */}
           <div id="noa-sec-3a" className="scroll-mt-6 space-y-5">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               A. The Cyclooxygenase Cascade and Prostanoid Biology
             </h6>
           <p>
@@ -516,7 +524,7 @@ export function NonOpioidAnalgesicsContent() {
 
         {/* 3B */}
         <div id="noa-sec-3b" className="scroll-mt-6 space-y-4 pt-4 border-t border-[#D59F0F]/15">
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+          <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
             B. Intended Pharmacodynamic Effects
           </h6>
           <ul className="list-disc pl-5 space-y-3">
@@ -544,7 +552,7 @@ export function NonOpioidAnalgesicsContent() {
 
         {/* 3C */}
         <div id="noa-sec-3c" className="scroll-mt-6 space-y-5 pt-4 border-t border-[#D59F0F]/15">
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+          <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
             C. Side Effects &amp; Systemic Pathophysiology
           </h6>
 
@@ -655,9 +663,9 @@ export function NonOpioidAnalgesicsContent() {
 
           {/* PAINS Mnemonic Box */}
           <div className="rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-5 sm:p-6 space-y-2.5">
-            <h6 className="font-serif text-lg sm:text-xl font-bold text-[#D59F0F]">
+            <p className="font-semibold text-[#D59F0F]">
               Systemic Side Effects of NSAIDs: &ldquo;P-A-I-N-S&rdquo;
-            </h6>
+            </p>
             <ul className="list-disc pl-5 space-y-1">
               <li>
                 <strong>P</strong> – <strong>Peptic ulceration &amp; GI bleeding</strong> (COX-1 inhibition blocks mucosal <MathTex tex="\text{PGE}_2" />).
@@ -680,7 +688,7 @@ export function NonOpioidAnalgesicsContent() {
 
         {/* 3D */}
         <div id="noa-sec-3d" className="scroll-mt-6 space-y-4 pt-4 border-t border-[#D59F0F]/15">
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+          <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
             D. Important Drug Interactions
           </h6>
           <ol className="list-decimal pl-5 space-y-4">
@@ -753,9 +761,9 @@ export function NonOpioidAnalgesicsContent() {
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             4. Master Exam Pitfalls &amp; Feedback
           </h5>
-          <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+          <p className="font-semibold text-[#D59F0F]">
             Examiner Traps &amp; Common Failures
-          </h6>
+          </p>
 
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">

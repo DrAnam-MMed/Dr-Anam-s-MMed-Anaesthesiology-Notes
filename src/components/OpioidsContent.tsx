@@ -174,16 +174,16 @@ export function OpioidsContent() {
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             B. Classification by Chemical Structure
           </h5>
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+            <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                  <th className="p-3.5 font-semibold">Chemical Class</th>
-                  <th className="p-3.5 font-semibold">Core Molecular Architecture</th>
-                  <th className="p-3.5 font-semibold">Prototype Drugs</th>
+                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Chemical Class</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Core Molecular Architecture</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Prototype Drugs</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+              <tbody className="divide-y divide-[#D59F0F]/15">
                 <tr>
                   <td className="p-3.5 font-semibold">Phenanthrenes (Morphinans)</td>
                   <td className="p-3.5">
@@ -464,17 +464,17 @@ export function OpioidsContent() {
             <strong>International Union of Basic and Clinical Pharmacology (IUPHAR)</strong> designated four validated opioid receptor types:
           </p>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+            <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                  <th className="p-3.5 font-semibold">IUPHAR Class</th>
-                  <th className="p-3.5 font-semibold">Classical Name</th>
-                  <th className="p-3.5 font-semibold">Endogenous Ligand</th>
-                  <th className="p-3.5 font-semibold">Primary Physiological / Clinical Actions</th>
+                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">IUPHAR Class</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Classical Name</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Endogenous Ligand</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary Physiological / Clinical Actions</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+              <tbody className="divide-y divide-[#D59F0F]/15">
                 <tr>
                   <td className="p-3.5 font-semibold">
                     <strong>MOP</strong>
@@ -781,16 +781,16 @@ export function OpioidsContent() {
           5. Systemic Adverse Effects
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Systemic Axis</th>
-                <th className="p-3.5 font-semibold">Clinical Adverse Manifestation</th>
-                <th className="p-3.5 font-semibold">Exact Underlying Pathophysiological Mechanism</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Systemic Axis</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Clinical Adverse Manifestation</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Exact Underlying Pathophysiological Mechanism</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">
                   <strong>Respiratory</strong>
@@ -921,17 +921,17 @@ export function OpioidsContent() {
             (Standard reference: 10 mg Parenteral [IV/IM] Morphine)
           </p>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+            <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                  <th className="p-3.5 font-semibold">Opioid Drug</th>
-                  <th className="p-3.5 font-semibold">Route of Admin.</th>
-                  <th className="p-3.5 font-semibold">Equianalgesic Dose</th>
-                  <th className="p-3.5 font-semibold">Relative Potency Ratio (vs. Oral Morphine)</th>
+                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Opioid Drug</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Route of Admin.</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Equianalgesic Dose</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Relative Potency Ratio (vs. Oral Morphine)</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+              <tbody className="divide-y divide-[#D59F0F]/15">
                 <tr>
                   <td className="p-3.5 font-semibold">
                     <strong>Morphine</strong>
@@ -1303,13 +1303,13 @@ export function OpioidsContent() {
       {/* MASTER EXAM PITFALLS */}
       <section id="op-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Examiners&apos; Feedback Summary
+          9. Master Exam Pitfalls &amp; Examiners&apos; Feedback Summary
         </h4>
 
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Erroneously Classifying Sigma (<MathTex tex="\sigma" />) as an Opioid Receptor
+            1. Erroneously Classifying Sigma (<MathTex tex="\sigma" />) as an Opioid Receptor
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1326,7 +1326,7 @@ export function OpioidsContent() {
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Molecular Confusion on Ion Channels &amp; Adenylyl Cyclase
+            2. Molecular Confusion on Ion Channels &amp; Adenylyl Cyclase
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1354,7 +1354,7 @@ export function OpioidsContent() {
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Superficial Answers on Respiratory Depression
+            3. Superficial Answers on Respiratory Depression
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -1379,7 +1379,7 @@ export function OpioidsContent() {
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Misunderstanding Alfentanil&apos;s Rapid Onset vs. Fentanyl
+            4. Misunderstanding Alfentanil&apos;s Rapid Onset vs. Fentanyl
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>

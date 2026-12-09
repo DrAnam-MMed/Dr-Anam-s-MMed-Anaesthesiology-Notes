@@ -116,13 +116,13 @@ NEUROHYPOPHYSIAL HORMONES   SYNTHETIC OXYTOCIN          ERGOT ALKALOIDS     PROS
         {/* CLASS I */}
         <div className="space-y-6">
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 px-5 py-3.5">
-            <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Class I: Neurohypophysial Hormones &amp; Peptide Analogues
             </h5>
           </div>
 
           <div className="space-y-5">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               1. Oxytocin (Syntocinon)
             </h6>
 
@@ -238,13 +238,13 @@ PLC-β activation → ↑IP3 / ↑DAG      Stimulates local release of          
         {/* CLASS II */}
         <div className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 px-5 py-3.5">
-            <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Class II: Synthetic Oxytocin Analogues
             </h5>
           </div>
 
           <div className="space-y-4">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               2. Carbetocin (Pabal / Duratocin)
             </h6>
             <ul className="list-disc pl-5 space-y-2.5">
@@ -314,13 +314,13 @@ PLC-β activation → ↑IP3 / ↑DAG      Stimulates local release of          
         {/* CLASS III */}
         <div className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 px-5 py-3.5">
-            <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Class III: Ergot Alkaloid Derivatives
             </h5>
           </div>
 
           <div className="space-y-5">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               3. Ergometrine Maleate (and Syntometrine)
             </h6>
 
@@ -422,14 +422,14 @@ MYOMETRIAL ACTIONS                                              VASCULAR SYSTEMI
         {/* CLASS IV */}
         <div className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 px-5 py-3.5">
-            <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Class IV: Prostaglandin Analogues
             </h5>
           </div>
 
           {/* 4. Carboprost */}
           <div className="space-y-4">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               4. Carboprost Tromethamine (15-Methyl <MathTex tex="\text{PGF}_{2\alpha}" /> / Hemabate)
             </h6>
             <ul className="list-disc pl-5 space-y-2.5">
@@ -503,7 +503,7 @@ MYOMETRIAL ACTIONS                                              VASCULAR SYSTEMI
 
           {/* 5. Misoprostol */}
           <div className="space-y-4 pt-5 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               5. Misoprostol (Cytotec)
             </h6>
             <ul className="list-disc pl-5 space-y-2.5">
@@ -560,10 +560,10 @@ MYOMETRIAL ACTIONS                                              VASCULAR SYSTEMI
 
           {/* Contraindications A-B-C-D-E */}
           <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-            <p className="text-sm font-bold text-[#D59F0F]">
+            <p className="font-semibold text-[#D59F0F]">
               Contraindications Matching: &ldquo;A-B-C-D-E&rdquo;
             </p>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>
                 <strong>A</strong>sthma <MathTex tex="\rightarrow" /> Avoid <strong>Carboprost</strong> (intense bronchospasm via <MathTex tex="\text{FP}" /> receptors)
               </li>
@@ -592,19 +592,19 @@ MYOMETRIAL ACTIONS                                              VASCULAR SYSTEMI
           4. Master Comparison Matrix
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Metric / Property</th>
-                <th className="p-3.5 font-semibold">Oxytocin (Syntocinon)</th>
-                <th className="p-3.5 font-semibold">Carbetocin (Pabal)</th>
-                <th className="p-3.5 font-semibold">Ergometrine Maleate</th>
-                <th className="p-3.5 font-semibold">Carboprost (Hemabate)</th>
-                <th className="p-3.5 font-semibold">Misoprostol (Cytotec)</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Metric / Property</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Oxytocin (Syntocinon)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Carbetocin (Pabal)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Ergometrine Maleate</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Carboprost (Hemabate)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Misoprostol (Cytotec)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">Chemical Class</td>
                 <td className="p-3.5 align-top">Cyclic nonapeptide</td>
@@ -624,15 +624,19 @@ MYOMETRIAL ACTIONS                                              VASCULAR SYSTEMI
               <tr>
                 <td className="p-3.5 font-semibold align-top">Clinical Dose</td>
                 <td className="p-3.5 align-top">
-                  • Bolus: 2–5 IU slow IV<br />
-                  • Infusion: 1.5–12 mU/min
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>Bolus: 2–5 IU slow IV</li>
+                    <li>Infusion: 1.5–12 mU/min</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
                   100 mcg slow IV or IM (single dose ONLY; no repeat)
                 </td>
                 <td className="p-3.5 align-top">
-                  • 500 mcg IM<br />
-                  • 125–250 mcg slow IV
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>500 mcg IM</li>
+                    <li>125–250 mcg slow IV</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
                   250 mcg deep IM or intramyometrial (max: 2 mg)
@@ -743,7 +747,7 @@ MYOMETRIAL ACTIONS                                              VASCULAR SYSTEMI
       {/* SECTION 5: PITFALLS */}
       <section id="ut-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Tips Summary
+          5. Master Exam Pitfalls &amp; Tips Summary
         </h4>
 
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">

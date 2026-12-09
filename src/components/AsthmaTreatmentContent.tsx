@@ -75,8 +75,8 @@ Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Anta
 
         {/* Rapid Recall Mnemonic Box */}
         <div className="rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-5 sm:p-6 space-y-3">
-          <h5 className="font-serif text-lg sm:text-xl font-bold text-[#D59F0F]">
-            🧠 Rapid Recall Mnemonics for Viva Voce
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            Rapid Recall Mnemonics for Viva Voce
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -551,19 +551,19 @@ Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Anta
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Drug Class</th>
-                <th className="p-3.5 font-semibold">Prototype Drug</th>
-                <th className="p-3.5 font-semibold">Molecular Target</th>
-                <th className="p-3.5 font-semibold">Primary Pharmacological Action</th>
-                <th className="p-3.5 font-semibold">Direct Bronchodilator?</th>
-                <th className="p-3.5 font-semibold">Key Adverse Effects</th>
-                <th className="p-3.5 font-semibold">High-Yield Exam Distinctions</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Drug Class</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Prototype Drug</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Molecular Target</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary Pharmacological Action</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Direct Bronchodilator?</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Key Adverse Effects</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">High-Yield Exam Distinctions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">SABA</td>
                 <td className="p-3.5">Salbutamol</td>
@@ -656,7 +656,7 @@ Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Anta
       {/* SECTION 4: MASTER EXAM PITFALLS */}
       <section id="at-sec-4" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls and Tips Summary
+          4. Master Exam Pitfalls and Tips Summary
         </h4>
         <p>
           Examiner reports from Part I (Specialty Committee in Anaesthesiology and Master of Medicine) repeatedly reveal classic candidate failures in respiratory pharmacology:
@@ -665,7 +665,7 @@ Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Anta
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Failing to Categorize Anti-Asthma Drugs into Two Broad Conceptual Groups
+            1. Failing to Categorize Anti-Asthma Drugs into Two Broad Conceptual Groups
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -680,7 +680,7 @@ Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Anta
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Stating that Steroids or Leukotriene Antagonists &ldquo;Cause Bronchodilatation&rdquo;
+            2. Stating that Steroids or Leukotriene Antagonists &ldquo;Cause Bronchodilatation&rdquo;
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -695,7 +695,7 @@ Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Anta
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Confusing G-Protein Coupling Mechanisms for Salbutamol
+            3. Confusing G-Protein Coupling Mechanisms for Salbutamol
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -710,7 +710,7 @@ Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Anta
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Overlooking Hypoxic Pulmonary Vasoconstriction (HPV) Inhibition by Salbutamol
+            4. Overlooking Hypoxic Pulmonary Vasoconstriction (HPV) Inhibition by Salbutamol
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -725,7 +725,7 @@ Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Anta
         {/* Pitfall 5 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 5: Theophylline Kinetics, Toxicity, and Drug Interactions
+            5. Theophylline Kinetics, Toxicity, and Drug Interactions
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -748,19 +748,7 @@ Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Anta
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* PAST YEARS QUESTIONS */}
-      <section id="at-sec-pyq" className="scroll-mt-6 space-y-6">
-        <div className="space-y-2 border-b border-[#D59F0F]/25 pb-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
-            Examination Archive · Asthma Treatment
-          </p>
-          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            Past Years Questions
-          </h4>
-        </div>
-
-        <AsthmaTreatmentPyqSection />
-      </section>
+      <AsthmaTreatmentPyqSection />
     </div>
   );
 }

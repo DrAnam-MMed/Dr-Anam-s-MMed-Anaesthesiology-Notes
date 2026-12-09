@@ -97,10 +97,10 @@ TERTIARY (3°) AMINES                                          QUATERNARY (4°) 
         </div>
 
         <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-          <p className="text-sm font-bold text-[#D59F0F]">
+          <p className="font-semibold text-[#D59F0F]">
             Antimuscarinic Organ Effects: &ldquo;A-B-C-D-E&rdquo;
           </p>
-          <ul className="list-disc pl-5 space-y-1.5 text-sm">
+          <ul className="list-disc pl-5 space-y-1.5">
             <li>
               <strong>A</strong> – <strong>A</strong>ntisialagogue &amp; Anhydrosis (reduced saliva and sweat).
             </li>
@@ -131,17 +131,17 @@ TERTIARY (3°) AMINES                                          QUATERNARY (4°) 
         {/* CLASS I */}
         <div className="space-y-6">
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 p-5 space-y-2">
-            <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Class I: Tertiary (3°) Amines (Naturally Occurring Alkaloids &amp; Synthetic Derivatives)
             </h5>
-            <p className="text-sm text-[#5C5852] dark:text-[#A39E93]">
+            <p className="text-[#5C5852] dark:text-[#A39E93]">
               These agents are uncharged, lipid-soluble organic esters of tropic acid combined with a tertiary amine base (tropine or scopine). Because they are unionized at physiological pH, they cross lipid bilayers readily, including the <strong>blood–brain barrier and the placental barrier</strong>.
             </p>
           </div>
 
           {/* 1. Atropine */}
           <div className="space-y-5">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               1. Atropine (dl-Hyoscyamine)
             </h6>
 
@@ -250,7 +250,7 @@ TERTIARY (3°) AMINES                                          QUATERNARY (4°) 
 
           {/* 2. Hyoscine Hydrobromide */}
           <div className="space-y-4 pt-5 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               2. Hyoscine Hydrobromide (Scopolamine)
             </h6>
             <ul className="list-disc pl-5 space-y-2.5">
@@ -331,17 +331,17 @@ TERTIARY (3°) AMINES                                          QUATERNARY (4°) 
         {/* CLASS II */}
         <div className="space-y-6 pt-6 border-t border-[#D59F0F]/25">
           <div className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 p-5 space-y-2">
-            <h5 className="font-serif text-xl sm:text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
               Class II: Quaternary (4°) Ammonium Compounds (Synthetic &amp; Semi-Synthetic)
             </h5>
-            <p className="text-sm text-[#5C5852] dark:text-[#A39E93]">
+            <p className="text-[#5C5852] dark:text-[#A39E93]">
               These agents possess a <strong>permanently charged, ionized quaternary nitrogen atom (<MathTex tex="-\text{N}^+(\text{CH}_3)_2-" /> or <MathTex tex="-\text{N}^+(\text{C}_2\text{H}_5)-" />)</strong>. Consequently, they are <strong>hydrophilic, have negligible lipid bilayer permeability, and cannot cross the intact blood–brain barrier or the placenta</strong>.
             </p>
           </div>
 
           {/* 1. Glycopyrronium Bromide */}
           <div className="space-y-5">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               1. Glycopyrronium Bromide (Glycopyrrolate)
             </h6>
 
@@ -430,7 +430,7 @@ CANNOT CROSS BLOOD-BRAIN BARRIER                               RESTRICTED TO PER
 
           {/* 2. Ipratropium & Tiotropium */}
           <div className="space-y-4 pt-5 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               2. Ipratropium Bromide &amp; Tiotropium Bromide
             </h6>
             <ul className="list-disc pl-5 space-y-2.5">
@@ -495,7 +495,7 @@ CANNOT CROSS BLOOD-BRAIN BARRIER                               RESTRICTED TO PER
 
           {/* 3. Hyoscine Butylbromide */}
           <div className="space-y-4 pt-5 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               3. Hyoscine Butylbromide (Buscopan)
             </h6>
             <ul className="list-disc pl-5 space-y-2.5">
@@ -538,18 +538,18 @@ CANNOT CROSS BLOOD-BRAIN BARRIER                               RESTRICTED TO PER
           4. Master Comparison Matrix
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Metric / Property</th>
-                <th className="p-3.5 font-semibold">Atropine Sulfate</th>
-                <th className="p-3.5 font-semibold">Hyoscine Hydrobromide</th>
-                <th className="p-3.5 font-semibold">Glycopyrronium Bromide</th>
-                <th className="p-3.5 font-semibold">Ipratropium Bromide</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Metric / Property</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Atropine Sulfate</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Hyoscine Hydrobromide</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Glycopyrronium Bromide</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Ipratropium Bromide</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">Chemical Class</td>
                 <td className="p-3.5 align-top">Natural Tertiary (3°) Amine (tropic acid + tropine)</td>

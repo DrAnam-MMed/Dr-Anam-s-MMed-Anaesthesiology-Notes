@@ -1985,10 +1985,10 @@ export function InhalationalAgentsContent() {
         </div>
 
         <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-          <p className="text-sm font-bold text-[#D59F0F]">
+          <p className="font-semibold text-[#D59F0F]">
             Mnemonic &mdash; Wash-In Order (Fastest to Slowest <MathTex tex="F_A/F_I" /> Rise): &ldquo;No Doctor Sleeps In Hospital&rdquo;
           </p>
-          <ul className="list-disc pl-5 space-y-1.5 text-sm">
+          <ul className="list-disc pl-5 space-y-1.5">
             <li>
               <strong>N</strong>o &rarr; <strong>N&#8322;O</strong> (<MathTex tex="\lambda_{\text{b:g}} = 0.47" />)
             </li>
@@ -2303,13 +2303,13 @@ export function InhalationalAgentsContent() {
           </ul>
 
           <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-            <p className="text-sm font-bold text-[#D59F0F]">
+            <p className="font-semibold text-[#D59F0F]">
               Clinical Tip &mdash; The Single Breath Induction Technique
             </p>
-            <p className="text-sm">
+            <p>
               The single breath induction is a specialized technique that exploits the pharmacokinetic principle of the <strong>&ldquo;overpressure&rdquo; effect</strong> (alongside low blood solubility and the second gas effect):
             </p>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>
                 <strong>The Technique:</strong> The breathing circuit is pre-filled with a highly concentrated, non-pungent volatile agent (e.g., <strong>7% to 8% sevoflurane</strong>), often combined with <strong>66% nitrous oxide (<MathTex tex="\text{N}_2\text{O}" />)</strong>. The patient is instructed to exhale maximally to residual volume, then take a single vital capacity breath from the circuit and hold it.
               </li>
@@ -2906,7 +2906,7 @@ export function InhalationalAgentsContent() {
             The <strong>oil:gas partition coefficient (O:G)</strong> is the ratio of the concentration of an inhalational anaesthetic in oil (lipid) to its concentration in the gas phase when both phases are of equal volume and at equilibrium at standard temperature and pressure. It measures lipid solubility and primarily governs <strong>potency and tissue sequestration</strong>, rather than speed of induction.
           </p>
           <div className="space-y-2.5">
-            <h6 className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               1. Pharmacodynamic Effect: Potency &amp; MAC
             </h6>
             <ul className="list-disc pl-5 space-y-2">
@@ -3026,10 +3026,10 @@ export function InhalationalAgentsContent() {
           </div>
 
           <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-            <p className="text-sm font-bold text-[#D59F0F]">
+            <p className="font-semibold text-[#D59F0F]">
               Factors That DECREASE MAC: &ldquo;H-O-P-I-N-G A-G-E&rdquo;
             </p>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>
                 <strong>H</strong> &ndash; <strong>H</strong>ypothermia, <strong>H</strong>yponatraemia, <strong>H</strong>ypoxia (<MathTex tex="\text{PaO}_2 < 38\text{ mmHg}" />), <strong>H</strong>ypercapnia (<MathTex tex="\text{PaCO}_2 > 95\text{ mmHg}" />)
               </li>
@@ -4005,7 +4005,7 @@ export function InhalationalAgentsContent() {
           </h5>
 
           <div className="space-y-2.5">
-            <h6 className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               A. Immediate Crisis Protocol
             </h6>
             <ul className="list-disc pl-5 space-y-1.5">
@@ -4022,7 +4022,7 @@ export function InhalationalAgentsContent() {
           </div>
 
           <div className="space-y-2.5">
-            <h6 className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               B. Definitive Therapy: Dantrolene Sodium
             </h6>
             <ul className="list-disc pl-5 space-y-1.5">
@@ -4045,7 +4045,7 @@ export function InhalationalAgentsContent() {
           </div>
 
           <div className="space-y-2.5">
-            <h6 className="font-serif text-base sm:text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               C. Supportive Care &amp; Follow-Up
             </h6>
             <ul className="list-disc pl-5 space-y-1.5">

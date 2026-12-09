@@ -298,11 +298,16 @@ export function AntihypertensivesPyqSection() {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
-          Past Year Conjoint Examination Questions on Antihypertensives
-        </h5>
+    <section id="ah-sec-pyq" className="scroll-mt-6 space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Antihypertensives
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
         <button
           type="button"
           onClick={toggleAll}
@@ -312,7 +317,7 @@ export function AntihypertensivesPyqSection() {
         </button>
       </div>
 
-      <div className="space-y-5">
+      <div className="space-y-6">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(openIds[item.id]);
           return (
@@ -322,21 +327,21 @@ export function AntihypertensivesPyqSection() {
             >
               {/* Question Header & Stem */}
               <div className="p-5 sm:p-6 space-y-4">
-                <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-                  {item.title}
-                </h6>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+                  <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                    {item.title}
+                  </h5>
+                </div>
 
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
                   <li>
                     <strong className="text-[#D59F0F]">{item.questionLabel}:</strong>
-                    <div className="mt-1.5 pl-4 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.questionContent}
-                    </div>
+                    <div className="mt-1">{item.questionContent}</div>
                   </li>
                   {item.passingRate && (
                     <li>
-                      <strong className="text-[#D59F0F]">Passing Rate:</strong>{' '}
-                      <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.passingRate}</span>
+                      <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
+                      {item.passingRate}
                     </li>
                   )}
                 </ul>
@@ -351,8 +356,8 @@ export function AntihypertensivesPyqSection() {
                     <FileCheck2 className="w-3.5 h-3.5" />
                     <span>
                       {isOpen
-                        ? 'Hide Key Examiner Critiques & Traps'
-                        : 'Show Key Examiner Critiques & Traps'}
+                        ? "Hide Examiners' Report Summary & Critical Takeaways"
+                        : "Show Examiners' Report Summary & Critical Takeaways"}
                     </span>
                     <ChevronDown
                       className={`w-3.5 h-3.5 transition-transform duration-200 ${
@@ -363,11 +368,11 @@ export function AntihypertensivesPyqSection() {
                 </div>
               </div>
 
-              {/* Collapsible Key Examiner Critiques & Traps */}
+              {/* Collapsible Examiners' Report Summary & Critical Takeaways */}
               {isOpen && (
                 <div className="px-5 sm:px-6 pb-6 pt-5 border-t border-[#D59F0F]/20 bg-[#FFFFFF] dark:bg-[#0D0804]/60 space-y-3">
                   <h6 className="font-serif text-base sm:text-lg font-semibold text-[#D59F0F]">
-                    Key Examiner Critiques &amp; Traps:
+                    Examiners&apos; Report Summary &amp; Critical Takeaways:
                   </h6>
                   <div className="text-sm text-[#5C5852] dark:text-[#A39E93] leading-relaxed">
                     {item.reportContent}
@@ -378,6 +383,6 @@ export function AntihypertensivesPyqSection() {
           );
         })}
       </div>
-    </div>
+    </section>
   );
 }

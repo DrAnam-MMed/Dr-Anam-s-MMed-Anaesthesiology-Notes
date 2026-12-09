@@ -128,7 +128,7 @@ export function SympathomimeticsContent() {
 
         {/* 3A */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             A. Substitutions on the Benzene Ring (Positions C3, C4, C5)
           </h5>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -151,7 +151,7 @@ export function SympathomimeticsContent() {
 
         {/* 3B */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             B. Substitutions on the Terminal Amine Nitrogen (<MathTex tex="R_1" />)
           </h5>
           <ul className="list-disc pl-5 space-y-2">
@@ -177,7 +177,7 @@ export function SympathomimeticsContent() {
 
         {/* 3C */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             C. Substitutions on the <MathTex tex="\alpha" />-Carbon
           </h5>
           <ul className="list-disc pl-5 space-y-2">
@@ -192,7 +192,7 @@ export function SympathomimeticsContent() {
 
         {/* 3D */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             D. Substitutions on the <MathTex tex="\beta" />-Carbon
           </h5>
           <ul className="list-disc pl-5 space-y-2">
@@ -250,7 +250,7 @@ export function SympathomimeticsContent() {
 
         {/* 4A */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             A. Classification by Origin and Chemical Structure
           </h5>
           <ol className="list-decimal pl-5 space-y-2.5">
@@ -277,7 +277,7 @@ export function SympathomimeticsContent() {
 
         {/* 4B */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             B. Classification by Mechanism of Action (The Examiner Gold Standard)
           </h5>
           <p>
@@ -305,7 +305,7 @@ Mixed-Acting      Exerts simultaneous direct receptor     Ephedrine, Metaraminol
 
         {/* 4C */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             C. Classification by Receptor Selectivity
           </h5>
           <ul className="list-disc pl-5 space-y-2">
@@ -366,10 +366,10 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
 
         {/* 1. Gq Pathway */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             1. The <MathTex tex="G_q" /> Pathway (<MathTex tex="\alpha_1" />-Adrenoceptors)
           </h5>
-          <ol className="list-decimal pl-5 space-y-2" start={2}>
+          <ol className="list-decimal pl-5 space-y-2">
             <li>
               Agonist binding causes a conformational change that promotes GTP exchange for GDP on the <MathTex tex="\alpha_q" /> subunit.
             </li>
@@ -395,7 +395,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
 
         {/* 2. Gs Pathway */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             2. The <MathTex tex="G_s" /> Pathway (<MathTex tex="\beta_1, \beta_2, \beta_3, D_1" /> Receptors)
           </h5>
           <ol className="list-decimal pl-5 space-y-2.5">
@@ -448,7 +448,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
 
         {/* 3. Gi Pathway */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             3. The <MathTex tex="G_i" /> Pathway (<MathTex tex="\alpha_2, D_2" /> Receptors)
           </h5>
           <ol className="list-decimal pl-5 space-y-2">
@@ -499,18 +499,18 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
           6. Physiological Effects of Receptor Activation
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Receptor Subtype</th>
-                <th className="p-3.5 font-semibold">Primary G-Protein Coupling</th>
-                <th className="p-3.5 font-semibold">Anatomical Tissue Distribution</th>
-                <th className="p-3.5 font-semibold">Physiological Action upon Stimulation</th>
-                <th className="p-3.5 font-semibold">Master Clinical Pearls &amp; Exam Flags</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Receptor Subtype</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary G-Protein Coupling</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Anatomical Tissue Distribution</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Physiological Action upon Stimulation</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Master Clinical Pearls &amp; Exam Flags</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/60 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold">
                   <MathTex tex="\alpha_1" />
@@ -658,7 +658,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
 
         {/* 7A */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             A. The Reuptake Pathways (Uptake 1 vs. Uptake 2)
           </h5>
           <ul className="list-disc pl-5 space-y-3">
@@ -693,7 +693,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
 
         {/* 7B */}
         <div className="space-y-4 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             B. Enzymatic Breakdown Cascades (MAO and COMT)
           </h5>
           <p>
@@ -781,7 +781,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
 
         {/* 7C */}
         <div className="space-y-3 pt-2">
-          <h5 className="font-serif text-xl font-semibold text-[#D59F0F]">
+          <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             C. Metabolism of Synthetic Non-Catecholamines
           </h5>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -814,7 +814,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
         {/* Pitfall 1 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 1: Defining Sympathomimetics by Linguistics Rather than Receptors
+            1. Defining Sympathomimetics by Linguistics Rather than Receptors
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -829,7 +829,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
         {/* Pitfall 2 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 2: Misunderstanding the Term &ldquo;Mixed-Acting&rdquo;
+            2. Misunderstanding the Term &ldquo;Mixed-Acting&rdquo;
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -844,7 +844,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
         {/* Pitfall 3 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 3: Failing to Explain Ephedrine Tachyphylaxis
+            3. Failing to Explain Ephedrine Tachyphylaxis
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -859,7 +859,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
         {/* Pitfall 4 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 4: Ephedrine vs. Phenylephrine in Obstetric Hypotension
+            4. Ephedrine vs. Phenylephrine in Obstetric Hypotension
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>
@@ -882,7 +882,7 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
         {/* Pitfall 5 */}
         <div className="p-5 sm:p-6 rounded-2xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 space-y-3">
           <h5 className="font-serif text-lg sm:text-xl font-bold text-red-600 dark:text-red-400">
-            ❌ Pitfall 5: Vasopressor Interactions with MAOIs
+            5. Vasopressor Interactions with MAOIs
           </h5>
           <ul className="list-disc pl-5 space-y-2">
             <li>

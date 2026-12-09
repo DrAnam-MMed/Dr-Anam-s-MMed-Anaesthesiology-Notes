@@ -22,7 +22,7 @@ export function EquipCardiacOutputContent() {
       {/* SECTION A: NON-INVASIVE */}
       <section id="co-sec-1" className="scroll-mt-6 space-y-8">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          A. Non-Invasive
+          1. Non-Invasive
         </h4>
 
         <div className="space-y-4">
@@ -105,7 +105,7 @@ export function EquipCardiacOutputContent() {
       {/* SECTION B: INVASIVE */}
       <section id="co-sec-2" className="scroll-mt-6 space-y-8">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          B. Invasive
+          2. Invasive
         </h4>
 
         <div className="space-y-4">
@@ -180,7 +180,7 @@ export function EquipCardiacOutputContent() {
       {/* SECTION C: PHYSIOLOGIC STANDARD */}
       <section id="co-sec-3" className="scroll-mt-6 space-y-4">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          C. Physiologic Standard: Fick&rsquo;s Principle
+          3. Physiologic Standard: Fick&rsquo;s Principle
         </h4>
         <ul className="list-disc pl-5 space-y-2.5">
           <li>

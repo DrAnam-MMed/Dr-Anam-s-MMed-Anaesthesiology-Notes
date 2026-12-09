@@ -14,7 +14,7 @@ interface PyqItem {
 export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'ap-pyq-apr-2014-q5',
-    title: 'April 2014 – Question 5',
+    title: '1. April 2014 — Question 5',
     marksAllocated: <span>10 marks</span>,
     questionContent: (
       <p>
@@ -52,7 +52,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'ap-pyq-apr-2015-q6b',
-    title: 'April 2015 – Question 6 (Part b)',
+    title: '2. April 2015 — Question 6 (Part b)',
     marksAllocated: (
       <span>
         5 marks <em>(out of 10 marks total; Part a was on Ephedrine for 5 marks)</em>
@@ -87,7 +87,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'ap-pyq-oct-2015-q3',
-    title: 'October 2015 – Question 3',
+    title: '3. October 2015 — Question 3',
     marksAllocated: (
       <span>
         10 marks <em>(Part a: 6 marks, Part b: 4 marks)</em>
@@ -123,7 +123,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'ap-pyq-apr-2018-q6a',
-    title: 'April 2018 – Question 6 (Part a)',
+    title: '4. April 2018 — Question 6 (Part a)',
     marksAllocated: (
       <span>
         5 marks <em>(out of 10 marks total; Part b was on Dantrolene for 5 marks)</em>
@@ -154,7 +154,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'ap-pyq-apr-2019-q6',
-    title: 'April 2019 – Question 6',
+    title: '5. April 2019 — Question 6',
     marksAllocated: <span>10 marks</span>,
     questionContent: (
       <p>
@@ -200,7 +200,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'ap-pyq-oct-2021-q5',
-    title: 'October 2021 – Question 5',
+    title: '6. October 2021 — Question 5',
     marksAllocated: (
       <span>
         10 marks <em>(Part a: 4 marks, Part b: 6 marks)</em>
@@ -264,7 +264,7 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'ap-pyq-apr-2026-q6',
-    title: 'April 2026 – Question 6',
+    title: '7. April 2026 — Question 6',
     marksAllocated: (
       <span>
         10 marks <em>(Part a: 6 marks, Part b: 4 marks)</em>
@@ -340,11 +340,16 @@ export function AntiemeticsProkineticsPyqSection() {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
-          Past Year Conjoint Examination Questions on Antiemetics &amp; Prokinetics
-        </h5>
+    <section id="ap-sec-pyq" className="scroll-mt-6 space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Antiemetics &amp; Prokinetics
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
         <button
           type="button"
           onClick={toggleAll}
@@ -354,7 +359,7 @@ export function AntiemeticsProkineticsPyqSection() {
         </button>
       </div>
 
-      <div className="space-y-5">
+      <div className="space-y-6">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(openIds[item.id]);
           return (
@@ -364,24 +369,23 @@ export function AntiemeticsProkineticsPyqSection() {
             >
               {/* Question Header & Stem */}
               <div className="p-5 sm:p-6 space-y-4">
-                <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-                  {item.title}
-                </h6>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+                  <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                    {item.title}
+                  </h5>
+                  <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                    Marks allocated: {item.marksAllocated}
+                  </span>
+                </div>
 
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
                   <li>
-                    <strong className="text-[#D59F0F]">Marks allocated:</strong>{' '}
-                    <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.marksAllocated}</span>
-                  </li>
-                  <li>
                     <strong className="text-[#D59F0F]">Question:</strong>
-                    <div className="mt-1.5 pl-4 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.questionContent}
-                    </div>
+                    <div className="mt-1">{item.questionContent}</div>
                   </li>
                   <li>
-                    <strong className="text-[#D59F0F]">Candidate Performance:</strong>{' '}
-                    <span className="text-[#231F20] dark:text-[#E6E2DA]">{item.candidatePerformance}</span>
+                    <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
+                    {item.candidatePerformance}
                   </li>
                 </ul>
 
@@ -422,6 +426,6 @@ export function AntiemeticsProkineticsPyqSection() {
           );
         })}
       </div>
-    </div>
+    </section>
   );
 }

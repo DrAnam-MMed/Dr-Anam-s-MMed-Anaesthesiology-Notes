@@ -10,7 +10,7 @@ export const LOCAL_ANAESTHETICS_SECTIONS = [
   { id: 'la-sec-5', label: '5. Factors Affecting Activity' },
   { id: 'la-sec-6', label: '6. Systemic Toxicity (LAST)' },
   { id: 'la-sec-7', label: '7. Master Comparison Table' },
-  { id: 'la-sec-pitfalls', label: 'Master Exam Pitfalls' },
+  { id: 'la-sec-pitfalls', label: '8. Master Exam Pitfalls & Tips' },
   { id: 'la-sec-pyq', label: 'Past Years Questions' },
 ];
 
@@ -41,7 +41,7 @@ export function LocalAnaestheticsContent() {
         </p>
         <div className="p-4 sm:p-5 rounded-xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] text-[#231F20] dark:text-[#FFFFFF]">
           <p>
-            <strong className="text-[#D59F0F]">💡 Examiner Tip:</strong> When defining local anaesthetics in an exam, the words <strong>&ldquo;reversible&rdquo;</strong> and <strong>&ldquo;without loss of consciousness&rdquo;</strong> are non-negotiable. Omitting &ldquo;reversible&rdquo; loses immediate definition marks across all major Royal College and Master of Medicine examination boards.
+            <strong className="text-[#D59F0F]">Examiner Tip:</strong> When defining local anaesthetics in an exam, the words <strong>&ldquo;reversible&rdquo;</strong> and <strong>&ldquo;without loss of consciousness&rdquo;</strong> are non-negotiable. Omitting &ldquo;reversible&rdquo; loses immediate definition marks across all major Royal College and Master of Medicine examination boards.
           </p>
         </div>
       </section>
@@ -67,20 +67,20 @@ export function LocalAnaestheticsContent() {
          (-COO- Ester link)                             (-NHCO- Amide link)`}</pre>
         </div>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           A. Fundamental Differences Between Amino-Esters and Amino-Amides
         </h5>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
           <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Feature</th>
-                <th className="p-3.5 font-semibold">Esters</th>
-                <th className="p-3.5 font-semibold">Amides</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Feature</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Esters</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Amides</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/70 dark:bg-[#171310]">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold text-[#231F20] dark:text-[#FFFFFF]">Chemical Linkage</td>
                 <td className="p-3.5">Ester bond (<MathTex tex="-\text{COO}-" />)</td>
@@ -116,7 +116,7 @@ export function LocalAnaestheticsContent() {
         </div>
 
         <div className="p-4 sm:p-5 rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4] dark:bg-[#171310] space-y-2">
-          <p className="font-semibold text-[#D59F0F]">🧠 Mnemonic for Identification:</p>
+          <p className="font-semibold text-[#D59F0F]">Mnemonic for Identification:</p>
           <ul className="list-disc pl-5 space-y-1.5">
             <li><strong>Amides</strong> have an <strong>&ldquo;i&rdquo;</strong> before the <strong>&ldquo;caine&rdquo;</strong> (e.g., Lidocaine, Bupivacaine, Ropivacaine, Prilocaine).</li>
             <li><strong>Esters</strong> have <strong>no &ldquo;i&rdquo;</strong> before the <strong>&ldquo;caine&rdquo;</strong> (e.g., Procaine, Tetracaine, Chloroprocaine, Benzocaine, Cocaine). <em>(Exception: Amethocaine is an alternative name for tetracaine).</em></li>
@@ -125,7 +125,7 @@ export function LocalAnaestheticsContent() {
 
         <div className="p-4 sm:p-5 rounded-xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08]">
           <p>
-            <strong className="text-[#D59F0F]">💡 High-Yield Caveat (Cocaine):</strong> Cocaine is an ester, but unlike other esters, it undergoes significant <strong>hepatic metabolism</strong> in addition to plasma esterase hydrolysis. Furthermore, it is the only local anaesthetic that is a <strong>pure vasoconstrictor</strong> due to its inhibition of neuronal uptake-1 of noradrenaline and dopamine.
+            <strong className="text-[#D59F0F]">High-Yield Caveat (Cocaine):</strong> Cocaine is an ester, but unlike other esters, it undergoes significant <strong>hepatic metabolism</strong> in addition to plasma esterase hydrolysis. Furthermore, it is the only local anaesthetic that is a <strong>pure vasoconstrictor</strong> due to its inhibition of neuronal uptake-1 of noradrenaline and dopamine.
           </p>
         </div>
       </section>
@@ -183,7 +183,7 @@ export function LocalAnaestheticsContent() {
           </li>
         </ol>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           Stereoisomerism and Chirality (The Pipecoloxylidide Family)
         </h5>
         <ul className="list-disc pl-5 space-y-2.5">
@@ -204,9 +204,9 @@ export function LocalAnaestheticsContent() {
           </li>
         </ul>
 
-        <div className="p-4 sm:p-5 rounded-xl border border-amber-500/45 bg-amber-500/10">
+        <div className="p-4 sm:p-5 rounded-xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08]">
           <p>
-            <strong className="text-amber-500">⚠️ Common Mistake:</strong> Stating that the piperidine ring is on the aromatic group. The piperidine ring is an integral part of the <strong>hydrophilic amine terminal</strong>.
+            <strong className="text-[#D59F0F]">Common Mistake:</strong> Stating that the piperidine ring is on the aromatic group. The piperidine ring is an integral part of the <strong>hydrophilic amine terminal</strong>.
           </p>
         </div>
       </section>
@@ -256,7 +256,7 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
           </li>
         </ol>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           A. Modulated Receptor Hypothesis &amp; Frequency-Dependent (Use-Dependent) Blockade
         </h5>
         <p>
@@ -267,7 +267,7 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
           <li>Consequently, repetitive depolarization increases the frequency of channel opening, facilitating local anaesthetic access to the binding pocket. This is termed <strong>frequency-dependent (or use-dependent) block</strong>. Rapidly firing sensory pain fibres are blocked far more rapidly than quiescent fibres.</li>
         </ul>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           B. Alternative Theory: Membrane Expansion Hypothesis
         </h5>
         <p>
@@ -286,7 +286,7 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
           Examiners look for a structured breakdown into <strong>physicochemical properties</strong>, <strong>anatomical/patient factors</strong>, and <strong>pharmacological additives</strong>:
         </p>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">A. Physicochemical Properties</h5>
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">A. Physicochemical Properties</h5>
         <ol className="list-decimal pl-5 space-y-4">
           <li>
             <strong><MathTex tex="\text{p}K_a" /> (Determines Speed of Onset):</strong>
@@ -324,7 +324,7 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
           </li>
         </ol>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">B. Physiological, Pathological, and Patient Factors</h5>
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">B. Physiological, Pathological, and Patient Factors</h5>
         <ol className="list-decimal pl-5 space-y-4">
           <li>
             <strong>Tissue pH (Infection and Inflammation):</strong>
@@ -354,7 +354,7 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
           </li>
         </ol>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">C. Pharmacological Interventions and Additives</h5>
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">C. Pharmacological Interventions and Additives</h5>
         <ul className="list-disc pl-5 space-y-2.5">
           <li>
             <strong>Alkalinisation (Sodium Bicarbonate):</strong> Adding <MathTex tex="1\text{ mL}" /> of 8.4% <MathTex tex="\text{NaHCO}_3" /> to <MathTex tex="10\text{ mL}" /> of local anaesthetic raises the pH, increasing the unionised base fraction. This <strong>speeds onset of action, increases block density, and reduces injection sting</strong>.
@@ -378,15 +378,15 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
 
         <div className="space-y-3">
           <p className="font-semibold">Rate of Systemic Vascular Absorption by Anatomical Site (Highest to Lowest):</p>
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-4">
-            <pre className="font-mono text-xs sm:text-sm text-[#E5B83B]">{`  [ Intravascular ] > [ Intercostal ] > [ Caudal ] > [ Epidural ] > [ Brachial Plexus ] > [ Femoral / Sciatic ] > [ Subcutaneous ]`}</pre>
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
+            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`  [ Intravascular ] > [ Intercostal ] > [ Caudal ] > [ Epidural ] > [ Brachial Plexus ] > [ Femoral / Sciatic ] > [ Subcutaneous ]`}</pre>
           </div>
-          <p className="text-sm">
-            (<strong className="text-[#D59F0F]">💡 Mnemonic:</strong> <strong>I-I-C-E-B-S</strong> <MathTex tex="\rightarrow" /> <strong>I</strong>ntravascular, <strong>I</strong>ntercostal, <strong>C</strong>audal, <strong>E</strong>pidural, <strong>B</strong>rachial plexus, <strong>S</strong>ubcutaneous).
+          <p>
+            (<strong className="text-[#D59F0F]">Mnemonic:</strong> <strong>I-I-C-E-B-S</strong> <MathTex tex="\rightarrow" /> <strong>I</strong>ntravascular, <strong>I</strong>ntercostal, <strong>C</strong>audal, <strong>E</strong>pidural, <strong>B</strong>rachial plexus, <strong>S</strong>ubcutaneous).
           </p>
         </div>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           A. Clinical Presentation (Dose-Dependent and Biphasic)
         </h5>
         <div className="space-y-2">
@@ -421,7 +421,7 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
           </li>
         </ol>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           B. The CC/CNS Ratio
         </h5>
         <ul className="list-disc pl-5 space-y-3">
@@ -471,13 +471,13 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
           </li>
         </ul>
 
-        <div className="p-4 sm:p-5 rounded-xl border border-amber-500/45 bg-amber-500/10">
+        <div className="p-4 sm:p-5 rounded-xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08]">
           <p>
-            <strong className="text-amber-500">⚠️ Factors Worsening Cardiotoxicity:</strong> <strong>Acidosis, hypercapnia, and hypoxaemia</strong> aggravate cardiotoxicity by causing <strong>ion-trapping</strong> of cationic drug inside cardiac myocytes, decreasing plasma protein binding (spiking free unbound drug), and hyperpolarizing/depolarizing thresholds to provoke arrhythmias.
+            <strong className="text-[#D59F0F]">Factors Worsening Cardiotoxicity:</strong> <strong>Acidosis, hypercapnia, and hypoxaemia</strong> aggravate cardiotoxicity by causing <strong>ion-trapping</strong> of cationic drug inside cardiac myocytes, decreasing plasma protein binding (spiking free unbound drug), and hyperpolarizing/depolarizing thresholds to provoke arrhythmias.
           </p>
         </div>
 
-        <h5 className="font-serif text-xl font-semibold text-[#D59F0F] pt-1">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           C. Treatment of LAST (AAGBI / ASRA Protocol Guidelines)
         </h5>
         <p>Management requires an immediate, disciplined emergency approach:</p>
@@ -553,24 +553,24 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
         </h4>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm whitespace-nowrap">
+          <table className="w-full text-left border-collapse text-sm whitespace-nowrap">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3 font-semibold">Drug</th>
-                <th className="p-3 font-semibold">Class</th>
-                <th className="p-3 font-semibold"><MathTex tex="\text{p}K_a" /></th>
-                <th className="p-3 font-semibold">% Unionised at pH 7.4</th>
-                <th className="p-3 font-semibold">Protein Binding (%)</th>
-                <th className="p-3 font-semibold">Relative Lipid Solubility</th>
-                <th className="p-3 font-semibold">Relative Potency</th>
-                <th className="p-3 font-semibold">Onset of Action</th>
-                <th className="p-3 font-semibold">Duration of Action</th>
-                <th className="p-3 font-semibold">Max Safe Dose (mg/kg) [Plain / +Adrenaline]</th>
-                <th className="p-3 font-semibold">Toxic Plasma Level (<MathTex tex="\mu\text{g/mL}" />)</th>
-                <th className="p-3 font-semibold">CC/CNS Ratio</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Drug</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Class</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]"><MathTex tex="\text{p}K_a" /></th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">% Unionised at pH 7.4</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Protein Binding (%)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Relative Lipid Solubility</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Relative Potency</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Onset of Action</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Duration of Action</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Max Safe Dose (mg/kg) [Plain / +Adrenaline]</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Toxic Plasma Level (<MathTex tex="\mu\text{g/mL}" />)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">CC/CNS Ratio</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/70 dark:bg-[#171310] font-mono tabular-nums text-xs">
+            <tbody className="divide-y divide-[#D59F0F]/15 font-mono tabular-nums">
               <tr>
                 <td className="p-3 font-sans font-semibold text-[#231F20] dark:text-[#FFFFFF]">Procaine</td>
                 <td className="p-3 font-sans">Ester</td>
@@ -721,7 +721,7 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
       {/* MASTER EXAM PITFALLS */}
       <section id="la-sec-pitfalls" className="scroll-mt-6 space-y-6">
         <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/25 pb-2.5">
-          Master Exam Pitfalls &amp; Tips
+          8. Master Exam Pitfalls &amp; Tips
         </h4>
         <div className="rounded-2xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.08] p-6 sm:p-8 space-y-5">
           <ol className="list-decimal pl-5 space-y-5">
@@ -760,19 +760,7 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
 
       <div className="h-px bg-gradient-to-r from-transparent via-[#D59F0F]/40 to-transparent" />
 
-      {/* PAST YEARS QUESTIONS */}
-      <section id="la-sec-pyq" className="scroll-mt-6 space-y-6">
-        <div className="space-y-2 border-b border-[#D59F0F]/25 pb-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
-            Examination Archive · Local Anaesthetics
-          </p>
-          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            Past Years Questions
-          </h4>
-        </div>
-
-        <LocalAnaestheticsPyqSection />
-      </section>
+      <LocalAnaestheticsPyqSection />
     </div>
   );
 }

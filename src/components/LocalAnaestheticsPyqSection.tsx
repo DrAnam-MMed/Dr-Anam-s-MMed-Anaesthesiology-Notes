@@ -424,11 +424,16 @@ export function LocalAnaestheticsPyqSection() {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="text-xs text-[#5C5852] dark:text-[#A39E93]">
-          11 Master of Medicine Examination Papers (2015–2026) · Click to expand Examiners&apos; Reports &amp; Takeaways
-        </p>
+    <section id="la-sec-pyq" className="scroll-mt-6 space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Local Anaesthetics
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
         <button
           type="button"
           onClick={handleToggleAll}
@@ -438,36 +443,35 @@ export function LocalAnaestheticsPyqSection() {
         </button>
       </div>
 
-      <div className="space-y-5">
+      <div className="space-y-6">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(expandedIds[item.id]);
           return (
             <article
               key={item.id}
-              className="rounded-xl border border-[#D59F0F]/25 bg-[#F8F7F4]/60 dark:bg-[#171310] overflow-hidden"
+              className="rounded-xl border border-[#D59F0F]/30 bg-[#F8F7F4]/70 dark:bg-[#171310]/80 overflow-hidden"
             >
               {/* Question & Metadata Header (Always Visible) */}
-              <div className="p-5 sm:p-6 space-y-3.5">
-                <h5 className="font-serif text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-                  {item.title}
-                </h5>
-
-                <ul className="space-y-2 text-sm text-[#231F20] dark:text-[#E6E2DA] leading-relaxed">
+              <div className="p-5 sm:p-6 space-y-4">
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+                  <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                    {item.title}
+                  </h5>
                   {item.marksAllocated && (
-                    <li>
-                      <strong className="text-[#D59F0F]">Marks Allocated:</strong>{' '}
-                      {item.marksAllocated}
-                    </li>
+                    <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                      Marks allocated: {item.marksAllocated}
+                    </span>
                   )}
+                </div>
+
+                <ul className="space-y-2.5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
                   <li>
                     <strong className="text-[#D59F0F]">Question:</strong>
-                    <div className="mt-1.5 pl-4 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.questionContent}
-                    </div>
+                    <div className="mt-1">{item.questionContent}</div>
                   </li>
                   {item.candidatePerformance && (
                     <li>
-                      <strong className="text-[#D59F0F]">Candidate Performance:</strong>{' '}
+                      <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
                       {item.candidatePerformance}
                     </li>
                   )}
@@ -513,7 +517,7 @@ export function LocalAnaestheticsPyqSection() {
 
       {/* High-Yield Checklist for Exam Success on Local Anaesthetics */}
       <div className="rounded-xl border border-[#D59F0F]/40 bg-[#D59F0F]/[0.07] p-6 sm:p-7 space-y-4">
-        <h5 className="font-serif text-xl font-bold text-[#D59F0F]">
+        <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
           High-Yield Checklist for Exam Success on Local Anaesthetics
         </h5>
         <ol className="list-decimal pl-5 space-y-2.5 text-sm text-[#231F20] dark:text-[#E6E2DA] leading-relaxed">
@@ -531,6 +535,6 @@ export function LocalAnaestheticsPyqSection() {
           </li>
         </ol>
       </div>
-    </div>
+    </section>
   );
 }

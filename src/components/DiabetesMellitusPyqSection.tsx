@@ -259,7 +259,7 @@ export function DiabetesMellitusPyqSection() {
             Examination Archive · Conjoint Part II SAQs
           </p>
           <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
-            5. Past Years Questions
+            Past Years Questions
           </h4>
         </div>
         <button

@@ -154,10 +154,10 @@ export function AntimicrobialsContent() {
           </ol>
 
           <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
-            <p className="text-sm font-bold text-[#D59F0F]">
+            <p className="font-semibold text-[#D59F0F]">
               Antimicrobial Stewardship Checklist: &ldquo;M-I-N-D-F-U-L&rdquo;
             </p>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm">
+            <ul className="list-disc pl-5 space-y-1.5">
               <li>
                 <strong>M</strong> &ndash; <strong>M</strong>icrobiology cultures pre-treatment
               </li>
@@ -216,17 +216,17 @@ export function AntimicrobialsContent() {
             B. The Three Pharmacodynamic Killing Classes
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+            <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                  <th className="p-3.5 font-semibold">PK/PD Index</th>
-                  <th className="p-3.5 font-semibold">Primary Driving Metric</th>
-                  <th className="p-3.5 font-semibold">Biological Killing Dynamics</th>
-                  <th className="p-3.5 font-semibold">Representative Drug Classes</th>
+                <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">PK/PD Index</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Primary Driving Metric</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Biological Killing Dynamics</th>
+                  <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Representative Drug Classes</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+              <tbody className="divide-y divide-[#D59F0F]/15">
                 <tr>
                   <td className="p-3.5 align-top">
                     <strong>Time-Dependent</strong>
@@ -242,8 +242,14 @@ export function AntimicrobialsContent() {
                     Killing rate saturates at 4–5× above the MIC. Increasing peak levels does not accelerate kill rate. Goal: free levels &gt; MIC for <MathTex tex="\ge 50\text{–}70\%" /> of interval.
                   </td>
                   <td className="p-3.5 align-top">
-                    • <strong><MathTex tex="\beta" />-Lactams</strong> (Penicillins, Cephalosporins, Carbapenems, Monobactams)
-                    <br />• <strong>Glycopeptides</strong> (Vancomycin, Teicoplanin trough &gt; MIC)
+                    <ul className="list-disc pl-4 space-y-1">
+                      <li>
+                        <strong><MathTex tex="\beta" />-Lactams</strong> (Penicillins, Cephalosporins, Carbapenems, Monobactams)
+                      </li>
+                      <li>
+                        <strong>Glycopeptides</strong> (Vancomycin, Teicoplanin trough &gt; MIC)
+                      </li>
+                    </ul>
                   </td>
                 </tr>
                 <tr>
@@ -261,8 +267,14 @@ export function AntimicrobialsContent() {
                     Higher peak concentrations produce faster and more extensive bacterial death (clinical target: <MathTex tex="\ge 8\text{–}10" />).
                   </td>
                   <td className="p-3.5 align-top">
-                    • <strong>Aminoglycosides</strong> (Gentamicin, Amikacin)
-                    <br />• <strong>Daptomycin</strong>
+                    <ul className="list-disc pl-4 space-y-1">
+                      <li>
+                        <strong>Aminoglycosides</strong> (Gentamicin, Amikacin)
+                      </li>
+                      <li>
+                        <strong>Daptomycin</strong>
+                      </li>
+                    </ul>
                   </td>
                 </tr>
                 <tr>
@@ -280,9 +292,17 @@ export function AntimicrobialsContent() {
                     Efficacy is governed by the cumulative 24-hour systemic exposure relative to the MIC.
                   </td>
                   <td className="p-3.5 align-top">
-                    • <strong>Vancomycin</strong> (target <MathTex tex="\text{AUC}_{24}" /> 400–600 mg·h/L)
-                    <br />• <strong>Fluoroquinolones</strong>
-                    <br />• <strong>Macrolides</strong>
+                    <ul className="list-disc pl-4 space-y-1">
+                      <li>
+                        <strong>Vancomycin</strong> (target <MathTex tex="\text{AUC}_{24}" /> 400–600 mg·h/L)
+                      </li>
+                      <li>
+                        <strong>Fluoroquinolones</strong>
+                      </li>
+                      <li>
+                        <strong>Macrolides</strong>
+                      </li>
+                    </ul>
                   </td>
                 </tr>
               </tbody>
@@ -399,7 +419,7 @@ MIC ┼─/──────────────\────────�
           </h5>
 
           <div className="space-y-4">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               1. The <MathTex tex="\beta" />-Lactam Superfamily
             </h6>
             <p>
@@ -510,24 +530,26 @@ MIC ┼─/──────────────\────────�
                 <strong>Chemical Structure:</strong> Fused <MathTex tex="\beta" />-lactam and dihydrothiazine ring (cephem nucleus).
               </p>
 
-              <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-                <table className="w-full text-left border-collapse text-xs sm:text-sm">
+              <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+                <table className="w-full text-left border-collapse text-sm">
                   <thead>
-                    <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                      <th className="p-3.5 font-semibold">Generation</th>
-                      <th className="p-3.5 font-semibold">Representative Examples</th>
-                      <th className="p-3.5 font-semibold">Antimicrobial Spectrum &amp; Clinical Features</th>
+                    <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                      <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Generation</th>
+                      <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Representative Examples</th>
+                      <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Antimicrobial Spectrum &amp; Clinical Features</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+                  <tbody className="divide-y divide-[#D59F0F]/15">
                     <tr>
                       <td className="p-3.5 font-semibold align-top">1st Gen</td>
                       <td className="p-3.5 align-top">
                         <strong>Cefradine, Cefalexin, Cefazolin</strong>
                       </td>
                       <td className="p-3.5 align-top">
-                        • Excellent Gram-positive cocci (MSSA, streptococci). Minimal Gram-negative bacilli cover.
-                        <br />• Poor CSF penetration.
+                        <ul className="list-disc pl-4 space-y-1">
+                          <li>Excellent Gram-positive cocci (MSSA, streptococci). Minimal Gram-negative bacilli cover.</li>
+                          <li>Poor CSF penetration.</li>
+                        </ul>
                       </td>
                     </tr>
                     <tr>
@@ -536,8 +558,10 @@ MIC ┼─/──────────────\────────�
                         <strong>Cefuroxime, Cefaclor</strong>
                       </td>
                       <td className="p-3.5 align-top">
-                        • Maintained Gram-positive cover; expanded Gram-negative: <em>H. influenzae, Proteus, E. coli, Klebsiella</em>.
-                        <br />• Used widely in surgical prophylaxis.
+                        <ul className="list-disc pl-4 space-y-1">
+                          <li>Maintained Gram-positive cover; expanded Gram-negative: <em>H. influenzae, Proteus, E. coli, Klebsiella</em>.</li>
+                          <li>Used widely in surgical prophylaxis.</li>
+                        </ul>
                       </td>
                     </tr>
                     <tr>
@@ -546,7 +570,7 @@ MIC ┼─/──────────────\────────�
                         <strong>Ceftriaxone, Cefotaxime, Ceftazidime</strong>
                       </td>
                       <td className="p-3.5 align-top">
-                        • Potent broad Gram-negative coverage; stable against many <MathTex tex="\beta" />-lactamases. Ceftazidime covers <strong>Pseudomonas</strong>. Cross inflamed blood–brain barrier (meningitis). Ceftriaxone <MathTex tex="t_{1/2}" />: 5.5–11 h (once daily).
+                        Potent broad Gram-negative coverage; stable against many <MathTex tex="\beta" />-lactamases. Ceftazidime covers <strong>Pseudomonas</strong>. Cross inflamed blood–brain barrier (meningitis). Ceftriaxone <MathTex tex="t_{1/2}" />: 5.5–11 h (once daily).
                       </td>
                     </tr>
                     <tr>
@@ -555,7 +579,7 @@ MIC ┼─/──────────────\────────�
                         <strong>Cefepime, Cefpirome</strong>
                       </td>
                       <td className="p-3.5 align-top">
-                        • Extended zwitterionic spectrum active against <em>Enterobacter</em> and <em>Pseudomonas</em>; resistant to AmpC.
+                        Extended zwitterionic spectrum active against <em>Enterobacter</em> and <em>Pseudomonas</em>; resistant to AmpC.
                       </td>
                     </tr>
                     <tr>
@@ -564,7 +588,7 @@ MIC ┼─/──────────────\────────�
                         <strong>Ceftaroline, Ceftobiprole</strong>
                       </td>
                       <td className="p-3.5 align-top">
-                        • High affinity for PBP2a; active against <strong>MRSA, VISA, and VRSA</strong>.
+                        High affinity for PBP2a; active against <strong>MRSA, VISA, and VRSA</strong>.
                       </td>
                     </tr>
                   </tbody>
@@ -644,7 +668,7 @@ MIC ┼─/──────────────\────────�
 
           {/* 2. Glycopeptides */}
           <div className="space-y-3 pt-4 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               2. Glycopeptides (Vancomycin, Teicoplanin)
             </h6>
             <ul className="list-disc pl-5 space-y-2">
@@ -704,15 +728,15 @@ MIC ┼─/──────────────\────────�
           </h5>
 
           <div className="space-y-4">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               1. 30S Ribosomal Subunit Inhibitors
             </h6>
 
             <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-              <p className="text-sm font-bold text-[#D59F0F]">
+              <p className="font-semibold text-[#D59F0F]">
                 Mnemonic — 30S Ribosome: &ldquo;T-A-G&rdquo;
               </p>
-              <ul className="list-disc pl-5 space-y-1 text-sm">
+              <ul className="list-disc pl-5 space-y-1">
                 <li>
                   <strong>T</strong> &ndash; <strong>T</strong>etracyclines (Doxycycline)
                 </li>
@@ -818,15 +842,15 @@ MIC ┼─/──────────────\────────�
           </div>
 
           <div className="space-y-4 pt-4 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               2. 50S Ribosomal Subunit Inhibitors
             </h6>
 
             <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-4 space-y-2">
-              <p className="text-sm font-bold text-[#D59F0F]">
+              <p className="font-semibold text-[#D59F0F]">
                 Mnemonic — 50S Ribosome: &ldquo;C-L-E-A-N&rdquo;
               </p>
-              <ul className="list-disc pl-5 space-y-1 text-sm">
+              <ul className="list-disc pl-5 space-y-1">
                 <li>
                   <strong>C</strong> &ndash; <strong>C</strong>hloramphenicol
                 </li>
@@ -939,7 +963,7 @@ MIC ┼─/──────────────\────────�
           </h5>
 
           <div className="space-y-3">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               1. Polymyxins (Colistin / Polymyxin E &amp; Polymyxin B)
             </h6>
             <ul className="list-disc pl-5 space-y-2">
@@ -956,7 +980,7 @@ MIC ┼─/──────────────\────────�
           </div>
 
           <div className="space-y-3 pt-3 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               2. Lipopeptides (Daptomycin)
             </h6>
             <ul className="list-disc pl-5 space-y-2">
@@ -971,11 +995,11 @@ MIC ┼─/──────────────\────────�
               </li>
             </ul>
 
-            <div className="rounded-xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 p-4 text-sm">
-              <p className="font-bold text-red-600 dark:text-red-400">
+            <div className="rounded-xl border border-red-500/45 bg-red-500/[0.06] dark:bg-red-500/10 p-4 space-y-1.5">
+              <p className="font-semibold text-red-600 dark:text-red-400">
                 Exam Pitfall (Pulmonary Inactivation):
               </p>
-              <p className="mt-1">
+              <p>
                 Daptomycin is bound and irreversibly inactivated by pulmonary surfactant. It is{' '}
                 <strong>strictly contraindicated</strong> in the treatment of community- or hospital-acquired pneumonia.
               </p>
@@ -990,7 +1014,7 @@ MIC ┼─/──────────────\────────�
           </h5>
 
           <div className="space-y-3">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               1. Fluoroquinolones (Ciprofloxacin, Levofloxacin, Moxifloxacin)
             </h6>
             <ul className="list-disc pl-5 space-y-2">
@@ -1035,7 +1059,7 @@ MIC ┼─/──────────────\────────�
           </div>
 
           <div className="space-y-3 pt-3 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               2. Nitroimidazoles (Metronidazole)
             </h6>
             <ul className="list-disc pl-5 space-y-2">
@@ -1063,7 +1087,7 @@ MIC ┼─/──────────────\────────�
           </div>
 
           <div className="space-y-3 pt-3 border-t border-[#D59F0F]/15">
-            <h6 className="font-serif text-lg sm:text-xl font-semibold text-[#231F20] dark:text-[#FFFFFF]">
+            <h6 className="font-serif text-lg font-semibold text-[#231F20] dark:text-[#FFFFFF]">
               3. Folate Synthesis Inhibitors (Co-Trimoxazole)
             </h6>
             <ul className="list-disc pl-5 space-y-2">
@@ -1100,19 +1124,19 @@ MIC ┼─/──────────────\────────�
           5. Master Comparison Matrix of Antibiotic Classes
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Pharmacological Dimension</th>
-                <th className="p-3.5 font-semibold"><MathTex tex="\beta" />-Lactams (e.g., Piperacillin)</th>
-                <th className="p-3.5 font-semibold">Glycopeptides (e.g., Vancomycin)</th>
-                <th className="p-3.5 font-semibold">Aminoglycosides (e.g., Gentamicin)</th>
-                <th className="p-3.5 font-semibold">Macrolides (e.g., Clarithromycin)</th>
-                <th className="p-3.5 font-semibold">Fluoroquinolones (e.g., Ciprofloxacin)</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Pharmacological Dimension</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]"><MathTex tex="\beta" />-Lactams (e.g., Piperacillin)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Glycopeptides (e.g., Vancomycin)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Aminoglycosides (e.g., Gentamicin)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Macrolides (e.g., Clarithromycin)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Fluoroquinolones (e.g., Ciprofloxacin)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">Molecular Target</td>
                 <td className="p-3.5 align-top">Penicillin-Binding Proteins (transpeptidases)</td>
@@ -1210,56 +1234,76 @@ MIC ┼─/──────────────\────────�
               <tr>
                 <td className="p-3.5 font-semibold align-top">Major Class Toxicities</td>
                 <td className="p-3.5 align-top">
-                  • Anaphylaxis (0.01%)<br />
-                  • GABA neurotoxicity (seizures)<br />
-                  • <em>C. difficile</em> colitis
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>Anaphylaxis (0.01%)</li>
+                    <li>GABA neurotoxicity (seizures)</li>
+                    <li><em>C. difficile</em> colitis</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • Red Man Syndrome (histamine)<br />
-                  • Nephrotoxicity &amp; Ototoxicity<br />
-                  • Thrombocytopenia<br />
-                  • Teicoplanin anaphylaxis audit
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>Red Man Syndrome (histamine)</li>
+                    <li>Nephrotoxicity &amp; Ototoxicity</li>
+                    <li>Thrombocytopenia</li>
+                    <li>Teicoplanin anaphylaxis audit</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Nephrotoxicity</strong> (lysosomal ATN)<br />
-                  • <strong>Ototoxicity</strong> (irreversible)<br />
-                  • <strong>Neuromuscular block</strong> (blocks ACh)
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Nephrotoxicity</strong> (lysosomal ATN)</li>
+                    <li><strong>Ototoxicity</strong> (irreversible)</li>
+                    <li><strong>Neuromuscular block</strong> (blocks ACh)</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong><MathTex tex="\text{QT}_c" /> prolongation</strong> (Torsades)<br />
-                  • GI hypermotility (motilin agonist)<br />
-                  • Cholestatic jaundice
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong><MathTex tex="\text{QT}_c" /> prolongation</strong> (Torsades)</li>
+                    <li>GI hypermotility (motilin agonist)</li>
+                    <li>Cholestatic jaundice</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Tendon rupture</strong> (Achilles)<br />
-                  • GABA seizures<br />
-                  • <em>C. difficile</em> (high)<br />
-                  • <MathTex tex="\text{QT}_c" /> prolongation
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Tendon rupture</strong> (Achilles)</li>
+                    <li>GABA seizures</li>
+                    <li><em>C. difficile</em> (high)</li>
+                    <li><MathTex tex="\text{QT}_c" /> prolongation</li>
+                  </ul>
                 </td>
               </tr>
               <tr>
                 <td className="p-3.5 font-semibold align-top">Critical Drug Interactions</td>
                 <td className="p-3.5 align-top">
-                  • <strong>Probenecid</strong> (OAT blocker ↑ levels)<br />
-                  • <strong>Inactivated by AMG</strong> in vitro<br />
-                  • Antagonized by tetracyclines
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Probenecid</strong> (OAT blocker ↑ levels)</li>
+                    <li><strong>Inactivated by AMG</strong> in vitro</li>
+                    <li>Antagonized by tetracyclines</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • Cumulative nephrotoxicity with aminoglycosides<br />
-                  • <em>Note:</em> Daptomycin inactivated by pulmonary surfactant
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>Cumulative nephrotoxicity with aminoglycosides</li>
+                    <li><em>Note:</em> Daptomycin inactivated by pulmonary surfactant</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Curariform synergy</strong> with NMBDs<br />
-                  • Reversible with IV calcium<br />
-                  • Chemical inactivation by penicillins
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Curariform synergy</strong> with NMBDs</li>
+                    <li>Reversible with IV calcium</li>
+                    <li>Chemical inactivation by penicillins</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Potent CYP3A4 inhibition</strong> (↑ Midazolam, Statins, Warfarin)<br />
-                  • Synergistic <MathTex tex="\text{QT}_c" /> arrhythmias
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Potent CYP3A4 inhibition</strong> (↑ Midazolam, Statins, Warfarin)</li>
+                    <li>Synergistic <MathTex tex="\text{QT}_c" /> arrhythmias</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Theophylline</strong> (CYP1A2 block ↑ levels)<br />
-                  • <strong>Chelation with polyvalent ions</strong> (Ca, Mg, Al, Fe)
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Theophylline</strong> (CYP1A2 block ↑ levels)</li>
+                    <li><strong>Chelation with polyvalent ions</strong> (Ca, Mg, Al, Fe)</li>
+                  </ul>
                 </td>
               </tr>
             </tbody>
@@ -1526,19 +1570,19 @@ INTEGRITY (POLYENES)    BIOSYNTHESIS (AZOLES)  SYNTHESIS (CELL WALL)  MITOSIS (A
           7. Master Comparison Matrix
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25">
-          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
+          <table className="w-full text-left border-collapse text-sm">
             <thead>
-              <tr className="bg-[#231F20] text-[#D59F0F] border-b border-[#D59F0F]/30">
-                <th className="p-3.5 font-semibold">Pharmacological Dimension</th>
-                <th className="p-3.5 font-semibold">Penicillins (e.g., Benzylpenicillin)</th>
-                <th className="p-3.5 font-semibold">Aminoglycosides (e.g., Gentamicin)</th>
-                <th className="p-3.5 font-semibold">Amphotericin B (Polyene Macrolide)</th>
-                <th className="p-3.5 font-semibold">Azoles (e.g., Voriconazole)</th>
-                <th className="p-3.5 font-semibold">Echinocandins (e.g., Caspofungin)</th>
+              <tr className="bg-[#F8F7F4] dark:bg-[#171310] border-b border-[#D59F0F]/25">
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Pharmacological Dimension</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Penicillins (e.g., Benzylpenicillin)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Aminoglycosides (e.g., Gentamicin)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Amphotericin B (Polyene Macrolide)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Azoles (e.g., Voriconazole)</th>
+                <th className="p-3.5 font-serif font-semibold text-[#D59F0F]">Echinocandins (e.g., Caspofungin)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#D59F0F]/15 bg-[#F8F7F4]/50 dark:bg-[#171310]/60">
+            <tbody className="divide-y divide-[#D59F0F]/15">
               <tr>
                 <td className="p-3.5 font-semibold align-top">Primary Target</td>
                 <td className="p-3.5 align-top">Penicillin-Binding Proteins (PBPs / Transpeptidases)</td>
@@ -1626,56 +1670,76 @@ INTEGRITY (POLYENES)    BIOSYNTHESIS (AZOLES)  SYNTHESIS (CELL WALL)  MITOSIS (A
               <tr>
                 <td className="p-3.5 font-semibold align-top">Major Toxicities</td>
                 <td className="p-3.5 align-top">
-                  • IgE anaphylaxis<br />
-                  • Neurotoxicity (GABA)<br />
-                  • <em>C. difficile</em> colitis<br />
-                  • Electrolyte shifts
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>IgE anaphylaxis</li>
+                    <li>Neurotoxicity (GABA)</li>
+                    <li><em>C. difficile</em> colitis</li>
+                    <li>Electrolyte shifts</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Ototoxicity</strong> (vestibular/auditory)<br />
-                  • <strong>Nephrotoxicity</strong> (ATN)<br />
-                  • Neuromuscular blockade
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Ototoxicity</strong> (vestibular/auditory)</li>
+                    <li><strong>Nephrotoxicity</strong> (ATN)</li>
+                    <li>Neuromuscular blockade</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Nephrotoxicity</strong> (tubular / RTA)<br />
-                  • Infusion &ldquo;shake-and-bake&rdquo; fever/chills<br />
-                  • Hypokalemia &amp; Hypomagnesemia
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Nephrotoxicity</strong> (tubular / RTA)</li>
+                    <li>Infusion &ldquo;shake-and-bake&rdquo; fever/chills</li>
+                    <li>Hypokalemia &amp; Hypomagnesemia</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Hepatotoxicity</strong><br />
-                  • <strong><MathTex tex="\text{QT}_c" /> prolongation</strong><br />
-                  • Visual disturbances (Voriconazole)
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Hepatotoxicity</strong></li>
+                    <li><strong><MathTex tex="\text{QT}_c" /> prolongation</strong></li>
+                    <li>Visual disturbances (Voriconazole)</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • Histamine release<br />
-                  • Transient transaminitis<br />
-                  • Free of major toxic organ failure
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>Histamine release</li>
+                    <li>Transient transaminitis</li>
+                    <li>Free of major toxic organ failure</li>
+                  </ul>
                 </td>
               </tr>
               <tr>
                 <td className="p-3.5 font-semibold align-top">High-Yield Drug Interactions</td>
                 <td className="p-3.5 align-top">
-                  • <strong>Probenecid</strong> (OAT blocker ↑ levels)<br />
-                  • <strong>Synergy with AMG</strong><br />
-                  • <strong>Antagonism with tetracyclines</strong>
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Probenecid</strong> (OAT blocker ↑ levels)</li>
+                    <li><strong>Synergy with AMG</strong></li>
+                    <li><strong>Antagonism with tetracyclines</strong></li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Curariform synergy</strong> with NMBDs<br />
-                  • Synergistic toxicity with vancomycin<br />
-                  • Inactivated if mixed with penicillins
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Curariform synergy</strong> with NMBDs</li>
+                    <li>Synergistic toxicity with vancomycin</li>
+                    <li>Inactivated if mixed with penicillins</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Potentiates digoxin</strong> &amp; NMBDs via ↓ <MathTex tex="\text{K}^+" /><br />
-                  • Cumulative toxicity with aminoglycosides
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Potentiates digoxin</strong> &amp; NMBDs via ↓ <MathTex tex="\text{K}^+" /></li>
+                    <li>Cumulative toxicity with aminoglycosides</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • <strong>Potent CYP3A4 / CYP2C9 inhibition</strong> (↑ Warfarin, Tacrolimus, Midazolam)<br />
-                  • Ineffective with antacids (oral azoles)
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li><strong>Potent CYP3A4 / CYP2C9 inhibition</strong> (↑ Warfarin, Tacrolimus, Midazolam)</li>
+                    <li>Ineffective with antacids (oral azoles)</li>
+                  </ul>
                 </td>
                 <td className="p-3.5 align-top">
-                  • Minimal CYP interactions<br />
-                  • Cyclosporine ↑ levels<br />
-                  • Enzyme inducers (Rifampicin) ↓ levels
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>Minimal CYP interactions</li>
+                    <li>Cyclosporine ↑ levels</li>
+                    <li>Enzyme inducers (Rifampicin) ↓ levels</li>
+                  </ul>
                 </td>
               </tr>
             </tbody>

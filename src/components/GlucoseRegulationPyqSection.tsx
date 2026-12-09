@@ -14,19 +14,14 @@ interface PyqItem {
 export const PYQ_ITEMS: PyqItem[] = [
   {
     id: 'gr-pyq-oct-2022-q5a',
-    title: 'October 2022 — Question 5 (Part a)',
+    title: '1. October 2022 — Question 5 (Part a)',
     marksAllocated: (
-      <ul className="list-disc pl-5 mt-1 space-y-1">
-        <li>
-          Part a.I: <strong>2 marks</strong>
-        </li>
-        <li>
-          Part a.II: <strong>3 marks</strong>
-        </li>
-        <li>
-          <em>(Total: 5 marks; the remaining 5 marks evaluated time-dependent and concentration-dependent antibiotics)</em>
-        </li>
-      </ul>
+      <span>
+        5 marks{' '}
+        <em>
+          (Part a.I: 2 marks, Part a.II: 3 marks; remaining 5 marks evaluated time-dependent and concentration-dependent antibiotics)
+        </em>
+      </span>
     ),
     questionContent: (
       <div className="space-y-1.5">
@@ -42,11 +37,9 @@ export const PYQ_ITEMS: PyqItem[] = [
       </div>
     ),
     candidatePerformance: (
-      <ul className="list-disc pl-5 mt-1 space-y-1">
-        <li>
-          The overall pass rate for Question 5 was <strong>54.72%</strong> (with students achieving an average grade).
-        </li>
-      </ul>
+      <span>
+        The overall pass rate for Question 5 was <strong>54.72%</strong> (with students achieving an average grade).
+      </span>
     ),
     reportContent: (
       <ul className="list-disc pl-5 space-y-3">
@@ -72,25 +65,11 @@ export const PYQ_ITEMS: PyqItem[] = [
   },
   {
     id: 'gr-pyq-oct-2025-q6',
-    title: 'October 2025 — Question 6',
+    title: '2. October 2025 — Question 6',
     marksAllocated: (
-      <ul className="list-disc pl-5 mt-1 space-y-1">
-        <li>
-          Part a: <strong>1 mark</strong>
-        </li>
-        <li>
-          Part b: <strong>2 marks</strong>
-        </li>
-        <li>
-          Part c: <strong>2 marks</strong>
-        </li>
-        <li>
-          Part d: <strong>5 marks</strong>
-        </li>
-        <li>
-          <em>(Total: 10 marks)</em>
-        </li>
-      </ul>
+      <span>
+        10 marks <em>(Part a = 1, Part b = 2, Part c = 2, Part d = 5 marks)</em>
+      </span>
     ),
     questionContent: (
       <div className="space-y-1.5">
@@ -114,14 +93,9 @@ export const PYQ_ITEMS: PyqItem[] = [
       </div>
     ),
     candidatePerformance: (
-      <ul className="list-disc pl-5 mt-1 space-y-1">
-        <li>
-          <strong>Pass rate:</strong> Only <strong>13.3% of candidates passed</strong> this question.
-        </li>
-        <li>
-          <strong>Mean mark:</strong> <strong>3.33 out of 10</strong>.
-        </li>
-      </ul>
+      <span>
+        Only <strong>13.3% of candidates passed</strong> this question (Mean mark: <strong>3.33 out of 10</strong>).
+      </span>
     ),
     reportContent: (
       <ul className="list-disc pl-5 space-y-3">
@@ -175,11 +149,16 @@ export function GlucoseRegulationPyqSection() {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h5 className="font-serif text-lg sm:text-xl font-semibold text-[#D59F0F]">
-          Past Year Conjoint Examination Questions on Glucose-Regulating Drugs
-        </h5>
+    <section id="gr-sec-pyq" className="scroll-mt-6 space-y-6">
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#D59F0F]/25 pb-3">
+        <div className="space-y-1.5">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#D59F0F]">
+            Examination Archive · Glucose Regulation
+          </p>
+          <h4 className="font-serif text-2xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+            Past Years Questions
+          </h4>
+        </div>
         <button
           type="button"
           onClick={toggleAll}
@@ -189,7 +168,7 @@ export function GlucoseRegulationPyqSection() {
         </button>
       </div>
 
-      <div className="space-y-5">
+      <div className="space-y-6">
         {PYQ_ITEMS.map((item) => {
           const isOpen = Boolean(openIds[item.id]);
           return (
@@ -199,28 +178,23 @@ export function GlucoseRegulationPyqSection() {
             >
               {/* Question Header & Stem */}
               <div className="p-5 sm:p-6 space-y-4">
-                <h6 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF] border-b border-[#D59F0F]/20 pb-2.5">
-                  {item.title}
-                </h6>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D59F0F]/20 pb-2.5">
+                  <h5 className="font-serif text-lg sm:text-xl font-bold text-[#231F20] dark:text-[#FFFFFF]">
+                    {item.title}
+                  </h5>
+                  <span className="text-xs font-medium text-[#5C5852] dark:text-[#A39E93]">
+                    Marks allocated: {item.marksAllocated}
+                  </span>
+                </div>
 
                 <ul className="space-y-2.5 text-sm leading-relaxed text-[#231F20] dark:text-[#E6E2DA]">
                   <li>
-                    <strong className="text-[#D59F0F]">Marks Allocated:</strong>
-                    <div className="mt-1 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.marksAllocated}
-                    </div>
-                  </li>
-                  <li>
                     <strong className="text-[#D59F0F]">Question:</strong>
-                    <div className="mt-1.5 pl-4 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.questionContent}
-                    </div>
+                    <div className="mt-1">{item.questionContent}</div>
                   </li>
                   <li>
-                    <strong className="text-[#D59F0F]">Candidate Performance:</strong>
-                    <div className="mt-1 text-[#231F20] dark:text-[#E6E2DA]">
-                      {item.candidatePerformance}
-                    </div>
+                    <strong className="text-[#D59F0F]">Candidates performance:</strong>{' '}
+                    {item.candidatePerformance}
                   </li>
                 </ul>
 
@@ -261,6 +235,6 @@ export function GlucoseRegulationPyqSection() {
           );
         })}
       </div>
-    </div>
+    </section>
   );
 }
