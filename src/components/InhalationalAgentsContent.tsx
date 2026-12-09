@@ -3896,7 +3896,7 @@ export function InhalationalAgentsContent() {
 
         <div className="space-y-4">
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
-            1. Mechanism (Pathophysiology)
+            1. Pathophysiology
           </h5>
           <ul className="list-disc pl-5 space-y-2.5">
             <li>
