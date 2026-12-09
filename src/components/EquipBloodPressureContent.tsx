@@ -1,11 +1,6 @@
 import React from 'react';
 import { MathTex } from './MathTex';
 import { EquipBloodPressurePyqSection } from './EquipBloodPressurePyqSection';
-import penazVolumeClampDiagram from '../assets/images/penaz_volume_clamp_diagram_1796740242705.jpg';
-import dopplerBpDiagram from '../assets/images/doppler_bp_diagram_1796740535532.jpg';
-import rivaRocciDiagram from '../assets/images/riva_rocci_final_1796740818814.jpg';
-import vonRecklinghausenDiagram from '../assets/images/von_recklinghausen_diagram_1796741140648.jpg';
-import dinamapDiagram from '../assets/images/dinamap_diagram_1796741141189.jpg';
 
 export function EquipBloodPressureContent() {
   return (
@@ -38,13 +33,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={penazVolumeClampDiagram}
-              alt="Sagittal cross-section medical textbook diagram of the Penaz volume-clamp technique showing a finger cuff, IR LED emitting beams across the digital artery to a photodetector, and a microprocessor-controlled servo valve feedback loop generating a continuous arterial pressure waveform"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Penaz_Technique_Works_7cac408d.gif`}
+              alt="Animated diagram demonstrating the Penaz volume-clamp technique using an infrared photoplethysmograph finger cuff and high-speed servo loop to track beat-to-beat arterial blood pressure"
               referrerPolicy="no-referrer"
               className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Sagittal schematic of the Penaz volume-clamp method showing the IR LED and photodetector within the finger cuff linked via a microprocessor and rapid servo valve loop to track arterial pressure continuously.
+              Animated illustration of the Penaz volume-clamp method showing the finger cuff, infrared photoplethysmograph, and servo-loop maintaining constant arterial blood volume.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -71,13 +66,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={dopplerBpDiagram}
-              alt="Sagittal cross-section medical textbook diagram of Doppler ultrasound blood pressure measurement showing an occlusive cuff, manometer, angled Doppler probe with piezoelectric crystal over the brachial artery, and amplifier with speaker"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Doppler_Ultrasound_for_Blood_Pressure_Works_0133aa6e.gif`}
+              alt="Animated diagram demonstrating how Doppler ultrasound detects returning arterial blood flow during blood pressure cuff deflation to determine systolic pressure"
               referrerPolicy="no-referrer"
               className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Sagittal schematic of Doppler ultrasound systolic pressure measurement showing the piezoelectric crystal probe angled (&lt; 90&deg;) over the brachial artery distal to the occlusive cuff, connected to an amplifier and speaker.
+              Animated illustration of Doppler ultrasound blood pressure measurement showing piezoelectric ultrasound waves reflecting off moving red blood cells to detect systolic flow return.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -113,13 +108,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={rivaRocciDiagram}
-              alt="Sagittal cross-section medical textbook diagram of the Riva-Rocci manual occlusive cuff method showing the inflatable cuff over the humerus, brachial artery, stethoscope diaphragm detecting Korotkoff sounds, aneroid manometer, and inflation bulb with bleed valve"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Manual_Occlusive_Cuff_Works_ced071df.gif`}
+              alt="Animated diagram demonstrating the manual occlusive cuff (Riva-Rocci) method using cuff inflation/deflation, brachial artery compression, and stethoscope auscultation of Korotkoff sounds"
               referrerPolicy="no-referrer"
               className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Sagittal schematic of the manual occlusive cuff (Riva-Rocci) technique showing the inflatable cuff, manometer, bulb and bleed valve, and stethoscope diaphragm detecting Korotkoff sounds over the brachial artery.
+              Animated illustration of the manual occlusive cuff (Riva-Rocci) technique showing cuff deflation, turbulent arterial flow, and auscultation of Korotkoff sounds.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -146,13 +141,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={vonRecklinghausenDiagram}
-              alt="Sagittal cross-section medical textbook diagram of the Von Recklinghausen oscillotonometer showing upper occluding cuff and lower sensing cuff over the brachial artery connected to dual aneroid bellows, control lever, and inflation bulb with bleed valve"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Von_Recklinghausen_Oscillotonometer_Works_34481eea.gif`}
+              alt="Animated diagram demonstrating how the Von Recklinghausen oscillotonometer uses overlapping occluding and sensing cuffs, dual aneroid bellows, a control lever, and a bleed valve to amplify arterial oscillations"
               referrerPolicy="no-referrer"
               className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Sagittal schematic of the Von Recklinghausen oscillotonometer showing overlapping upper occluding and lower sensing cuffs linked to dual aneroid bellows, a control lever, and an inflation bulb with bleed valve.
+              Animated illustration of the Von Recklinghausen oscillotonometer demonstrating dual overlapping cuffs, aneroid barometers, and amplification of arterial pulsations.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -179,13 +174,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={dinamapDiagram}
-              alt="Sagittal cross-section medical textbook diagram of DINAMAP automated oscillometry showing a single occluding and sensing cuff around the upper arm connected to a pneumatic pump, solenoid valve, pressure transducer, and microprocessor displaying the MAP oscillation peak"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_DINAMAP_Works_05a7916e.gif`}
+              alt="Animated diagram demonstrating how DINAMAP automated oscillometry uses a single occluding and sensing cuff, stepped deflation, and pressure oscillation detection to determine Mean Arterial Pressure (MAP)"
               referrerPolicy="no-referrer"
               className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Sagittal schematic of DINAMAP automated oscillometry showing a single cuff linked to a pneumatic pump, stepped-deflation solenoid valve, pressure transducer, and microprocessor detecting peak oscillations at Mean Arterial Pressure (MAP).
+              Animated illustration of DINAMAP automated oscillometry demonstrating incremental cuff deflation and detection of peak arterial oscillations at Mean Arterial Pressure (MAP).
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -221,13 +216,13 @@ export function EquipBloodPressureContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_c905df30.png`}
-              alt="Invasive arterial line circuit showing pressurized saline bag, flush system, non-compressible tubing, radial catheter, pressure transducer levelled at the phlebostatic axis, and monitor waveform"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Arterial_Line_Works_bcce5803.gif`}
+              alt="Animated diagram demonstrating how an invasive arterial line circuit works, showing the pressurized flush system, non-compliant tubing, radial catheter, pressure transducer zeroed at the phlebostatic axis, and arterial pressure waveform"
               referrerPolicy="no-referrer"
               className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Invasive arterial line assembly: radial catheter connected via non-compliant saline-filled tubing to a pressure transducer and pressurized flush system zeroed at the phlebostatic axis (4th intercostal space, mid-axillary line).
+              Animated illustration of an invasive arterial line system showing the radial catheter, non-compliant saline-filled tubing, pressurized flush bag, pressure transducer at the phlebostatic axis, and real-time arterial waveform.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">

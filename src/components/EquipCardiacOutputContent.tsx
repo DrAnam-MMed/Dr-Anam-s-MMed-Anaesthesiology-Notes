@@ -33,13 +33,13 @@ export function EquipCardiacOutputContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_c49987a7.png`}
-              alt="NICOM non-invasive bioreactance cardiac output monitor and four thoracic surface sensor pad placement"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Bioimpedance_and_Bioreactance_Works_1074d8da.gif`}
+              alt="Animated diagram demonstrating thoracic bioimpedance and bioreactance cardiac output monitoring, showing high-frequency alternating current across chest electrodes and amplitude versus phase-shift detection"
               referrerPolicy="no-referrer"
-              className="w-full max-w-md h-auto object-contain rounded-lg"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              NICOM bioreactance cardiac output monitor displaying continuous CI, CO, SV, SVV, and thoracic sensor pad placement across the chest wall.
+              Animated illustration comparing thoracic bioimpedance (signal amplitude changes) and bioreactance (phase shift / time delay changes) using chest surface electrodes to estimate stroke volume and cardiac output.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
@@ -62,6 +62,19 @@ export function EquipCardiacOutputContent() {
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             2. Doppler Ultrasound
           </h5>
+          <figure className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+            <img
+              loading="lazy"
+              decoding="async"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Doppler_Ultrasound_for_Cardiac_Output_Works_68a9cb65.gif`}
+              alt="Animated diagram demonstrating oesophageal Doppler ultrasound cardiac output measurement, showing the 45-degree probe directed at the descending aorta, blood flow velocity waveform, and Velocity-Time Integral (VTI) calculation"
+              referrerPolicy="no-referrer"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
+            />
+            <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+              Animated illustration of oesophageal Doppler ultrasound cardiac output monitoring showing the <MathTex tex="45^\circ" /> ultrasound beam aimed at descending aortic blood flow and Velocity&ndash;Time Integral (VTI) stroke volume derivation.
+            </figcaption>
+          </figure>
           <ul className="list-disc pl-5 space-y-2.5">
             <li>
               <strong>Principle:</strong> Measures the velocity of blood flow in the descending aorta (transoesophageal) or at the suprasternal notch using pulsed or continuous-wave ultrasound. A nomogram based on the patient&rsquo;s age, height, and weight estimates the aortic cross-sectional area:
@@ -99,6 +112,19 @@ export function EquipCardiacOutputContent() {
           <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
             1. Thermal / Indicator Dilution
           </h5>
+          <figure className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 flex flex-col items-center">
+            <img
+              loading="lazy"
+              decoding="async"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Thermal_Dilution_Works_75e8f888.gif`}
+              alt="Animated diagram demonstrating pulmonary artery catheter thermodilution cardiac output measurement, showing cold saline bolus injection via the proximal port, distal thermistor temperature-time curve, and Stewart-Hamilton area calculation"
+              referrerPolicy="no-referrer"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
+            />
+            <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
+              Animated illustration of pulmonary artery catheter thermodilution showing cold saline injection into the right atrium, downstream temperature washout detected by the distal thermistor, and cardiac output derivation via the Stewart&ndash;Hamilton equation.
+            </figcaption>
+          </figure>
           <ul className="list-disc pl-5 space-y-2.5">
             <li>
               <strong>Principle:</strong> Known volume/temperature of an indicator (cold saline or lithium) is injected into the central venous circulation. A downstream sensor (thermistor or lithium sensor) measures the change in concentration/temperature over time. Using the <strong>Stewart&ndash;Hamilton equation</strong>, Cardiac Output is inversely proportional to the area under the thermodilution washout curve.
@@ -123,13 +149,13 @@ export function EquipCardiacOutputContent() {
             <img
               loading="lazy"
               decoding="async"
-              src={`${import.meta.env.BASE_URL}assets/aistudio/image_6ff69651.png`}
-              alt="Arterial pulse pressure waveform showing shaded systolic area for stroke volume estimation and calibration factor derived from thermodilution"
+              src={`${import.meta.env.BASE_URL}assets/aistudio/How_Arterial_Pulse_Contour_Analysis_Works_c77cdda1.gif`}
+              alt="Animated diagram demonstrating arterial pulse contour analysis, showing the arterial line waveform, integration of the area under the systolic portion of the pressure curve, vascular compliance compensation, and beat-to-beat stroke volume and SVV calculation"
               referrerPolicy="no-referrer"
-              className="w-full max-w-md h-auto object-contain rounded-lg"
+              className="w-full max-w-lg h-auto object-contain rounded-lg"
             />
             <figcaption className="mt-3 text-xs text-[#5C5852] text-center leading-relaxed">
-              Stroke volume is derived from the area under the systolic portion of the arterial pulse pressure curve, with cardiac output calibrated via thermodilution or indicator dilution.
+              Animated illustration of arterial pulse contour analysis showing continuous stroke volume derivation from the area under the systolic arterial pressure curve and Stroke Volume Variation (SVV) tracking.
             </figcaption>
           </figure>
           <ul className="list-disc pl-5 space-y-2.5">
