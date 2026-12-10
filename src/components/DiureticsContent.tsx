@@ -61,21 +61,96 @@ export function DiureticsContent() {
           </figcaption>
         </figure>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                 THE NEPHRON & DIURETIC TARGETS
-                                                │
-   ┌───────────────────────┬────────────────────┼────────────────────┬───────────────────────┐
-   ▼                       ▼                    ▼                    ▼                       ▼
-PROXIMAL TUBULE     LOOP OF HENLE        EARLY DISTAL TUBULE   LATE DISTAL / COLLECTING   GLOMERULAR / LUMINAL
-(PCT)               (Thick Ascending)    (DCT)                 (Principal Cells)          (Whole Tubule)
-   │                       │                    │                    │                       │
-Carbonic Anhydrase  Loop Diuretics       Thiazide Diuretics    Potassium-Sparing          Osmotic Diuretics
-Inhibitors          (Inhibit NKCC2)      (Inhibit NCC)         Diuretics                  (Osmotic Water Draw)
-(e.g., Acetazolamide)(e.g., Furosemide,  (e.g., Bendroflumethi-├─ ENaC Blockers           (e.g., Mannitol)
-             Bumetanide) azide)      │  (Amiloride)  
-                                                               └─ Aldosterone Blockers
-                                                                  (Spironolactone)`}</pre>
+        {/* Nephron & Diuretic Targets Schematic Flow */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 860 320"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Schematic nephron flow showing diuretic targets at glomerulus, proximal tubule, thick ascending loop of Henle, distal convoluted tubule, and collecting duct"
+          >
+            <defs>
+              <marker id="diu-flow-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#0284C7" />
+              </marker>
+              <marker id="diu-call-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="210" y="6" width="440" height="36" rx="8" fill="#1E3A8A" />
+            <text x="430" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              THE NEPHRON &amp; DIURETIC TARGET SITES
+            </text>
+
+            {/* Schematic Tubule Flow */}
+            <rect x="14" y="60" width="144" height="48" rx="24" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="2" />
+            <text x="86" y="81" textAnchor="middle" fill="#5B21B6" fontSize="11" fontWeight="700">GLOMERULUS /</text>
+            <text x="86" y="96" textAnchor="middle" fill="#5B21B6" fontSize="10">WHOLE TUBULE</text>
+
+            <line x1="158" y1="84" x2="180" y2="84" stroke="#0284C7" strokeWidth="2.5" markerEnd="url(#diu-flow-arr)" />
+
+            <rect x="184" y="60" width="148" height="48" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="2" />
+            <text x="258" y="81" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">PROXIMAL TUBULE</text>
+            <text x="258" y="96" textAnchor="middle" fill="#1D4ED8" fontSize="10.5">(PCT)</text>
+
+            <line x1="332" y1="84" x2="354" y2="84" stroke="#0284C7" strokeWidth="2.5" markerEnd="url(#diu-flow-arr)" />
+
+            <rect x="358" y="60" width="148" height="48" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="2" />
+            <text x="432" y="81" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">LOOP OF HENLE</text>
+            <text x="432" y="96" textAnchor="middle" fill="#047857" fontSize="10">(Thick Ascending Limb)</text>
+
+            <line x1="506" y1="84" x2="528" y2="84" stroke="#0284C7" strokeWidth="2.5" markerEnd="url(#diu-flow-arr)" />
+
+            <rect x="532" y="60" width="148" height="48" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="2" />
+            <text x="606" y="81" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">EARLY DISTAL</text>
+            <text x="606" y="96" textAnchor="middle" fill="#B45309" fontSize="10.5">TUBULE (DCT)</text>
+
+            <line x1="680" y1="84" x2="702" y2="84" stroke="#0284C7" strokeWidth="2.5" markerEnd="url(#diu-flow-arr)" />
+
+            <rect x="706" y="60" width="144" height="48" rx="8" fill="#FEF2F2" stroke="#DC2626" strokeWidth="2" />
+            <text x="778" y="81" textAnchor="middle" fill="#991B1B" fontSize="10.5" fontWeight="700">LATE DISTAL /</text>
+            <text x="778" y="96" textAnchor="middle" fill="#B91C1C" fontSize="10">COLLECTING DUCT</text>
+
+            {/* Vertical Drop Arrows */}
+            <line x1="86" y1="108" x2="86" y2="132" stroke="#7C3AED" strokeWidth="1.8" markerEnd="url(#diu-call-arr)" />
+            <line x1="258" y1="108" x2="258" y2="132" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#diu-call-arr)" />
+            <line x1="432" y1="108" x2="432" y2="132" stroke="#059669" strokeWidth="1.8" markerEnd="url(#diu-call-arr)" />
+            <line x1="606" y1="108" x2="606" y2="132" stroke="#D97706" strokeWidth="1.8" markerEnd="url(#diu-call-arr)" />
+            <line x1="778" y1="108" x2="778" y2="132" stroke="#DC2626" strokeWidth="1.8" markerEnd="url(#diu-call-arr)" />
+
+            {/* Drug Target Cards */}
+            <rect x="10" y="136" width="152" height="170" rx="9" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.5" />
+            <text x="86" y="160" textAnchor="middle" fill="#5B21B6" fontSize="11.5" fontWeight="700">Osmotic Diuretics</text>
+            <text x="86" y="182" textAnchor="middle" fill="#475569" fontSize="10">(Osmotic Water Draw)</text>
+            <text x="86" y="214" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">e.g., Mannitol</text>
+
+            <rect x="180" y="136" width="156" height="170" rx="9" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="258" y="160" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Carbonic Anhydrase</text>
+            <text x="258" y="176" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Inhibitors</text>
+            <text x="258" y="214" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">e.g., Acetazolamide</text>
+
+            <rect x="354" y="136" width="156" height="170" rx="9" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <text x="432" y="160" textAnchor="middle" fill="#065F46" fontSize="11.5" fontWeight="700">Loop Diuretics</text>
+            <text x="432" y="182" textAnchor="middle" fill="#047857" fontSize="10.5">(Inhibit NKCC2)</text>
+            <text x="432" y="214" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">e.g., Furosemide,</text>
+            <text x="432" y="232" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">Bumetanide</text>
+
+            <rect x="528" y="136" width="156" height="170" rx="9" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+            <text x="606" y="160" textAnchor="middle" fill="#92400E" fontSize="11.5" fontWeight="700">Thiazide Diuretics</text>
+            <text x="606" y="182" textAnchor="middle" fill="#B45309" fontSize="10.5">(Inhibit NCC)</text>
+            <text x="606" y="214" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">e.g., Bendroflu-</text>
+            <text x="606" y="232" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">methiazide</text>
+
+            <rect x="700" y="136" width="152" height="170" rx="9" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.5" />
+            <text x="776" y="160" textAnchor="middle" fill="#991B1B" fontSize="11.5" fontWeight="700">K&plus;-Sparing</text>
+            <text x="776" y="176" textAnchor="middle" fill="#991B1B" fontSize="11.5" fontWeight="700">Diuretics</text>
+            <text x="710" y="206" fill="#1E293B" fontSize="10" fontWeight="700">&bull; ENaC Blockers:</text>
+            <text x="718" y="222" fill="#334155" fontSize="10">(Amiloride)</text>
+            <text x="710" y="248" fill="#1E293B" fontSize="10" fontWeight="700">&bull; Aldosterone Block:</text>
+            <text x="718" y="264" fill="#334155" fontSize="10">(Spironolactone)</text>
+          </svg>
         </div>
 
         {/* Colt-K Mnemonic Box */}

@@ -56,23 +56,96 @@ export function AcidSecretionModulatorsContent() {
           2. Systematic Classification, Mechanisms, Examples &amp; Side Effects
         </h4>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                  GASTRIC ACID & SECRETION MODULATOR DRUGS
-                                     │
-         ┌───────────────────────────┼───────────────────────────┐
-         ▼                           ▼                           ▼
-      ANTACIDS               PARIETAL CELL ACID          CYTOPROTECTIVE &
- (Physicochemical Buffers)   SECRETION INHIBITORS        MUCOSAL DEFENCE
-         │                           │                           │
-   ┌─────┴─────┐               ┌─────┴─────┐               ┌─────┴─────┐
-   ▼           ▼               ▼           ▼               ▼           ▼
-Non-        Particulate     H₂-Receptor  Proton Pump    Sucralfate  Prostaglandin
-Particulate (Insoluble      Antagonists  Inhibitors     (Sulfated   Analogues
-(Soluble     Al/Mg/Ca)      (Competitive (Covalent      sucrose     (PGE₁:
-Citrate)    [Al(OH)₃,        G_s block)   H⁺/K⁺ block)   polymer)    Misoprostol)
-[0.3M Na    Mg(OH)₂]        [Ranitidine] [Omeprazole]
-Citrate]`}</pre>
+        {/* Gastric Acid & Secretion Modulators Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 840 310"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of gastric acid and secretion modulator drugs: antacids, parietal cell acid secretion inhibitors, and cytoprotective agents"
+          >
+            <defs>
+              <marker id="asm-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="200" y="6" width="440" height="36" rx="8" fill="#1E3A8A" />
+            <text x="420" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              GASTRIC ACID &amp; SECRETION MODULATOR DRUGS
+            </text>
+
+            <line x1="420" y1="42" x2="420" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="145" y1="56" x2="695" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="145" y1="56" x2="145" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#asm-cls-arr)" />
+            <line x1="420" y1="56" x2="420" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#asm-cls-arr)" />
+            <line x1="695" y1="56" x2="695" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#asm-cls-arr)" />
+
+            {/* Group 1: Antacids */}
+            <rect x="14" y="76" width="262" height="44" rx="8" fill="#1D4ED8" />
+            <text x="145" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">ANTACIDS</text>
+            <text x="145" y="111" textAnchor="middle" fill="#DBEAFE" fontSize="10">(Physicochemical Buffers)</text>
+            <line x1="145" y1="120" x2="145" y2="134" stroke="#1D4ED8" strokeWidth="1.6" />
+            <line x1="78" y1="134" x2="212" y2="134" stroke="#1D4ED8" strokeWidth="1.6" />
+            <line x1="78" y1="134" x2="78" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#asm-cls-arr)" />
+            <line x1="212" y1="134" x2="212" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#asm-cls-arr)" />
+
+            <rect x="14" y="152" width="126" height="146" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="77" y="174" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">Non-Particulate</text>
+            <text x="77" y="190" textAnchor="middle" fill="#475569" fontSize="9.5">(Soluble Citrate)</text>
+            <text x="77" y="220" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">0.3 M Sodium</text>
+            <text x="77" y="236" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Citrate</text>
+
+            <rect x="150" y="152" width="126" height="146" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="213" y="174" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">Particulate</text>
+            <text x="213" y="190" textAnchor="middle" fill="#475569" fontSize="9.5">(Insoluble Al/Mg/Ca)</text>
+            <text x="213" y="220" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Al(OH)&#x2083;,</text>
+            <text x="213" y="236" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Mg(OH)&#x2082;</text>
+
+            {/* Group 2: Parietal Cell Acid Secretion Inhibitors */}
+            <rect x="289" y="76" width="262" height="44" rx="8" fill="#059669" />
+            <text x="420" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">PARIETAL CELL ACID</text>
+            <text x="420" y="111" textAnchor="middle" fill="#D1FAE5" fontSize="10.5" fontWeight="700">SECRETION INHIBITORS</text>
+            <line x1="420" y1="120" x2="420" y2="134" stroke="#059669" strokeWidth="1.6" />
+            <line x1="353" y1="134" x2="487" y2="134" stroke="#059669" strokeWidth="1.6" />
+            <line x1="353" y1="134" x2="353" y2="148" stroke="#059669" strokeWidth="1.6" markerEnd="url(#asm-cls-arr)" />
+            <line x1="487" y1="134" x2="487" y2="148" stroke="#059669" strokeWidth="1.6" markerEnd="url(#asm-cls-arr)" />
+
+            <rect x="289" y="152" width="126" height="146" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.4" />
+            <text x="352" y="174" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">H&#x2082;-Receptor</text>
+            <text x="352" y="190" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Antagonists</text>
+            <text x="352" y="210" textAnchor="middle" fill="#475569" fontSize="9.5">(Competitive G&#x209B; block)</text>
+            <text x="352" y="240" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Ranitidine,</text>
+            <text x="352" y="256" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Famotidine</text>
+
+            <rect x="425" y="152" width="126" height="146" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.4" />
+            <text x="488" y="174" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Proton Pump</text>
+            <text x="488" y="190" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Inhibitors</text>
+            <text x="488" y="210" textAnchor="middle" fill="#475569" fontSize="9.5">(Covalent H&plus;/K&plus; block)</text>
+            <text x="488" y="240" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Omeprazole,</text>
+            <text x="488" y="256" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Pantoprazole</text>
+
+            {/* Group 3: Cytoprotective & Mucosal Defence */}
+            <rect x="564" y="76" width="262" height="44" rx="8" fill="#D97706" />
+            <text x="695" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">CYTOPROTECTIVE &amp;</text>
+            <text x="695" y="111" textAnchor="middle" fill="#FEF3C7" fontSize="10.5" fontWeight="700">MUCOSAL DEFENCE</text>
+            <line x1="695" y1="120" x2="695" y2="134" stroke="#D97706" strokeWidth="1.6" />
+            <line x1="628" y1="134" x2="762" y2="134" stroke="#D97706" strokeWidth="1.6" />
+            <line x1="628" y1="134" x2="628" y2="148" stroke="#D97706" strokeWidth="1.6" markerEnd="url(#asm-cls-arr)" />
+            <line x1="762" y1="134" x2="762" y2="148" stroke="#D97706" strokeWidth="1.6" markerEnd="url(#asm-cls-arr)" />
+
+            <rect x="564" y="152" width="126" height="146" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+            <text x="627" y="176" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">Sucralfate</text>
+            <text x="627" y="198" textAnchor="middle" fill="#475569" fontSize="9.5">(Sulfated sucrose</text>
+            <text x="627" y="212" textAnchor="middle" fill="#475569" fontSize="9.5">polymer barrier)</text>
+
+            <rect x="700" y="152" width="126" height="146" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+            <text x="763" y="174" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">Prostaglandin</text>
+            <text x="763" y="190" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">Analogues</text>
+            <text x="763" y="212" textAnchor="middle" fill="#475569" fontSize="9.5">(PGE&#x2081;)</text>
+            <text x="763" y="242" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Misoprostol</text>
+          </svg>
         </div>
 
         {/* 2A */}

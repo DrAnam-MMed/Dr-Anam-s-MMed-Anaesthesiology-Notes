@@ -55,22 +55,84 @@ export function AsthmaTreatmentContent() {
           2. Systematic Classification, Mechanisms of Action, Examples &amp; Side Effects
         </h4>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                            ANTI-ASTHMA PHARMACOTHERAPY
-                                         │
-         ┌───────────────────────────────┴───────────────────────────────┐
-         ▼                                                               ▼
-   BRONCHODILATORS                                              ANTI-INFLAMMATORY
-("Relievers" / Smooth Muscle Direct)                        ("Preventers" / Non-Bronchodilating)
-         │                                                               │
- ┌───────┼───────────────────────┐                               ┌───────┴───────┐
- ▼       ▼                       ▼                               ▼               ▼
-β₂-    Muscarinic          Phosphodiesterase              Corticosteroids   Leukotriene
-Agonists Antagonists        Inhibitors / Xanthines        (Glucocorticoids) Antagonists (LTRAs)
-(SABA/   (SAMA/LAMA)        (cAMP PDE & Adenosine block)  (Gene expression) (CysLT₁ Blockers)
- LABA)   [Ipratropium]      [Aminophylline/Theophylline]   [Budesonide,      [Montelukast]
-[Salbutamol]                                                Hydrocortisone]`}</pre>
+        {/* Anti-Asthma Pharmacotherapy Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 840 310"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of anti-asthma pharmacotherapy into bronchodilators (relievers) and anti-inflammatory agents (preventers)"
+          >
+            <defs>
+              <marker id="at-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="230" y="6" width="380" height="36" rx="8" fill="#1E3A8A" />
+            <text x="420" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              ANTI-ASTHMA PHARMACOTHERAPY
+            </text>
+
+            <line x1="420" y1="42" x2="420" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="255" y1="56" x2="665" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="255" y1="56" x2="255" y2="70" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#at-cls-arr)" />
+            <line x1="665" y1="56" x2="665" y2="70" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#at-cls-arr)" />
+
+            {/* Bronchodilators */}
+            <rect x="14" y="74" width="482" height="44" rx="8" fill="#1D4ED8" />
+            <text x="255" y="94" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">BRONCHODILATORS</text>
+            <text x="255" y="109" textAnchor="middle" fill="#DBEAFE" fontSize="10">(&ldquo;Relievers&rdquo; / Direct Smooth Muscle Relaxation)</text>
+
+            <line x1="255" y1="118" x2="255" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#at-cls-arr)" />
+            <line x1="90" y1="134" x2="420" y2="134" stroke="#1D4ED8" strokeWidth="1.6" />
+            <line x1="90" y1="134" x2="90" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#at-cls-arr)" />
+            <line x1="420" y1="134" x2="420" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#at-cls-arr)" />
+
+            <rect x="14" y="152" width="152" height="146" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="90" y="176" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">&beta;&#x2082;-Agonists</text>
+            <text x="90" y="196" textAnchor="middle" fill="#475569" fontSize="10">(SABA / LABA)</text>
+            <text x="90" y="226" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Salbutamol,</text>
+            <text x="90" y="242" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Salmeterol</text>
+
+            <rect x="179" y="152" width="152" height="146" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="255" y="176" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Muscarinic</text>
+            <text x="255" y="192" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Antagonists</text>
+            <text x="255" y="210" textAnchor="middle" fill="#475569" fontSize="10">(SAMA / LAMA)</text>
+            <text x="255" y="238" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Ipratropium,</text>
+            <text x="255" y="254" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Tiotropium</text>
+
+            <rect x="344" y="152" width="152" height="146" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="420" y="174" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">PDE Inhibitors /</text>
+            <text x="420" y="190" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">Xanthines</text>
+            <text x="420" y="210" textAnchor="middle" fill="#475569" fontSize="9.5">(cAMP PDE &amp; Adenosine)</text>
+            <text x="420" y="238" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Aminophylline,</text>
+            <text x="420" y="254" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Theophylline</text>
+
+            {/* Anti-Inflammatory */}
+            <rect x="514" y="74" width="312" height="44" rx="8" fill="#059669" />
+            <text x="670" y="94" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">ANTI-INFLAMMATORY</text>
+            <text x="670" y="109" textAnchor="middle" fill="#D1FAE5" fontSize="10">(&ldquo;Preventers&rdquo; / Non-Bronchodilating)</text>
+
+            <line x1="670" y1="118" x2="670" y2="134" stroke="#059669" strokeWidth="1.6" />
+            <line x1="590" y1="134" x2="750" y2="134" stroke="#059669" strokeWidth="1.6" />
+            <line x1="590" y1="134" x2="590" y2="148" stroke="#059669" strokeWidth="1.6" markerEnd="url(#at-cls-arr)" />
+            <line x1="750" y1="134" x2="750" y2="148" stroke="#059669" strokeWidth="1.6" markerEnd="url(#at-cls-arr)" />
+
+            <rect x="514" y="152" width="150" height="146" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <text x="589" y="176" textAnchor="middle" fill="#065F46" fontSize="11.5" fontWeight="700">Corticosteroids</text>
+            <text x="589" y="194" textAnchor="middle" fill="#475569" fontSize="9.5">(Glucocorticoids)</text>
+            <text x="589" y="210" textAnchor="middle" fill="#475569" fontSize="9.5">(Gene expression)</text>
+            <text x="589" y="238" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Budesonide,</text>
+            <text x="589" y="254" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Hydrocortisone</text>
+
+            <rect x="676" y="152" width="150" height="146" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <text x="751" y="174" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Leukotriene</text>
+            <text x="751" y="190" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Antagonists (LTRAs)</text>
+            <text x="751" y="210" textAnchor="middle" fill="#475569" fontSize="9.5">(CysLT&#x2081; Blockers)</text>
+            <text x="751" y="242" textAnchor="middle" fill="#1E293B" fontSize="10.5" fontWeight="600">Montelukast</text>
+          </svg>
         </div>
 
         {/* Rapid Recall Mnemonic Box */}

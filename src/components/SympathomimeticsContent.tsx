@@ -109,21 +109,97 @@ export function SympathomimeticsContent() {
           The core pharmacophore of all sympathomimetics is <MathTex tex="\beta" />-phenylethylamine, consisting of a planar benzene ring attached to an ethylamine side-chain (<MathTex tex="\beta" />-carbon <MathTex tex="\rightarrow" /> <MathTex tex="\alpha" />-carbon <MathTex tex="\rightarrow" /> terminal nitrogen):
         </p>
 
-        {/* ASCII SAR Diagram */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                      (β)     (α)
-           [Benzene]──CH₂ ─── CH₂ ─── NH₂
-           (Ring)    Carbon  Carbon   Amine
-                  STRUCTURE-ACTIVITY RELATIONSHIP (SAR) MAP
-                  ─────────────────────────────────────────
-             C3, C4 Hydroxyls                     Terminal Amine (R₁)
-       ┌───────────┴───────────┐                ┌──────────┴──────────┐
-       ▼                       ▼                ▼                     ▼
- Both -OH present        Missing -OH       Small/No Sub.        Bulky Alkyl Group
- (Catecholamine)         (Non-catechol)    (e.g., -H, -CH₃)     (e.g., Isopropyl)
-- High α & β potency    • Longer t½       • High α-selectivity • High β-selectivity
-- Susceptible to COMT   • Resistant COMT  • Noradrenaline      • Isoprenaline
-- Poor BBB penetrance   • High lipophilic`}</pre>
+        {/* SAR Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 350"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Beta-phenylethylamine structure-activity relationship map showing C3/C4 ring hydroxyls and terminal amine R1 substitutions"
+          >
+            <defs>
+              <marker id="sym-sar-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            {/* Title Banner */}
+            <rect x="0" y="0" width="820" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="23" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              &beta;-PHENYLETHYLAMINE CORE &amp; STRUCTURE&ndash;ACTIVITY RELATIONSHIP (SAR) MAP
+            </text>
+
+            {/* Chemical Backbone Schematic */}
+            <rect x="65" y="48" width="690" height="96" rx="10" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1.5" />
+            {/* Benzene hexagon */}
+            <polygon points="155,70 185,87 185,121 155,138 125,121 125,87" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="2.2" />
+            <circle cx="155" cy="104" r="16" fill="none" stroke="#1D4ED8" strokeWidth="1.4" strokeDasharray="4,2" />
+            <text x="155" y="108" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">Ring</text>
+            {/* C3 & C4 -OH tags */}
+            <line x1="125" y1="87" x2="100" y2="75" stroke="#059669" strokeWidth="2" />
+            <text x="95" y="75" textAnchor="end" fill="#065F46" fontSize="11.5" fontWeight="700">C3: &ndash;OH</text>
+            <line x1="125" y1="121" x2="100" y2="132" stroke="#059669" strokeWidth="2" />
+            <text x="95" y="136" textAnchor="end" fill="#065F46" fontSize="11.5" fontWeight="700">C4: &ndash;OH</text>
+
+            {/* Ethylamine Chain */}
+            <line x1="185" y1="104" x2="275" y2="104" stroke="#1E293B" strokeWidth="2.2" />
+            <circle cx="290" cy="104" r="18" fill="#FEF3C7" stroke="#D97706" strokeWidth="1.8" />
+            <text x="290" y="108" textAnchor="middle" fill="#92400E" fontSize="12" fontWeight="700">CH&#x2082;</text>
+            <text x="290" y="74" textAnchor="middle" fill="#B45309" fontSize="11" fontWeight="700">&beta;-Carbon</text>
+            <text x="290" y="134" textAnchor="middle" fill="#64748B" fontSize="10">(&beta;-OH &rarr; chirality)</text>
+
+            <line x1="308" y1="104" x2="420" y2="104" stroke="#1E293B" strokeWidth="2.2" />
+            <circle cx="435" cy="104" r="18" fill="#FEF3C7" stroke="#D97706" strokeWidth="1.8" />
+            <text x="435" y="108" textAnchor="middle" fill="#92400E" fontSize="12" fontWeight="700">CH&#x2082;</text>
+            <text x="435" y="74" textAnchor="middle" fill="#B45309" fontSize="11" fontWeight="700">&alpha;-Carbon</text>
+            <text x="435" y="134" textAnchor="middle" fill="#64748B" fontSize="10">(&alpha;-CH&#x2083; &rarr; MAO resist.)</text>
+
+            <line x1="453" y1="104" x2="555" y2="104" stroke="#1E293B" strokeWidth="2.2" />
+            <rect x="555" y="84" width="128" height="40" rx="8" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="2" />
+            <text x="619" y="109" textAnchor="middle" fill="#5B21B6" fontSize="13" fontWeight="700">NH &ndash; R&#x2081;</text>
+            <text x="619" y="74" textAnchor="middle" fill="#6D28D9" fontSize="11" fontWeight="700">Terminal Amine (R&#x2081;)</text>
+
+            {/* Left Branch: C3, C4 Hydroxyls */}
+            <rect x="85" y="156" width="275" height="28" rx="6" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="222" y="174" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">C3, C4 Ring Hydroxyls</text>
+            <path d="M150,184 V198 H95 V210" fill="none" stroke="#1E3A8A" strokeWidth="1.6" markerEnd="url(#sym-sar-arr)" />
+            <path d="M295,184 V198 H305 V210" fill="none" stroke="#1E3A8A" strokeWidth="1.6" markerEnd="url(#sym-sar-arr)" />
+
+            <rect x="10" y="214" width="185" height="124" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <text x="102" y="234" textAnchor="middle" fill="#065F46" fontSize="12" fontWeight="700">Both &ndash;OH Present</text>
+            <text x="102" y="250" textAnchor="middle" fill="#047857" fontSize="11" fontWeight="600">(Catecholamine)</text>
+            <text x="22" y="272" fill="#1E293B" fontSize="11">&bull; High &alpha; &amp; &beta; potency</text>
+            <text x="22" y="292" fill="#1E293B" fontSize="11">&bull; Susceptible to COMT</text>
+            <text x="22" y="312" fill="#1E293B" fontSize="11">&bull; Poor BBB penetrance</text>
+
+            <rect x="208" y="214" width="190" height="124" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <text x="303" y="234" textAnchor="middle" fill="#92400E" fontSize="12" fontWeight="700">Missing &ndash;OH</text>
+            <text x="303" y="250" textAnchor="middle" fill="#B45309" fontSize="11" fontWeight="600">(Non-Catecholamine)</text>
+            <text x="220" y="272" fill="#1E293B" fontSize="11">&bull; Longer half-life (t&frac12;)</text>
+            <text x="220" y="292" fill="#1E293B" fontSize="11">&bull; Resistant to COMT</text>
+            <text x="220" y="312" fill="#1E293B" fontSize="11">&bull; High lipophilicity (CNS)</text>
+
+            {/* Right Branch: Terminal Amine R1 */}
+            <rect x="460" y="156" width="275" height="28" rx="6" fill="#EDE9FE" stroke="#7C3AED" strokeWidth="1.5" />
+            <text x="597" y="174" textAnchor="middle" fill="#5B21B6" fontSize="12" fontWeight="700">Terminal Amine Bulk (R&#x2081;)</text>
+            <path d="M525,184 V198 H515 V210" fill="none" stroke="#1E3A8A" strokeWidth="1.6" markerEnd="url(#sym-sar-arr)" />
+            <path d="M670,184 V198 H715 V210" fill="none" stroke="#1E3A8A" strokeWidth="1.6" markerEnd="url(#sym-sar-arr)" />
+
+            <rect x="422" y="214" width="185" height="124" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <text x="514" y="234" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">Small / No Substituent</text>
+            <text x="514" y="250" textAnchor="middle" fill="#1D4ED8" fontSize="11" fontWeight="600">(e.g., &ndash;H, &ndash;CH&#x2083;)</text>
+            <text x="434" y="274" fill="#1E293B" fontSize="11">&bull; High &alpha;-selectivity</text>
+            <text x="434" y="294" fill="#1E293B" fontSize="11">&bull; e.g., Noradrenaline (&ndash;H)</text>
+            <text x="434" y="314" fill="#1E293B" fontSize="11">&bull; Adrenaline (&ndash;CH&#x2083;: &alpha; + &beta;)</text>
+
+            <rect x="620" y="214" width="190" height="124" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+            <text x="715" y="234" textAnchor="middle" fill="#0369A1" fontSize="12" fontWeight="700">Bulky Alkyl Group</text>
+            <text x="715" y="250" textAnchor="middle" fill="#0284C7" fontSize="11" fontWeight="600">(e.g., Isopropyl)</text>
+            <text x="632" y="274" fill="#1E293B" fontSize="11">&bull; High &beta;-selectivity</text>
+            <text x="632" y="294" fill="#1E293B" fontSize="11">&bull; Minimal/zero &alpha; affinity</text>
+            <text x="632" y="314" fill="#1E293B" fontSize="11">&bull; e.g., Isoprenaline, Salbutamol</text>
+          </svg>
         </div>
 
         {/* 3A */}
@@ -235,17 +311,68 @@ export function SympathomimeticsContent() {
           Examiner reports emphasize classifying sympathomimetics across multiple complementary dimensions:
         </p>
 
-        {/* ASCII Taxonomy */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       TAXONOMY OF SYMPATHOMIMETICS
-                                     │
-     ┌───────────────────────┬───────┴───────────────┬───────────────────────┐
-     ▼                       ▼                       ▼                       ▼
-1. BY ORIGIN & STRUCTURE 2. BY MECHANISM OF ACTION 3. BY RECEPTOR PROFILE  4. BY CLINICAL USES
-   ├─ Natural Catechol      ├─ Direct-Acting         ├─ Pure α-Agonists       ├─ Vasopressors
-   ├─ Synthetic Catechol    ├─ Indirect-Acting       ├─ Pure β-Agonists       ├─ Inotropes / Inodilators
-   └─ Synthetic Non-        └─ Mixed-Acting          ├─ Mixed α/β Agonists    ├─ Bronchodilators
-      Catecholamine                                  └─ Dopaminergic          └─ Tocolytics`}</pre>
+        {/* Taxonomy Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 265"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Taxonomy of sympathomimetics by origin and structure, mechanism of action, receptor profile, and clinical uses"
+          >
+            <defs>
+              <marker id="sym-tax-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="220" y="6" width="380" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              TAXONOMY OF SYMPATHOMIMETICS
+            </text>
+
+            <line x1="410" y1="42" x2="410" y2="62" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="108" y1="62" x2="712" y2="62" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="108" y1="62" x2="108" y2="80" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-tax-arr)" />
+            <line x1="309" y1="62" x2="309" y2="80" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-tax-arr)" />
+            <line x1="511" y1="62" x2="511" y2="80" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-tax-arr)" />
+            <line x1="712" y1="62" x2="712" y2="80" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-tax-arr)" />
+
+            {/* Column 1 */}
+            <rect x="14" y="84" width="188" height="168" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="14" y="84" width="188" height="34" rx="10" fill="#1D4ED8" />
+            <text x="108" y="106" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">1. Origin &amp; Structure</text>
+            <text x="26" y="140" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Natural Catecholamine</text>
+            <text x="26" y="168" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Synthetic Catecholamine</text>
+            <text x="26" y="196" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Synthetic Non-</text>
+            <text x="36" y="212" fill="#1E293B" fontSize="11.5" fontWeight="600">Catecholamine</text>
+
+            {/* Column 2 */}
+            <rect x="215" y="84" width="188" height="168" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <rect x="215" y="84" width="188" height="34" rx="10" fill="#059669" />
+            <text x="309" y="106" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">2. Mechanism of Action</text>
+            <text x="227" y="142" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Direct-Acting</text>
+            <text x="227" y="172" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Indirect-Acting</text>
+            <text x="227" y="202" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Mixed-Acting</text>
+
+            {/* Column 3 */}
+            <rect x="417" y="84" width="188" height="168" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <rect x="417" y="84" width="188" height="34" rx="10" fill="#D97706" />
+            <text x="511" y="106" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">3. Receptor Profile</text>
+            <text x="429" y="140" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Pure &alpha;-Agonists</text>
+            <text x="429" y="168" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Pure &beta;-Agonists</text>
+            <text x="429" y="196" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Mixed &alpha;/&beta;-Agonists</text>
+            <text x="429" y="224" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Dopaminergic (D&#x2081;/D&#x2082;)</text>
+
+            {/* Column 4 */}
+            <rect x="618" y="84" width="188" height="168" rx="10" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.6" />
+            <rect x="618" y="84" width="188" height="34" rx="10" fill="#7C3AED" />
+            <text x="712" y="106" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">4. Clinical Uses</text>
+            <text x="630" y="140" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Vasopressors</text>
+            <text x="630" y="168" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Inotropes / Inodilators</text>
+            <text x="630" y="196" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Bronchodilators</text>
+            <text x="630" y="224" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Tocolytics</text>
+          </svg>
         </div>
 
         {/* 4A */}
@@ -283,23 +410,60 @@ export function SympathomimeticsContent() {
           <p>
             The April 2021 and April 2025 examiner reports identified this as the single most critical classification framework:
           </p>
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`MECHANISM OF ACTION CLASSIFICATION:
-─────────────────────────────────────────────────────────────────────────────
-Class             Pharmacological Definition              Representative Drugs
-─────────────────────────────────────────────────────────────────────────────
-Direct-Acting     Directly binds to & activates postsynaptic  Adrenaline, Noradrenaline,
-                  α/β-adrenoceptors or dopamine receptors   Phenylephrine, Dobutamine,
-                                                          Salbutamol, Isoprenaline
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 820 320"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Mechanism of action classification comparing direct-acting, indirect-acting, and mixed-acting sympathomimetics"
+            >
+              <rect x="0" y="0" width="820" height="36" rx="8" fill="#1E3A8A" />
+              <text x="410" y="23" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                MECHANISM OF ACTION CLASSIFICATION
+              </text>
 
-Indirect-Acting   Does not bind receptors directly; acts   Amphetamine, Tyramine,
-                  presynaptically to displace vesicular   Cocaine (NET blocker)
-                  NA or inhibit uptake-1 (NET)
+              {/* Column Headers */}
+              <rect x="10" y="46" width="165" height="30" rx="6" fill="#DBEAFE" />
+              <text x="92" y="65" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">Class</text>
 
-Mixed-Acting      Exerts simultaneous direct receptor     Ephedrine, Metaraminol
-                  agonism AND indirect displacement of
-                  presynaptic noradrenaline
-─────────────────────────────────────────────────────────────────────────────`}</pre>
+              <rect x="183" y="46" width="380" height="30" rx="6" fill="#DBEAFE" />
+              <text x="373" y="65" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">Pharmacological Definition &amp; Site of Action</text>
+
+              <rect x="571" y="46" width="239" height="30" rx="6" fill="#DBEAFE" />
+              <text x="690" y="65" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">Representative Drugs</text>
+
+              {/* Row 1: Direct-Acting */}
+              <rect x="10" y="84" width="800" height="72" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+              <rect x="18" y="96" width="150" height="48" rx="6" fill="#1D4ED8" />
+              <text x="93" y="124" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">Direct-Acting</text>
+              <text x="192" y="114" fill="#1E293B" fontSize="12">Directly binds to &amp; activates postsynaptic</text>
+              <text x="192" y="134" fill="#1E293B" fontSize="12">&alpha;/&beta;-adrenoceptors or dopamine receptors</text>
+              <line x1="564" y1="92" x2="564" y2="148" stroke="#93C5FD" strokeWidth="1.2" />
+              <text x="578" y="108" fill="#1E3A8A" fontSize="11.5" fontWeight="600">Adrenaline, Noradrenaline,</text>
+              <text x="578" y="126" fill="#1E3A8A" fontSize="11.5" fontWeight="600">Phenylephrine, Dobutamine,</text>
+              <text x="578" y="144" fill="#1E3A8A" fontSize="11.5" fontWeight="600">Salbutamol, Isoprenaline</text>
+
+              {/* Row 2: Indirect-Acting */}
+              <rect x="10" y="164" width="800" height="72" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+              <rect x="18" y="176" width="150" height="48" rx="6" fill="#D97706" />
+              <text x="93" y="204" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">Indirect-Acting</text>
+              <text x="192" y="190" fill="#1E293B" fontSize="12">Does not bind receptors directly; acts</text>
+              <text x="192" y="208" fill="#1E293B" fontSize="12">presynaptically to displace vesicular NA</text>
+              <text x="192" y="226" fill="#1E293B" fontSize="12">or inhibit uptake-1 (NET)</text>
+              <line x1="564" y1="172" x2="564" y2="228" stroke="#FCD34D" strokeWidth="1.2" />
+              <text x="578" y="195" fill="#92400E" fontSize="11.5" fontWeight="600">Amphetamine, Tyramine,</text>
+              <text x="578" y="215" fill="#92400E" fontSize="11.5" fontWeight="600">Cocaine (NET blocker)</text>
+
+              {/* Row 3: Mixed-Acting */}
+              <rect x="10" y="244" width="800" height="68" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+              <rect x="18" y="254" width="150" height="48" rx="6" fill="#059669" />
+              <text x="93" y="282" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">Mixed-Acting</text>
+              <text x="192" y="272" fill="#1E293B" fontSize="12">Exerts simultaneous direct receptor agonism</text>
+              <text x="192" y="292" fill="#1E293B" fontSize="12">AND indirect displacement of presynaptic NA</text>
+              <line x1="564" y1="252" x2="564" y2="304" stroke="#6EE7B7" strokeWidth="1.2" />
+              <text x="578" y="282" fill="#065F46" fontSize="12" fontWeight="700">Ephedrine, Metaraminol</text>
+            </svg>
           </div>
         </div>
 
@@ -345,23 +509,98 @@ Mixed-Acting      Exerts simultaneous direct receptor     Ephedrine, Metaraminol
           All adrenergic and dopaminergic receptors are heptahelical (7-transmembrane domain) G-protein coupled receptors (GPCRs). Signal transduction occurs via three principal G-protein families:
         </p>
 
-        {/* ASCII GPCR Diagram */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                  GPCR SIGNALING PATHWAYS
-                                             │
-         ┌───────────────────────────────────┼───────────────────────────────────┐
-         ▼                                   ▼                                   ▼
-    Gq PATHWAY                          Gs PATHWAY                          Gi PATHWAY
- (α₁-Adrenoceptor)                (β₁, β₂, β₃, D₁ Receptors)             (α₂, D₂ Receptors)
-         │                                   │                                   │
-Activates Phospholipase C (PLC)     Activates Adenylyl Cyclase (AC)     Inhibits Adenylyl Cyclase (AC)
-         │                                   │                                   │
-Hydrolyses PIP₂ to IP₃ + DAG        Accelerates ATP ──► cAMP            Decreases intracellular cAMP
-         │                                   │                                   │
-IP₃ releases Ca²⁺ from SR           Activates Protein Kinase A (PKA)    Suppresses PKA activation
-DAG activates Protein Kinase C      PKA phosphorylates target proteins  Opens inward K⁺ channels (GIRK)
-         │                                   │                          Inhibits voltage-gated Ca²⁺ channels
-Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpolarization / ↓ NA Release`}</pre>
+        {/* GPCR Signaling Pathways Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 370"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="GPCR signaling pathways for adrenergic and dopaminergic receptors: Gq, Gs, and Gi cascades"
+          >
+            <defs>
+              <marker id="sym-gpcr-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#334155" />
+              </marker>
+            </defs>
+
+            <rect x="200" y="6" width="420" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              ADULT ADRENERGIC &amp; DOPAMINERGIC GPCR PATHWAYS
+            </text>
+
+            <line x1="410" y1="42" x2="410" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="140" y1="58" x2="680" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="140" y1="58" x2="140" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-gpcr-arr)" />
+            <line x1="410" y1="58" x2="410" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-gpcr-arr)" />
+            <line x1="680" y1="58" x2="680" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-gpcr-arr)" />
+
+            {/* Gq Pathway */}
+            <rect x="16" y="78" width="248" height="282" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.8" />
+            <rect x="16" y="78" width="248" height="44" rx="10" fill="#D97706" />
+            <text x="140" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="700">G&#x71; PATHWAY</text>
+            <text x="140" y="114" textAnchor="middle" fill="#FEF3C7" fontSize="11" fontWeight="600">&alpha;&#x2081;-Adrenoceptor</text>
+
+            <rect x="30" y="134" width="220" height="34" rx="6" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="1.2" />
+            <text x="140" y="155" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Activates Phospholipase C (PLC)</text>
+            <line x1="140" y1="168" x2="140" y2="184" stroke="#334155" strokeWidth="1.6" markerEnd="url(#sym-gpcr-arr)" />
+
+            <rect x="30" y="186" width="220" height="36" rx="6" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="1.2" />
+            <text x="140" y="208" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Hydrolyses PIP&#x2082; &rarr; IP&#x2083; + DAG</text>
+            <line x1="140" y1="222" x2="140" y2="238" stroke="#334155" strokeWidth="1.6" markerEnd="url(#sym-gpcr-arr)" />
+
+            <rect x="30" y="240" width="220" height="52" rx="6" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="1.2" />
+            <text x="140" y="260" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">IP&#x2083; releases Ca&sup2;&plus; from SR</text>
+            <text x="140" y="279" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">DAG activates Protein Kinase C</text>
+            <line x1="140" y1="292" x2="140" y2="308" stroke="#334155" strokeWidth="1.6" markerEnd="url(#sym-gpcr-arr)" />
+
+            <rect x="30" y="310" width="220" height="38" rx="6" fill="#FEF3C7" stroke="#B45309" strokeWidth="1.4" />
+            <text x="140" y="333" textAnchor="middle" fill="#92400E" fontSize="11.5" fontWeight="700">Smooth Muscle Contraction</text>
+
+            {/* Gs Pathway */}
+            <rect x="286" y="78" width="248" height="282" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.8" />
+            <rect x="286" y="78" width="248" height="44" rx="10" fill="#059669" />
+            <text x="410" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="700">G&#x209B; PATHWAY</text>
+            <text x="410" y="114" textAnchor="middle" fill="#D1FAE5" fontSize="11" fontWeight="600">&beta;&#x2081;, &beta;&#x2082;, &beta;&#x2083;, D&#x2081; Receptors</text>
+
+            <rect x="300" y="134" width="220" height="34" rx="6" fill="#FFFFFF" stroke="#10B981" strokeWidth="1.2" />
+            <text x="410" y="155" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Activates Adenylyl Cyclase (AC)</text>
+            <line x1="410" y1="168" x2="410" y2="184" stroke="#334155" strokeWidth="1.6" markerEnd="url(#sym-gpcr-arr)" />
+
+            <rect x="300" y="186" width="220" height="36" rx="6" fill="#FFFFFF" stroke="#10B981" strokeWidth="1.2" />
+            <text x="410" y="208" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Accelerates ATP &rarr; cAMP</text>
+            <line x1="410" y1="222" x2="410" y2="238" stroke="#334155" strokeWidth="1.6" markerEnd="url(#sym-gpcr-arr)" />
+
+            <rect x="300" y="240" width="220" height="52" rx="6" fill="#FFFFFF" stroke="#10B981" strokeWidth="1.2" />
+            <text x="410" y="260" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">Activates Protein Kinase A (PKA)</text>
+            <text x="410" y="279" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">PKA phosphorylates target proteins</text>
+            <line x1="410" y1="292" x2="410" y2="308" stroke="#334155" strokeWidth="1.6" markerEnd="url(#sym-gpcr-arr)" />
+
+            <rect x="300" y="310" width="220" height="38" rx="6" fill="#D1FAE5" stroke="#047857" strokeWidth="1.4" />
+            <text x="410" y="333" textAnchor="middle" fill="#065F46" fontSize="11.5" fontWeight="700">Myocyte Inotropy / Relaxation</text>
+
+            {/* Gi Pathway */}
+            <rect x="556" y="78" width="248" height="282" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.8" />
+            <rect x="556" y="78" width="248" height="44" rx="10" fill="#1D4ED8" />
+            <text x="680" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="700">G&#x1D62; PATHWAY</text>
+            <text x="680" y="114" textAnchor="middle" fill="#DBEAFE" fontSize="11" fontWeight="600">&alpha;&#x2082;, D&#x2082; Receptors</text>
+
+            <rect x="570" y="134" width="220" height="34" rx="6" fill="#FFFFFF" stroke="#3B82F6" strokeWidth="1.2" />
+            <text x="680" y="155" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Inhibits Adenylyl Cyclase (AC)</text>
+            <line x1="680" y1="168" x2="680" y2="184" stroke="#334155" strokeWidth="1.6" markerEnd="url(#sym-gpcr-arr)" />
+
+            <rect x="570" y="186" width="220" height="36" rx="6" fill="#FFFFFF" stroke="#3B82F6" strokeWidth="1.2" />
+            <text x="680" y="208" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">&darr; Intracellular cAMP &amp; PKA</text>
+            <line x1="680" y1="222" x2="680" y2="238" stroke="#334155" strokeWidth="1.6" markerEnd="url(#sym-gpcr-arr)" />
+
+            <rect x="570" y="240" width="220" height="52" rx="6" fill="#FFFFFF" stroke="#3B82F6" strokeWidth="1.2" />
+            <text x="680" y="260" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">Opens inward K&plus; channels (GIRK)</text>
+            <text x="680" y="279" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="600">Inhibits voltage-gated Ca&sup2;&plus; ch.</text>
+            <line x1="680" y1="292" x2="680" y2="308" stroke="#334155" strokeWidth="1.6" markerEnd="url(#sym-gpcr-arr)" />
+
+            <rect x="570" y="310" width="220" height="38" rx="6" fill="#DBEAFE" stroke="#1E40AF" strokeWidth="1.4" />
+            <text x="680" y="333" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Hyperpolarization / &darr; NA Release</text>
+          </svg>
         </div>
 
         {/* 1. Gq Pathway */}
@@ -642,18 +881,55 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
           The termination of sympathomimetic action differs fundamentally between endogenous/natural catecholamines and synthetic non-catecholamines:
         </p>
 
-        {/* ASCII Inactivation Diagram */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     CATECHOLAMINE INACTIVATION ARCHITECTURE
-                                        │
-           ┌────────────────────────────┴────────────────────────────┐
-           ▼                                                         ▼
-  UPTAKE 1 (Neuronal / 75-80%)                             UPTAKE 2 (Extraneuronal / 15-20%)
-- High-affinity, low-capacity (NET)                      • Low-affinity, high-capacity (OCT3)
-- Transported back into presynaptic cytoplasm            • Diffuses into vascular endothelia, liver, kidneys
-- Sequestrated by VMAT-2 into granules (recycled)        • Inactivated by cytoplasmic COMT & mitochondrial MAO
-- Excess deaminated by mitochondrial MAO                 • Converted to VMA, metanephrines, & sulfate conjugates
-- Inhibited by Cocaine, TCAs, Pethidine                  • Excreted renally`}</pre>
+        {/* Catecholamine Inactivation Architecture Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 265"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Catecholamine inactivation architecture comparing Uptake 1 neuronal reuptake and Uptake 2 extraneuronal uptake"
+          >
+            <defs>
+              <marker id="sym-inact-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="200" y="6" width="420" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              CATECHOLAMINE INACTIVATION ARCHITECTURE
+            </text>
+
+            <line x1="410" y1="42" x2="410" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="205" y1="58" x2="615" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="205" y1="58" x2="205" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-inact-arr)" />
+            <line x1="615" y1="58" x2="615" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-inact-arr)" />
+
+            {/* Uptake 1 */}
+            <rect x="16" y="78" width="378" height="176" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.8" />
+            <rect x="16" y="78" width="378" height="36" rx="10" fill="#1D4ED8" />
+            <text x="205" y="101" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">
+              UPTAKE 1 (Neuronal / 75&ndash;80%)
+            </text>
+            <text x="32" y="136" fill="#1E293B" fontSize="11.5">&bull; High-affinity, low-capacity (NET / SLC6A2)</text>
+            <text x="32" y="158" fill="#1E293B" fontSize="11.5">&bull; Transported back into presynaptic cytoplasm</text>
+            <text x="32" y="180" fill="#1E293B" fontSize="11.5">&bull; Sequestered by VMAT-2 into vesicles (recycled)</text>
+            <text x="32" y="202" fill="#1E293B" fontSize="11.5">&bull; Excess deaminated by mitochondrial MAO</text>
+            <text x="32" y="224" fill="#DC2626" fontSize="11.5" fontWeight="600">&bull; Inhibited by Cocaine, TCAs, Pethidine</text>
+
+            {/* Uptake 2 */}
+            <rect x="426" y="78" width="378" height="176" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.8" />
+            <rect x="426" y="78" width="378" height="36" rx="10" fill="#059669" />
+            <text x="615" y="101" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">
+              UPTAKE 2 (Extraneuronal / 15&ndash;20%)
+            </text>
+            <text x="442" y="136" fill="#1E293B" fontSize="11.5">&bull; Low-affinity, high-capacity (OCT3)</text>
+            <text x="442" y="158" fill="#1E293B" fontSize="11.5">&bull; Diffuses into vascular endothelium, liver, kidneys</text>
+            <text x="442" y="180" fill="#1E293B" fontSize="11.5">&bull; Inactivated by cytoplasmic COMT &amp; mitoch. MAO</text>
+            <text x="442" y="202" fill="#1E293B" fontSize="11.5">&bull; Converted to VMA, metanephrines &amp; conjugates</text>
+            <text x="442" y="224" fill="#065F46" fontSize="11.5" fontWeight="600">&bull; Excreted renally (&gt;90%)</text>
+          </svg>
         </div>
 
         {/* 7A */}
@@ -700,27 +976,75 @@ Smooth Muscle Contraction           Myocyte Inotropy / Relaxation       Hyperpol
             Endogenous catecholamines are enzymatically degraded into inactive, water-soluble products via two principal enzymes:
           </p>
 
-          {/* ASCII Metabolic Cascade */}
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                               CATECHOLAMINE METABOLIC CASCADE
-                               ───────────────────────────────
-                                         Noradrenaline
-                                        /             \\
-                   Mitochondrial MAO   /               \\   Cytoplasmic COMT
-                  (Oxidative Deamination)             (3-O-Methylation via SAMe)
-                                     /                   \\
-                                    ▼                     ▼
-                           DOMA                       Normetadrenaline
-                      (Dihydroxymandelic Acid)         (Normetanephrine)
-                                    \\                     /
-                   Cytoplasmic COMT  \\                   /   Mitochondrial MAO
-                                      \\                 /
-                                       ▼               ▼
-                                       Vanillylmandelic Acid (VMA)
-                                    (3-Methoxy-4-Hydroxymandelic Acid)
-                                                │
-                                                ▼
-                                    Renal Excretion (>90%)`}</pre>
+          {/* Catecholamine Metabolic Cascade Diagram */}
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 820 385"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Catecholamine metabolic cascade converting noradrenaline via MAO and COMT into vanillylmandelic acid for renal excretion"
+            >
+              <defs>
+                <marker id="sym-met-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+                </marker>
+              </defs>
+
+              <rect x="0" y="0" width="820" height="36" rx="8" fill="#1E3A8A" />
+              <text x="410" y="23" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                CATECHOLAMINE METABOLIC CASCADE (MAO &amp; COMT)
+              </text>
+
+              {/* Top Node: Noradrenaline */}
+              <rect x="300" y="52" width="220" height="44" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="2" />
+              <text x="410" y="79" textAnchor="middle" fill="#1E3A8A" fontSize="14" fontWeight="700">Noradrenaline</text>
+
+              {/* Diagonal Arrows Down */}
+              <line x1="340" y1="96" x2="215" y2="162" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-met-arr)" />
+              <line x1="480" y1="96" x2="605" y2="162" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-met-arr)" />
+
+              {/* Enzyme Badges Top */}
+              <rect x="92" y="106" width="176" height="38" rx="6" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.2" />
+              <text x="180" y="122" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">Mitochondrial MAO</text>
+              <text x="180" y="137" textAnchor="middle" fill="#B45309" fontSize="10">(Oxidative Deamination)</text>
+
+              <rect x="552" y="106" width="184" height="38" rx="6" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.2" />
+              <text x="644" y="122" textAnchor="middle" fill="#5B21B6" fontSize="11" fontWeight="700">Cytoplasmic COMT</text>
+              <text x="644" y="137" textAnchor="middle" fill="#6D28D9" fontSize="10">(3-O-Methylation via SAMe)</text>
+
+              {/* Middle Nodes: DOMA & Normetadrenaline */}
+              <rect x="85" y="166" width="230" height="52" rx="10" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.8" />
+              <text x="200" y="189" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="700">DOMA</text>
+              <text x="200" y="207" textAnchor="middle" fill="#334155" fontSize="11">(Dihydroxymandelic Acid)</text>
+
+              <rect x="505" y="166" width="230" height="52" rx="10" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.8" />
+              <text x="620" y="189" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="700">Normetadrenaline</text>
+              <text x="620" y="207" textAnchor="middle" fill="#334155" fontSize="11">(Normetanephrine)</text>
+
+              {/* Diagonal Arrows Converging */}
+              <line x1="215" y1="218" x2="340" y2="274" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-met-arr)" />
+              <line x1="605" y1="218" x2="480" y2="274" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-met-arr)" />
+
+              {/* Enzyme Badges Bottom */}
+              <rect x="92" y="232" width="166" height="28" rx="6" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.2" />
+              <text x="175" y="250" textAnchor="middle" fill="#5B21B6" fontSize="11" fontWeight="700">Cytoplasmic COMT</text>
+
+              <rect x="562" y="232" width="166" height="28" rx="6" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.2" />
+              <text x="645" y="250" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">Mitochondrial MAO</text>
+
+              {/* Bottom Node: VMA */}
+              <rect x="255" y="276" width="310" height="48" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="2" />
+              <text x="410" y="297" textAnchor="middle" fill="#065F46" fontSize="13" fontWeight="700">Vanillylmandelic Acid (VMA)</text>
+              <text x="410" y="314" textAnchor="middle" fill="#047857" fontSize="11">(3-Methoxy-4-Hydroxymandelic Acid)</text>
+
+              <line x1="410" y1="324" x2="410" y2="342" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#sym-met-arr)" />
+
+              <rect x="290" y="346" width="240" height="32" rx="8" fill="#1E3A8A" />
+              <text x="410" y="366" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">
+                Renal Excretion (&gt;90%)
+              </text>
+            </svg>
           </div>
 
           <ul className="list-disc pl-5 space-y-3">

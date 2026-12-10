@@ -33,22 +33,94 @@ export function MuscleRelaxantsContent() {
             <strong>Neuromuscular Blocking Agents (NMBAs)</strong> are quaternary ammonium compounds that selectively disrupt cholinergic transmission at the post-junctional motor end-plate of skeletal muscle. This disruption halts action potential propagation across the sarcolemma, producing reversible skeletal muscle flaccidity and complete motor paralysis.
           </p>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     THE ADULT POST-JUNCTIONAL NICOTINIC RECEPTOR (nAChR)
-                                             │
-                            Pentameric Glycoprotein Cylindrical Ring:
-                                   (α1)2 – β1 – δ – ε
-                                             │
-                     Binding Sites: Two distinct pockets situated at the
-                                α1–δ  and  α1–ε  interfaces
-                                             │
-       ┌─────────────────────────────────────┴─────────────────────────────────────┐
-       ▼                                                                           ▼
-AGONIST ACTIVATION (ACh / Suxamethonium)                     COMPETITIVE ANTAGONISM (NDMRs)
-Simultaneous binding to BOTH α1-subunits                     Occupancy of ONLY ONE α1-subunit
-triggers a conformational opening of the                     sterically blocks ACh access;
-central pore (Na+/Ca2+ influx, K+ efflux                     prevents channel opening (zero
-→ End-Plate Potential [EPP]).                                EPP generation).`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 840 420"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Adult post-junctional nicotinic acetylcholine receptor pentameric structure ((alpha1)2, beta1, delta, epsilon) with binding pockets at alpha1-delta and alpha1-epsilon interfaces comparing agonist activation and competitive antagonism"
+            >
+              <defs>
+                <marker id="mr-nac-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669" />
+                </marker>
+                <marker id="mr-nac-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626" />
+                </marker>
+              </defs>
+
+              <rect x="135" y="14" width="570" height="36" rx="8" fill="#1E3A8A" />
+              <text x="420" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                THE ADULT POST-JUNCTIONAL NICOTINIC RECEPTOR (nAChR)
+              </text>
+
+              {/* Pentameric Rosette Schematic on Left + Details Card on Right */}
+              <g transform="translate(210, 148)">
+                <circle cx="0" cy="0" r="66" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1.5" strokeDasharray="4 3" />
+                {/* 5 subunits arranged around center (0,0) at radius 44 */}
+                <circle cx="0" cy="-44" r="21" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.8" />
+                <text x="0" y="-39" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">&alpha;1</text>
+
+                <circle cx="42" cy="-14" r="21" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.6" />
+                <text x="42" y="-9" textAnchor="middle" fontSize="12" fontWeight="700" fill="#0369A1">&delta;</text>
+
+                <circle cx="26" cy="36" r="21" fill="#EFF6FF" stroke="#64748B" strokeWidth="1.5" />
+                <text x="26" y="41" textAnchor="middle" fontSize="12" fontWeight="700" fill="#334155">&beta;1</text>
+
+                <circle cx="-26" cy="36" r="21" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.6" />
+                <text x="-26" y="41" textAnchor="middle" fontSize="12" fontWeight="700" fill="#0369A1">&epsilon;</text>
+
+                <circle cx="-42" cy="-14" r="21" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.8" />
+                <text x="-42" y="-9" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">&alpha;1</text>
+
+                {/* Central Ion Pore */}
+                <circle cx="0" cy="0" r="14" fill="#1E3A8A" />
+                <text x="0" y="4" textAnchor="middle" fontSize="9" fontWeight="700" fill="#FFFFFF">PORE</text>
+
+                {/* Binding Pocket Stars at alpha1-delta and alpha1-epsilon */}
+                <circle cx="23" cy="-31" r="6.5" fill="#D59F0F" stroke="#FFFFFF" strokeWidth="1.4" />
+                <circle cx="-36" cy="12" r="6.5" fill="#D59F0F" stroke="#FFFFFF" strokeWidth="1.4" />
+              </g>
+
+              <rect x="330" y="76" width="470" height="142" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+              <text x="565" y="102" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+                Pentameric Glycoprotein Cylindrical Ring: (&alpha;1)2 &ndash; &beta;1 &ndash; &delta; &ndash; &epsilon;
+              </text>
+              <text x="350" y="130" fontSize="11.5" fontWeight="600" fill="#1E293B">
+                &bull; Molecular mass ~250 kDa spanning post-junctional membrane
+              </text>
+              <text x="350" y="154" fontSize="11.5" fontWeight="600" fill="#B45309">
+                &bull; Binding Pockets (Gold): Two sites at &alpha;1&ndash;&delta; and &alpha;1&ndash;&epsilon; interfaces
+              </text>
+              <text x="350" y="178" fontSize="11.5" fill="#334155">
+                &bull; Fetal / extrajunctional form substitutes &gamma;-subunit for &epsilon; (&alpha;2&beta;1&gamma;&delta;)
+              </text>
+              <text x="350" y="200" fontSize="11.5" fill="#334155">
+                &bull; Central pore gates rapid Na+/Ca2+ influx &amp; K+ efflux
+              </text>
+
+              <line x1="420" y1="226" x2="420" y2="246" stroke="#475569" strokeWidth="2" />
+              <line x1="215" y1="246" x2="625" y2="246" stroke="#475569" strokeWidth="2" />
+              <line x1="215" y1="246" x2="215" y2="264" stroke="#059669" strokeWidth="2" markerEnd="url(#mr-nac-green)" />
+              <line x1="625" y1="246" x2="625" y2="264" stroke="#DC2626" strokeWidth="2" markerEnd="url(#mr-nac-red)" />
+
+              <rect x="28" y="270" width="374" height="130" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+              <text x="215" y="294" textAnchor="middle" fontSize="12" fontWeight="700" fill="#047857">
+                AGONIST ACTIVATION (ACh / Suxamethonium)
+              </text>
+              <text x="44" y="320" fontSize="11" fill="#1E293B">&bull; Simultaneous binding to BOTH &alpha;1-subunits</text>
+              <text x="44" y="342" fontSize="11" fill="#1E293B">&bull; Triggers conformational opening of central pore</text>
+              <text x="44" y="364" fontSize="11" fontWeight="700" fill="#047857">&bull; Na+/Ca2+ influx, K+ efflux &rarr; End-Plate Potential (EPP)</text>
+
+              <rect x="438" y="270" width="374" height="130" rx="8" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.6" />
+              <text x="625" y="294" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B91C1C">
+                COMPETITIVE ANTAGONISM (NDMRs)
+              </text>
+              <text x="454" y="320" fontSize="11" fill="#1E293B">&bull; Occupancy of ONLY ONE &alpha;1-subunit suffices</text>
+              <text x="454" y="342" fontSize="11" fill="#1E293B">&bull; Sterically blocks acetylcholine access</text>
+              <text x="454" y="364" fontSize="11" fontWeight="700" fill="#B91C1C">&bull; Prevents channel opening &rarr; Zero EPP generation</text>
+            </svg>
           </div>
         </div>
 
@@ -161,18 +233,68 @@ central pore (Na+/Ca2+ influx, K+ efflux                     prevents channel op
             </li>
           </ul>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     WHY ADMINISTER 2 TO 3 TIMES THE ED95 FOR INTUBATION?
-                                              │
-        ┌───────────────────┬─────────────────┴──────────────────┬───────────────────┐
-        ▼                   ▼                                    ▼                   ▼
-  OVERCOMING THE      BOWMAN'S PRINCIPLE                 DIFFERENTIAL MUSCLE     POPULATION
- MARGIN OF SAFETY   (CONCENTRATION GRADIENT)                SENSITIVITY          VARIABILITY
-  Receptor block      Mass action generates a             Vocal cords &          Overcomes PK/PD
-  must exceed 90–     steep plasma-to-biophase            diaphragm are more     heterogeneity;
-  95% to abolish      gradient; drives rapid              resistant than thumb   guarantees >95%
-  twitch responses    diffusion to NMJ, hastening         muscles; requires      successful first-pass
-  at the endplate.    onset to 60–90 seconds.             higher plasma levels.  intubating conditions.`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 880 280"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Four physiological principles explaining why 2 to 3 times ED95 is used for intubation: Overcoming Margin of Safety, Bowman's Principle, Differential Muscle Sensitivity, and Population Variability"
+            >
+              <defs>
+                <marker id="mr-ed95-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+                </marker>
+              </defs>
+
+              <rect x="160" y="14" width="560" height="36" rx="8" fill="#1E3A8A" />
+              <text x="440" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                WHY ADMINISTER 2 TO 3 TIMES THE ED95 FOR INTUBATION?
+              </text>
+
+              <line x1="440" y1="50" x2="440" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="118" y1="70" x2="762" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="118" y1="70" x2="118" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#mr-ed95-blue)" />
+              <line x1="333" y1="70" x2="333" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#mr-ed95-blue)" />
+              <line x1="548" y1="70" x2="548" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#mr-ed95-blue)" />
+              <line x1="762" y1="70" x2="762" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#mr-ed95-blue)" />
+
+              <rect x="20" y="96" width="196" height="164" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+              <rect x="20" y="96" width="196" height="40" rx="8" fill="#1D4ED8" />
+              <text x="118" y="114" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">OVERCOMING THE</text>
+              <text x="118" y="129" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">MARGIN OF SAFETY</text>
+              <text x="118" y="160" textAnchor="middle" fontSize="10.5" fill="#1E293B">Receptor block must</text>
+              <text x="118" y="178" textAnchor="middle" fontSize="10.5" fill="#1E293B">exceed 90&ndash;95% to</text>
+              <text x="118" y="196" textAnchor="middle" fontSize="10.5" fill="#1E293B">abolish twitch</text>
+              <text x="118" y="214" textAnchor="middle" fontSize="10.5" fill="#1E293B">responses at endplate</text>
+
+              <rect x="235" y="96" width="196" height="164" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.5" />
+              <rect x="235" y="96" width="196" height="40" rx="8" fill="#0284C7" />
+              <text x="333" y="114" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">BOWMAN&apos;S PRINCIPLE</text>
+              <text x="333" y="129" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#E0F2FE">(CONC. GRADIENT)</text>
+              <text x="333" y="160" textAnchor="middle" fontSize="10.5" fill="#1E293B">Mass action generates</text>
+              <text x="333" y="178" textAnchor="middle" fontSize="10.5" fill="#1E293B">steep plasma-biophase</text>
+              <text x="333" y="196" textAnchor="middle" fontSize="10.5" fill="#1E293B">gradient &rarr; rapid NMJ</text>
+              <text x="333" y="214" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#0369A1">onset (60&ndash;90 sec)</text>
+
+              <rect x="450" y="96" width="196" height="164" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+              <rect x="450" y="96" width="196" height="40" rx="8" fill="#D97706" />
+              <text x="548" y="114" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">DIFFERENTIAL MUSCLE</text>
+              <text x="548" y="129" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">SENSITIVITY</text>
+              <text x="548" y="160" textAnchor="middle" fontSize="10.5" fill="#1E293B">Vocal cords &amp; diaphragm</text>
+              <text x="548" y="178" textAnchor="middle" fontSize="10.5" fill="#1E293B">are more resistant</text>
+              <text x="548" y="196" textAnchor="middle" fontSize="10.5" fill="#1E293B">than thumb muscles;</text>
+              <text x="548" y="214" textAnchor="middle" fontSize="10.5" fill="#1E293B">needs higher plasma conc.</text>
+
+              <rect x="664" y="96" width="196" height="164" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+              <rect x="664" y="96" width="196" height="40" rx="8" fill="#059669" />
+              <text x="762" y="114" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">POPULATION</text>
+              <text x="762" y="129" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">VARIABILITY</text>
+              <text x="762" y="160" textAnchor="middle" fontSize="10.5" fill="#1E293B">Overcomes PK/PD</text>
+              <text x="762" y="178" textAnchor="middle" fontSize="10.5" fill="#1E293B">heterogeneity; ensures</text>
+              <text x="762" y="196" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#047857">&gt;95% successful first-pass</text>
+              <text x="762" y="214" textAnchor="middle" fontSize="10.5" fill="#1E293B">intubating conditions</text>
+            </svg>
           </div>
         </div>
 
@@ -219,21 +341,76 @@ central pore (Na+/Ca2+ influx, K+ efflux                     prevents channel op
           4. Systematic Classification &amp; Group Features
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       CLASSIFICATION OF NEUROMUSCULAR BLOCKERS
-                                          │
-         ┌────────────────────────────────┴────────────────────────────────┐
-         ▼                                                                 ▼
-DEPOLARIZING NMBAs                                            NON-DEPOLARIZING NMBAs (NDMRs)
-• Dicholine Esters:                                           Competitive nAChR Antagonists
-  - Suxamethonium (Succinylcholine)                                        │
-                                        ┌──────────────────────────────────┴──────────────────────────────────┐
-                                        ▼                                                                     ▼
-                                 AMINOSTEROIDS                                                     BENZYLISOQUINOLINIUMS
-                       (Rigid Steroid Core; Biliary/Hepatic)                 (Diester Bridges; Hofmann Elimination)
-                       • Pancuronium (Long-acting, vagolytic)                • Atracurium (Hofmann + esterase; histamine)
-                       • Vecuronium (Intermediate, organ-eliminated)         • Cisatracurium (Pure Hofmann; no histamine)
-                       • Rocuronium (Intermediate, rapid onset)              • Mivacurium (Short-acting; plasma cholinesterase)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 860 360"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of Neuromuscular Blockers into Depolarizing NMBAs (Suxamethonium) and Non-Depolarizing NMBAs split into Aminosteroids and Benzylisoquinoliniums"
+          >
+            <defs>
+              <marker id="mr-cls-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#D97706" />
+              </marker>
+              <marker id="mr-cls-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+              <marker id="mr-cls-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284C7" />
+              </marker>
+            </defs>
+
+            <rect x="200" y="14" width="460" height="36" rx="8" fill="#1E3A8A" />
+            <text x="430" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              CLASSIFICATION OF NEUROMUSCULAR BLOCKERS
+            </text>
+
+            <line x1="430" y1="50" x2="430" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="165" y1="70" x2="575" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="165" y1="70" x2="165" y2="90" stroke="#D97706" strokeWidth="2" markerEnd="url(#mr-cls-amber)" />
+            <line x1="575" y1="70" x2="575" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#mr-cls-blue)" />
+
+            {/* Depolarizing */}
+            <rect x="24" y="96" width="282" height="128" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <text x="165" y="120" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B45309">
+              DEPOLARIZING NMBAs
+            </text>
+            <text x="165" y="140" textAnchor="middle" fontSize="11" fontWeight="600" fill="#92400E">
+              Non-competitive nAChR Agonist
+            </text>
+            <text x="40" y="168" fontSize="11" fontWeight="700" fill="#1E293B">&bull; Dicholine Esters:</text>
+            <text x="54" y="188" fontSize="11" fill="#334155">- Suxamethonium (Succinylcholine)</text>
+            <text x="54" y="206" fontSize="10.5" fill="#64748B">(Phase I depolarization block)</text>
+
+            {/* Non-depolarizing */}
+            <rect x="330" y="96" width="490" height="54" rx="8" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.6" />
+            <text x="575" y="119" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+              NON-DEPOLARIZING NMBAs (NDMRs)
+            </text>
+            <text x="575" y="138" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+              Competitive nAChR Antagonists
+            </text>
+
+            <line x1="575" y1="150" x2="575" y2="172" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="450" y1="172" x2="710" y2="172" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="450" y1="172" x2="450" y2="192" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#mr-cls-blue)" />
+            <line x1="710" y1="172" x2="710" y2="192" stroke="#0284C7" strokeWidth="2" markerEnd="url(#mr-cls-cyan)" />
+
+            <rect x="330" y="198" width="242" height="142" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <text x="451" y="220" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">AMINOSTEROIDS</text>
+            <text x="451" y="238" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#1E40AF">Rigid Steroid Core; Biliary/Hepatic</text>
+            <text x="344" y="264" fontSize="10.5" fill="#1E293B">&bull; Pancuronium (Long, vagolytic)</text>
+            <text x="344" y="286" fontSize="10.5" fill="#1E293B">&bull; Vecuronium (Intermediate, organ)</text>
+            <text x="344" y="308" fontSize="10.5" fill="#1E293B">&bull; Rocuronium (Rapid onset; Sugammadex)</text>
+
+            <rect x="590" y="198" width="246" height="142" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+            <text x="713" y="220" textAnchor="middle" fontSize="12" fontWeight="700" fill="#0369A1">BENZYLISOQUINOLINIUMS</text>
+            <text x="713" y="238" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#0369A1">Diester Bridges; Hofmann Elimination</text>
+            <text x="604" y="264" fontSize="10.5" fill="#1E293B">&bull; Atracurium (Hofmann + ester; histamine)</text>
+            <text x="604" y="286" fontSize="10.5" fill="#1E293B">&bull; Cisatracurium (Pure Hofmann; no hist.)</text>
+            <text x="604" y="308" fontSize="10.5" fill="#1E293B">&bull; Mivacurium (Short; plasma BChE)</text>
+          </svg>
         </div>
 
         <div className="space-y-4">
@@ -404,31 +581,83 @@ DEPOLARIZING NMBAs                                            NON-DEPOLARIZING N
           5. Structure-Activity Relationships (SAR)
         </h4>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                      SAR PHARMACOPHORE BLUEPRINT
-                                                   │
-                            Positively Charged Quaternary Nitrogen Centers:
-                                      [-N+(CH3)3]  <──1.0 to 1.4 nm──>  [-N+(CH3)3]
-                                                   │
-         ┌─────────────────────────────────────────┼─────────────────────────────────────────┐
-         ▼                                         ▼                                         ▼
-   SUXAMETHONIUM                             AMINOSTEROIDS                             BENZYLISOQUINOLINIUMS
-• 2 ACh molecules joined                  • Inflexible androstane steroid            • Two papaverine-derived
-  back-to-back via a succinic               nucleus maintains N+ atoms at              isoquinolinium rings joined
-  acid bridge.                              a rigid 1.1 nm distance.                   by a diester side chain.
-• High molecular flexibility              • Pancuronium: Bis-quaternary              • Atracurium: Quaternary
-  allows alignment with both                at C2/C16 + acetyl groups at               nitrogens act as an "electron sink,"
-  nAChR α1-subunits, driving                C3/C17 → high potency;                     destabilizing adjacent beta-hydrogens
-  conformational channel opening.           blocks cardiac M2 receptors                and driving spontaneous Hofmann
-• Ester bonds allow rapid                   (tachycardia).                             elimination at 37°C / pH 7.4.
-  hydrolysis by plasma                    • Vecuronium: Mono-quaternary              • Cisatracurium: Purified 1R-cis,
-  butyrylcholinesterase.                    (tertiary amine at C2)                     1'R-cis stereoisomer; 3- to 4-fold
-                                            → preserves potency, loses                 higher potency avoids histamine
-                                            cardiac M2 receptor affinity.              release.
-                                          • Rocuronium: Morpholine at C2,            • Mivacurium: Forward ester orientation
-                                            allyl at C16, OH at C3                     enables rapid enzymatic cleavage
-                                            → lower potency (Bowman's                  via plasma butyrylcholinesterase.
-                                            principle), rapid onset.`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 880 420"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Structure-Activity Relationships Pharmacophore Blueprint showing two positively charged quaternary nitrogen centers separated by 1.0 to 1.4 nm across Suxamethonium, Aminosteroids, and Benzylisoquinoliniums"
+          >
+            <defs>
+              <marker id="mr-sar-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+              <marker id="mr-sar-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#B45309" />
+              </marker>
+            </defs>
+
+            <rect x="220" y="14" width="440" height="36" rx="8" fill="#1E3A8A" />
+            <text x="440" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              SAR PHARMACOPHORE BLUEPRINT
+            </text>
+
+            {/* Pharmacophore distance schematic */}
+            <rect x="130" y="64" width="620" height="58" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+            <text x="440" y="82" textAnchor="middle" fontSize="11" fontWeight="700" fill="#B45309">
+              Positively Charged Quaternary Nitrogen Centers (10&ndash;14 C Bridge)
+            </text>
+            <rect x="210" y="90" width="118" height="24" rx="5" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="269" y="106" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">[&minus;N+(CH3)3]</text>
+            <line x1="334" y1="102" x2="546" y2="102" stroke="#B45309" strokeWidth="2" markerEnd="url(#mr-sar-gold)" />
+            <text x="440" y="98" textAnchor="middle" fontSize="10.5" fontWeight="700" fill="#92400E">1.0 to 1.4 nm</text>
+            <rect x="552" y="90" width="118" height="24" rx="5" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="611" y="106" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">[&minus;N+(CH3)3]</text>
+
+            <line x1="440" y1="122" x2="440" y2="142" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="154" y1="142" x2="726" y2="142" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="154" y1="142" x2="154" y2="160" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#mr-sar-blue)" />
+            <line x1="440" y1="142" x2="440" y2="160" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#mr-sar-blue)" />
+            <line x1="726" y1="142" x2="726" y2="160" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#mr-sar-blue)" />
+
+            {/* Column 1 */}
+            <rect x="20" y="166" width="268" height="234" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <rect x="20" y="166" width="268" height="34" rx="8" fill="#D97706" />
+            <text x="154" y="188" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">SUXAMETHONIUM</text>
+            <text x="34" y="220" fontSize="10.8" fill="#1E293B">&bull; 2 ACh molecules joined back-to-back</text>
+            <text x="44" y="236" fontSize="10.5" fill="#475569">via a succinic acid bridge</text>
+            <text x="34" y="262" fontSize="10.8" fill="#1E293B">&bull; High flexibility allows alignment with</text>
+            <text x="44" y="278" fontSize="10.5" fill="#475569">both nAChR &alpha;1-subunits &rarr; opening</text>
+            <text x="34" y="304" fontSize="10.8" fill="#1E293B">&bull; Ester bonds allow rapid hydrolysis by</text>
+            <text x="44" y="320" fontSize="10.5" fill="#475569">plasma butyrylcholinesterase</text>
+
+            {/* Column 2 */}
+            <rect x="306" y="166" width="268" height="234" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="306" y="166" width="268" height="34" rx="8" fill="#1D4ED8" />
+            <text x="440" y="188" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">AMINOSTEROIDS</text>
+            <text x="320" y="218" fontSize="10.5" fontWeight="600" fill="#1E3A8A">&bull; Rigid androstane core holds N+ at 1.1 nm</text>
+            <text x="320" y="242" fontSize="10.5" fill="#1E293B">&bull; Pancuronium: Bis-quaternary C2/C16</text>
+            <text x="330" y="257" fontSize="10.2" fill="#475569">+ acetyls &rarr; high potency; M2 block (&uarr;HR)</text>
+            <text x="320" y="280" fontSize="10.5" fill="#1E293B">&bull; Vecuronium: Mono-quaternary (C2 amine)</text>
+            <text x="330" y="295" fontSize="10.2" fill="#475569">&rarr; retains potency, loses cardiac M2 block</text>
+            <text x="320" y="318" fontSize="10.5" fill="#1E293B">&bull; Rocuronium: Morpholine C2, allyl C16,</text>
+            <text x="330" y="333" fontSize="10.2" fill="#475569">OH at C3 &rarr; lower potency, rapid onset</text>
+            <text x="330" y="348" fontSize="10.2" fill="#1E40AF">(Bowman&apos;s principle)</text>
+
+            {/* Column 3 */}
+            <rect x="592" y="166" width="268" height="234" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+            <rect x="592" y="166" width="268" height="34" rx="8" fill="#0284C7" />
+            <text x="726" y="188" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">BENZYLISOQUINOLINIUMS</text>
+            <text x="606" y="218" fontSize="10.5" fontWeight="600" fill="#0369A1">&bull; Two isoquinolinium rings + diester chain</text>
+            <text x="606" y="242" fontSize="10.5" fill="#1E293B">&bull; Atracurium: Quaternary N+ acts as</text>
+            <text x="616" y="257" fontSize="10.2" fill="#475569">&ldquo;electron sink&rdquo; &rarr; spontaneous Hofmann</text>
+            <text x="616" y="272" fontSize="10.2" fill="#475569">elimination at 37&deg;C / pH 7.4</text>
+            <text x="606" y="296" fontSize="10.5" fill="#1E293B">&bull; Cisatracurium: Pure 1R-cis,1&prime;R-cis</text>
+            <text x="616" y="311" fontSize="10.2" fill="#475569">isomer; 3&ndash;4&times; potency, avoids histamine</text>
+            <text x="606" y="335" fontSize="10.5" fill="#1E293B">&bull; Mivacurium: Forward ester orientation</text>
+            <text x="616" y="350" fontSize="10.2" fill="#475569">&rarr; rapid plasma cholinesterase cleavage</text>
+          </svg>
         </div>
 
         <ul className="list-disc pl-5 space-y-2.5">
@@ -611,18 +840,68 @@ DEPOLARIZING NMBAs                                            NON-DEPOLARIZING N
             </li>
           </ul>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     TRAIN-OF-FOUR (TOF) COUNT VS. RECEPTOR OCCUPANCY
-                                             │
-      TOF Count = 0  ──────>  100% Receptor Blockade (Deep Block; diaphragm paralyzed)
-      TOF Count = 1  ──────>  90%  Receptor Blockade (Intense block; PTC monitoring needed)
-      TOF Count = 2  ──────>  80%  Receptor Blockade (Moderate block; Sugammadex 2 mg/kg indicated)
-      TOF Count = 3  ──────>  75%  Receptor Blockade (Light block; Neostigmine reversal possible)
-      TOF Count = 4  ──────>  <75% Receptor Blockade (Assess TOF Ratio T4:T1 quantitatively)
-                                             │
-                                             ▼
-                 Quantitative Recovery Target: TOF Ratio (T4:T1) ≥ 0.90 (90%)
-                 (Mandatory prior to safe tracheal extubation to avoid PORC)`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 840 340"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Train-of-Four count versus nAChR receptor occupancy ladder from TOF 0 (100% blockade) down to TOF 4 (<75% blockade) and Quantitative Recovery Target TOF ratio T4:T1 >= 0.90"
+            >
+              <rect x="145" y="14" width="550" height="36" rx="8" fill="#1E3A8A" />
+              <text x="420" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                TRAIN-OF-FOUR (TOF) COUNT VS. RECEPTOR OCCUPANCY
+              </text>
+
+              {/* Row 0 */}
+              <rect x="28" y="64" width="160" height="36" rx="6" fill="#FEE2E2" stroke="#DC2626" strokeWidth="1.5" />
+              <text x="108" y="87" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B91C1C">TOF Count = 0</text>
+              <rect x="202" y="64" width="610" height="36" rx="6" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.2" />
+              <rect x="208" y="70" width="210" height="24" rx="4" fill="#DC2626" />
+              <text x="313" y="86" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">100% Blockade</text>
+              <text x="432" y="86" fontSize="11.5" fontWeight="600" fill="#7F1D1D">Deep Block (Diaphragm paralyzed; PTC monitoring)</text>
+
+              {/* Row 1 */}
+              <rect x="28" y="108" width="160" height="36" rx="6" fill="#FFEDD5" stroke="#EA580C" strokeWidth="1.5" />
+              <text x="108" y="131" textAnchor="middle" fontSize="12" fontWeight="700" fill="#C2410C">TOF Count = 1</text>
+              <rect x="202" y="108" width="610" height="36" rx="6" fill="#FFF7ED" stroke="#EA580C" strokeWidth="1.2" />
+              <rect x="208" y="114" width="188" height="24" rx="4" fill="#EA580C" />
+              <text x="302" y="130" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">~90% Blockade</text>
+              <text x="432" y="130" fontSize="11.5" fontWeight="600" fill="#9A3412">Intense Block (PTC monitoring; Sugammadex 4 mg/kg)</text>
+
+              {/* Row 2 */}
+              <rect x="28" y="152" width="160" height="36" rx="6" fill="#FEF3C7" stroke="#D97706" strokeWidth="1.5" />
+              <text x="108" y="175" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B45309">TOF Count = 2</text>
+              <rect x="202" y="152" width="610" height="36" rx="6" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.2" />
+              <rect x="208" y="158" width="166" height="24" rx="4" fill="#D97706" />
+              <text x="291" y="174" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">~80% Blockade</text>
+              <text x="432" y="174" fontSize="11.5" fontWeight="600" fill="#92400E">Moderate Block (Sugammadex 2 mg/kg indicated)</text>
+
+              {/* Row 3 */}
+              <rect x="28" y="196" width="160" height="36" rx="6" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.5" />
+              <text x="108" y="219" textAnchor="middle" fontSize="12" fontWeight="700" fill="#0369A1">TOF Count = 3</text>
+              <rect x="202" y="196" width="610" height="36" rx="6" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.2" />
+              <rect x="208" y="202" width="152" height="24" rx="4" fill="#0284C7" />
+              <text x="284" y="218" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">~75% Blockade</text>
+              <text x="432" y="218" fontSize="11.5" fontWeight="600" fill="#0369A1">Light Block (Neostigmine reversal possible)</text>
+
+              {/* Row 4 */}
+              <rect x="28" y="240" width="160" height="36" rx="6" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.5" />
+              <text x="108" y="263" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">TOF Count = 4</text>
+              <rect x="202" y="240" width="610" height="36" rx="6" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.2" />
+              <rect x="208" y="246" width="134" height="24" rx="4" fill="#1D4ED8" />
+              <text x="275" y="262" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FFFFFF">&lt;75% Blockade</text>
+              <text x="432" y="262" fontSize="11.5" fontWeight="600" fill="#1E3A8A">Assess TOF Ratio (T4:T1) quantitatively</text>
+
+              {/* Target Footer */}
+              <rect x="115" y="288" width="610" height="40" rx="8" fill="#059669" />
+              <text x="420" y="307" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">
+                Quantitative Recovery Target: TOF Ratio (T4:T1) &ge; 0.90 (90%)
+              </text>
+              <text x="420" y="322" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#D1FAE5">
+                Mandatory prior to safe tracheal extubation to avoid Postoperative Residual Curarisation (PORC)
+              </text>
+            </svg>
           </div>
 
           <div className="space-y-2.5">
@@ -1158,23 +1437,68 @@ DEPOLARIZING NMBAs                                            NON-DEPOLARIZING N
             B. Clinical Presentation
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                         CHRONOLOGICAL CLINICAL SPECTRUM OF MALIGNANT HYPERTHERMIA
-                                                    │
-         ┌──────────────────────────────────────────┼──────────────────────────────────────────┐
-         ▼                                          ▼                                          ▼
-EARLY SIGNS (Minutes)                      INTERMEDIATE SIGNS (15–30 min)              LATE SIGNS (>30–60 min)
-• Rapid, unexplained rise in               • Rapidly progressive hyperthermia          • Gross rhabdomyolysis
-  End-Tidal CO2 (ETCO2) out of               (rising by 1–2°C every 5–10 min,            with myoglobinuria
-  proportion to ventilation                  reaching >41–42°C).                         (dark reddish-brown urine).
-  (earliest, most reliable sign).          • Profuse diaphoresis, mottled/             • Massive serum CK elevation
-• Unexplained sinus tachycardia              cyanotic skin.                              (>20,000–100,000 IU/L).
-  and tachypnea.                           • Severe combined metabolic &               • Disseminated Intravascular
-• Masseter Muscle Spasm (jaw                 respiratory acidosis (pH <7.0,               Coagulation (DIC).
-  rigidity post-suxamethonium).              lactate >10, base excess < -15).          • Hyperkalemic cardiac arrest
-• Generalized muscular rigidity.           • Peaked T-waves & ventricular                and multiorgan failure.
-                                             arrhythmias from acute hyperkalemia.
-                                           • Generalized "wooden" muscle rigidity.`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 880 355"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Chronological clinical spectrum of Malignant Hyperthermia progressing from Early Signs in minutes (rising ETCO2, tachycardia, masseter spasm) to Intermediate Signs at 15-30 min (hyperthermia, mixed acidosis, hyperkalemia) to Late Signs after 30-60 min (rhabdomyolysis, DIC, arrest)"
+            >
+              <defs>
+                <marker id="mr-mh-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626" />
+                </marker>
+              </defs>
+
+              <rect x="135" y="14" width="610" height="36" rx="8" fill="#1E3A8A" />
+              <text x="440" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                CHRONOLOGICAL CLINICAL SPECTRUM OF MALIGNANT HYPERTHERMIA
+              </text>
+
+              {/* Timeline Horizontal Connectors */}
+              <line x1="286" y1="90" x2="306" y2="90" stroke="#DC2626" strokeWidth="2.2" markerEnd="url(#mr-mh-arrow)" />
+              <line x1="572" y1="90" x2="592" y2="90" stroke="#DC2626" strokeWidth="2.2" markerEnd="url(#mr-mh-arrow)" />
+
+              {/* Early */}
+              <rect x="20" y="70" width="264" height="266" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+              <rect x="20" y="70" width="264" height="38" rx="8" fill="#D97706" />
+              <text x="152" y="94" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">EARLY SIGNS (Minutes)</text>
+              <text x="34" y="132" fontSize="11" fontWeight="700" fill="#92400E">&bull; Rapid, unexplained rise in ETCO2</text>
+              <text x="44" y="148" fontSize="10.5" fill="#475569">out of proportion to ventilation</text>
+              <text x="44" y="164" fontSize="10.5" fontWeight="600" fill="#B45309">(earliest, most reliable sign)</text>
+              <text x="34" y="192" fontSize="11" fill="#1E293B">&bull; Unexplained sinus tachycardia</text>
+              <text x="44" y="208" fontSize="10.5" fill="#475569">&amp; tachypnea</text>
+              <text x="34" y="236" fontSize="11" fill="#1E293B">&bull; Masseter Muscle Spasm</text>
+              <text x="44" y="252" fontSize="10.5" fill="#475569">(jaw rigidity post-suxamethonium)</text>
+              <text x="34" y="280" fontSize="11" fill="#1E293B">&bull; Generalized muscular rigidity</text>
+
+              {/* Intermediate */}
+              <rect x="308" y="70" width="264" height="266" rx="8" fill="#FFF7ED" stroke="#EA580C" strokeWidth="1.6" />
+              <rect x="308" y="70" width="264" height="38" rx="8" fill="#EA580C" />
+              <text x="440" y="94" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">INTERMEDIATE (15&ndash;30 min)</text>
+              <text x="322" y="132" fontSize="11" fontWeight="700" fill="#9A3412">&bull; Rapidly progressive hyperthermia</text>
+              <text x="332" y="148" fontSize="10.5" fill="#475569">(+1&ndash;2&deg;C every 5&ndash;10 min; &gt;41&ndash;42&deg;C)</text>
+              <text x="322" y="176" fontSize="11" fill="#1E293B">&bull; Profuse diaphoresis, mottled skin</text>
+              <text x="322" y="204" fontSize="11" fill="#1E293B">&bull; Severe combined acidosis</text>
+              <text x="332" y="220" fontSize="10.5" fill="#475569">(pH &lt;7.0, lactate &gt;10, BE &lt;&minus;15)</text>
+              <text x="322" y="248" fontSize="11" fill="#1E293B">&bull; Peaked T-waves &amp; arrhythmias</text>
+              <text x="332" y="264" fontSize="10.5" fill="#475569">from acute hyperkalemia</text>
+              <text x="322" y="292" fontSize="11" fill="#1E293B">&bull; Generalized &ldquo;wooden&rdquo; rigidity</text>
+
+              {/* Late */}
+              <rect x="596" y="70" width="264" height="266" rx="8" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.6" />
+              <rect x="596" y="70" width="264" height="38" rx="8" fill="#DC2626" />
+              <text x="728" y="94" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">LATE SIGNS (&gt;30&ndash;60 min)</text>
+              <text x="610" y="132" fontSize="11" fontWeight="700" fill="#991B1B">&bull; Gross rhabdomyolysis with</text>
+              <text x="620" y="148" fontSize="10.5" fill="#475569">myoglobinuria (dark brown urine)</text>
+              <text x="610" y="178" fontSize="11" fill="#1E293B">&bull; Massive serum CK elevation</text>
+              <text x="620" y="194" fontSize="10.5" fill="#475569">(&gt;20,000&ndash;100,000 IU/L)</text>
+              <text x="610" y="224" fontSize="11" fill="#1E293B">&bull; Disseminated Intravascular</text>
+              <text x="620" y="240" fontSize="10.5" fill="#475569">Coagulation (DIC)</text>
+              <text x="610" y="270" fontSize="11" fontWeight="700" fill="#B91C1C">&bull; Hyperkalemic cardiac arrest</text>
+              <text x="620" y="286" fontSize="10.5" fill="#991B1B">&amp; multiorgan failure</text>
+            </svg>
           </div>
         </div>
 
@@ -1207,34 +1531,77 @@ EARLY SIGNS (Minutes)                      INTERMEDIATE SIGNS (15–30 min)     
             D. Comprehensive Emergency Management Protocol
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                           IMMEDIATE EMERGENCY MANAGEMENT OF MH
-                                             │
-      1. HALT TRIGGERS & HYPERVENTILATE:
-         • Turn off all volatile agents; cease suxamethonium immediately.
-         • Hyperventilate with 100% O2 at maximum fresh gas flows (>10–15 L/min).
-         • Insert activated charcoal filters into inspiratory/expiratory limbs.
-                                             │
-      2. CALL FOR HELP & DECLARE EMERGENCY:
-         • Inform surgical team to conclude surgery; alert operating room staff.
-                                             │
-      3. SPECIFIC PHARMACOTHERAPY (DANTROLENE SODIUM):
-         • Administer IV Dantrolene 2.5 mg/kg bolus immediately.
-         • Repeat 1 mg/kg every 5–10 min until ETCO2 normalizes and rigidity abates.
-         • Dilution: Reconstitute EACH 20 mg vial with 60 mL sterile water ONLY (pH 9.5).
-                                             │
-      4. ACTIVE SYSTEMIC COOLING:
-         • Infuse cold IV 0.9% normal saline (4°C); lavage open cavities/bladder.
-         • Apply surface ice packs to axillae, groin, and neck; STOP cooling at 38.5°C.
-                                             │
-      5. METABOLIC & ELECTROLYTE RESUSCITATION:
-         • Hyperkalemia: IV Calcium Chloride (10 mL 10%), 10 units insulin in 50 mL 50% Dextrose.
-         • Severe Acidosis: IV Sodium Bicarbonate 1 to 2 mmol/kg guided by arterial blood gas.
-         • Arrhythmias: Amiodarone or beta-blockers. (AVOID Calcium Channel Blockers!).
-         • Protect Kidneys: Maintain urine output >2 mL/kg/hour via fluids and mannitol.
-                                             │
-      6. POST-CRISIS STABILIZATION:
-         • Transfer to ICU; continue IV Dantrolene 1 mg/kg every 4–6 h for 24–48 h (recrudescence: 25%).`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 840 615"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Immediate 6-step emergency management protocol for Malignant Hyperthermia: Halt triggers and hyperventilate, Call for help, Administer IV Dantrolene 2.5 mg/kg, Active systemic cooling to 38.5 C, Metabolic and electrolyte resuscitation avoiding calcium channel blockers, and Post-crisis ICU stabilization"
+            >
+              <defs>
+                <marker id="mr-mhem-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626" />
+                </marker>
+              </defs>
+
+              <rect x="170" y="14" width="500" height="36" rx="8" fill="#B91C1C" />
+              <text x="420" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                IMMEDIATE EMERGENCY MANAGEMENT OF MH
+              </text>
+
+              {/* Step 1 */}
+              <rect x="32" y="64" width="776" height="78" rx="8" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.6" />
+              <circle cx="62" cy="103" r="16" fill="#DC2626" />
+              <text x="62" y="108" textAnchor="middle" fontSize="13" fontWeight="700" fill="#FFFFFF">1</text>
+              <text x="92" y="86" fontSize="12" fontWeight="700" fill="#B91C1C">HALT TRIGGERS &amp; HYPERVENTILATE</text>
+              <text x="92" y="105" fontSize="11" fill="#1E293B">&bull; Turn off all volatile agents; cease suxamethonium immediately.</text>
+              <text x="92" y="122" fontSize="11" fill="#1E293B">&bull; Hyperventilate with 100% O2 at max fresh gas flow (&gt;10&ndash;15 L/min); insert activated charcoal filters.</text>
+              <line x1="420" y1="142" x2="420" y2="156" stroke="#DC2626" strokeWidth="2" markerEnd="url(#mr-mhem-red)" />
+
+              {/* Step 2 */}
+              <rect x="32" y="162" width="776" height="56" rx="8" fill="#FFF7ED" stroke="#EA580C" strokeWidth="1.5" />
+              <circle cx="62" cy="190" r="16" fill="#EA580C" />
+              <text x="62" y="195" textAnchor="middle" fontSize="13" fontWeight="700" fill="#FFFFFF">2</text>
+              <text x="92" y="184" fontSize="12" fontWeight="700" fill="#C2410C">CALL FOR HELP &amp; DECLARE EMERGENCY</text>
+              <text x="92" y="203" fontSize="11" fill="#1E293B">&bull; Inform surgical team to conclude surgery promptly; alert operating room staff &amp; bring MH cart.</text>
+              <line x1="420" y1="218" x2="420" y2="232" stroke="#DC2626" strokeWidth="2" markerEnd="url(#mr-mhem-red)" />
+
+              {/* Step 3 */}
+              <rect x="32" y="238" width="776" height="86" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.8" />
+              <circle cx="62" cy="281" r="16" fill="#1D4ED8" />
+              <text x="62" y="286" textAnchor="middle" fontSize="13" fontWeight="700" fill="#FFFFFF">3</text>
+              <text x="92" y="260" fontSize="12" fontWeight="700" fill="#1E3A8A">SPECIFIC PHARMACOTHERAPY (DANTROLENE SODIUM)</text>
+              <text x="92" y="279" fontSize="11" fontWeight="700" fill="#1E293B">&bull; Administer IV Dantrolene 2.5 mg/kg bolus immediately; repeat 1 mg/kg q5&ndash;10 min until ETCO2 &amp; rigidity abate.</text>
+              <text x="92" y="298" fontSize="11" fill="#1E40AF">&bull; Reconstitute EACH 20 mg vial with 60 mL sterile water ONLY (pH 9.5).</text>
+              <line x1="420" y1="324" x2="420" y2="338" stroke="#DC2626" strokeWidth="2" markerEnd="url(#mr-mhem-red)" />
+
+              {/* Step 4 */}
+              <rect x="32" y="344" width="776" height="68" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.5" />
+              <circle cx="62" cy="378" r="16" fill="#0284C7" />
+              <text x="62" y="383" textAnchor="middle" fontSize="13" fontWeight="700" fill="#FFFFFF">4</text>
+              <text x="92" y="366" fontSize="12" fontWeight="700" fill="#0369A1">ACTIVE SYSTEMIC COOLING</text>
+              <text x="92" y="385" fontSize="11" fill="#1E293B">&bull; Infuse cold IV 0.9% saline (4&deg;C); lavage open cavities/bladder; surface ice to axillae, groin &amp; neck.</text>
+              <text x="92" y="402" fontSize="11" fontWeight="700" fill="#0369A1">&bull; STOP active cooling at 38.5&deg;C to prevent iatrogenic hypothermia.</text>
+              <line x1="420" y1="412" x2="420" y2="426" stroke="#DC2626" strokeWidth="2" markerEnd="url(#mr-mhem-red)" />
+
+              {/* Step 5 */}
+              <rect x="32" y="432" width="776" height="94" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+              <circle cx="62" cy="479" r="16" fill="#D97706" />
+              <text x="62" y="484" textAnchor="middle" fontSize="13" fontWeight="700" fill="#FFFFFF">5</text>
+              <text x="92" y="454" fontSize="12" fontWeight="700" fill="#B45309">METABOLIC &amp; ELECTROLYTE RESUSCITATION</text>
+              <text x="92" y="473" fontSize="10.8" fill="#1E293B">&bull; Hyperkalemia: IV Calcium Chloride (10 mL 10%), 10 U insulin + 50 mL 50% Dextrose; Acidosis: NaHCO3 1&ndash;2 mmol/kg.</text>
+              <text x="92" y="492" fontSize="10.8" fontWeight="700" fill="#B91C1C">&bull; Arrhythmias: Amiodarone or &beta;-blockers (STRICTLY AVOID Calcium Channel Blockers!). </text>
+              <text x="92" y="511" fontSize="10.8" fill="#1E293B">&bull; Renal protection: Maintain urine output &gt;2 mL/kg/h via fluids and mannitol.</text>
+              <line x1="420" y1="526" x2="420" y2="540" stroke="#DC2626" strokeWidth="2" markerEnd="url(#mr-mhem-red)" />
+
+              {/* Step 6 */}
+              <rect x="32" y="546" width="776" height="56" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+              <circle cx="62" cy="574" r="16" fill="#059669" />
+              <text x="62" y="579" textAnchor="middle" fontSize="13" fontWeight="700" fill="#FFFFFF">6</text>
+              <text x="92" y="568" fontSize="12" fontWeight="700" fill="#047857">POST-CRISIS STABILIZATION</text>
+              <text x="92" y="587" fontSize="11" fill="#1E293B">&bull; Transfer to ICU; continue IV Dantrolene 1 mg/kg every 4&ndash;6 h for 24&ndash;48 h (recrudescence rate: 25%).</text>
+            </svg>
           </div>
 
           <ul className="list-disc pl-5 space-y-2.5">

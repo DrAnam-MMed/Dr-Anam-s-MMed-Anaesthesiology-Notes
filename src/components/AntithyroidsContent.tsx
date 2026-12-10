@@ -40,21 +40,100 @@ export function AntithyroidsContent() {
           2. Systematic Classification, Mechanisms of Action, Examples &amp; Side Effects
         </h4>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                             ANTITHYROID PHARMACOTHERAPY
-                                          │
-         ┌────────────────────────────────┼────────────────────────────────┐
-         ▼                                ▼                                ▼
-THIONAMIDES / THIOAMIDES           INORGANIC ANIONS &               SYMPTOMATIC / PERIPHERAL
-(Inhibit Biosynthesis & TPO)       RADIOACTIVE ISOTOPES             MODULATORS
-         │                                │                                │
- ┌───────┴───────┐                ┌───────┴───────┐                ┌───────┴───────┐
- ▼               ▼                ▼               ▼                ▼               ▼
-Carbimazole /   Propylthiouracil  Iodides /       Radioiodine      β-Adrenoceptor  Corticosteroids /
-Methimazole     (Dual action:     Lugol Solution  (¹³¹I)           Antagonists     Lithium
-(Inhibits TPO   TPO + Peripheral  (Wolff-Chaikoff (Follicular cell (Propranolol:   (Inhibits release /
- & oxidation)   5'-deiodinase)    & ↓ vascularity) destruction)    CVS & ↓ T₄→T₃)  adrenal cover)`}</pre>
+        {/* Antithyroid Pharmacotherapy Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 840 315"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of antithyroid pharmacotherapy into thionamides, inorganic anions/radioisotopes, and peripheral modulators"
+          >
+            <defs>
+              <marker id="thy-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="220" y="6" width="400" height="36" rx="8" fill="#1E3A8A" />
+            <text x="420" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              ANTITHYROID PHARMACOTHERAPY
+            </text>
+
+            <line x1="420" y1="42" x2="420" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="145" y1="56" x2="695" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="145" y1="56" x2="145" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#thy-cls-arr)" />
+            <line x1="420" y1="56" x2="420" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#thy-cls-arr)" />
+            <line x1="695" y1="56" x2="695" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#thy-cls-arr)" />
+
+            {/* Group 1: Thionamides */}
+            <rect x="14" y="76" width="262" height="44" rx="8" fill="#1D4ED8" />
+            <text x="145" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">THIONAMIDES / THIOAMIDES</text>
+            <text x="145" y="111" textAnchor="middle" fill="#DBEAFE" fontSize="10">(Inhibit Biosynthesis &amp; TPO)</text>
+            <line x1="145" y1="120" x2="145" y2="134" stroke="#1D4ED8" strokeWidth="1.6" />
+            <line x1="78" y1="134" x2="212" y2="134" stroke="#1D4ED8" strokeWidth="1.6" />
+            <line x1="78" y1="134" x2="78" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#thy-cls-arr)" />
+            <line x1="212" y1="134" x2="212" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#thy-cls-arr)" />
+
+            <rect x="14" y="152" width="126" height="150" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="77" y="174" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">Carbimazole /</text>
+            <text x="77" y="190" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">Methimazole</text>
+            <text x="77" y="218" textAnchor="middle" fill="#334155" fontSize="10">Inhibits TPO &amp;</text>
+            <text x="77" y="234" textAnchor="middle" fill="#334155" fontSize="10">iodide oxidation</text>
+
+            <rect x="150" y="152" width="126" height="150" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="213" y="174" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">Propylthiouracil</text>
+            <text x="213" y="190" textAnchor="middle" fill="#1E3A8A" fontSize="10.5" fontWeight="700">(PTU)</text>
+            <text x="213" y="218" textAnchor="middle" fill="#334155" fontSize="10">Dual action: TPO</text>
+            <text x="213" y="234" textAnchor="middle" fill="#334155" fontSize="10">+ Peripheral</text>
+            <text x="213" y="250" textAnchor="middle" fill="#334155" fontSize="10">5&prime;-deiodinase block</text>
+
+            {/* Group 2: Inorganic Anions & Radioisotopes */}
+            <rect x="289" y="76" width="262" height="44" rx="8" fill="#D97706" />
+            <text x="420" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">INORGANIC ANIONS &amp;</text>
+            <text x="420" y="111" textAnchor="middle" fill="#FEF3C7" fontSize="10.5" fontWeight="700">RADIOACTIVE ISOTOPES</text>
+            <line x1="420" y1="120" x2="420" y2="134" stroke="#D97706" strokeWidth="1.6" />
+            <line x1="353" y1="134" x2="487" y2="134" stroke="#D97706" strokeWidth="1.6" />
+            <line x1="353" y1="134" x2="353" y2="148" stroke="#D97706" strokeWidth="1.6" markerEnd="url(#thy-cls-arr)" />
+            <line x1="487" y1="134" x2="487" y2="148" stroke="#D97706" strokeWidth="1.6" markerEnd="url(#thy-cls-arr)" />
+
+            <rect x="289" y="152" width="126" height="150" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+            <text x="352" y="174" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">Iodides /</text>
+            <text x="352" y="190" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">Lugol Solution</text>
+            <text x="352" y="218" textAnchor="middle" fill="#334155" fontSize="10">Wolff&ndash;Chaikoff</text>
+            <text x="352" y="234" textAnchor="middle" fill="#334155" fontSize="10">effect &amp; &darr; gland</text>
+            <text x="352" y="250" textAnchor="middle" fill="#334155" fontSize="10">vascularity</text>
+
+            <rect x="425" y="152" width="126" height="150" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+            <text x="488" y="174" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">Radioiodine</text>
+            <text x="488" y="190" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">(&sup1;&sup3;&sup1;I)</text>
+            <text x="488" y="218" textAnchor="middle" fill="#334155" fontSize="10">&beta;-particle</text>
+            <text x="488" y="234" textAnchor="middle" fill="#334155" fontSize="10">follicular cell</text>
+            <text x="488" y="250" textAnchor="middle" fill="#334155" fontSize="10">destruction</text>
+
+            {/* Group 3: Symptomatic / Peripheral Modulators */}
+            <rect x="564" y="76" width="262" height="44" rx="8" fill="#059669" />
+            <text x="695" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">SYMPTOMATIC / PERIPHERAL</text>
+            <text x="695" y="111" textAnchor="middle" fill="#D1FAE5" fontSize="10.5" fontWeight="700">MODULATORS</text>
+            <line x1="695" y1="120" x2="695" y2="134" stroke="#059669" strokeWidth="1.6" />
+            <line x1="628" y1="134" x2="762" y2="134" stroke="#059669" strokeWidth="1.6" />
+            <line x1="628" y1="134" x2="628" y2="148" stroke="#059669" strokeWidth="1.6" markerEnd="url(#thy-cls-arr)" />
+            <line x1="762" y1="134" x2="762" y2="148" stroke="#059669" strokeWidth="1.6" markerEnd="url(#thy-cls-arr)" />
+
+            <rect x="564" y="152" width="126" height="150" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.4" />
+            <text x="627" y="174" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">&beta;-Adrenoceptor</text>
+            <text x="627" y="190" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Antagonists</text>
+            <text x="627" y="218" textAnchor="middle" fill="#334155" fontSize="10">Propranolol:</text>
+            <text x="627" y="234" textAnchor="middle" fill="#334155" fontSize="10">CVS control &amp;</text>
+            <text x="627" y="250" textAnchor="middle" fill="#334155" fontSize="10">&darr; T&#x2084; &rarr; T&#x2083;</text>
+
+            <rect x="700" y="152" width="126" height="150" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.4" />
+            <text x="763" y="174" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Corticosteroids /</text>
+            <text x="763" y="190" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Lithium</text>
+            <text x="763" y="218" textAnchor="middle" fill="#334155" fontSize="10">Inhibits release &amp;</text>
+            <text x="763" y="234" textAnchor="middle" fill="#334155" fontSize="10">provides adrenal</text>
+            <text x="763" y="250" textAnchor="middle" fill="#334155" fontSize="10">coverage</text>
+          </svg>
         </div>
 
         {/* Thyroid Storm Mnemonic Box */}

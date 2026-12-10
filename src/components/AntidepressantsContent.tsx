@@ -40,21 +40,96 @@ export function AntidepressantsContent() {
           2. Systematic Classification, Mechanisms, Examples, Side Effects &amp; Perioperative Management
         </h4>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                  ANTIDEPRESSANTS
-                                         │
-     ┌───────────────────────────────────┼───────────────────────────────────┐
-     ▼                                   ▼                                   ▼
-TRICYCLICS (TCAs)               MONOAMINE OXIDASE                 TARGETED REUPTAKE &
-(Dual reuptake & multi-          INHIBITORS (MAOIs)             ATYPICAL AGENTS
- receptor antagonism)                    │                                   │
-     │                           ┌───────┴───────┐                   ┌───────┼───────┐
-     ├───────────────┐           ▼               ▼                   ▼       ▼       ▼
-Tertiary Amines  Secondary    Irreversible    Reversible           SSRIs   SNRIs   TeCAs/NaSSA
-(Amitriptyline,  Amines      Non-selective    MAO-A (RIMA)       (Fluox-  (Venla-  (Mianserin,
- Imipramine)    (Nortripty-  (Phenelzine,    (Moclobemide)        etine,   faxine,  Mirtazapine)
-                 line)        Tranylcypromine)                    Sertraline) Duloxetine)`}</pre>
+        {/* Antidepressants Classification Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 300"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of antidepressants into tricyclics, monoamine oxidase inhibitors, and targeted reuptake/atypical agents"
+          >
+            <defs>
+              <marker id="ad-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="240" y="6" width="340" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              ANTIDEPRESSANTS CLASSIFICATION
+            </text>
+
+            <line x1="410" y1="42" x2="410" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="140" y1="56" x2="680" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="140" y1="56" x2="140" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ad-cls-arr)" />
+            <line x1="410" y1="56" x2="410" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ad-cls-arr)" />
+            <line x1="680" y1="56" x2="680" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ad-cls-arr)" />
+
+            {/* Group 1: TCAs */}
+            <rect x="16" y="76" width="248" height="44" rx="8" fill="#1D4ED8" />
+            <text x="140" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">TRICYCLICS (TCAs)</text>
+            <text x="140" y="111" textAnchor="middle" fill="#DBEAFE" fontSize="9.5">Dual reuptake &amp; multi-receptor block</text>
+            <line x1="140" y1="120" x2="140" y2="136" stroke="#1D4ED8" strokeWidth="1.6" />
+            <line x1="76" y1="136" x2="204" y2="136" stroke="#1D4ED8" strokeWidth="1.6" />
+            <line x1="76" y1="136" x2="76" y2="150" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#ad-cls-arr)" />
+            <line x1="204" y1="136" x2="204" y2="150" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#ad-cls-arr)" />
+
+            <rect x="16" y="154" width="118" height="134" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="75" y="176" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">Tertiary Amines</text>
+            <text x="26" y="202" fill="#1E293B" fontSize="10.5">&bull; Amitriptyline</text>
+            <text x="26" y="222" fill="#1E293B" fontSize="10.5">&bull; Imipramine</text>
+
+            <rect x="146" y="154" width="118" height="134" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="205" y="176" textAnchor="middle" fill="#1E3A8A" fontSize="11" fontWeight="700">Secondary Amines</text>
+            <text x="156" y="202" fill="#1E293B" fontSize="10.5">&bull; Nortriptyline</text>
+            <text x="156" y="222" fill="#1E293B" fontSize="10.5">&bull; Desipramine</text>
+
+            {/* Group 2: MAOIs */}
+            <rect x="286" y="76" width="248" height="44" rx="8" fill="#D97706" />
+            <text x="410" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">MAO INHIBITORS (MAOIs)</text>
+            <text x="410" y="111" textAnchor="middle" fill="#FEF3C7" fontSize="9.5">Monoamine Oxidase Blockade</text>
+            <line x1="410" y1="120" x2="410" y2="136" stroke="#D97706" strokeWidth="1.6" />
+            <line x1="346" y1="136" x2="474" y2="136" stroke="#D97706" strokeWidth="1.6" />
+            <line x1="346" y1="136" x2="346" y2="150" stroke="#D97706" strokeWidth="1.6" markerEnd="url(#ad-cls-arr)" />
+            <line x1="474" y1="136" x2="474" y2="150" stroke="#D97706" strokeWidth="1.6" markerEnd="url(#ad-cls-arr)" />
+
+            <rect x="286" y="154" width="118" height="134" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+            <text x="345" y="174" textAnchor="middle" fill="#92400E" fontSize="10.5" fontWeight="700">Irreversible</text>
+            <text x="345" y="188" textAnchor="middle" fill="#92400E" fontSize="10">Non-Selective</text>
+            <text x="294" y="212" fill="#1E293B" fontSize="10.5">&bull; Phenelzine</text>
+            <text x="294" y="232" fill="#1E293B" fontSize="10.5">&bull; Tranylcypromine</text>
+
+            <rect x="416" y="154" width="118" height="134" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+            <text x="475" y="174" textAnchor="middle" fill="#92400E" fontSize="10.5" fontWeight="700">Reversible</text>
+            <text x="475" y="188" textAnchor="middle" fill="#92400E" fontSize="10">MAO-A (RIMA)</text>
+            <text x="424" y="212" fill="#1E293B" fontSize="10.5">&bull; Moclobemide</text>
+
+            {/* Group 3: Targeted Reuptake & Atypical */}
+            <rect x="556" y="76" width="248" height="44" rx="8" fill="#059669" />
+            <text x="680" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">TARGETED REUPTAKE &amp;</text>
+            <text x="680" y="111" textAnchor="middle" fill="#D1FAE5" fontSize="10.5" fontWeight="700">ATYPICAL AGENTS</text>
+            <line x1="680" y1="120" x2="680" y2="150" stroke="#059669" strokeWidth="1.6" markerEnd="url(#ad-cls-arr)" />
+            <line x1="596" y1="136" x2="764" y2="136" stroke="#059669" strokeWidth="1.6" />
+            <line x1="596" y1="136" x2="596" y2="150" stroke="#059669" strokeWidth="1.6" markerEnd="url(#ad-cls-arr)" />
+            <line x1="764" y1="136" x2="764" y2="150" stroke="#059669" strokeWidth="1.6" markerEnd="url(#ad-cls-arr)" />
+
+            <rect x="556" y="154" width="78" height="134" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.4" />
+            <text x="595" y="176" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">SSRIs</text>
+            <text x="562" y="202" fill="#1E293B" fontSize="10">&bull; Fluoxetine</text>
+            <text x="562" y="222" fill="#1E293B" fontSize="10">&bull; Sertraline</text>
+
+            <rect x="641" y="154" width="78" height="134" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.4" />
+            <text x="680" y="176" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">SNRIs</text>
+            <text x="646" y="202" fill="#1E293B" fontSize="10">&bull; Venlafaxine</text>
+            <text x="646" y="222" fill="#1E293B" fontSize="10">&bull; Duloxetine</text>
+
+            <rect x="726" y="154" width="78" height="134" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.4" />
+            <text x="765" y="172" textAnchor="middle" fill="#065F46" fontSize="10" fontWeight="700">TeCAs /</text>
+            <text x="765" y="185" textAnchor="middle" fill="#065F46" fontSize="10" fontWeight="700">NaSSA</text>
+            <text x="731" y="206" fill="#1E293B" fontSize="10">&bull; Mianserin</text>
+            <text x="731" y="226" fill="#1E293B" fontSize="10">&bull; Mirtazapine</text>
+          </svg>
         </div>
 
         {/* 2A */}

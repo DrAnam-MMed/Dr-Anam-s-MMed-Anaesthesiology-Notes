@@ -53,19 +53,70 @@ export function AntimuscarinicsContent() {
             </li>
           </ol>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     POSTGANGLIONIC MUSCARINIC RECEPTOR ARCHITECTURE
-                                             │
-         ┌───────────────────────────────────┼───────────────────────────────────┐
-         ▼                                   ▼                                   ▼
-    M1 RECEPTOR                         M2 RECEPTOR                         M3 RECEPTOR
-  Gq-Protein-Coupled                  Gi-Protein-Coupled                  Gq-Protein-Coupled
-  (PLC → ↑IP3 / ↑DAG / ↑Ca2+)        (Inhibits AC → ↓cAMP, opens K+)    (PLC → ↑IP3 / ↑DAG / ↑Ca2+)
-         │                                   │                                   │
-• Location: Gastric parietal cells,  • Location: Myocardium (SA node,    • Location: Exocrine glands
-  autonomic ganglia, CNS.              AV node, atria).                    (salivary, bronchial, sweat),
-• Functional Effect: Gastric acid    • Functional Effect: Negative         smooth muscle (bronchial, GI,
-  secretion, ganglionic excitation.    chronotropy, dromotropy, inotropy.  urinary detrusor), eye (ciliary/iris).`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 840 295"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Postganglionic muscarinic receptor architecture comparing M1, M2, and M3 receptors"
+            >
+              <defs>
+                <marker id="amc-arch-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+                </marker>
+              </defs>
+
+              <rect x="170" y="6" width="500" height="36" rx="8" fill="#1E3A8A" />
+              <text x="420" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                POSTGANGLIONIC MUSCARINIC RECEPTOR ARCHITECTURE
+              </text>
+
+              <line x1="420" y1="42" x2="420" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+              <line x1="145" y1="56" x2="695" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+              <line x1="145" y1="56" x2="145" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-arch-arr)" />
+              <line x1="420" y1="56" x2="420" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-arch-arr)" />
+              <line x1="695" y1="56" x2="695" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-arch-arr)" />
+
+              {/* M1 */}
+              <rect x="14" y="76" width="262" height="206" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+              <rect x="14" y="76" width="262" height="52" rx="10" fill="#D97706" />
+              <text x="145" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="700">M&#x2081; RECEPTOR</text>
+              <text x="145" y="112" textAnchor="middle" fill="#FEF3C7" fontSize="10.5" fontWeight="600">G&#x71;-Protein-Coupled</text>
+              <text x="145" y="124" textAnchor="middle" fill="#FEF3C7" fontSize="9.5">(PLC &rarr; &uarr;IP&#x2083; / &uarr;DAG / &uarr;Ca&sup2;&plus;)</text>
+              <text x="26" y="154" fill="#92400E" fontSize="11" fontWeight="700">Location:</text>
+              <text x="26" y="172" fill="#1E293B" fontSize="11">Gastric parietal cells, autonomic</text>
+              <text x="26" y="188" fill="#1E293B" fontSize="11">ganglia, CNS.</text>
+              <text x="26" y="218" fill="#92400E" fontSize="11" fontWeight="700">Functional Effect:</text>
+              <text x="26" y="236" fill="#1E293B" fontSize="11">Gastric acid secretion,</text>
+              <text x="26" y="252" fill="#1E293B" fontSize="11">ganglionic excitation.</text>
+
+              {/* M2 */}
+              <rect x="289" y="76" width="262" height="206" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+              <rect x="289" y="76" width="262" height="52" rx="10" fill="#1D4ED8" />
+              <text x="420" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="700">M&#x2082; RECEPTOR</text>
+              <text x="420" y="112" textAnchor="middle" fill="#DBEAFE" fontSize="10.5" fontWeight="600">G&#x1D62;-Protein-Coupled</text>
+              <text x="420" y="124" textAnchor="middle" fill="#DBEAFE" fontSize="9.5">(Inhibits AC &rarr; &darr;cAMP, opens K&plus;)</text>
+              <text x="301" y="154" fill="#1E3A8A" fontSize="11" fontWeight="700">Location:</text>
+              <text x="301" y="172" fill="#1E293B" fontSize="11">Myocardium (SA node, AV node,</text>
+              <text x="301" y="188" fill="#1E293B" fontSize="11">atria).</text>
+              <text x="301" y="218" fill="#1E3A8A" fontSize="11" fontWeight="700">Functional Effect:</text>
+              <text x="301" y="236" fill="#1E293B" fontSize="11">Negative chronotropy,</text>
+              <text x="301" y="252" fill="#1E293B" fontSize="11">dromotropy, and inotropy.</text>
+
+              {/* M3 */}
+              <rect x="564" y="76" width="262" height="206" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+              <rect x="564" y="76" width="262" height="52" rx="10" fill="#059669" />
+              <text x="695" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="700">M&#x2083; RECEPTOR</text>
+              <text x="695" y="112" textAnchor="middle" fill="#D1FAE5" fontSize="10.5" fontWeight="600">G&#x71;-Protein-Coupled</text>
+              <text x="695" y="124" textAnchor="middle" fill="#D1FAE5" fontSize="9.5">(PLC &rarr; &uarr;IP&#x2083; / &uarr;DAG / &uarr;Ca&sup2;&plus;)</text>
+              <text x="576" y="154" fill="#065F46" fontSize="11" fontWeight="700">Location:</text>
+              <text x="576" y="172" fill="#1E293B" fontSize="11">Exocrine glands (salivary, bronchial,</text>
+              <text x="576" y="188" fill="#1E293B" fontSize="11">sweat), smooth muscle (GI, bladder,</text>
+              <text x="576" y="204" fill="#1E293B" fontSize="11">bronchial), eye (ciliary / iris).</text>
+              <text x="576" y="232" fill="#065F46" fontSize="11" fontWeight="700">Functional Effect:</text>
+              <text x="576" y="250" fill="#1E293B" fontSize="11">Secretions, contraction, miosis.</text>
+            </svg>
           </div>
         </div>
       </section>
@@ -81,19 +132,53 @@ export function AntimuscarinicsContent() {
           Antimuscarinic drugs are classified according to their <strong>chemical structure (amine hierarchy)</strong> and <strong>origin</strong>, which dictates their physicochemical properties, lipid solubility, and ability to cross the blood–brain barrier (BBB) and placenta:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       CLASSIFICATION OF ANTIMUSCARINIC AGENTS
-                                          │
-         ┌────────────────────────────────┴────────────────────────────────┐
-         ▼                                                                 ▼
-TERTIARY (3°) AMINES                                          QUATERNARY (4°) AMMONIUM COMPOUNDS
-(Lipophilic, uncharged; cross BBB & placenta)                 (Hydrophilic, permanently charged; no BBB transit)
-• Naturally Occurring Alkaloids:                              • Synthetic / Semi-Synthetic Derivatives:
-  - Atropine (dl-hyoscyamine)                                   - Glycopyrronium bromide (Glycopyrrolate)
-  - Hyoscine hydrobromide (Scopolamine)                         - Ipratropium bromide
-• Synthetic Centrally-Acting Tertiary Amines:                   - Tiotropium bromide
-  - Benztropine, Procyclidine, Trihexyphenidyl (anti-PD)        - Hyoscine butylbromide (Buscopan)
-  - Tropicamide, Cyclopentolate (ophthalmic mydriatics)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 285"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of antimuscarinic agents into tertiary amines and quaternary ammonium compounds"
+          >
+            <defs>
+              <marker id="amc-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="200" y="6" width="420" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              CLASSIFICATION OF ANTIMUSCARINIC AGENTS
+            </text>
+
+            <line x1="410" y1="42" x2="410" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="205" y1="58" x2="615" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="205" y1="58" x2="205" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-cls-arr)" />
+            <line x1="615" y1="58" x2="615" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-cls-arr)" />
+
+            {/* Tertiary Amines */}
+            <rect x="14" y="78" width="382" height="196" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.8" />
+            <rect x="14" y="78" width="382" height="44" rx="10" fill="#D97706" />
+            <text x="205" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">TERTIARY (3&deg;) AMINES</text>
+            <text x="205" y="114" textAnchor="middle" fill="#FEF3C7" fontSize="10">(Lipophilic, uncharged; cross BBB &amp; placenta)</text>
+            <text x="28" y="144" fill="#92400E" fontSize="11" fontWeight="700">&bull; Naturally Occurring Alkaloids:</text>
+            <text x="42" y="164" fill="#1E293B" fontSize="11">&ndash; Atropine (dl-hyoscyamine)</text>
+            <text x="42" y="182" fill="#1E293B" fontSize="11">&ndash; Hyoscine hydrobromide (Scopolamine)</text>
+            <text x="28" y="210" fill="#92400E" fontSize="11" fontWeight="700">&bull; Synthetic Centrally-Acting Tertiary Amines:</text>
+            <text x="42" y="230" fill="#1E293B" fontSize="11">&ndash; Benztropine, Procyclidine, Trihexyphenidyl (anti-PD)</text>
+            <text x="42" y="248" fill="#1E293B" fontSize="11">&ndash; Tropicamide, Cyclopentolate (mydriatics)</text>
+
+            {/* Quaternary Ammonium */}
+            <rect x="424" y="78" width="382" height="196" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.8" />
+            <rect x="424" y="78" width="382" height="44" rx="10" fill="#1D4ED8" />
+            <text x="615" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">QUATERNARY (4&deg;) AMMONIUM COMPOUNDS</text>
+            <text x="615" y="114" textAnchor="middle" fill="#DBEAFE" fontSize="10">(Hydrophilic, permanently charged; no BBB transit)</text>
+            <text x="438" y="144" fill="#1E3A8A" fontSize="11" fontWeight="700">&bull; Synthetic / Semi-Synthetic Derivatives:</text>
+            <text x="452" y="168" fill="#1E293B" fontSize="11.5">&ndash; Glycopyrronium bromide (Glycopyrrolate)</text>
+            <text x="452" y="194" fill="#1E293B" fontSize="11.5">&ndash; Ipratropium bromide</text>
+            <text x="452" y="220" fill="#1E293B" fontSize="11.5">&ndash; Tiotropium bromide</text>
+            <text x="452" y="246" fill="#1E293B" fontSize="11.5">&ndash; Hyoscine butylbromide (Buscopan)</text>
+          </svg>
         </div>
 
         <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
@@ -145,20 +230,67 @@ TERTIARY (3°) AMINES                                          QUATERNARY (4°) 
               1. Atropine (dl-Hyoscyamine)
             </h6>
 
-            <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-              <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                      ATROPINE: MECHANISM OF RECEPTOR ANTAGONISM
-                                          │
-      Racemic mixture of D- and L-hyoscyamine (L-enantiomer is biologically active)
-                                          │
-                                          ▼
-     Competitive, reversible antagonism of Acetylcholine across M1, M2, and M3 receptors
-                                          │
-         ┌────────────────────────────────┼────────────────────────────────┐
-         ▼                                ▼                                ▼
-   CARDIAC M2 BLOCKADE              GLANDULAR M3 BLOCKADE            SMOOTH MUSCLE M3 BLOCKADE
-   Abolishes vagal brake on SA/AV   Inhibits salivary, bronchial,    Relaxes bronchial, GI, and urinary
-   nodes → Tachycardia, ↑AV rate    and eccrine sweat secretions     smooth muscle → Bronchodilation,
-   (biphasic: low dose bradycardia) (antisialagogue, anhydrosis)     mydriasis, cycloplegia, urinary retention`}</pre>
+            <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+              <svg
+                viewBox="0 0 840 315"
+                className="w-full max-w-3xl h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Atropine mechanism of competitive reversible antagonism across M1, M2, and M3 muscarinic receptors"
+              >
+                <defs>
+                  <marker id="amc-atr-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+                  </marker>
+                </defs>
+
+                <rect x="190" y="6" width="460" height="36" rx="8" fill="#1E3A8A" />
+                <text x="420" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                  ATROPINE: MECHANISM OF RECEPTOR ANTAGONISM
+                </text>
+
+                <line x1="420" y1="42" x2="420" y2="54" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-atr-arr)" />
+                <rect x="120" y="56" width="600" height="32" rx="8" fill="#F8FAFC" stroke="#94A3B8" strokeWidth="1.4" />
+                <text x="420" y="77" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">
+                  Racemic mixture of D- and L-hyoscyamine (L-enantiomer is biologically active)
+                </text>
+
+                <line x1="420" y1="88" x2="420" y2="104" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-atr-arr)" />
+                <rect x="100" y="106" width="640" height="34" rx="8" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.6" />
+                <text x="420" y="128" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">
+                  Competitive, reversible antagonism of Acetylcholine across M&#x2081;, M&#x2082;, and M&#x2083; receptors
+                </text>
+
+                <line x1="420" y1="140" x2="420" y2="156" stroke="#1E3A8A" strokeWidth="2" />
+                <line x1="145" y1="156" x2="695" y2="156" stroke="#1E3A8A" strokeWidth="2" />
+                <line x1="145" y1="156" x2="145" y2="172" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-atr-arr)" />
+                <line x1="420" y1="156" x2="420" y2="172" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-atr-arr)" />
+                <line x1="695" y1="156" x2="695" y2="172" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-atr-arr)" />
+
+                {/* Cardiac M2 */}
+                <rect x="14" y="176" width="262" height="128" rx="9" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.5" />
+                <rect x="14" y="176" width="262" height="34" rx="9" fill="#DC2626" />
+                <text x="145" y="198" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">CARDIAC M&#x2082; BLOCKADE</text>
+                <text x="26" y="232" fill="#1E293B" fontSize="11">Abolishes vagal brake on SA/AV nodes</text>
+                <text x="26" y="252" fill="#991B1B" fontSize="11" fontWeight="700">&rarr; Tachycardia, &uarr; AV conduction</text>
+                <text x="26" y="274" fill="#475569" fontSize="10.5">(Biphasic: low-dose bradycardia)</text>
+
+                {/* Glandular M3 */}
+                <rect x="289" y="176" width="262" height="128" rx="9" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+                <rect x="289" y="176" width="262" height="34" rx="9" fill="#1D4ED8" />
+                <text x="420" y="198" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">GLANDULAR M&#x2083; BLOCKADE</text>
+                <text x="301" y="232" fill="#1E293B" fontSize="11">Inhibits salivary, bronchial, and</text>
+                <text x="301" y="252" fill="#1E293B" fontSize="11">eccrine sweat secretions</text>
+                <text x="301" y="274" fill="#1E3A8A" fontSize="11" fontWeight="700">&rarr; Antisialagogue, anhidrosis</text>
+
+                {/* Smooth Muscle M3 */}
+                <rect x="564" y="176" width="262" height="128" rx="9" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+                <rect x="564" y="176" width="262" height="34" rx="9" fill="#059669" />
+                <text x="695" y="198" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">SMOOTH MUSCLE M&#x2083; BLOCKADE</text>
+                <text x="576" y="232" fill="#1E293B" fontSize="11">Relaxes bronchial, GI &amp; urinary muscle</text>
+                <text x="576" y="252" fill="#065F46" fontSize="11" fontWeight="700">&rarr; Bronchodilation, mydriasis,</text>
+                <text x="576" y="272" fill="#065F46" fontSize="11" fontWeight="700">cycloplegia, urinary retention</text>
+              </svg>
             </div>
 
             <ul className="list-disc pl-5 space-y-2.5">
@@ -345,18 +477,57 @@ TERTIARY (3°) AMINES                                          QUATERNARY (4°) 
               1. Glycopyrronium Bromide (Glycopyrrolate)
             </h6>
 
-            <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-              <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`             GLYCOPYRROLATE: THE POLAR QUATERNARY AMMONIUM ADVANTAGE
-                                        │
-           Permanently Ionized Cationic Structure [N+(CH3)2]
-                                        │
-         ┌──────────────────────────────┴──────────────────────────────┐
-         ▼                                                             ▼
-CANNOT CROSS BLOOD-BRAIN BARRIER                               RESTRICTED TO PERIPHERAL TISSUES
-• Zero central anticholinergic syndrome.                       • M3 Block: Potent antisialagogue (5x atropine;
-• Zero central sedation or amnesia.                              lasts 8 hours); reduces gastric volume by 90%.
-• Maintains patient cooperation in Awake                       • M2 Block: Vagolytic tachycardia (lasts 2–3 h;
-  Fibreoptic Intubation (AFOI).                                  fewer dysrhythmias than atropine).`}</pre>
+            <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+              <svg
+                viewBox="0 0 820 265"
+                className="w-full max-w-3xl h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Glycopyrrolate quaternary ammonium advantage: cannot cross blood-brain barrier and restricted to peripheral tissues"
+              >
+                <defs>
+                  <marker id="amc-gly-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+                  </marker>
+                </defs>
+
+                <rect x="165" y="6" width="490" height="36" rx="8" fill="#1E3A8A" />
+                <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                  GLYCOPYRROLATE: POLAR QUATERNARY AMMONIUM ADVANTAGE
+                </text>
+
+                <line x1="410" y1="42" x2="410" y2="54" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-gly-arr)" />
+                <rect x="210" y="56" width="400" height="32" rx="8" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.5" />
+                <text x="410" y="77" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">
+                  Permanently Ionized Cationic Structure [&ndash;N&plus;(CH&#x2083;)&#x2082;&ndash;]
+                </text>
+
+                <line x1="410" y1="88" x2="410" y2="104" stroke="#1E3A8A" strokeWidth="2" />
+                <line x1="205" y1="104" x2="615" y2="104" stroke="#1E3A8A" strokeWidth="2" />
+                <line x1="205" y1="104" x2="205" y2="118" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-gly-arr)" />
+                <line x1="615" y1="104" x2="615" y2="118" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#amc-gly-arr)" />
+
+                {/* Left Card */}
+                <rect x="14" y="122" width="382" height="132" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+                <rect x="14" y="122" width="382" height="34" rx="10" fill="#059669" />
+                <text x="205" y="144" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">
+                  CANNOT CROSS BLOOD&ndash;BRAIN BARRIER
+                </text>
+                <text x="28" y="180" fill="#1E293B" fontSize="11.5">&bull; Zero central anticholinergic syndrome.</text>
+                <text x="28" y="204" fill="#1E293B" fontSize="11.5">&bull; Zero central sedation or amnesia.</text>
+                <text x="28" y="228" fill="#1E293B" fontSize="11.5">&bull; Maintains cooperation in Awake Fibreoptic Intubation.</text>
+
+                {/* Right Card */}
+                <rect x="424" y="122" width="382" height="132" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+                <rect x="424" y="122" width="382" height="34" rx="10" fill="#1D4ED8" />
+                <text x="615" y="144" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">
+                  RESTRICTED TO PERIPHERAL TISSUES
+                </text>
+                <text x="438" y="176" fill="#1E293B" fontSize="11">&bull; M&#x2083; Block: Potent antisialagogue (5&times; atropine; lasts 8 h);</text>
+                <text x="448" y="194" fill="#1E293B" fontSize="11">reduces gastric acid volume by ~90%.</text>
+                <text x="438" y="218" fill="#1E293B" fontSize="11">&bull; M&#x2082; Block: Vagolytic tachycardia (lasts 2&ndash;3 h;</text>
+                <text x="448" y="236" fill="#1E293B" fontSize="11">fewer dysrhythmias than atropine).</text>
+              </svg>
             </div>
 
             <ul className="list-disc pl-5 space-y-2.5">

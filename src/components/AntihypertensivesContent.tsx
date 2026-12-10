@@ -56,19 +56,74 @@ export function AntihypertensivesContent() {
           2. Systematic Classification, Mechanisms, Examples &amp; Side Effects
         </h4>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       TAXONOMY OF ANTIHYPERTENSIVE AGENTS
-                                        │
-     ┌───────────────────────┬──────────┴──────────┬────────────────────────┐
-     ▼                       ▼                     ▼                        ▼
-RAAS INHIBITORS         SYMPATHOLYTICS        CALCIUM CHANNEL          DIRECT & INDIRECT
-(Renin, ACE, AT₁, MR)   (Central, α, β, α+β)   BLOCKERS (CCBs)          VASODILATORS
-     │                       │                     │                        │
-     ├─ ACEIs                ├─ Central α₂ Agonist ├─ Dihydropyridines      ├─ Nitrodilators
-     ├─ ARBs (AT₁ Blockers)  ├─ Selective α₁ Block ├─ Phenylalkylamines     ├─ K⁺ Channel Openers
-     └─ Aldosterone Blockers ├─ β-Blockers (β₁, β₂)└─ Benzothiazepines      ├─ Hydralazine
-                             └─ Mixed α/β Block                             └─ Diuretics (Thiazides)`}</pre>
+        {/* Antihypertensive Taxonomy Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 270"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Taxonomy of antihypertensive agents: RAAS inhibitors, sympatholytics, calcium channel blockers, and vasodilators/diuretics"
+          >
+            <defs>
+              <marker id="ah-tax-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="200" y="6" width="420" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              TAXONOMY OF ANTIHYPERTENSIVE AGENTS
+            </text>
+
+            <line x1="410" y1="42" x2="410" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="108" y1="58" x2="712" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="108" y1="58" x2="108" y2="76" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ah-tax-arr)" />
+            <line x1="309" y1="58" x2="309" y2="76" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ah-tax-arr)" />
+            <line x1="511" y1="58" x2="511" y2="76" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ah-tax-arr)" />
+            <line x1="712" y1="58" x2="712" y2="76" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ah-tax-arr)" />
+
+            {/* Column 1 */}
+            <rect x="14" y="80" width="188" height="178" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="14" y="80" width="188" height="44" rx="10" fill="#1D4ED8" />
+            <text x="108" y="100" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">RAAS INHIBITORS</text>
+            <text x="108" y="115" textAnchor="middle" fill="#DBEAFE" fontSize="10">(Renin, ACE, AT&#x2081;, MR)</text>
+            <text x="26" y="148" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; ACE Inhibitors (ACEIs)</text>
+            <text x="26" y="176" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; ARBs (AT&#x2081; Blockers)</text>
+            <text x="26" y="204" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Aldosterone Antagonists</text>
+            <text x="26" y="232" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Direct Renin Inhibitors</text>
+
+            {/* Column 2 */}
+            <rect x="215" y="80" width="188" height="178" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <rect x="215" y="80" width="188" height="44" rx="10" fill="#059669" />
+            <text x="309" y="100" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">SYMPATHOLYTICS</text>
+            <text x="309" y="115" textAnchor="middle" fill="#D1FAE5" fontSize="10">(Central, &alpha;, &beta;, &alpha;+&beta;)</text>
+            <text x="227" y="148" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Central &alpha;&#x2082;-Agonists</text>
+            <text x="227" y="176" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Selective &alpha;&#x2081;-Blockers</text>
+            <text x="227" y="204" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; &beta;-Blockers (&beta;&#x2081;, &beta;&#x2082;)</text>
+            <text x="227" y="232" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Mixed &alpha;/&beta;-Blockers</text>
+
+            {/* Column 3 */}
+            <rect x="417" y="80" width="188" height="178" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <rect x="417" y="80" width="188" height="44" rx="10" fill="#D97706" />
+            <text x="511" y="100" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">CALCIUM CHANNEL</text>
+            <text x="511" y="115" textAnchor="middle" fill="#FEF3C7" fontSize="10.5" fontWeight="700">BLOCKERS (CCBs)</text>
+            <text x="429" y="152" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Dihydropyridines (DHP)</text>
+            <text x="439" y="168" fill="#64748B" fontSize="10">(Vascular selective)</text>
+            <text x="429" y="194" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Phenylalkylamines</text>
+            <text x="439" y="210" fill="#64748B" fontSize="10">(Cardio-selective)</text>
+            <text x="429" y="234" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Benzothiazepines</text>
+
+            {/* Column 4 */}
+            <rect x="618" y="80" width="188" height="178" rx="10" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.6" />
+            <rect x="618" y="80" width="188" height="44" rx="10" fill="#7C3AED" />
+            <text x="712" y="100" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="700">DIRECT &amp; INDIRECT</text>
+            <text x="712" y="115" textAnchor="middle" fill="#EDE9FE" fontSize="10.5" fontWeight="700">VASODILATORS</text>
+            <text x="630" y="148" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Nitrodilators (NO)</text>
+            <text x="630" y="176" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; K&plus; Channel Openers</text>
+            <text x="630" y="204" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Hydralazine</text>
+            <text x="630" y="232" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Diuretics (Thiazides)</text>
+          </svg>
         </div>
 
         {/* B-A-N-D-V-O Mnemonic Box */}

@@ -43,21 +43,64 @@ export function NmbReversalAgentsContent() {
           Neuromuscular reversal agents are divided into two distinct pharmacological classes based on their molecular mechanism of action:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`             CLASSIFICATION OF NEUROMUSCULAR REVERSAL AGENTS
-                                    │
-         ┌──────────────────────────┴──────────────────────────┐
-         ▼                                                     ▼
-ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING AGENTS
-(Anticholinesterases / Indirect Antagonists)        (Encapsulating Inactivation Agents)
-• Reversible Carbamylating Esters:                  • Modified γ-Cyclodextrins:
-  - Neostigmine                                       - Sugammadex
-  - Pyridostigmine                                  • Novel Investigational Calixarenes:
-  - Physostigmine (tertiary amine)                    - Calabadion (broad-spectrum research)
-• Reversible Electrostatic Inhibitors:
-  - Edrophonium
-• Irreversible Phosphorylating Agents:
-  - Organophosphates (toxicological)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 840 330"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of Neuromuscular Reversal Agents into Acetylcholinesterase Inhibitors (Neostigmine, Pyridostigmine, Physostigmine, Edrophonium, Organophosphates) and Selective Relaxant Binding Agents (Sugammadex, Calabadion)"
+          >
+            <defs>
+              <marker id="nmb-rev-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+              <marker id="nmb-rev-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669" />
+              </marker>
+            </defs>
+
+            <rect x="160" y="14" width="520" height="36" rx="8" fill="#1E3A8A" />
+            <text x="420" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              CLASSIFICATION OF NEUROMUSCULAR REVERSAL AGENTS
+            </text>
+
+            <line x1="420" y1="50" x2="420" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="215" y1="70" x2="625" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="215" y1="70" x2="215" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#nmb-rev-blue)" />
+            <line x1="625" y1="70" x2="625" y2="90" stroke="#059669" strokeWidth="2" markerEnd="url(#nmb-rev-green)" />
+
+            <rect x="28" y="96" width="374" height="218" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="28" y="96" width="374" height="44" rx="8" fill="#1D4ED8" />
+            <text x="215" y="116" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">
+              ACETYLCHOLINESTERASE INHIBITORS
+            </text>
+            <text x="215" y="132" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#DBEAFE">
+              Anticholinesterases / Indirect Antagonists
+            </text>
+            <text x="44" y="162" fontSize="11" fontWeight="700" fill="#1E3A8A">&bull; Reversible Carbamylating Esters:</text>
+            <text x="56" y="180" fontSize="10.8" fill="#1E293B">- Neostigmine &bull; Pyridostigmine</text>
+            <text x="56" y="196" fontSize="10.8" fill="#1E293B">- Physostigmine (tertiary amine; crosses BBB)</text>
+            <text x="44" y="222" fontSize="11" fontWeight="700" fill="#1E3A8A">&bull; Reversible Electrostatic Inhibitor:</text>
+            <text x="56" y="240" fontSize="10.8" fill="#1E293B">- Edrophonium</text>
+            <text x="44" y="266" fontSize="11" fontWeight="700" fill="#B91C1C">&bull; Irreversible Phosphorylating Agents:</text>
+            <text x="56" y="284" fontSize="10.8" fill="#991B1B">- Organophosphates (toxicological)</text>
+
+            <rect x="438" y="96" width="374" height="218" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <rect x="438" y="96" width="374" height="44" rx="8" fill="#059669" />
+            <text x="625" y="116" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">
+              SELECTIVE RELAXANT BINDING AGENTS
+            </text>
+            <text x="625" y="132" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#D1FAE5">
+              Encapsulating Inactivation Agents
+            </text>
+            <text x="454" y="166" fontSize="11" fontWeight="700" fill="#047857">&bull; Modified &gamma;-Cyclodextrins:</text>
+            <text x="466" y="186" fontSize="11" fontWeight="700" fill="#1E293B">- Sugammadex</text>
+            <text x="466" y="204" fontSize="10.5" fill="#475569">(1:1 host-guest rocuronium/vecuronium sink)</text>
+            <text x="454" y="240" fontSize="11" fontWeight="700" fill="#047857">&bull; Novel Investigational Calixarenes:</text>
+            <text x="466" y="260" fontSize="11" fill="#1E293B">- Calabadion</text>
+            <text x="466" y="278" fontSize="10.5" fill="#475569">(broad-spectrum research)</text>
+          </svg>
         </div>
 
         <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/30">
@@ -143,25 +186,63 @@ ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING A
               A. Neostigmine Methylsulfate
             </h6>
 
-            <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-              <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                  NEOSTIGMINE: MECHANISM OF ENZYME CARBAMYLATION
-                                        │
-           Neostigmine transfers an alkyl carbamate group to the
-                 esteratic site (serine) of Acetylcholinesterase
-                                        │
-                                        ▼
-                   Formation of Carbamylated Enzyme Intermediate
-                                        │
-                                        ▼
-             Hydrolysis occurs at a rate orders of magnitude slower
-                     than the hydrolysis of Acetylcholine
-                                        │
-                                        ▼
-             Accumulation of endogenous Acetylcholine within the NMJ
-                                        │
-                                        ▼
-           Competitive displacement of non-depolarizing blocker from
-               nAChR α1-subunits (Law of Mass Action; Emax preserved)`}</pre>
+            <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+              <svg
+                viewBox="0 0 800 410"
+                className="w-full max-w-3xl h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Neostigmine mechanism of enzyme carbamylation: transfers carbamate to serine esteratic site of AChE, slowly hydrolyzed intermediate causes NMJ ACh accumulation, competitively displacing NDMRs from nAChR alpha1 subunits"
+              >
+                <defs>
+                  <marker id="nmb-neo-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+                  </marker>
+                </defs>
+
+                <rect x="160" y="12" width="480" height="36" rx="8" fill="#1E3A8A" />
+                <text x="400" y="35" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                  NEOSTIGMINE: MECHANISM OF ENZYME CARBAMYLATION
+                </text>
+
+                <rect x="105" y="62" width="590" height="46" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+                <text x="400" y="81" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                  1. Neostigmine transfers an alkyl carbamate group
+                </text>
+                <text x="400" y="98" textAnchor="middle" fontSize="11" fill="#334155">
+                  to the esteratic site (serine residue) of Acetylcholinesterase (AChE)
+                </text>
+                <line x1="400" y1="108" x2="400" y2="124" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#nmb-neo-blue)" />
+
+                <rect x="145" y="130" width="510" height="38" rx="7" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.5" />
+                <text x="400" y="154" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+                  2. Formation of Carbamylated Enzyme Intermediate
+                </text>
+                <line x1="400" y1="168" x2="400" y2="184" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#nmb-neo-blue)" />
+
+                <rect x="105" y="190" width="590" height="46" rx="7" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+                <text x="400" y="209" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#B45309">
+                  3. Slow De-carbamylation Kinetics
+                </text>
+                <text x="400" y="226" textAnchor="middle" fontSize="11" fill="#334155">
+                  Hydrolysis occurs orders of magnitude slower than ACh hydrolysis (minutes vs. &mu;s)
+                </text>
+                <line x1="400" y1="236" x2="400" y2="252" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#nmb-neo-blue)" />
+
+                <rect x="145" y="258" width="510" height="38" rx="7" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.5" />
+                <text x="400" y="282" textAnchor="middle" fontSize="12" fontWeight="700" fill="#0369A1">
+                  4. Accumulation of Endogenous Acetylcholine within the NMJ
+                </text>
+                <line x1="400" y1="296" x2="400" y2="312" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#nmb-neo-blue)" />
+
+                <rect x="95" y="318" width="610" height="58" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.8" />
+                <text x="400" y="342" textAnchor="middle" fontSize="12" fontWeight="700" fill="#047857">
+                  5. Competitive Displacement of Non-Depolarizing Blocker
+                </text>
+                <text x="400" y="362" textAnchor="middle" fontSize="11" fontWeight="600" fill="#065F46">
+                  ACh outcompetes NDMRs at nAChR &alpha;1-subunits (Law of Mass Action; Emax preserved)
+                </text>
+              </svg>
             </div>
 
             <ul className="list-disc pl-5 space-y-2.5">
@@ -369,26 +450,66 @@ ACETYLCHOLINESTERASE INHIBITORS                     SELECTIVE RELAXANT BINDING A
               Sugammadex Sodium
             </h6>
 
-            <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-              <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                  SUGAMMADEX: 1:1 MOLECULAR ENCAPSULATION SINK
-                                        │
-             Intravenous injection of modified γ-cyclodextrin
-              (8 lipophilic glucopyranose units + 8 carboxyl groups)
-                                        │
-                                        ▼
-             Encapsulates circulating free Rocuronium in plasma via
-              van der Waals forces, hydrophobic binding & electrostatics
-                                        │
-                                        ▼
-              Free Rocuronium plasma concentration drops to near zero
-                                        │
-                                        ▼
-           A steep concentration gradient is established from NMJ to plasma;
-             Rocuronium rapidly diffuses away from post-junctional nAChRs
-                                        │
-                                        ▼
-             Post-junctional α1-subunits vacated; endogenous ACh binds,
-                  rapidly restoring neuromuscular transmission`}</pre>
+            <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+              <svg
+                viewBox="0 0 800 415"
+                className="w-full max-w-3xl h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Sugammadex 1:1 molecular encapsulation sink: IV modified gamma-cyclodextrin encapsulates free plasma rocuronium, dropping plasma level to zero and creating an NMJ-to-plasma gradient that draws rocuronium off post-junctional nAChRs"
+              >
+                <defs>
+                  <marker id="nmb-sug-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669" />
+                  </marker>
+                </defs>
+
+                <rect x="160" y="12" width="480" height="36" rx="8" fill="#1E3A8A" />
+                <text x="400" y="35" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                  SUGAMMADEX: 1:1 MOLECULAR ENCAPSULATION SINK
+                </text>
+
+                <rect x="105" y="62" width="590" height="46" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+                <text x="400" y="81" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                  1. IV Injection of Modified &gamma;-Cyclodextrin
+                </text>
+                <text x="400" y="98" textAnchor="middle" fontSize="11" fill="#334155">
+                  8 lipophilic glucopyranose ring units + 8 negatively charged carboxyl arms
+                </text>
+                <line x1="400" y1="108" x2="400" y2="124" stroke="#059669" strokeWidth="2" markerEnd="url(#nmb-sug-green)" />
+
+                <rect x="105" y="130" width="590" height="48" rx="7" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.5" />
+                <text x="400" y="150" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0369A1">
+                  2. 1:1 Host-Guest Plasma Encapsulation
+                </text>
+                <text x="400" y="168" textAnchor="middle" fontSize="11" fill="#334155">
+                  Traps free Rocuronium via van der Waals, hydrophobic &amp; electrostatic binding
+                </text>
+                <line x1="400" y1="178" x2="400" y2="194" stroke="#059669" strokeWidth="2" markerEnd="url(#nmb-sug-green)" />
+
+                <rect x="145" y="200" width="510" height="38" rx="7" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+                <text x="400" y="224" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B45309">
+                  3. Free Rocuronium Plasma Concentration Drops to Near Zero
+                </text>
+                <line x1="400" y1="238" x2="400" y2="254" stroke="#059669" strokeWidth="2" markerEnd="url(#nmb-sug-green)" />
+
+                <rect x="95" y="260" width="610" height="48" rx="7" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.5" />
+                <text x="400" y="280" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                  4. Steep NMJ &rarr; Plasma Concentration Gradient
+                </text>
+                <text x="400" y="298" textAnchor="middle" fontSize="11" fill="#1E40AF">
+                  Rocuronium rapidly diffuses away from post-junctional nAChRs into plasma sink
+                </text>
+                <line x1="400" y1="308" x2="400" y2="324" stroke="#059669" strokeWidth="2" markerEnd="url(#nmb-sug-green)" />
+
+                <rect x="105" y="330" width="590" height="58" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.8" />
+                <text x="400" y="354" textAnchor="middle" fontSize="12" fontWeight="700" fill="#047857">
+                  5. Rapid Restoration of Neuromuscular Transmission
+                </text>
+                <text x="400" y="374" textAnchor="middle" fontSize="11" fontWeight="600" fill="#065F46">
+                  Post-junctional &alpha;1-subunits vacated; endogenous ACh binds normally (any block depth)
+                </text>
+              </svg>
             </div>
 
             <ul className="list-disc pl-5 space-y-2.5">

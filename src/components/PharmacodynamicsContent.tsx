@@ -1276,20 +1276,118 @@ export function PharmacodynamicsContent() {
             </li>
           </ul>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                  GRADED SEMILOG CONCENTRATION-RESPONSE PROFILES
-  Effect (% Emax)
-   100 │                   ┌─────────────────────────── Full Agonist (Emax = 1.0)
-       │                 / │    ┌────────────────────── Drug B (Lower Potency)
-    80 │                /  │   /
-       │               /   │  /
-    50 │- - - - - - - ●- - │-●- - - - - - - - - - - - - Half-Maximal Effect (EC50)
-       │             /|    │/│        ┌──────────────── Partial Agonist (Emax = 0.6)
-    20 │            / │    / │       /
-       │          /   │   /  │      /
-     0 └─────────┴────┴──┴───┴─────┴──────────────────► Log [Drug Concentration]
-                EC50 (A)    EC50 (B)
-             (Higher Potency)`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 820 390"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Graded Semilog Concentration-Response Profiles comparing Full Agonist A (higher potency, Emax 1.0), Drug B (lower potency, Emax 1.0), and Partial Agonist (Emax 0.6)"
+            >
+              <defs>
+                <marker id="pd-semilog-ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155" />
+                </marker>
+                <marker id="pd-semilog-shift" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284C7" />
+                </marker>
+              </defs>
+
+              <rect x="160" y="12" width="500" height="36" rx="8" fill="#1E3A8A" />
+              <text x="410" y="35" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                GRADED SEMILOG CONCENTRATION-RESPONSE PROFILES
+              </text>
+
+              {/* Plot Area: X 110..730 (width 620), Y 70..310 (height 240; 100% at y=82, 0% at y=310 -> 100% span = 228px) */}
+              {/* Grid lines */}
+              <line x1="110" y1="82" x2="710" y2="82" stroke="#E2E8F0" strokeWidth="1" strokeDasharray="4 4" />
+              <line x1="110" y1="127.6" x2="710" y2="127.6" stroke="#E2E8F0" strokeWidth="1" strokeDasharray="4 4" />
+              <line x1="110" y1="173.2" x2="710" y2="173.2" stroke="#CBD5E1" strokeWidth="1.2" strokeDasharray="4 4" />
+              <line x1="110" y1="196" x2="710" y2="196" stroke="#94A3B8" strokeWidth="1.3" strokeDasharray="5 4" />
+              <line x1="110" y1="264.4" x2="710" y2="264.4" stroke="#E2E8F0" strokeWidth="1" strokeDasharray="4 4" />
+
+              {/* Partial Agonist 60% ceiling reference (100% -> 82, 60% -> 310 - 0.6*228 = 173.2) */}
+              {/* Full Agonist A: EC50 at x=280 -> y=196; smooth Hill curve across x=120..520 */}
+              <path
+                d="M 120 307 C 185 304, 215 288, 245 246 C 263 220, 271 208, 280 196 C 289 184, 297 172, 315 146 C 345 104, 375 86, 445 83 L 700 82"
+                fill="none"
+                stroke="#1D4ED8"
+                strokeWidth="3.2"
+                strokeLinecap="round"
+              />
+
+              {/* Drug B (Lower Potency): shifted right by +145px -> EC50 at x=425 */}
+              <path
+                d="M 245 307 C 315 304, 360 288, 390 246 C 408 220, 416 208, 425 196 C 434 184, 442 172, 460 146 C 490 104, 520 86, 590 83 L 700 82"
+                fill="none"
+                stroke="#0284C7"
+                strokeWidth="3"
+                strokeLinecap="round"
+              />
+
+              {/* Partial Agonist (Emax = 0.6 -> ceiling y=173.2), EC50_partial at y=241.6 */}
+              <path
+                d="M 180 308 C 250 306, 305 294, 355 262 C 390 239, 415 220, 455 196 C 495 178, 535 174, 595 173.2 L 700 173.2"
+                fill="none"
+                stroke="#D97706"
+                strokeWidth="3"
+                strokeDasharray="7 4"
+                strokeLinecap="round"
+              />
+
+              {/* Axes */}
+              <line x1="110" y1="310" x2="110" y2="66" stroke="#334155" strokeWidth="2.2" markerEnd="url(#pd-semilog-ax)" />
+              <line x1="110" y1="310" x2="730" y2="310" stroke="#334155" strokeWidth="2.2" markerEnd="url(#pd-semilog-ax)" />
+
+              {/* Y-axis labels */}
+              <text x="100" y="86" textAnchor="end" fontSize="11.5" fontWeight="700" fill="#334155">100</text>
+              <text x="100" y="132" textAnchor="end" fontSize="11.5" fontWeight="600" fill="#475569">80</text>
+              <text x="100" y="177" textAnchor="end" fontSize="11.5" fontWeight="700" fill="#D97706">60</text>
+              <text x="100" y="200" textAnchor="end" fontSize="11.5" fontWeight="700" fill="#1E3A8A">50</text>
+              <text x="100" y="269" textAnchor="end" fontSize="11.5" fontWeight="600" fill="#475569">20</text>
+              <text x="100" y="314" textAnchor="end" fontSize="11.5" fontWeight="600" fill="#475569">0</text>
+              <text x="38" y="190" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A" transform="rotate(-90 38 190)">
+                Effect (% Emax)
+              </text>
+
+              {/* X-axis label */}
+              <text x="420" y="368" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">
+                Log [Drug Concentration]
+              </text>
+
+              {/* EC50 Drop-lines & Points */}
+              <line x1="280" y1="196" x2="280" y2="310" stroke="#1D4ED8" strokeWidth="1.5" strokeDasharray="4 3" />
+              <circle cx="280" cy="196" r="5.5" fill="#1D4ED8" stroke="#FFFFFF" strokeWidth="1.8" />
+              <text x="280" y="328" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1D4ED8">EC50 (A)</text>
+              <text x="280" y="344" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#1E40AF">(Higher Potency)</text>
+
+              <line x1="425" y1="196" x2="425" y2="310" stroke="#0284C7" strokeWidth="1.5" strokeDasharray="4 3" />
+              <circle cx="425" cy="196" r="5.5" fill="#0284C7" stroke="#FFFFFF" strokeWidth="1.8" />
+              <text x="425" y="328" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0284C7">EC50 (B)</text>
+              <text x="425" y="344" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#0369A1">(Lower Potency)</text>
+
+              {/* Shift indicator */}
+              <line x1="292" y1="196" x2="412" y2="196" stroke="#0284C7" strokeWidth="1.6" markerEnd="url(#pd-semilog-shift)" />
+              <text x="645" y="191" textAnchor="middle" fontSize="11" fontWeight="700" fill="#475569">
+                Half-Maximal Effect (50%)
+              </text>
+
+              {/* Direct curve callout pills */}
+              <rect x="442" y="54" width="166" height="22" rx="5" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.2" />
+              <text x="525" y="69" textAnchor="middle" fontSize="11" fontWeight="700" fill="#1E3A8A">
+                Full Agonist A (Emax = 1.0)
+              </text>
+
+              <rect x="574" y="96" width="186" height="22" rx="5" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.2" />
+              <text x="667" y="111" textAnchor="middle" fontSize="11" fontWeight="700" fill="#0369A1">
+                Drug B (Lower Potency, Emax = 1.0)
+              </text>
+
+              <rect x="556" y="144" width="194" height="22" rx="5" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.2" />
+              <text x="653" y="159" textAnchor="middle" fontSize="11" fontWeight="700" fill="#B45309">
+                Partial Agonist (Emax = 0.6)
+              </text>
+            </svg>
           </div>
         </div>
 
@@ -1504,18 +1602,135 @@ export function PharmacodynamicsContent() {
           </table>
         </div>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                  AGONISTS, PARTIAL AGONISTS & ANTAGONISM DYNAMICS
-  Effect
-  100% │              ┌───────────────── Full Agonist Alone
-       │             /│       ┌───────── Full Agonist + Competitive Antagonist (Parallel Shift)
-   50% │- - - - - - ●-│- - - ●- - - - -  EC50 increases, Emax Preserved
-       │           /  │     /     ┌───── Full Agonist + Non-Competitive Antagonist (Emax Depressed)
-       │          /   │    /     /
-    0% └─────────┴────┴───┴─────┴───────────► Log [Agonist]
-       │              ▲
-       │              └─── Partial Agonist (Emax < 100%, acts as ceiling agonist)
-  -25% │                   Inverse Agonist (Suppresses constitutive basal tone below 0%)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 840 430"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Agonists, Partial Agonists and Antagonism Dynamics comparing Full Agonist, Competitive Antagonist parallel rightward shift, Non-Competitive Antagonist depressed Emax, Partial Agonist submaximal plateau, and Inverse Agonist negative efficacy below baseline"
+          >
+            <defs>
+              <marker id="pd-antag-ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155" />
+              </marker>
+              <marker id="pd-antag-shift" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284C7" />
+              </marker>
+              <marker id="pd-antag-down" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626" />
+              </marker>
+            </defs>
+
+            <rect x="145" y="12" width="550" height="36" rx="8" fill="#1E3A8A" />
+            <text x="420" y="35" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              AGONISTS, PARTIAL AGONISTS &amp; ANTAGONISM DYNAMICS
+            </text>
+
+            {/* Coordinates: X=100..660, Y=74..370. 100% = y 84, 50% = y 189, 0% = y 294, -25% = y 346.5 */}
+            <line x1="100" y1="84" x2="640" y2="84" stroke="#E2E8F0" strokeWidth="1.1" strokeDasharray="4 4" />
+            <line x1="100" y1="189" x2="640" y2="189" stroke="#94A3B8" strokeWidth="1.2" strokeDasharray="5 4" />
+            <line x1="100" y1="346.5" x2="640" y2="346.5" stroke="#EDE9FE" strokeWidth="1.2" strokeDasharray="4 4" />
+
+            {/* Curve 1: Full Agonist Alone (Blue, EC50 at x=220) */}
+            <path
+              d="M 105 292 C 155 290, 175 274, 195 236 C 207 212, 213 200, 220 189 C 227 178, 233 166, 245 142 C 265 104, 285 88, 345 85 L 620 84"
+              fill="none"
+              stroke="#1D4ED8"
+              strokeWidth="3.2"
+              strokeLinecap="round"
+            />
+            <circle cx="220" cy="189" r="5" fill="#1D4ED8" stroke="#FFFFFF" strokeWidth="1.6" />
+
+            {/* Curve 2: Full Agonist + Competitive Antagonist (Cyan, parallel shift, EC50 at x=360) */}
+            <path
+              d="M 245 292 C 295 290, 315 274, 335 236 C 347 212, 353 200, 360 189 C 367 178, 373 166, 385 142 C 405 104, 425 88, 485 85 L 620 84"
+              fill="none"
+              stroke="#0284C7"
+              strokeWidth="3"
+              strokeLinecap="round"
+            />
+            <circle cx="360" cy="189" r="5" fill="#0284C7" stroke="#FFFFFF" strokeWidth="1.6" />
+
+            {/* Curve 3: Full Agonist + Non-Competitive Antagonist (Crimson, depressed Emax ~52% -> y=184.8) */}
+            <path
+              d="M 120 293 C 175 291, 225 278, 265 245 C 295 220, 325 196, 370 189 C 425 184, 500 184, 620 184"
+              fill="none"
+              stroke="#DC2626"
+              strokeWidth="3"
+              strokeDasharray="7 4"
+              strokeLinecap="round"
+            />
+
+            {/* Curve 4: Partial Agonist (Amber, ceiling ~38% -> y=214) */}
+            <path
+              d="M 110 293 C 160 291, 195 280, 225 256 C 250 236, 275 220, 325 215 L 620 214"
+              fill="none"
+              stroke="#D97706"
+              strokeWidth="2.8"
+              strokeLinecap="round"
+            />
+
+            {/* Curve 5: Inverse Agonist (Purple, drops below 0% baseline to -25% -> y=346.5) */}
+            <path
+              d="M 105 294 C 165 295, 200 302, 230 320 C 260 338, 295 345, 360 346.5 L 620 346.5"
+              fill="none"
+              stroke="#7C3AED"
+              strokeWidth="3"
+              strokeLinecap="round"
+            />
+
+            {/* Axes */}
+            <line x1="100" y1="376" x2="100" y2="62" stroke="#334155" strokeWidth="2.2" markerEnd="url(#pd-antag-ax)" />
+            <line x1="100" y1="294" x2="656" y2="294" stroke="#334155" strokeWidth="2" markerEnd="url(#pd-antag-ax)" />
+
+            {/* Y-axis Ticks */}
+            <text x="90" y="88" textAnchor="end" fontSize="11.5" fontWeight="700" fill="#334155">100%</text>
+            <text x="90" y="193" textAnchor="end" fontSize="11.5" fontWeight="700" fill="#1E3A8A">50%</text>
+            <text x="90" y="298" textAnchor="end" fontSize="11.5" fontWeight="700" fill="#334155">0%</text>
+            <text x="90" y="350" textAnchor="end" fontSize="11.5" fontWeight="700" fill="#7C3AED">-25%</text>
+            <text x="36" y="218" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A" transform="rotate(-90 36 218)">
+              Response (% Emax)
+            </text>
+
+            {/* X-axis label */}
+            <text x="646" y="314" textAnchor="end" fontSize="12" fontWeight="700" fill="#334155">
+              Log [Agonist]
+            </text>
+
+            {/* Shift Arrows */}
+            <line x1="230" y1="189" x2="348" y2="189" stroke="#0284C7" strokeWidth="1.8" markerEnd="url(#pd-antag-shift)" />
+            <text x="290" y="177" textAnchor="middle" fontSize="10" fontWeight="700" fill="#0369A1">
+              &uarr; EC50 (Emax kept)
+            </text>
+            <line x1="590" y1="88" x2="590" y2="177" stroke="#DC2626" strokeWidth="1.8" markerEnd="url(#pd-antag-down)" />
+
+            {/* Right-hand Legend / Annotations */}
+            <g transform="translate(650, 72)">
+              <rect x="0" y="0" width="176" height="44" rx="6" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.3" />
+              <text x="10" y="18" fontSize="11" fontWeight="700" fill="#1E3A8A">1. Full Agonist Alone</text>
+              <text x="10" y="34" fontSize="10" fontWeight="600" fill="#1E40AF">&alpha; = 1.0; achieves 100% Emax</text>
+
+              <rect x="0" y="54" width="176" height="54" rx="6" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.3" />
+              <text x="10" y="71" fontSize="11" fontWeight="700" fill="#0369A1">2. + Competitive Antag.</text>
+              <text x="10" y="86" fontSize="10" fontWeight="600" fill="#0369A1">Parallel rightward shift;</text>
+              <text x="10" y="100" fontSize="10" fontWeight="600" fill="#0369A1">surmountable (Emax = 100%)</text>
+
+              <rect x="0" y="118" width="176" height="54" rx="6" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.3" />
+              <text x="10" y="135" fontSize="11" fontWeight="700" fill="#B91C1C">3. + Non-Competitive</text>
+              <text x="10" y="150" fontSize="10" fontWeight="600" fill="#991B1B">Emax depressed;</text>
+              <text x="10" y="164" fontSize="10" fontWeight="600" fill="#991B1B">insurmountable plateau</text>
+
+              <rect x="0" y="182" width="176" height="50" rx="6" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.3" />
+              <text x="10" y="199" fontSize="11" fontWeight="700" fill="#B45309">4. Partial Agonist</text>
+              <text x="10" y="214" fontSize="10" fontWeight="600" fill="#92400E">Submaximal ceiling (&lt;100%)</text>
+
+              <rect x="0" y="242" width="176" height="54" rx="6" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.3" />
+              <text x="10" y="259" fontSize="11" fontWeight="700" fill="#6D28D9">5. Inverse Agonist</text>
+              <text x="10" y="274" fontSize="10" fontWeight="600" fill="#5B21B6">Suppresses constitutive</text>
+              <text x="10" y="288" fontSize="10" fontWeight="600" fill="#5B21B6">basal tone below 0%</text>
+            </g>
+          </svg>
         </div>
 
         <div className="space-y-4">
@@ -1581,26 +1796,114 @@ export function PharmacodynamicsContent() {
           Because biological receptors and enzyme active sites are built from chiral L-amino acids, they display profound <strong>stereoselectivity</strong>. Over 50% of anaesthetic agents exist as stereoisomers, where identical molecular formulas yield profoundly divergent pharmacodynamic affinities, potencies, and toxicities.
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                TAXONOMY OF ISOMERISM
-                                          │
-                  ┌───────────────────────┴───────────────────────┐
-                  ▼                                               ▼
-      STRUCTURAL (CONSTITUTIONAL)                          STEREOISOMERS
-       (Different atomic connectivity)            (Same connectivity, different 3D space)
-                  │                                               │
-   ┌──────────────┼──────────────┐                        ┌───────┴───────┐
-   ▼              ▼              ▼                        ▼               ▼
-Chain /       Dynamic        Functional             Geometric          Optical
-Positional   Tautomerism     (e.g., Ether vs.       (cis/trans)    (Chiral Centers)
-(Isoflurane   (Thiopental    Alcohol)               (Cisatracurium       │
- vs.           keto-enol,                            1R-cis,1'R-cis; ┌────┴────┐
- Enflurane)    Midazolam                             Mivacurium)     ▼         ▼
-               ring-opening)                                    Enantiomers Diastereoisomers
-                                                                (Mirror     (Non-mirror,
-                                                                 images;     >1 chiral center;
-                                                                 Ketamine,   2^n rule;
-                                                                 Bupivacaine) Atracurium: 10)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 880 430"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Taxonomy of Isomerism dividing into Structural Constitutional Isomers (Chain/Positional, Dynamic Tautomerism, Functional) and Stereoisomers (Geometric cis/trans and Optical Chiral Centers yielding Enantiomers and Diastereoisomers)"
+          >
+            <defs>
+              <marker id="pd-iso-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+              <marker id="pd-iso-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284C7" />
+              </marker>
+            </defs>
+
+            <rect x="240" y="14" width="400" height="38" rx="8" fill="#1E3A8A" />
+            <text x="440" y="38" textAnchor="middle" fontSize="14" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              TAXONOMY OF ISOMERISM
+            </text>
+
+            {/* Root Split */}
+            <line x1="440" y1="52" x2="440" y2="72" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="215" y1="72" x2="665" y2="72" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="215" y1="72" x2="215" y2="94" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#pd-iso-blue)" />
+            <line x1="665" y1="72" x2="665" y2="94" stroke="#0284C7" strokeWidth="2" markerEnd="url(#pd-iso-cyan)" />
+
+            {/* Left Major Branch: Structural */}
+            <rect x="30" y="100" width="370" height="54" rx="8" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.8" />
+            <text x="215" y="123" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">
+              STRUCTURAL (CONSTITUTIONAL)
+            </text>
+            <text x="215" y="143" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+              Different atomic connectivity
+            </text>
+
+            {/* Structural 3 Sub-branches */}
+            <line x1="215" y1="154" x2="215" y2="176" stroke="#1D4ED8" strokeWidth="1.8" />
+            <line x1="80" y1="176" x2="350" y2="176" stroke="#1D4ED8" strokeWidth="1.8" />
+            <line x1="80" y1="176" x2="80" y2="200" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#pd-iso-blue)" />
+            <line x1="215" y1="176" x2="215" y2="200" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#pd-iso-blue)" />
+            <line x1="350" y1="176" x2="350" y2="200" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#pd-iso-blue)" />
+
+            <rect x="18" y="206" width="124" height="106" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="80" y="227" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">Chain / Positional</text>
+            <text x="80" y="252" textAnchor="middle" fontSize="10.5" fill="#334155">Isoflurane</text>
+            <text x="80" y="268" textAnchor="middle" fontSize="10.5" fill="#334155">vs.</text>
+            <text x="80" y="284" textAnchor="middle" fontSize="10.5" fill="#334155">Enflurane</text>
+
+            <rect x="152" y="206" width="126" height="106" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="215" y="227" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">Tautomerism</text>
+            <text x="215" y="248" textAnchor="middle" fontSize="10.5" fill="#334155">Dynamic shift:</text>
+            <text x="215" y="266" textAnchor="middle" fontSize="10.5" fill="#334155">Thiopental keto-enol;</text>
+            <text x="215" y="284" textAnchor="middle" fontSize="10.5" fill="#334155">Midazolam ring-open</text>
+
+            <rect x="288" y="206" width="124" height="106" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="350" y="227" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">Functional</text>
+            <text x="350" y="254" textAnchor="middle" fontSize="10.5" fill="#334155">Distinct groups</text>
+            <text x="350" y="272" textAnchor="middle" fontSize="10.5" fill="#334155">(e.g., Ether vs.</text>
+            <text x="350" y="288" textAnchor="middle" fontSize="10.5" fill="#334155">Alcohol)</text>
+
+            {/* Right Major Branch: Stereoisomers */}
+            <rect x="460" y="100" width="400" height="54" rx="8" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.8" />
+            <text x="660" y="123" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">
+              STEREOISOMERS
+            </text>
+            <text x="660" y="143" textAnchor="middle" fontSize="11" fontWeight="600" fill="#0369A1">
+              Same connectivity, different 3D spatial orientation
+            </text>
+
+            {/* Stereoisomers Split */}
+            <line x1="660" y1="154" x2="660" y2="176" stroke="#0284C7" strokeWidth="1.8" />
+            <line x1="535" y1="176" x2="735" y2="176" stroke="#0284C7" strokeWidth="1.8" />
+            <line x1="535" y1="176" x2="535" y2="200" stroke="#0284C7" strokeWidth="1.8" markerEnd="url(#pd-iso-cyan)" />
+            <line x1="735" y1="176" x2="735" y2="200" stroke="#0284C7" strokeWidth="1.8" markerEnd="url(#pd-iso-cyan)" />
+
+            {/* Geometric */}
+            <rect x="454" y="206" width="162" height="106" rx="7" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.4" />
+            <text x="535" y="227" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0369A1">Geometric (cis/trans)</text>
+            <text x="535" y="249" textAnchor="middle" fontSize="10.5" fill="#334155">Restricted rotation:</text>
+            <text x="535" y="268" textAnchor="middle" fontSize="10.5" fill="#334155">Cisatracurium</text>
+            <text x="535" y="284" textAnchor="middle" fontSize="10.5" fill="#334155">(1R-cis,1&prime;R-cis);</text>
+            <text x="535" y="300" textAnchor="middle" fontSize="10.5" fill="#334155">Mivacurium</text>
+
+            {/* Optical */}
+            <rect x="634" y="206" width="202" height="62" rx="7" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+            <text x="735" y="232" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">Optical Isomers</text>
+            <text x="735" y="252" textAnchor="middle" fontSize="11" fontWeight="600" fill="#0369A1">(Chiral Centers)</text>
+
+            {/* Optical Sub-branches */}
+            <line x1="735" y1="268" x2="735" y2="288" stroke="#0284C7" strokeWidth="1.8" />
+            <line x1="635" y1="288" x2="805" y2="288" stroke="#0284C7" strokeWidth="1.8" />
+            <line x1="635" y1="288" x2="635" y2="310" stroke="#0284C7" strokeWidth="1.8" markerEnd="url(#pd-iso-cyan)" />
+            <line x1="805" y1="288" x2="805" y2="310" stroke="#0284C7" strokeWidth="1.8" markerEnd="url(#pd-iso-cyan)" />
+
+            <rect x="556" y="316" width="154" height="98" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="633" y="336" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">Enantiomers</text>
+            <text x="633" y="355" textAnchor="middle" fontSize="10.5" fill="#334155">1 chiral center; mirror</text>
+            <text x="633" y="371" textAnchor="middle" fontSize="10.5" fill="#334155">images (R/S, +/-)</text>
+            <text x="633" y="389" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#1E40AF">Ketamine, Bupivacaine</text>
+
+            <rect x="722" y="316" width="144" height="98" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="794" y="336" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">Diastereoisomers</text>
+            <text x="794" y="355" textAnchor="middle" fontSize="10.5" fill="#334155">Non-mirror; &gt;1 center</text>
+            <text x="794" y="371" textAnchor="middle" fontSize="10.5" fill="#334155">(2^n rule)</text>
+            <text x="794" y="389" textAnchor="middle" fontSize="10.5" fontWeight="600" fill="#1E40AF">Atracurium (10 isomers)</text>
+          </svg>
         </div>
 
         <div className="space-y-4">
@@ -1677,23 +1980,73 @@ Positional   Tautomerism     (e.g., Ether vs.       (cis/trans)    (Chiral Cente
           </ul>
         </div>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                           THE CLASSIC LOEWE ISOBOLOGRAM
-  Conc. of
-   Drug B
-   (EC50 B) ──●──────────────────────────────────────────────────
-              │\   \
-              │ \     \  INFRA-ADDITIVE / ANTAGONISM (Convex Bowing)
-              │  \       \ (Requires MORE of A + B)
-              │   \        \
-              │    \         \   LINE OF ADDITIVITY (Slope = -1)
-              │   / \          \  ([A]/EC50_A + [B]/EC50_B = 1)
-              │  /   \           \
-              │ /     \            \
-              │/       \  SUPRA-ADDITIVE / SYNERGY (Concave Bowing)
-              │         \ (Requires LESS of A + B)
-            0 └──────────┴───────────●─────────────────────────► Conc. of Drug A
-                                   (EC50 A)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 800 400"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="The Classic Loewe Isobologram plotting Conc. of Drug B against Conc. of Drug A showing the straight Line of Additivity connecting EC50 B and EC50 A, concave bowing below the line for Supra-Additive Synergy, and convex bowing above the line for Infra-Additive Antagonism"
+          >
+            <defs>
+              <marker id="pd-isob-ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155" />
+              </marker>
+            </defs>
+
+            <rect x="175" y="12" width="450" height="36" rx="8" fill="#1E3A8A" />
+            <text x="400" y="35" textAnchor="middle" fontSize="14" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              THE CLASSIC LOEWE ISOBOLOGRAM
+            </text>
+
+            {/* Shaded Synergy Region & Antagonism Region */}
+            <path d="M 130 95 Q 190 285 450 330 L 130 95 Z" fill="#ECFDF5" opacity="0.7" />
+            <path d="M 130 95 Q 400 135 450 330 L 130 95 Z" fill="#FEF2F2" opacity="0.6" />
+
+            {/* Axes */}
+            <line x1="130" y1="330" x2="130" y2="66" stroke="#334155" strokeWidth="2.2" markerEnd="url(#pd-isob-ax)" />
+            <line x1="130" y1="330" x2="540" y2="330" stroke="#334155" strokeWidth="2.2" markerEnd="url(#pd-isob-ax)" />
+
+            {/* Line of Additivity */}
+            <line x1="130" y1="95" x2="450" y2="330" stroke="#1D4ED8" strokeWidth="2.8" />
+
+            {/* Supra-Additive Synergy (Concave Bowing) */}
+            <path d="M 130 95 Q 190 285 450 330" fill="none" stroke="#059669" strokeWidth="3.2" strokeLinecap="round" />
+
+            {/* Infra-Additive Antagonism (Convex Bowing) */}
+            <path d="M 130 95 Q 400 135 450 330" fill="none" stroke="#DC2626" strokeWidth="3.2" strokeDasharray="7 4" strokeLinecap="round" />
+
+            {/* Intercept Dots */}
+            <circle cx="130" cy="95" r="6" fill="#1E3A8A" stroke="#FFFFFF" strokeWidth="2" />
+            <circle cx="450" cy="330" r="6" fill="#1E3A8A" stroke="#FFFFFF" strokeWidth="2" />
+
+            {/* Axis Labels */}
+            <text x="116" y="92" textAnchor="end" fontSize="12" fontWeight="700" fill="#1E3A8A">EC50 B</text>
+            <text x="116" y="108" textAnchor="end" fontSize="10.5" fontWeight="600" fill="#475569">(Drug B alone)</text>
+            <text x="116" y="335" textAnchor="end" fontSize="12" fontWeight="700" fill="#475569">0</text>
+
+            <text x="450" y="352" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">EC50 A</text>
+            <text x="530" y="352" textAnchor="start" fontSize="12" fontWeight="700" fill="#334155">Conc. of Drug A</text>
+            <text x="54" y="210" textAnchor="middle" fontSize="12" fontWeight="700" fill="#334155" transform="rotate(-90 54 210)">
+              Conc. of Drug B
+            </text>
+
+            {/* Right-side Interpretive Callout Cards */}
+            <rect x="490" y="76" width="286" height="72" rx="8" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.5" />
+            <text x="504" y="98" fontSize="12" fontWeight="700" fill="#B91C1C">INFRA-ADDITIVE / ANTAGONISM</text>
+            <text x="504" y="117" fontSize="11" fontWeight="600" fill="#991B1B">Convex upward bowing (Combination Index &gt; 1)</text>
+            <text x="504" y="135" fontSize="10.5" fill="#7F1D1D">Requires MORE of Drug A + Drug B for same effect</text>
+
+            <rect x="490" y="164" width="286" height="72" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="504" y="186" fontSize="12" fontWeight="700" fill="#1E3A8A">LINE OF ADDITIVITY (Slope = -1)</text>
+            <text x="504" y="205" fontSize="11" fontWeight="600" fill="#1E40AF">[A]/EC50_A + [B]/EC50_B = 1.0</text>
+            <text x="504" y="223" fontSize="10.5" fill="#334155">Pure algebraic summation (e.g., MAC values)</text>
+
+            <rect x="490" y="252" width="286" height="72" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <text x="504" y="274" fontSize="12" fontWeight="700" fill="#047857">SUPRA-ADDITIVE / SYNERGY</text>
+            <text x="504" y="293" fontSize="11" fontWeight="600" fill="#065F46">Concave downward bowing (CI &lt; 1)</text>
+            <text x="504" y="311" fontSize="10.5" fill="#064E3B">Requires LESS of A + B (e.g., Propofol + Remifentanil)</text>
+          </svg>
         </div>
 
         <div className="space-y-4">

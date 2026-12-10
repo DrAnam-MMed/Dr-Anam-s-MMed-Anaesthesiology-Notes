@@ -74,28 +74,98 @@ export function AnticoagulantsContent() {
           <strong>Direct-Acting</strong> (catalytic active-site inhibition without cofactors):
         </p>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                  ANTICOAGULANTS
-                                        │
-        ┌───────────────────────────────┴───────────────────────────────┐
-        ▼                                                               ▼
-   INDIRECT-ACTING                                                DIRECT-ACTING
-(Require endogenous plasma cofactors                             (Direct active-site catalytic
- like Antithrombin III, or inhibit zymogen synthesis)             inhibition without cofactors)
-        │                                                               │
-  ┌─────┴─────────────────────┐                           ┌─────────────┴─────────────┐
-  ▼                           ▼                           ▼                           ▼
-INDIRECT ATIII-DEPENDENT  VITAMIN K ANTAGONISTS       DIRECT FACTOR Xa            DIRECT THROMBIN
-FACTOR Xa / IIa INHIBITORS (Inhibit VKORC1)           INHIBITORS (Oral 'Xabans')  INHIBITORS (DTIs)
-- Unfractionated Heparin  • Warfarin                  • Rivaroxaban               • Parenteral:
-  (anti-IIa : Xa = 1:1)   • Acenocoumarol             • Apixaban                    - Bivalirudin
-- Low-Molecular-Weight    • Phenprocoumon             • Edoxaban                    - Argatroban
-  Heparins (LMWH):                                                                • Oral:
-- Enoxaparin (3.8:1)                                                              - Dabigatran
-- Dalteparin (2.7:1)
-- Synthetic Pentasaccharide:
-  - Fondaparinux (pure Xa)`}</pre>
+        {/* Anticoagulants Classification Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 355"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Systematic classification of anticoagulants into indirect-acting and direct-acting agents"
+          >
+            <defs>
+              <marker id="ac-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="240" y="6" width="340" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              ANTICOAGULANTS CLASSIFICATION
+            </text>
+
+            {/* Primary split */}
+            <line x1="410" y1="42" x2="410" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="205" y1="56" x2="615" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="205" y1="56" x2="205" y2="70" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ac-cls-arr)" />
+            <line x1="615" y1="56" x2="615" y2="70" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ac-cls-arr)" />
+
+            {/* Indirect Header */}
+            <rect x="25" y="74" width="360" height="48" rx="8" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.6" />
+            <text x="205" y="94" textAnchor="middle" fill="#1E3A8A" fontSize="12.5" fontWeight="700">INDIRECT-ACTING</text>
+            <text x="205" y="111" textAnchor="middle" fill="#1E40AF" fontSize="10.5">
+              Require Antithrombin III cofactor or inhibit zymogen synthesis
+            </text>
+
+            {/* Direct Header */}
+            <rect x="435" y="74" width="360" height="48" rx="8" fill="#D1FAE5" stroke="#059669" strokeWidth="1.6" />
+            <text x="615" y="94" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="700">DIRECT-ACTING</text>
+            <text x="615" y="111" textAnchor="middle" fill="#047857" fontSize="10.5">
+              Direct active-site catalytic inhibition without cofactors
+            </text>
+
+            {/* Sub-branches */}
+            <line x1="205" y1="122" x2="205" y2="136" stroke="#1D4ED8" strokeWidth="1.8" />
+            <line x1="108" y1="136" x2="305" y2="136" stroke="#1D4ED8" strokeWidth="1.8" />
+            <line x1="108" y1="136" x2="108" y2="152" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#ac-cls-arr)" />
+            <line x1="305" y1="136" x2="305" y2="152" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#ac-cls-arr)" />
+
+            <line x1="615" y1="122" x2="615" y2="136" stroke="#059669" strokeWidth="1.8" />
+            <line x1="515" y1="136" x2="715" y2="136" stroke="#059669" strokeWidth="1.8" />
+            <line x1="515" y1="136" x2="515" y2="152" stroke="#059669" strokeWidth="1.8" markerEnd="url(#ac-cls-arr)" />
+            <line x1="715" y1="136" x2="715" y2="152" stroke="#059669" strokeWidth="1.8" markerEnd="url(#ac-cls-arr)" />
+
+            {/* Col 1: ATIII-Dependent */}
+            <rect x="12" y="156" width="194" height="190" rx="9" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <rect x="12" y="156" width="194" height="40" rx="9" fill="#1D4ED8" />
+            <text x="109" y="174" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">ATIII-DEPENDENT</text>
+            <text x="109" y="189" textAnchor="middle" fill="#DBEAFE" fontSize="10">Factor Xa / IIa Inhibitors</text>
+            <text x="22" y="214" fill="#1E293B" fontSize="10.5" fontWeight="700">&bull; UFH (anti-IIa : Xa = 1:1)</text>
+            <text x="22" y="236" fill="#1E293B" fontSize="10.5" fontWeight="700">&bull; LMWHs:</text>
+            <text x="32" y="254" fill="#334155" fontSize="10.5">&ndash; Enoxaparin (3.8:1)</text>
+            <text x="32" y="272" fill="#334155" fontSize="10.5">&ndash; Dalteparin (2.7:1)</text>
+            <text x="22" y="296" fill="#1E293B" fontSize="10.5" fontWeight="700">&bull; Pentasaccharide:</text>
+            <text x="32" y="314" fill="#334155" fontSize="10.5">&ndash; Fondaparinux (pure Xa)</text>
+
+            {/* Col 2: Vitamin K Antagonists */}
+            <rect x="216" y="156" width="180" height="190" rx="9" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+            <rect x="216" y="156" width="180" height="40" rx="9" fill="#D97706" />
+            <text x="306" y="174" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">VITAMIN K</text>
+            <text x="306" y="189" textAnchor="middle" fill="#FEF3C7" fontSize="10">Antagonists (VKORC1)</text>
+            <text x="230" y="220" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Warfarin</text>
+            <text x="230" y="248" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Acenocoumarol</text>
+            <text x="230" y="276" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Phenprocoumon</text>
+
+            {/* Col 3: Direct Xa */}
+            <rect x="422" y="156" width="186" height="190" rx="9" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <rect x="422" y="156" width="186" height="40" rx="9" fill="#059669" />
+            <text x="515" y="174" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">DIRECT FACTOR Xa</text>
+            <text x="515" y="189" textAnchor="middle" fill="#D1FAE5" fontSize="10">Inhibitors (Oral &lsquo;Xabans&rsquo;)</text>
+            <text x="438" y="220" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Rivaroxaban</text>
+            <text x="438" y="248" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Apixaban</text>
+            <text x="438" y="276" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Edoxaban</text>
+
+            {/* Col 4: Direct Thrombin */}
+            <rect x="618" y="156" width="190" height="190" rx="9" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.5" />
+            <rect x="618" y="156" width="190" height="40" rx="9" fill="#7C3AED" />
+            <text x="713" y="174" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">DIRECT THROMBIN</text>
+            <text x="713" y="189" textAnchor="middle" fill="#EDE9FE" fontSize="10">Inhibitors (DTIs)</text>
+            <text x="632" y="218" fill="#1E293B" fontSize="11" fontWeight="700">&bull; Parenteral:</text>
+            <text x="644" y="238" fill="#334155" fontSize="11">&ndash; Bivalirudin</text>
+            <text x="644" y="258" fill="#334155" fontSize="11">&ndash; Argatroban</text>
+            <text x="632" y="286" fill="#1E293B" fontSize="11" fontWeight="700">&bull; Oral:</text>
+            <text x="644" y="306" fill="#334155" fontSize="11">&ndash; Dabigatran</text>
+          </svg>
         </div>
 
         {/* CLASS 1 */}

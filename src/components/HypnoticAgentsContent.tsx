@@ -60,25 +60,69 @@ export function HypnoticAgentsContent() {
           <strong>physicochemical, pharmacokinetic, and pharmacodynamic</strong> domains:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     PROPERTIES OF THE IDEAL INTRAVENOUS INDUCTION AGENT
-                                              │
-         ┌────────────────────────────────────┼────────────────────────────────────┐
-         ▼                                    ▼                                    ▼
-PHYSICOCHEMICAL PROPERTIES             PHARMACOKINETIC PROFILE             PHARMACODYNAMIC PROFILE
-• Water-soluble, stable aqueous       • Rapid onset in 1 arm-brain         • High therapeutic ratio (wide margin
-  solution (no lipid emulsion).         circulation time (high lipid         between hypnosis & collapse).
-• Neutral pH; long shelf-life at        solubility & unionized fraction).  • Pure hypnosis & intense analgesia
-  ambient room temperature.           • Rapid, predictable offset even       at sub-anaesthetic doses.
-• Compatible with glass, plastic,       after long infusions (short        • Minimal/no cardiorespiratory depression
-  and intravenous fluids.               context-sensitive half-time).        (preserves SVR, CO, and airway
-• Completely painless on injection;   • Rapid, organ-independent             protective reflexes).
-  safe if accidentally injected         metabolism to inactive, non-toxic  • Antiemetic; non-epileptogenic;
-  intra-arterially or extravasated.     metabolites.                         decreases CMRO2 and ICP.
-• Free of antimicrobial growth risk   • Small volume of distribution (Vd)  • Absence of emergence delirium or
-  or toxic preservatives.               with minimal tissue accumulation.    adrenal cortical suppression.
-                                                                           • No histamine release; zero risk of
-                                                                             anaphylactoid/anaphylactic reactions.`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 880 390"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Properties of the Ideal Intravenous Induction Agent organized across Physicochemical, Pharmacokinetic, and Pharmacodynamic domains"
+          >
+            <defs>
+              <marker id="hyp-ideal-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+            </defs>
+
+            <rect x="170" y="14" width="540" height="38" rx="8" fill="#1E3A8A" />
+            <text x="440" y="38" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              PROPERTIES OF THE IDEAL INTRAVENOUS INDUCTION AGENT
+            </text>
+
+            <line x1="440" y1="52" x2="440" y2="72" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="154" y1="72" x2="726" y2="72" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="154" y1="72" x2="154" y2="94" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-ideal-blue)" />
+            <line x1="440" y1="72" x2="440" y2="94" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-ideal-blue)" />
+            <line x1="726" y1="72" x2="726" y2="94" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-ideal-blue)" />
+
+            {/* Column 1: Physicochemical */}
+            <rect x="20" y="100" width="268" height="270" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="20" y="100" width="268" height="36" rx="8" fill="#1D4ED8" />
+            <text x="154" y="123" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">PHYSICOCHEMICAL PROPERTIES</text>
+            <text x="34" y="158" fontSize="11" fill="#1E293B">&bull; Water-soluble, stable aqueous solution</text>
+            <text x="44" y="174" fontSize="10.5" fill="#475569">(no lipid emulsion required)</text>
+            <text x="34" y="198" fontSize="11" fill="#1E293B">&bull; Neutral pH; long room-temp shelf-life</text>
+            <text x="34" y="222" fontSize="11" fill="#1E293B">&bull; Compatible with glass, plastic &amp; IV fluids</text>
+            <text x="34" y="246" fontSize="11" fill="#1E293B">&bull; Completely painless on injection; safe if</text>
+            <text x="44" y="262" fontSize="10.5" fill="#475569">intra-arterial or extravasated</text>
+            <text x="34" y="286" fontSize="11" fill="#1E293B">&bull; No antimicrobial growth risk or toxic</text>
+            <text x="44" y="302" fontSize="10.5" fill="#475569">preservatives</text>
+
+            {/* Column 2: Pharmacokinetic */}
+            <rect x="306" y="100" width="268" height="270" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+            <rect x="306" y="100" width="268" height="36" rx="8" fill="#0284C7" />
+            <text x="440" y="123" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">PHARMACOKINETIC PROFILE</text>
+            <text x="320" y="158" fontSize="11" fill="#1E293B">&bull; Rapid onset in 1 arm-brain circulation</text>
+            <text x="330" y="174" fontSize="10.5" fill="#475569">(high lipid solubility &amp; unionized fraction)</text>
+            <text x="320" y="198" fontSize="11" fill="#1E293B">&bull; Rapid, predictable offset even after long</text>
+            <text x="330" y="214" fontSize="10.5" fill="#475569">infusions (short context-sensitive t1/2)</text>
+            <text x="320" y="238" fontSize="11" fill="#1E293B">&bull; Rapid, organ-independent metabolism to</text>
+            <text x="330" y="254" fontSize="10.5" fill="#475569">inactive, non-toxic metabolites</text>
+            <text x="320" y="278" fontSize="11" fill="#1E293B">&bull; Small Vd with minimal tissue accumulation</text>
+
+            {/* Column 3: Pharmacodynamic */}
+            <rect x="592" y="100" width="268" height="270" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <rect x="592" y="100" width="268" height="36" rx="8" fill="#059669" />
+            <text x="726" y="123" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">PHARMACODYNAMIC PROFILE</text>
+            <text x="606" y="158" fontSize="11" fill="#1E293B">&bull; High therapeutic ratio (wide margin)</text>
+            <text x="606" y="182" fontSize="11" fill="#1E293B">&bull; Pure hypnosis &amp; intense analgesia at</text>
+            <text x="616" y="198" fontSize="10.5" fill="#475569">sub-anaesthetic doses</text>
+            <text x="606" y="222" fontSize="11" fill="#1E293B">&bull; Minimal cardiorespiratory depression</text>
+            <text x="616" y="238" fontSize="10.5" fill="#475569">(preserves SVR, CO &amp; airway reflexes)</text>
+            <text x="606" y="262" fontSize="11" fill="#1E293B">&bull; Antiemetic; non-epileptogenic; &darr; CMRO2/ICP</text>
+            <text x="606" y="286" fontSize="11" fill="#1E293B">&bull; No emergence delirium or adrenal block</text>
+            <text x="606" y="310" fontSize="11" fill="#1E293B">&bull; No histamine release / anaphylaxis risk</text>
+          </svg>
         </div>
 
         <div className="rounded-xl border border-[#D59F0F]/35 bg-[#F8F7F4] dark:bg-[#171310] p-5 space-y-2.5">
@@ -128,20 +172,70 @@ PHYSICOCHEMICAL PROPERTIES             PHARMACOKINETIC PROFILE             PHARM
           Hypnotic drugs used in anaesthetic and critical care practice are classified chemically into six distinct groups:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                           CLASSIFICATION OF HYPNOTIC AGENTS
-                                           │
-         ┌───────────────────┬─────────────┴───────┬───────────────────┬───────────────────┐
-         ▼                   ▼                     ▼                   ▼                   ▼
-    ALKYLPHENOLS       BARBITURATES        IMIDAZOLE ESTERS    PHENCYCLIDINES      BENZODIAZEPINES
-• Propofol (2,6-    • Thiobarbiturates:   • Etomidate (ethyl- • Ketamine (racemic  • Midazolam
-  diisopropylphenol)  - Thiopental sodium   1-(1-phenylethyl)-  & S(+)-esketamine) • Diazepam
-• Fospropofol (water-• Methylbarbiturates:  1H-imidazole-5-                        • Lorazepam
-  soluble prodrug)    - Methohexital        carboxylate)                           • Remimazolam
-                        (methohexitone)            │                                 (soft drug;
-                                                   ▼                                 esterase-cleaved)
-                                         SELECTIVE α2-AGONISTS
-                                         • Dexmedetomidine`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 880 350"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of Hypnotic Agents into 6 chemical classes: Alkylphenols, Barbiturates, Imidazole Esters, Phencyclidines, Benzodiazepines, and Selective Alpha-2 Agonists"
+          >
+            <defs>
+              <marker id="hyp-cls-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+            </defs>
+
+            <rect x="240" y="14" width="400" height="36" rx="8" fill="#1E3A8A" />
+            <text x="440" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              CLASSIFICATION OF HYPNOTIC AGENTS
+            </text>
+
+            {/* Tree Connectors to 3 top + 3 bottom or 6 across (2 rows of 3 for crystal readability!) */}
+            <line x1="440" y1="50" x2="440" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="152" y1="70" x2="728" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="152" y1="70" x2="152" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-cls-blue)" />
+            <line x1="440" y1="70" x2="440" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-cls-blue)" />
+            <line x1="728" y1="70" x2="728" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-cls-blue)" />
+
+            {/* Row 1 */}
+            <rect x="20" y="96" width="264" height="106" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <text x="152" y="118" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">1. ALKYLPHENOLS</text>
+            <text x="34" y="140" fontSize="11" fill="#1E293B">&bull; Propofol (2,6-diisopropylphenol)</text>
+            <text x="34" y="162" fontSize="11" fill="#1E293B">&bull; Fospropofol (water-soluble prodrug)</text>
+
+            <rect x="308" y="96" width="264" height="106" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+            <text x="440" y="118" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#0369A1">2. BARBITURATES</text>
+            <text x="322" y="140" fontSize="11" fontWeight="600" fill="#1E293B">&bull; Thiobarbiturates:</text>
+            <text x="334" y="156" fontSize="10.5" fill="#475569">- Thiopental sodium</text>
+            <text x="322" y="176" fontSize="11" fontWeight="600" fill="#1E293B">&bull; Methylbarbiturates:</text>
+            <text x="334" y="192" fontSize="10.5" fill="#475569">- Methohexital (methohexitone)</text>
+
+            <rect x="596" y="96" width="264" height="106" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <text x="728" y="118" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">3. IMIDAZOLE ESTERS</text>
+            <text x="610" y="140" fontSize="11" fontWeight="600" fill="#1E293B">&bull; Etomidate</text>
+            <text x="620" y="158" fontSize="10.5" fill="#475569">Ethyl-1-(1-phenylethyl)-1H-</text>
+            <text x="620" y="174" fontSize="10.5" fill="#475569">imidazole-5-carboxylate</text>
+
+            {/* Row 2 */}
+            <rect x="20" y="224" width="264" height="106" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <text x="152" y="246" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#B45309">4. PHENCYCLIDINES</text>
+            <text x="34" y="268" fontSize="11" fontWeight="600" fill="#1E293B">&bull; Ketamine</text>
+            <text x="44" y="286" fontSize="10.5" fill="#475569">Racemic &amp; S(+)-esketamine</text>
+            <text x="44" y="302" fontSize="10.5" fill="#475569">(NMDA antagonist)</text>
+
+            <rect x="308" y="224" width="264" height="106" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <text x="440" y="246" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">5. BENZODIAZEPINES</text>
+            <text x="322" y="268" fontSize="11" fill="#1E293B">&bull; Midazolam &bull; Diazepam &bull; Lorazepam</text>
+            <text x="322" y="288" fontSize="11" fontWeight="600" fill="#1E293B">&bull; Remimazolam</text>
+            <text x="334" y="304" fontSize="10.5" fill="#475569">(soft drug; esterase-cleaved)</text>
+
+            <rect x="596" y="224" width="264" height="106" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <text x="728" y="246" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#047857">6. SELECTIVE &alpha;2-AGONISTS</text>
+            <text x="610" y="268" fontSize="11" fontWeight="600" fill="#1E293B">&bull; Dexmedetomidine</text>
+            <text x="620" y="286" fontSize="10.5" fill="#475569">Central locus coeruleus &alpha;2A;</text>
+            <text x="620" y="302" fontSize="10.5" fill="#475569">cooperative sedation</text>
+          </svg>
         </div>
       </section>
 
@@ -159,21 +253,76 @@ PHYSICOCHEMICAL PROPERTIES             PHARMACOKINETIC PROFILE             PHARM
             Drug 1: Propofol (Diprivan / 2,6-Diisopropylphenol)
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                           PROPOFOL: FORMULATION & METABOLIC FATE
-                                              │
-                      2,6-diisopropylphenol (Weak acid, pKa 11)
-                                              │
-                        1% or 2% Oil-in-Water Lipid Emulsion:
-        10% Soybean Oil • 1.2% Purified Egg Phosphatide • 2.25% Glycerol
-            Preservative: Disodium Edetate (0.005%) OR Sodium Metabisulfite
-                                              │
-         ┌────────────────────────────────────┴────────────────────────────────────┐
-         ▼                                                                         ▼
-PHASE II GLUCURONIDATION (~70%)                                    PHASE I RING HYDROXYLATION (~30%)
-Direct conjugation via hepatic UGT1A9                              Hepatic CYP2B6 & CYP2C9 ring hydroxylation
-→ Propofol-glucuronide (Inactive, water-soluble).                  → 4-hydroxypropofol (Retains 1/3 hypnotic activity)
-                                                                   → Sulfated & Glucuronidated → Excreted in Urine`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 840 340"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Propofol formulation as 1% or 2% oil-in-water lipid emulsion and metabolic fate split between Phase II glucuronidation (~70% via UGT1A9) and Phase I ring hydroxylation (~30% via CYP2B6/CYP2C9)"
+            >
+              <defs>
+                <marker id="hyp-prop-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+                </marker>
+                <marker id="hyp-prop-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284C7" />
+                </marker>
+              </defs>
+
+              <rect x="195" y="14" width="450" height="36" rx="8" fill="#1E3A8A" />
+              <text x="420" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                PROPOFOL: FORMULATION &amp; METABOLIC FATE
+              </text>
+
+              <rect x="210" y="68" width="420" height="34" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+              <text x="420" y="90" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+                2,6-diisopropylphenol (Weak acid, pKa 11.0)
+              </text>
+
+              <line x1="420" y1="102" x2="420" y2="118" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#hyp-prop-blue)" />
+
+              <rect x="115" y="124" width="610" height="66" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+              <text x="420" y="144" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B45309">
+                1% or 2% Oil-in-Water Lipid Emulsion
+              </text>
+              <text x="420" y="162" textAnchor="middle" fontSize="11" fontWeight="600" fill="#334155">
+                10% Soybean Oil &bull; 1.2% Purified Egg Phosphatide &bull; 2.25% Glycerol
+              </text>
+              <text x="420" y="179" textAnchor="middle" fontSize="10.5" fill="#475569">
+                Preservative: Disodium Edetate (0.005%) OR Sodium Metabisulfite
+              </text>
+
+              <line x1="420" y1="190" x2="420" y2="208" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="215" y1="208" x2="625" y2="208" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="215" y1="208" x2="215" y2="226" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-prop-blue)" />
+              <line x1="625" y1="208" x2="625" y2="226" stroke="#0284C7" strokeWidth="2" markerEnd="url(#hyp-prop-cyan)" />
+
+              <rect x="28" y="232" width="374" height="92" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+              <text x="215" y="255" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+                PHASE II GLUCURONIDATION (~70%)
+              </text>
+              <text x="215" y="278" textAnchor="middle" fontSize="11" fill="#1E293B">
+                Direct conjugation via hepatic UGT1A9
+              </text>
+              <text x="215" y="299" textAnchor="middle" fontSize="11" fontWeight="700" fill="#047857">
+                &rarr; Propofol-glucuronide (Inactive, water-soluble)
+              </text>
+
+              <rect x="438" y="232" width="374" height="92" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+              <text x="625" y="255" textAnchor="middle" fontSize="12" fontWeight="700" fill="#0369A1">
+                PHASE I RING HYDROXYLATION (~30%)
+              </text>
+              <text x="625" y="276" textAnchor="middle" fontSize="11" fill="#1E293B">
+                Hepatic CYP2B6 &amp; CYP2C9 ring hydroxylation
+              </text>
+              <text x="625" y="294" textAnchor="middle" fontSize="11" fontWeight="600" fill="#B45309">
+                &rarr; 4-hydroxypropofol (Retains 1/3 hypnotic activity)
+              </text>
+              <text x="625" y="312" textAnchor="middle" fontSize="10.5" fill="#475569">
+                &rarr; Sulfated &amp; Glucuronidated &rarr; Excreted in Urine
+              </text>
+            </svg>
           </div>
 
           <div className="space-y-3">
@@ -390,23 +539,73 @@ Direct conjugation via hepatic UGT1A9                              Hepatic CYP2B
             Drug 2: Thiopental Sodium (Thiopentone Sodium / Intraval)
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       THIOPENTAL: PREPARATION & TAUTOMERIC BALANCE
-                                             │
-      Sodium salt of a thiobarbiturate: 5-ethyl-5-(1-methylbutyl)-2-thiobarbituric acid
-                                             │
-      Lyophilized Pale Yellow Powder under Nitrogen gas + 6% Sodium Carbonate (Na2CO3)
-                                             │
-                            Reconstituted in sterile water to 2.5%
-                       Alkaline solution (pH 10.5–10.8; pKa 7.6)
-                                             │
-         ┌───────────────────────────────────┴───────────────────────────────────┐
-         ▼                                                                       ▼
-IN VIAL (pH 10.8): WATER-SOLUBLE ENOL FORM                          IN BLOOD (pH 7.4): LIPID-SOLUBLE KETO FORM
-Na2CO3 + H2O → NaHCO3 + NaOH (↑OH-)                                Shifts from Enol to Keto form
-• Favors enol tautomer → Highly soluble in water.                  • 60% of free fraction becomes unionized.
-• Strongly alkaline → Bacteriostatic.                              • High lipid solubility drives rapid arm-to-brain
-                                                                     induction in 30 seconds.`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 840 375"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Thiopental preparation as lyophilized powder under nitrogen with 6% sodium carbonate reconstituted to 2.5% alkaline solution, shifting from water-soluble enol form in vial (pH 10.8) to lipid-soluble keto form in blood (pH 7.4)"
+            >
+              <defs>
+                <marker id="hyp-thio-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+                </marker>
+                <marker id="hyp-thio-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#D97706" />
+                </marker>
+              </defs>
+
+              <rect x="175" y="14" width="490" height="36" rx="8" fill="#1E3A8A" />
+              <text x="420" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                THIOPENTAL: PREPARATION &amp; TAUTOMERIC BALANCE
+              </text>
+
+              <rect x="130" y="64" width="580" height="34" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+              <text x="420" y="85" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                Sodium Thiobarbiturate: 5-ethyl-5-(1-methylbutyl)-2-thiobarbituric acid
+              </text>
+              <line x1="420" y1="98" x2="420" y2="112" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#hyp-thio-blue)" />
+
+              <rect x="130" y="118" width="580" height="34" rx="7" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+              <text x="420" y="139" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#92400E">
+                Lyophilized Pale Yellow Powder under Nitrogen + 6% Sodium Carbonate (Na2CO3)
+              </text>
+              <line x1="420" y1="152" x2="420" y2="166" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#hyp-thio-blue)" />
+
+              <rect x="180" y="172" width="480" height="44" rx="7" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.5" />
+              <text x="420" y="191" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                Reconstituted in sterile water to 2.5% solution
+              </text>
+              <text x="420" y="208" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+                Alkaline solution (pH 10.5&ndash;10.8; pKa 7.6)
+              </text>
+
+              <line x1="420" y1="216" x2="420" y2="232" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="215" y1="232" x2="625" y2="232" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="215" y1="232" x2="215" y2="248" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-thio-blue)" />
+              <line x1="625" y1="232" x2="625" y2="248" stroke="#D97706" strokeWidth="2" markerEnd="url(#hyp-thio-gold)" />
+
+              <rect x="28" y="254" width="374" height="104" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+              <text x="215" y="276" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                IN VIAL (pH 10.8): WATER-SOLUBLE ENOL
+              </text>
+              <text x="215" y="297" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+                Na2CO3 + H2O &rarr; NaHCO3 + NaOH (&uarr; OH&minus;)
+              </text>
+              <text x="44" y="319" fontSize="11" fill="#1E293B">&bull; Favors enol tautomer &rarr; High water solubility</text>
+              <text x="44" y="339" fontSize="11" fill="#1E293B">&bull; Strongly alkaline &rarr; Bacteriostatic</text>
+
+              <rect x="438" y="254" width="374" height="104" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+              <text x="625" y="276" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#B45309">
+                IN BLOOD (pH 7.4): LIPID-SOLUBLE KETO
+              </text>
+              <text x="625" y="297" textAnchor="middle" fontSize="11" fontWeight="600" fill="#92400E">
+                Tautomeric shift from Enol to Keto form
+              </text>
+              <text x="454" y="319" fontSize="11" fill="#1E293B">&bull; 60% of free fraction becomes unionized</text>
+              <text x="454" y="339" fontSize="11" fill="#1E293B">&bull; High lipophilicity &rarr; Rapid 30-sec brain induction</text>
+            </svg>
           </div>
 
           <div className="space-y-3">
@@ -598,22 +797,65 @@ Na2CO3 + H2O → NaHCO3 + NaOH (↑OH-)                                Shifts fr
             Drug 3: Etomidate (Hypnomidate)
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                        ETOMIDATE: STRUCTURE & ENZYMATIC BLOCKADE
-                                            │
-               Carboxylated Imidazole: Ethyl-1-(1-phenylethyl)-1H-imidazole-5-carboxylate
-                       Administered as the active, single R(+) enantiomer
-                                            │
-               Formulation: 2 mg/mL in 35% v/v Propylene Glycol (or lipid emulsion)
-                                            │
-         ┌──────────────────────────────────┴──────────────────────────────────┐
-         ▼                                                                     ▼
-CARDIAC HEMODYNAMIC STABILITY                                     ADRENAL CORTICAL SUPPRESSION
-• Negligible effect on myocardial inotropy or SVR.                • Dose-dependent, reversible inhibition of:
-• Preserves autonomic & baroreceptor reflexes.                      - 11-β-hydroxylase (Primary block)
-• Induction agent of choice for severe heart failure,               - 17-α-hydroxylase (Secondary block)
-  valvular lesions & hypovolemic shock.                           • Completely abolishes cortisol and aldosterone
-                                                                    synthesis for 24–48 hours.`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 840 350"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Etomidate R(+) enantiomer carboxylated imidazole structure leading to cardiac hemodynamic stability and adrenal cortical suppression via 11-beta-hydroxylase blockade"
+            >
+              <defs>
+                <marker id="hyp-etom-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669" />
+                </marker>
+                <marker id="hyp-etom-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626" />
+                </marker>
+              </defs>
+
+              <rect x="180" y="14" width="480" height="36" rx="8" fill="#1E3A8A" />
+              <text x="420" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                ETOMIDATE: STRUCTURE &amp; ENZYMATIC BLOCKADE
+              </text>
+
+              <rect x="130" y="64" width="580" height="48" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+              <text x="420" y="84" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                Carboxylated Imidazole: Ethyl-1-(1-phenylethyl)-1H-imidazole-5-carboxylate
+              </text>
+              <text x="420" y="102" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+                Administered as the active, single R(+) enantiomer
+              </text>
+
+              <line x1="420" y1="112" x2="420" y2="128" stroke="#1D4ED8" strokeWidth="1.8" />
+              <rect x="160" y="128" width="520" height="32" rx="7" fill="#F8FAFC" stroke="#64748B" strokeWidth="1.3" />
+              <text x="420" y="149" textAnchor="middle" fontSize="11" fontWeight="600" fill="#334155">
+                Formulation: 2 mg/mL in 35% v/v Propylene Glycol (or lipid emulsion)
+              </text>
+
+              <line x1="420" y1="160" x2="420" y2="180" stroke="#475569" strokeWidth="2" />
+              <line x1="215" y1="180" x2="625" y2="180" stroke="#475569" strokeWidth="2" />
+              <line x1="215" y1="180" x2="215" y2="198" stroke="#059669" strokeWidth="2" markerEnd="url(#hyp-etom-green)" />
+              <line x1="625" y1="180" x2="625" y2="198" stroke="#DC2626" strokeWidth="2" markerEnd="url(#hyp-etom-red)" />
+
+              <rect x="28" y="204" width="374" height="126" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+              <text x="215" y="227" textAnchor="middle" fontSize="12" fontWeight="700" fill="#047857">
+                CARDIAC HEMODYNAMIC STABILITY
+              </text>
+              <text x="44" y="252" fontSize="11" fill="#1E293B">&bull; Negligible effect on myocardial inotropy or SVR</text>
+              <text x="44" y="274" fontSize="11" fill="#1E293B">&bull; Preserves autonomic &amp; baroreceptor reflexes</text>
+              <text x="44" y="296" fontSize="11" fill="#1E293B">&bull; Induction agent of choice for severe heart failure,</text>
+              <text x="54" y="313" fontSize="10.5" fill="#475569">valvular lesions &amp; hypovolemic shock</text>
+
+              <rect x="438" y="204" width="374" height="126" rx="8" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.6" />
+              <text x="625" y="227" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B91C1C">
+                ADRENAL CORTICAL SUPPRESSION
+              </text>
+              <text x="454" y="252" fontSize="11" fill="#1E293B">&bull; Dose-dependent, reversible inhibition of:</text>
+              <text x="466" y="271" fontSize="11" fontWeight="700" fill="#991B1B">- 11-&beta;-hydroxylase (Primary block)</text>
+              <text x="466" y="289" fontSize="11" fontWeight="600" fill="#991B1B">- 17-&alpha;-hydroxylase (Secondary block)</text>
+              <text x="454" y="311" fontSize="11" fill="#1E293B">&bull; Abolishes cortisol &amp; aldosterone for 24&ndash;48 h</text>
+            </svg>
           </div>
 
           <div className="space-y-3">
@@ -714,22 +956,68 @@ CARDIAC HEMODYNAMIC STABILITY                                     ADRENAL CORTIC
             Drug 4: Ketamine (Ketalar)
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       KETAMINE: MULTI-RECEPTOR SIGNALING CASCADE
-                                            │
-              Phencyclidine Derivative: 2-(2-chlorophenyl)-2-(methylamino)cyclohexanone
-                      Chiral center: S(+) esketamine & R(-) ketamine enantiomers
-                                            │
-         ┌──────────────────────────────────┼──────────────────────────────────┐
-         ▼                                  ▼                                  ▼
-NMDA RECEPTOR ANTAGONISM            CENTRAL SYMPATHOMIMETIC OUTFLOW    OFF-TARGET ACTIONS
-• Non-competitive, use-dependent    • Inhibits neuronal uptake-1 of    • Weak μ, κ, δ opioid receptor
-  blockade of the phencyclidine       catecholamines (cocaine-like).     agonism.
-  pore site.                        • Stimulates central SNS outflow   • Muscarinic anticholinergic
-• Arrests Ca2+ & Na+ influx.          → ↑HR, ↑BP, ↑CO, ↑SVR, ↑MVO2       blockade (bronchodilation,
-• Produces "Dissociative            • CAUTION: Direct myocardial         emergence delirium).
-  Anaesthesia" (EEG thalamo-          depressant in catecholamine-     • Sodium channel blockade
-  cortical / limbic dissociation).    depleted shock.                    (local anaesthetic effect).`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 880 355"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Ketamine multi-receptor signaling cascade across NMDA receptor antagonism, central sympathomimetic outflow, and off-target actions"
+            >
+              <defs>
+                <marker id="hyp-ket-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+                </marker>
+              </defs>
+
+              <rect x="190" y="14" width="500" height="36" rx="8" fill="#1E3A8A" />
+              <text x="440" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                KETAMINE: MULTI-RECEPTOR SIGNALING CASCADE
+              </text>
+
+              <rect x="145" y="64" width="590" height="46" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+              <text x="440" y="83" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                Phencyclidine Derivative: 2-(2-chlorophenyl)-2-(methylamino)cyclohexanone
+              </text>
+              <text x="440" y="101" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+                Chiral center: S(+) esketamine &amp; R(&minus;) ketamine enantiomers
+              </text>
+
+              <line x1="440" y1="110" x2="440" y2="132" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="154" y1="132" x2="726" y2="132" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="154" y1="132" x2="154" y2="150" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-ket-blue)" />
+              <line x1="440" y1="132" x2="440" y2="150" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-ket-blue)" />
+              <line x1="726" y1="132" x2="726" y2="150" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-ket-blue)" />
+
+              <rect x="20" y="156" width="268" height="180" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+              <rect x="20" y="156" width="268" height="34" rx="8" fill="#1D4ED8" />
+              <text x="154" y="178" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">NMDA RECEPTOR ANTAGONISM</text>
+              <text x="34" y="212" fontSize="11" fill="#1E293B">&bull; Non-competitive, use-dependent</text>
+              <text x="44" y="228" fontSize="10.5" fill="#475569">blockade of PCP pore site</text>
+              <text x="34" y="252" fontSize="11" fill="#1E293B">&bull; Arrests Ca2+ &amp; Na+ influx</text>
+              <text x="34" y="276" fontSize="11" fill="#1E293B">&bull; Produces &ldquo;Dissociative Anaesthesia&rdquo;</text>
+              <text x="44" y="292" fontSize="10.5" fill="#475569">(EEG thalamo-cortical / limbic</text>
+              <text x="44" y="308" fontSize="10.5" fill="#475569">dissociation)</text>
+
+              <rect x="306" y="156" width="268" height="180" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+              <rect x="306" y="156" width="268" height="34" rx="8" fill="#D97706" />
+              <text x="440" y="178" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">CENTRAL SNS OUTFLOW</text>
+              <text x="320" y="212" fontSize="11" fill="#1E293B">&bull; Inhibits neuronal uptake-1 of</text>
+              <text x="330" y="228" fontSize="10.5" fill="#475569">catecholamines (cocaine-like)</text>
+              <text x="320" y="252" fontSize="11" fill="#1E293B">&bull; Stimulates central SNS outflow</text>
+              <text x="330" y="268" fontSize="10.5" fontWeight="600" fill="#B45309">&rarr; &uarr;HR, &uarr;BP, &uarr;CO, &uarr;SVR, &uarr;MVO2</text>
+              <text x="320" y="294" fontSize="11" fontWeight="700" fill="#B91C1C">&bull; CAUTION: Direct myocardial</text>
+              <text x="330" y="310" fontSize="10.5" fontWeight="600" fill="#991B1B">depressant in depleted shock</text>
+
+              <rect x="592" y="156" width="268" height="180" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+              <rect x="592" y="156" width="268" height="34" rx="8" fill="#0284C7" />
+              <text x="726" y="178" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">OFF-TARGET ACTIONS</text>
+              <text x="606" y="212" fontSize="11" fill="#1E293B">&bull; Weak &mu;, &kappa;, &delta; opioid receptor agonism</text>
+              <text x="606" y="240" fontSize="11" fill="#1E293B">&bull; Muscarinic anticholinergic blockade</text>
+              <text x="616" y="256" fontSize="10.5" fill="#475569">(bronchodilation, delirium)</text>
+              <text x="606" y="284" fontSize="11" fill="#1E293B">&bull; Sodium channel blockade</text>
+              <text x="616" y="300" fontSize="10.5" fill="#475569">(local anaesthetic effect)</text>
+            </svg>
           </div>
 
           <div className="space-y-3">
@@ -869,21 +1157,65 @@ NMDA RECEPTOR ANTAGONISM            CENTRAL SYMPATHOMIMETIC OUTFLOW    OFF-TARGE
             Drug 5: Midazolam (Hypnovel)
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       MIDAZOLAM: pH-DEPENDENT TAUTOMERISM
-                                         │
-       Water-soluble imidazole-fused benzodiazepine: 8-chloro-6-(2-fluorophenyl)-1-methyl-4H-
-                              imidazo[1,5-a]benzodiazepine
-                                         │
-         ┌───────────────────────────────┴───────────────────────────────┐
-         ▼                                                               ▼
-IN VIAL (pH < 4.0; Buffer pH 3.5)                                IN BLOOD (pH 7.4)
-The Imidazole Ring is OPENED                                     The Imidazole Ring CLOSES Spontaneously
-• Positively charged, polar quaternary nitrogen.                 • Highly lipophilic, uncharged tertiary base.
-• Highly soluble in aqueous saline solution.                     • 89% exists in the un-ionized form.
-• Complete absence of injection pain or venous                   • Rapidly traverses the blood-brain barrier.
-  thrombophlebitis (requires no organic solvent                  • Onset of sedation in 60–90 seconds.
-  like propylene glycol).`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 840 315"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Midazolam pH-dependent tautomerism: in acidic vial (pH < 4.0) the imidazole ring is open and polar/water-soluble; in blood (pH 7.4) the ring closes spontaneously into a lipophilic tertiary base (89% unionized)"
+            >
+              <defs>
+                <marker id="hyp-mid-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+                </marker>
+                <marker id="hyp-mid-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669" />
+                </marker>
+              </defs>
+
+              <rect x="200" y="14" width="440" height="36" rx="8" fill="#1E3A8A" />
+              <text x="420" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                MIDAZOLAM: pH-DEPENDENT TAUTOMERISM
+              </text>
+
+              <rect x="120" y="64" width="600" height="44" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+              <text x="420" y="83" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                Water-soluble Imidazole-Fused Benzodiazepine:
+              </text>
+              <text x="420" y="100" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+                8-chloro-6-(2-fluorophenyl)-1-methyl-4H-imidazo[1,5-a]benzodiazepine
+              </text>
+
+              <line x1="420" y1="108" x2="420" y2="128" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="215" y1="128" x2="625" y2="128" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="215" y1="128" x2="215" y2="146" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-mid-blue)" />
+              <line x1="625" y1="128" x2="625" y2="146" stroke="#059669" strokeWidth="2" markerEnd="url(#hyp-mid-green)" />
+
+              <rect x="28" y="152" width="374" height="145" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+              <text x="215" y="175" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                IN VIAL (pH &lt; 4.0; Buffer pH 3.5)
+              </text>
+              <text x="215" y="195" textAnchor="middle" fontSize="11" fontWeight="700" fill="#1D4ED8">
+                Imidazole Ring is OPENED
+              </text>
+              <text x="44" y="220" fontSize="11" fill="#1E293B">&bull; Positively charged, polar quaternary nitrogen</text>
+              <text x="44" y="241" fontSize="11" fill="#1E293B">&bull; Highly soluble in aqueous saline solution</text>
+              <text x="44" y="262" fontSize="11" fill="#1E293B">&bull; Zero injection pain or venous thrombophlebitis</text>
+              <text x="54" y="278" fontSize="10.5" fill="#475569">(requires no propylene glycol solvent)</text>
+
+              <rect x="438" y="152" width="374" height="145" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+              <text x="625" y="175" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#047857">
+                IN BLOOD (pH 7.4)
+              </text>
+              <text x="625" y="195" textAnchor="middle" fontSize="11" fontWeight="700" fill="#059669">
+                Imidazole Ring CLOSES Spontaneously
+              </text>
+              <text x="454" y="220" fontSize="11" fill="#1E293B">&bull; Highly lipophilic, uncharged tertiary base</text>
+              <text x="454" y="241" fontSize="11" fill="#1E293B">&bull; 89% exists in the un-ionized form</text>
+              <text x="454" y="262" fontSize="11" fill="#1E293B">&bull; Rapidly traverses the blood-brain barrier</text>
+              <text x="454" y="283" fontSize="11" fontWeight="600" fill="#047857">&bull; Onset of sedation in 60&ndash;90 seconds</text>
+            </svg>
           </div>
 
           <div className="space-y-3">
@@ -975,24 +1307,63 @@ The Imidazole Ring is OPENED                                     The Imidazole R
             Drug 6: Dexmedetomidine (Precedex)
           </h5>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                  DEXMEDETOMIDINE: LOCUS COERULEUS SIGNALING
-                                       │
-     Highly selective α2-adrenoceptor agonist (α2:α1 ratio = 1620:1)
-                    D-enantiomer of medetomidine (Imidazole)
-                                       │
-         ┌─────────────────────────────┴─────────────────────────────┐
-         ▼                                                           ▼
-CENTRAL LOCUS COERULEUS (PONS)                              PERIPHERAL VASCULATURE (BIPHASIC RESPONSE)
-• Activates inhibitory Gi-protein coupled α2A receptors.    1. RAPID IV BOLUS:
-• Inhibits adenylyl cyclase → Activates inward                 Direct stimulation of vascular smooth muscle
-  rectifying K+ channels & inhibits Ca2+ influx.               α2B adrenoceptors
-• Abolishes noradrenaline release.                             → Intense vasoconstriction, transient hypertension
-• Produces "Cooperative, Rousable Sedation"                      & reflex bradycardia.
-  resembling physiological NREM (Stage N3) sleep            2. SUSTAINED INFUSION:
-  WITHOUT significant respiratory depression.                  Central sympatholysis dominates
-                                                               → Progressive systemic hypotension & sustained
-                                                                 bradycardia.`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 860 350"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Dexmedetomidine locus coeruleus signaling showing central Gi-coupled alpha2A cooperative sedation without respiratory depression and peripheral biphasic vascular response via alpha2B vasoconstriction followed by central sympatholysis"
+            >
+              <defs>
+                <marker id="hyp-dex-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+                </marker>
+                <marker id="hyp-dex-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#D97706" />
+                </marker>
+              </defs>
+
+              <rect x="195" y="14" width="470" height="36" rx="8" fill="#1E3A8A" />
+              <text x="430" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                DEXMEDETOMIDINE: LOCUS COERULEUS SIGNALING
+              </text>
+
+              <rect x="155" y="64" width="550" height="44" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+              <text x="430" y="83" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">
+                Highly selective &alpha;2-adrenoceptor agonist (&alpha;2:&alpha;1 ratio = 1620:1)
+              </text>
+              <text x="430" y="100" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">
+                D-enantiomer of medetomidine (Imidazole derivative)
+              </text>
+
+              <line x1="430" y1="108" x2="430" y2="128" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="220" y1="128" x2="640" y2="128" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="220" y1="128" x2="220" y2="146" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#hyp-dex-blue)" />
+              <line x1="640" y1="128" x2="640" y2="146" stroke="#D97706" strokeWidth="2" markerEnd="url(#hyp-dex-amber)" />
+
+              <rect x="24" y="152" width="392" height="178" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+              <text x="220" y="175" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">
+                CENTRAL LOCUS COERULEUS (PONS)
+              </text>
+              <text x="40" y="200" fontSize="11" fill="#1E293B">&bull; Activates inhibitory Gi-coupled &alpha;2A receptors</text>
+              <text x="40" y="222" fontSize="11" fill="#1E293B">&bull; Inhibits adenylyl cyclase &rarr; Opens inward-rectifying</text>
+              <text x="50" y="238" fontSize="10.5" fill="#475569">K+ channels &amp; inhibits Ca2+ influx</text>
+              <text x="40" y="260" fontSize="11" fill="#1E293B">&bull; Abolishes noradrenaline release</text>
+              <text x="40" y="284" fontSize="11" fontWeight="700" fill="#047857">&bull; Produces &ldquo;Cooperative, Rousable Sedation&rdquo;</text>
+              <text x="50" y="301" fontSize="10.5" fill="#334155">(resembles Stage N3 NREM sleep; minimal resp. depression)</text>
+
+              <rect x="444" y="152" width="392" height="178" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+              <text x="640" y="175" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B45309">
+                PERIPHERAL VASCULATURE (BIPHASIC)
+              </text>
+              <text x="460" y="200" fontSize="11" fontWeight="700" fill="#B91C1C">1. RAPID IV BOLUS:</text>
+              <text x="470" y="218" fontSize="10.5" fill="#1E293B">Direct vascular smooth muscle &alpha;2B stimulation</text>
+              <text x="470" y="235" fontSize="10.5" fontWeight="600" fill="#991B1B">&rarr; Intense vasoconstriction, transient HTN &amp; reflex bradycardia</text>
+              <text x="460" y="266" fontSize="11" fontWeight="700" fill="#1E3A8A">2. SUSTAINED INFUSION:</text>
+              <text x="470" y="284" fontSize="10.5" fill="#1E293B">Central sympatholysis dominates</text>
+              <text x="470" y="301" fontSize="10.5" fontWeight="600" fill="#1E40AF">&rarr; Progressive hypotension &amp; sustained bradycardia</text>
+            </svg>
           </div>
 
           <div className="space-y-3">

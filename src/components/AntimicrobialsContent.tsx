@@ -68,18 +68,51 @@ export function AntimicrobialsContent() {
             </li>
           </ol>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                      BACTERICIDAL VS. BACTERIOSTATIC PARADIGM
-                                          │
-          ┌───────────────────────────────┴───────────────────────────────┐
-          ▼                                                               ▼
- BACTERICIDAL AGENTS                                     BACTERIOSTATIC AGENTS
- (Kill Microorganisms Directly)                          (Inhibit Growth / Division)
- • Rapidly lyse and kill bacteria during active growth.  • Arrest replication; rely on host defenses
- • Mandatory in sites of impaired host immunity            (neutrophils, phagocytes) to clear infection.
-   (endocarditis, meningitis, neutropenic sepsis).       • Examples: Macrolides, Tetracyclines,
- • Examples: β-Lactams, Aminoglycosides, Glycopeptides,    Lincosamides (Clindamycin), Oxazolidinones.
-   Fluoroquinolones, Daptomycin, Polymyxins.`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 820 265"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Comparison of bactericidal versus bacteriostatic antimicrobial paradigms"
+            >
+              <defs>
+                <marker id="am-bc-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+                </marker>
+              </defs>
+
+              <rect x="200" y="6" width="420" height="36" rx="8" fill="#1E3A8A" />
+              <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                BACTERICIDAL VS. BACTERIOSTATIC PARADIGM
+              </text>
+
+              <line x1="410" y1="42" x2="410" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+              <line x1="205" y1="58" x2="615" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+              <line x1="205" y1="58" x2="205" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-bc-arr)" />
+              <line x1="615" y1="58" x2="615" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-bc-arr)" />
+
+              {/* Bactericidal */}
+              <rect x="14" y="78" width="382" height="176" rx="10" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.8" />
+              <rect x="14" y="78" width="382" height="44" rx="10" fill="#DC2626" />
+              <text x="205" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">BACTERICIDAL AGENTS</text>
+              <text x="205" y="114" textAnchor="middle" fill="#FEE2E2" fontSize="10.5">(Kill Microorganisms Directly)</text>
+              <text x="28" y="144" fill="#1E293B" fontSize="11">&bull; Rapidly lyse &amp; kill bacteria during active growth.</text>
+              <text x="28" y="168" fill="#1E293B" fontSize="11">&bull; Mandatory in impaired host immunity sites</text>
+              <text x="38" y="184" fill="#475569" fontSize="10.5">(endocarditis, meningitis, neutropenic sepsis).</text>
+              <text x="28" y="210" fill="#991B1B" fontSize="11" fontWeight="700">&bull; Examples: &beta;-Lactams, Aminoglycosides,</text>
+              <text x="38" y="228" fill="#1E293B" fontSize="11">Glycopeptides, Fluoroquinolones, Daptomycin, Polymyxins.</text>
+
+              {/* Bacteriostatic */}
+              <rect x="424" y="78" width="382" height="176" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.8" />
+              <rect x="424" y="78" width="382" height="44" rx="10" fill="#1D4ED8" />
+              <text x="615" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">BACTERIOSTATIC AGENTS</text>
+              <text x="615" y="114" textAnchor="middle" fill="#DBEAFE" fontSize="10.5">(Inhibit Growth &amp; Division)</text>
+              <text x="438" y="144" fill="#1E293B" fontSize="11">&bull; Arrest replication; rely on host immune defenses</text>
+              <text x="448" y="162" fill="#475569" fontSize="10.5">(neutrophils, phagocytes) to clear infection.</text>
+              <text x="438" y="200" fill="#1E3A8A" fontSize="11" fontWeight="700">&bull; Examples: Macrolides, Tetracyclines,</text>
+              <text x="448" y="218" fill="#1E293B" fontSize="11">Lincosamides (Clindamycin), Oxazolidinones (Linezolid).</text>
+            </svg>
           </div>
         </div>
       </section>
@@ -309,22 +342,111 @@ export function AntimicrobialsContent() {
             </table>
           </div>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`  CONCENTRATION-TIME CURVE & PHARMACODYNAMIC INDICES
-  Concentration
-    ▲
-    │        ┌── Cmax
-    │       /  \      Cmax / MIC Ratio ──► (Drives Aminoglycosides)
-    │      /    \
-    │     /      \
-    │    /  AUC   \   AUC24 / MIC Ratio ─► (Drives Vancomycin, Quinolones)
-MPC ┼───/──────────\───────────────────────────────────────────────────
-    │  /     B      \  Area B = Mutant Selection Window (MSW)
-MIC ┼─/──────────────\─────────────────────────────────────────────────
-    │/       A        \  T > MIC ────────► (Drives β-Lactams)
-    │                  \ Area A = Sub-MIC (No selective pressure)
-    └───────────────────\─────────────────────────────────────────────► Time
-                        └── Cmin`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 820 400"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Antimicrobial plasma concentration versus time curve showing Cmax/MIC, AUC24/MIC, T > MIC, Mutant Prevention Concentration, and Mutant Selection Window"
+            >
+              <defs>
+                <marker id="am-pkpd-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M0,1 L9,5 L0,9 Z" fill="#1E293B" />
+                </marker>
+                <marker id="am-pkpd-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M0,1 L9,5 L0,9 Z" fill="#1D4ED8" />
+                </marker>
+              </defs>
+
+              <rect x="0" y="0" width="820" height="36" rx="8" fill="#1E3A8A" />
+              <text x="410" y="23" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                CONCENTRATION&ndash;TIME CURVE &amp; PHARMACODYNAMIC INDICES
+              </text>
+
+              {/* Shaded Zone Bands */}
+              {/* MSW Band between MPC (y=205) and MIC (y=265) */}
+              <rect x="90" y="205" width="690" height="60" fill="#FEF3C7" fillOpacity="0.65" />
+              {/* Sub-MIC Zone below y=265 */}
+              <rect x="90" y="265" width="690" height="75" fill="#F1F5F9" fillOpacity="0.7" />
+
+              {/* AUC Shaded Fill under Curve above MIC */}
+              <path
+                d="M110,340 C130,220 155,74 195,74 C245,74 300,225 460,315 L520,340 Z"
+                fill="#3B82F6"
+                fillOpacity="0.16"
+              />
+
+              {/* Horizontal Threshold Lines */}
+              <line x1="90" y1="205" x2="780" y2="205" stroke="#DC2626" strokeWidth="1.8" strokeDasharray="6,4" />
+              <text x="82" y="209" textAnchor="end" fill="#DC2626" fontSize="12" fontWeight="700">MPC</text>
+
+              <line x1="90" y1="265" x2="780" y2="265" stroke="#059669" strokeWidth="1.8" strokeDasharray="6,4" />
+              <text x="82" y="269" textAnchor="end" fill="#065F46" fontSize="12" fontWeight="700">MIC</text>
+
+              {/* Axes */}
+              <line x1="90" y1="340" x2="90" y2="55" stroke="#1E293B" strokeWidth="2.2" markerEnd="url(#am-pkpd-arr)" />
+              <line x1="90" y1="340" x2="790" y2="340" stroke="#1E293B" strokeWidth="2.2" markerEnd="url(#am-pkpd-arr)" />
+              <text x="35" y="195" textAnchor="middle" fill="#1E293B" fontSize="12.5" fontWeight="700" transform="rotate(-90 35 195)">
+                Concentration
+              </text>
+              <text x="440" y="382" textAnchor="middle" fill="#1E293B" fontSize="12.5" fontWeight="700">Time</text>
+
+              {/* PK Concentration Curve */}
+              <path
+                d="M100,340 C122,225 152,74 195,74 C248,74 305,220 460,312 C485,326 505,332 525,336"
+                fill="none"
+                stroke="#1D4ED8"
+                strokeWidth="3.2"
+              />
+
+              {/* Cmax dot & label */}
+              <circle cx="195" cy="74" r="5" fill="#1D4ED8" />
+              <line x1="195" y1="74" x2="245" y2="74" stroke="#1D4ED8" strokeWidth="1.5" strokeDasharray="3,3" />
+              <text x="252" y="78" fill="#1E3A8A" fontSize="12" fontWeight="700">Cmax</text>
+
+              {/* Cmin marker */}
+              <circle cx="515" cy="334" r="4.5" fill="#475569" />
+              <text x="526" y="362" fill="#334155" fontSize="11.5" fontWeight="700">Cmin</text>
+
+              {/* T > MIC span bracket */}
+              <line x1="126" y1="265" x2="126" y2="294" stroke="#059669" strokeWidth="1.5" strokeDasharray="3,2" />
+              <line x1="391" y1="265" x2="391" y2="294" stroke="#059669" strokeWidth="1.5" strokeDasharray="3,2" />
+              <line x1="126" y1="288" x2="391" y2="288" stroke="#059669" strokeWidth="2.2" />
+              <rect x="206" y="276" width="106" height="22" rx="4" fill="#ECFDF5" stroke="#059669" strokeWidth="1.2" />
+              <text x="259" y="291" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">T &gt; MIC</text>
+
+              {/* AUC Label */}
+              <text x="210" y="176" textAnchor="middle" fill="#1E3A8A" fontSize="13" fontWeight="700">AUC</text>
+
+              {/* Right Callout Cards */}
+              <rect x="445" y="64" width="345" height="36" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+              <text x="458" y="87" fill="#1E3A8A" fontSize="11.5" fontWeight="700">
+                Cmax / MIC Ratio &rarr; (Drives Aminoglycosides)
+              </text>
+
+              <rect x="445" y="116" width="345" height="36" rx="7" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.4" />
+              <text x="458" y="139" fill="#0369A1" fontSize="11.5" fontWeight="700">
+                AUC&#x2082;&#x2084; / MIC Ratio &rarr; (Vancomycin, Quinolones)
+              </text>
+
+              {/* Area B MSW label */}
+              <rect x="445" y="216" width="345" height="38" rx="7" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+              <text x="458" y="239" fill="#92400E" fontSize="11.5" fontWeight="700">
+                Area B = Mutant Selection Window (MSW)
+              </text>
+
+              {/* T > MIC & Area A labels */}
+              <rect x="445" y="276" width="345" height="26" rx="6" fill="#ECFDF5" stroke="#059669" strokeWidth="1.2" />
+              <text x="458" y="293" fill="#065F46" fontSize="11" fontWeight="700">
+                T &gt; MIC &rarr; (Drives &beta;-Lactams)
+              </text>
+
+              <rect x="445" y="308" width="345" height="26" rx="6" fill="#FFFFFF" stroke="#94A3B8" strokeWidth="1.2" />
+              <text x="458" y="325" fill="#475569" fontSize="11" fontWeight="600">
+                Area A = Sub-MIC (No selective pressure)
+              </text>
+            </svg>
           </div>
         </div>
 
@@ -392,23 +514,85 @@ MIC ┼─/──────────────\────────�
           </h4>
           <p>Antibiotics are systematically grouped into four major mechanistic categories:</p>
 
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                         TAXONOMIC CLASSIFICATION OF ANTIBIOTICS
-                                            │
-         ┌──────────────────────┬───────────┴───────────┬──────────────────────┐
-         ▼                      ▼                       ▼                      ▼
- INHIBIT CELL WALL      INHIBIT PROTEIN          DISRUPT CELL          INHIBIT NUCLEIC ACID /
-   BIOSYNTHESIS            SYNTHESIS               MEMBRANE              FOLATE SYNTHESIS
-• β-Lactams:           • 30S Ribosomal Subunit: • Polymyxins:         • DNA Gyrase / Topo IV:
-  - Penicillins          - Aminoglycosides        - Colistin            - Fluoroquinolones
-  - Cephalosporins       - Tetracyclines          - Polymyxin B       • RNA Polymerase:
-  - Carbapenems        • 50S Ribosomal Subunit: • Lipopeptides:         - Rifamycins (Rifampicin)
-  - Monobactams          - Macrolides             - Daptomycin        • DNA Strand Breakage:
-• Glycopeptides:         - Lincosamides                                 - Nitroimidazoles
-  - Vancomycin             (Clindamycin)                                  (Metronidazole)
-  - Teicoplanin          - Oxazolidinones                             • Folate Synthesis Cascade:
-                           (Linezolid)                                  - Sulphonamides &
-                         - Chloramphenicol                                Trimethoprim`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 860 330"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Taxonomic classification of antibiotics into cell wall, protein synthesis, cell membrane, and nucleic acid/folate synthesis inhibitors"
+            >
+              <defs>
+                <marker id="am-tax-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+                </marker>
+              </defs>
+
+              <rect x="210" y="6" width="440" height="36" rx="8" fill="#1E3A8A" />
+              <text x="430" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                TAXONOMIC CLASSIFICATION OF ANTIBIOTICS
+              </text>
+
+              <line x1="430" y1="42" x2="430" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+              <line x1="115" y1="56" x2="745" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+              <line x1="115" y1="56" x2="115" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-tax-arr)" />
+              <line x1="325" y1="56" x2="325" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-tax-arr)" />
+              <line x1="535" y1="56" x2="535" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-tax-arr)" />
+              <line x1="745" y1="56" x2="745" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-tax-arr)" />
+
+              {/* Col 1: Cell Wall */}
+              <rect x="14" y="76" width="202" height="242" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+              <rect x="14" y="76" width="202" height="44" rx="10" fill="#1D4ED8" />
+              <text x="115" y="95" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">INHIBIT CELL WALL</text>
+              <text x="115" y="110" textAnchor="middle" fill="#DBEAFE" fontSize="10.5" fontWeight="700">BIOSYNTHESIS</text>
+              <text x="26" y="140" fill="#1E3A8A" fontSize="10.5" fontWeight="700">&bull; &beta;-Lactams:</text>
+              <text x="36" y="158" fill="#1E293B" fontSize="10.5">&ndash; Penicillins</text>
+              <text x="36" y="176" fill="#1E293B" fontSize="10.5">&ndash; Cephalosporins</text>
+              <text x="36" y="194" fill="#1E293B" fontSize="10.5">&ndash; Carbapenems</text>
+              <text x="36" y="212" fill="#1E293B" fontSize="10.5">&ndash; Monobactams</text>
+              <text x="26" y="238" fill="#1E3A8A" fontSize="10.5" fontWeight="700">&bull; Glycopeptides:</text>
+              <text x="36" y="256" fill="#1E293B" fontSize="10.5">&ndash; Vancomycin</text>
+              <text x="36" y="274" fill="#1E293B" fontSize="10.5">&ndash; Teicoplanin</text>
+
+              {/* Col 2: Protein Synthesis */}
+              <rect x="224" y="76" width="202" height="242" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+              <rect x="224" y="76" width="202" height="44" rx="10" fill="#059669" />
+              <text x="325" y="95" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">INHIBIT PROTEIN</text>
+              <text x="325" y="110" textAnchor="middle" fill="#D1FAE5" fontSize="10.5" fontWeight="700">SYNTHESIS</text>
+              <text x="236" y="140" fill="#065F46" fontSize="10.5" fontWeight="700">&bull; 30S Ribosomal Subunit:</text>
+              <text x="246" y="158" fill="#1E293B" fontSize="10.5">&ndash; Aminoglycosides</text>
+              <text x="246" y="176" fill="#1E293B" fontSize="10.5">&ndash; Tetracyclines</text>
+              <text x="236" y="202" fill="#065F46" fontSize="10.5" fontWeight="700">&bull; 50S Ribosomal Subunit:</text>
+              <text x="246" y="220" fill="#1E293B" fontSize="10.5">&ndash; Macrolides</text>
+              <text x="246" y="238" fill="#1E293B" fontSize="10.5">&ndash; Lincosamides (Clindamycin)</text>
+              <text x="246" y="256" fill="#1E293B" fontSize="10.5">&ndash; Oxazolidinones (Linezolid)</text>
+              <text x="246" y="274" fill="#1E293B" fontSize="10.5">&ndash; Chloramphenicol</text>
+
+              {/* Col 3: Cell Membrane */}
+              <rect x="434" y="76" width="202" height="242" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+              <rect x="434" y="76" width="202" height="44" rx="10" fill="#D97706" />
+              <text x="535" y="95" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">DISRUPT CELL</text>
+              <text x="535" y="110" textAnchor="middle" fill="#FEF3C7" fontSize="10.5" fontWeight="700">MEMBRANE</text>
+              <text x="446" y="142" fill="#92400E" fontSize="10.5" fontWeight="700">&bull; Polymyxins:</text>
+              <text x="456" y="160" fill="#1E293B" fontSize="10.5">&ndash; Colistin</text>
+              <text x="456" y="178" fill="#1E293B" fontSize="10.5">&ndash; Polymyxin B</text>
+              <text x="446" y="206" fill="#92400E" fontSize="10.5" fontWeight="700">&bull; Lipopeptides:</text>
+              <text x="456" y="224" fill="#1E293B" fontSize="10.5">&ndash; Daptomycin</text>
+
+              {/* Col 4: Nucleic Acid / Folate */}
+              <rect x="644" y="76" width="202" height="242" rx="10" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.6" />
+              <rect x="644" y="76" width="202" height="44" rx="10" fill="#7C3AED" />
+              <text x="745" y="95" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">INHIBIT NUCLEIC ACID /</text>
+              <text x="745" y="110" textAnchor="middle" fill="#EDE9FE" fontSize="10.5" fontWeight="700">FOLATE SYNTHESIS</text>
+              <text x="656" y="140" fill="#5B21B6" fontSize="10.5" fontWeight="700">&bull; DNA Gyrase / Topo IV:</text>
+              <text x="666" y="158" fill="#1E293B" fontSize="10.5">&ndash; Fluoroquinolones</text>
+              <text x="656" y="182" fill="#5B21B6" fontSize="10.5" fontWeight="700">&bull; RNA Polymerase:</text>
+              <text x="666" y="200" fill="#1E293B" fontSize="10.5">&ndash; Rifamycins (Rifampicin)</text>
+              <text x="656" y="224" fill="#5B21B6" fontSize="10.5" fontWeight="700">&bull; DNA Strand Breakage:</text>
+              <text x="666" y="242" fill="#1E293B" fontSize="10.5">&ndash; Nitroimidazoles (Metronid.)</text>
+              <text x="656" y="266" fill="#5B21B6" fontSize="10.5" fontWeight="700">&bull; Folate Cascade:</text>
+              <text x="666" y="284" fill="#1E293B" fontSize="10.5">&ndash; Sulphonamides &amp; TMP</text>
+            </svg>
           </div>
         </div>
 
@@ -426,22 +610,83 @@ MIC ┼─/──────────────\────────�
               All <MathTex tex="\beta" />-lactam antibiotics share a core reactive four-membered <MathTex tex="\beta" />-lactam ring.
             </p>
 
-            <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-              <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     β-LACTAM PHARMACOPHORE & CORE NUCLEI
+            <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+              <svg
+                viewBox="0 0 820 275"
+                className="w-full max-w-3xl h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Beta-lactam pharmacophore showing the 4-membered beta-lactam ring (A) and fused ring system (B)"
+              >
+                <defs>
+                  <marker id="am-bl-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M0,1 L9,5 L0,9 Z" fill="#DC2626" />
+                  </marker>
+                </defs>
 
-               R — C — NH ──┬── CH ── CH ── S / C
-                   ║        │   │     │        \
-                   O        │   C ─── N ──── C — COOH
-                            │   ║  (B)
-                            │   O
-                            │  (A)
-                            │
-        (A) = Four-Membered β-Lactam Ring
-        (B) = Fused Ring System:
-              • Thiazolidine (Penicillins)
-              • Dihydrothiazine (Cephalosporins)
-              • Fused Carbon Ring (Carbapenems)
-              • Absent / Free Monocyclic (Monobactams)`}</pre>
+                <rect x="0" y="0" width="820" height="36" rx="8" fill="#1E3A8A" />
+                <text x="410" y="23" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                  &beta;-LACTAM PHARMACOPHORE &amp; CORE NUCLEI
+                </text>
+
+                {/* Chemical Core Frame */}
+                <rect x="14" y="48" width="440" height="214" rx="10" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1.5" />
+
+                {/* R - C(=O) - NH - Side Chain */}
+                <text x="48" y="136" fill="#5B21B6" fontSize="16" fontWeight="700">R</text>
+                <line x1="65" y1="131" x2="96" y2="131" stroke="#1E293B" strokeWidth="2.2" />
+                <text x="108" y="136" textAnchor="middle" fill="#1E293B" fontSize="15" fontWeight="700">C</text>
+                {/* =O */}
+                <line x1="105" y1="118" x2="105" y2="96" stroke="#1E293B" strokeWidth="2" />
+                <line x1="111" y1="118" x2="111" y2="96" stroke="#1E293B" strokeWidth="2" />
+                <text x="108" y="90" textAnchor="middle" fill="#DC2626" fontSize="14" fontWeight="700">O</text>
+
+                <line x1="118" y1="131" x2="152" y2="131" stroke="#1E293B" strokeWidth="2.2" />
+                <text x="170" y="136" textAnchor="middle" fill="#1E293B" fontSize="14" fontWeight="700">NH</text>
+                <line x1="188" y1="131" x2="225" y2="131" stroke="#1E293B" strokeWidth="2.2" />
+
+                {/* 4-membered Beta-Lactam Ring (A) */}
+                <rect x="225" y="122" width="84" height="84" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="2.5" />
+                <text x="267" y="169" textAnchor="middle" fill="#1E3A8A" fontSize="14" fontWeight="700">(A)</text>
+                {/* Vertices */}
+                <circle cx="225" cy="122" r="11" fill="#EFF6FF" />
+                <text x="225" y="126" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">CH</text>
+                <circle cx="309" cy="122" r="11" fill="#EFF6FF" />
+                <text x="309" y="126" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">CH</text>
+                <circle cx="225" cy="206" r="11" fill="#EFF6FF" />
+                <text x="225" y="210" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">C</text>
+                <circle cx="309" cy="206" r="11" fill="#EFF6FF" />
+                <text x="309" y="210" textAnchor="middle" fill="#1D4ED8" fontSize="13" fontWeight="700">N</text>
+
+                {/* =O on Beta-lactam C */}
+                <line x1="216" y1="215" x2="196" y2="233" stroke="#1D4ED8" strokeWidth="2" />
+                <line x1="221" y1="220" x2="201" y2="238" stroke="#1D4ED8" strokeWidth="2" />
+                <text x="188" y="248" textAnchor="middle" fill="#DC2626" fontSize="14" fontWeight="700">O</text>
+
+                {/* Beta-lactamase cleavage site */}
+                <line x1="267" y1="242" x2="267" y2="210" stroke="#DC2626" strokeWidth="2" strokeDasharray="4,3" markerEnd="url(#am-bl-arr)" />
+                <text x="275" y="250" fill="#DC2626" fontSize="10.5" fontWeight="700">&beta;-Lactamase cleavage site</text>
+
+                {/* Fused Ring (B) */}
+                <polygon points="309,122 365,108 395,164 365,220 309,206" fill="#ECFDF5" stroke="#059669" strokeWidth="2.4" />
+                <text x="353" y="169" textAnchor="middle" fill="#065F46" fontSize="14" fontWeight="700">(B)</text>
+                <circle cx="365" cy="108" r="12" fill="#ECFDF5" />
+                <text x="365" y="112" textAnchor="middle" fill="#D97706" fontSize="12" fontWeight="700">S / C</text>
+                <line x1="365" y1="220" x2="395" y2="234" stroke="#1E293B" strokeWidth="2" />
+                <text x="422" y="240" textAnchor="middle" fill="#1E293B" fontSize="12.5" fontWeight="700">COOH</text>
+
+                {/* Right Legend Cards */}
+                <rect x="470" y="48" width="336" height="60" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+                <text x="486" y="70" fill="#1E3A8A" fontSize="12" fontWeight="700">(A) = Four-Membered &beta;-Lactam Ring</text>
+                <text x="486" y="92" fill="#334155" fontSize="11">Strained amide bond acylates PBP active-site serine</text>
+
+                <rect x="470" y="118" width="336" height="144" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+                <text x="486" y="140" fill="#065F46" fontSize="12" fontWeight="700">(B) = Variable Fused Ring System</text>
+                <text x="486" y="166" fill="#1E293B" fontSize="11.5">&bull; <tspan fontWeight="700">Thiazolidine</tspan> (5-membered S): Penicillins</text>
+                <text x="486" y="190" fill="#1E293B" fontSize="11.5">&bull; <tspan fontWeight="700">Dihydrothiazine</tspan> (6-membered S): Cephalosporins</text>
+                <text x="486" y="214" fill="#1E293B" fontSize="11.5">&bull; <tspan fontWeight="700">Fused Carbon Ring</tspan> (C replaces S): Carbapenems</text>
+                <text x="486" y="238" fill="#1E293B" fontSize="11.5">&bull; <tspan fontWeight="700">Absent / Free Monocyclic</tspan>: Monobactams</text>
+              </svg>
             </div>
 
             <div className="space-y-2">
@@ -1323,21 +1568,75 @@ MIC ┼─/──────────────\────────�
           <strong>ergosterol</strong> rather than mammalian cholesterol.
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                           CLASSIFICATION OF ANTIFUNGAL AGENTS
-                                            │
-         ┌──────────────────────┬───────────┴───────────┬──────────────────────┐
-         ▼                      ▼                       ▼                      ▼
- DISRUPT MEMBRANE       INHIBIT ERGOSTEROL       INHIBIT GLUCAN        INHIBIT NUCLEIC ACID /
-INTEGRITY (POLYENES)    BIOSYNTHESIS (AZOLES)  SYNTHESIS (CELL WALL)  MITOSIS (ANTIMETABOLITES)
-• Amphotericin B       • Triazoles:             • Echinocandins:      • Pyrimidine Analogue:
-• Nystatin               - Fluconazole            - Caspofungin         - Flucytosine (5-FC)
-                         - Itraconazole           - Micafungin        • Mitotic Spindle Disrupter:
-                         - Voriconazole           - Anidulafungin       - Griseofulvin
-                         - Posaconazole
-                       • Imidazoles:
-                         - Ketoconazole
-                         - Miconazole`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 860 320"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of antifungal agents into polyenes, azoles, echinocandins, and nucleic acid/mitotic antimetabolites"
+          >
+            <defs>
+              <marker id="am-af-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="210" y="6" width="440" height="36" rx="8" fill="#1E3A8A" />
+            <text x="430" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              CLASSIFICATION OF ANTIFUNGAL AGENTS
+            </text>
+
+            <line x1="430" y1="42" x2="430" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="115" y1="56" x2="745" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="115" y1="56" x2="115" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-af-arr)" />
+            <line x1="325" y1="56" x2="325" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-af-arr)" />
+            <line x1="535" y1="56" x2="535" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-af-arr)" />
+            <line x1="745" y1="56" x2="745" y2="72" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#am-af-arr)" />
+
+            {/* Col 1: Polyenes */}
+            <rect x="14" y="76" width="202" height="232" rx="10" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.6" />
+            <rect x="14" y="76" width="202" height="44" rx="10" fill="#DC2626" />
+            <text x="115" y="95" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">DISRUPT MEMBRANE</text>
+            <text x="115" y="110" textAnchor="middle" fill="#FEE2E2" fontSize="10.5" fontWeight="700">INTEGRITY (POLYENES)</text>
+            <text x="28" y="146" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Amphotericin B</text>
+            <text x="28" y="176" fill="#1E293B" fontSize="11.5" fontWeight="600">&bull; Nystatin</text>
+
+            {/* Col 2: Azoles */}
+            <rect x="224" y="76" width="202" height="232" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="224" y="76" width="202" height="44" rx="10" fill="#1D4ED8" />
+            <text x="325" y="95" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">INHIBIT ERGOSTEROL</text>
+            <text x="325" y="110" textAnchor="middle" fill="#DBEAFE" fontSize="10.5" fontWeight="700">BIOSYNTHESIS (AZOLES)</text>
+            <text x="236" y="142" fill="#1E3A8A" fontSize="10.5" fontWeight="700">&bull; Triazoles:</text>
+            <text x="246" y="160" fill="#1E293B" fontSize="10.5">&ndash; Fluconazole</text>
+            <text x="246" y="178" fill="#1E293B" fontSize="10.5">&ndash; Itraconazole</text>
+            <text x="246" y="196" fill="#1E293B" fontSize="10.5">&ndash; Voriconazole</text>
+            <text x="246" y="214" fill="#1E293B" fontSize="10.5">&ndash; Posaconazole</text>
+            <text x="236" y="242" fill="#1E3A8A" fontSize="10.5" fontWeight="700">&bull; Imidazoles:</text>
+            <text x="246" y="260" fill="#1E293B" fontSize="10.5">&ndash; Ketoconazole</text>
+            <text x="246" y="278" fill="#1E293B" fontSize="10.5">&ndash; Miconazole</text>
+
+            {/* Col 3: Echinocandins */}
+            <rect x="434" y="76" width="202" height="232" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <rect x="434" y="76" width="202" height="44" rx="10" fill="#059669" />
+            <text x="535" y="95" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">INHIBIT GLUCAN</text>
+            <text x="535" y="110" textAnchor="middle" fill="#D1FAE5" fontSize="10.5" fontWeight="700">SYNTHESIS (CELL WALL)</text>
+            <text x="446" y="144" fill="#065F46" fontSize="10.5" fontWeight="700">&bull; Echinocandins:</text>
+            <text x="456" y="166" fill="#1E293B" fontSize="11">&ndash; Caspofungin</text>
+            <text x="456" y="190" fill="#1E293B" fontSize="11">&ndash; Micafungin</text>
+            <text x="456" y="214" fill="#1E293B" fontSize="11">&ndash; Anidulafungin</text>
+
+            {/* Col 4: Nucleic Acid / Mitosis */}
+            <rect x="644" y="76" width="202" height="232" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <rect x="644" y="76" width="202" height="44" rx="10" fill="#D97706" />
+            <text x="745" y="95" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">NUCLEIC ACID / MITOSIS</text>
+            <text x="745" y="110" textAnchor="middle" fill="#FEF3C7" fontSize="10.5" fontWeight="700">(ANTIMETABOLITES)</text>
+            <text x="656" y="144" fill="#92400E" fontSize="10.5" fontWeight="700">&bull; Pyrimidine Analogue:</text>
+            <text x="666" y="164" fill="#1E293B" fontSize="11">&ndash; Flucytosine (5-FC)</text>
+            <text x="656" y="200" fill="#92400E" fontSize="10.5" fontWeight="700">&bull; Mitotic Spindle</text>
+            <text x="666" y="216" fill="#92400E" fontSize="10.5" fontWeight="700">Disrupter:</text>
+            <text x="666" y="236" fill="#1E293B" fontSize="11">&ndash; Griseofulvin</text>
+          </svg>
         </div>
 
         {/* Antifungal Class I */}

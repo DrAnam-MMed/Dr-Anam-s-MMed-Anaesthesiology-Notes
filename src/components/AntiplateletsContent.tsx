@@ -51,22 +51,79 @@ export function AntiplateletsContent() {
           <strong>stage of platelet plug formation</strong> they inhibit:
         </p>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                ANTIPLATELET AGENTS
-                                         │
-    ┌──────────────────┬─────────────────┼──────────────────┬──────────────────┐
-    ▼                  ▼                 ▼                  ▼                  ▼
-CYCLO-OXYGENASE-1   ADP P2Y12         GLYCOPROTEIN        PHOSPHODIESTERASE    PROTEASE-ACTIVATED
-INHIBITORS          RECEPTOR          IIb/IIIa INHIBITORS INHIBITORS /         RECEPTOR-1 (PAR-1)
-(COX-1)             ANTAGONISTS       (Final Common Path) ADENOSINE REUPTAKE   ANTAGONISTS
-- Aspirin           • Thienopyridines: • Abciximab        • Dipyridamole       • Vorapaxar
-  (Acetylsalicylic   - Clopidogrel    • Eptifibatide     • Cilostazol
-   acid)             - Prasugrel      • Tirofiban
-- Ticlopidine
-- Non-Thienopyridines:
-- Ticagrelor (oral)
-- Cangrelor (IV)`}</pre>
+        {/* Antiplatelet Agents Classification Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 850 285"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of antiplatelet agents: COX-1 inhibitors, ADP P2Y12 antagonists, GP IIb/IIIa inhibitors, PDE inhibitors, and PAR-1 antagonists"
+          >
+            <defs>
+              <marker id="ap-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="235" y="6" width="380" height="36" rx="8" fill="#1E3A8A" />
+            <text x="425" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              ANTIPLATELET AGENTS CLASSIFICATION
+            </text>
+
+            <line x1="425" y1="42" x2="425" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="90" y1="56" x2="760" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="90" y1="56" x2="90" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ap-cls-arr)" />
+            <line x1="257" y1="56" x2="257" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ap-cls-arr)" />
+            <line x1="425" y1="56" x2="425" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ap-cls-arr)" />
+            <line x1="592" y1="56" x2="592" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ap-cls-arr)" />
+            <line x1="760" y1="56" x2="760" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ap-cls-arr)" />
+
+            {/* Col 1: COX-1 */}
+            <rect x="10" y="78" width="158" height="196" rx="9" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <rect x="10" y="78" width="158" height="48" rx="9" fill="#1D4ED8" />
+            <text x="89" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">COX-1 INHIBITOR</text>
+            <text x="89" y="114" textAnchor="middle" fill="#DBEAFE" fontSize="9.5">(Irreversible TXA&#x2082; block)</text>
+            <text x="22" y="150" fill="#1E293B" fontSize="11.5" fontWeight="700">&bull; Aspirin</text>
+            <text x="30" y="168" fill="#475569" fontSize="10.5">(Acetylsalicylic acid)</text>
+
+            {/* Col 2: P2Y12 */}
+            <rect x="178" y="78" width="158" height="196" rx="9" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <rect x="178" y="78" width="158" height="48" rx="9" fill="#059669" />
+            <text x="257" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">ADP P2Y&#x2081;&#x2082;</text>
+            <text x="257" y="114" textAnchor="middle" fill="#D1FAE5" fontSize="10" fontWeight="600">Antagonists</text>
+            <text x="188" y="146" fill="#065F46" fontSize="10.5" fontWeight="700">Thienopyridines:</text>
+            <text x="194" y="164" fill="#1E293B" fontSize="10.5">&bull; Clopidogrel</text>
+            <text x="194" y="180" fill="#1E293B" fontSize="10.5">&bull; Prasugrel</text>
+            <text x="194" y="196" fill="#1E293B" fontSize="10.5">&bull; Ticlopidine</text>
+            <text x="188" y="218" fill="#065F46" fontSize="10.5" fontWeight="700">Non-Thienopyridines:</text>
+            <text x="194" y="236" fill="#1E293B" fontSize="10.5">&bull; Ticagrelor (oral)</text>
+            <text x="194" y="254" fill="#1E293B" fontSize="10.5">&bull; Cangrelor (IV)</text>
+
+            {/* Col 3: GP IIb/IIIa */}
+            <rect x="346" y="78" width="158" height="196" rx="9" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+            <rect x="346" y="78" width="158" height="48" rx="9" fill="#D97706" />
+            <text x="425" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">GP IIb/IIIa</text>
+            <text x="425" y="114" textAnchor="middle" fill="#FEF3C7" fontSize="9.5">(Final Common Path)</text>
+            <text x="358" y="150" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Abciximab</text>
+            <text x="358" y="176" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Eptifibatide</text>
+            <text x="358" y="202" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Tirofiban</text>
+
+            {/* Col 4: PDE / Adenosine */}
+            <rect x="514" y="78" width="158" height="196" rx="9" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.5" />
+            <rect x="514" y="78" width="158" height="48" rx="9" fill="#0284C7" />
+            <text x="593" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">PDE INHIBITORS /</text>
+            <text x="593" y="114" textAnchor="middle" fill="#E0F2FE" fontSize="9.5">Adenosine Reuptake</text>
+            <text x="526" y="150" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Dipyridamole</text>
+            <text x="526" y="176" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Cilostazol</text>
+
+            {/* Col 5: PAR-1 */}
+            <rect x="682" y="78" width="158" height="196" rx="9" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.5" />
+            <rect x="682" y="78" width="158" height="48" rx="9" fill="#7C3AED" />
+            <text x="761" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">PAR-1 RECEPTOR</text>
+            <text x="761" y="114" textAnchor="middle" fill="#EDE9FE" fontSize="10">Antagonists</text>
+            <text x="696" y="150" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Vorapaxar</text>
+          </svg>
         </div>
 
         {/* C-A-P-P Mnemonic Box */}

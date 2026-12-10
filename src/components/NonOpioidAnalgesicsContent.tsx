@@ -44,30 +44,64 @@ export function NonOpioidAnalgesicsContent() {
             <strong>cyclooxygenase (prostaglandin endoperoxide synthase)</strong>.
           </p>
 
-          {/* ASCII Classification Tree */}
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                         SYSTEMATIC CLASSIFICATION OF NSAIDs
-                                         │
-         ┌───────────────────────────────┴───────────────────────────────┐
-         ▼                                                               ▼
-   BY CHEMICAL FAMILY                                           BY COX SELECTIVITY
-- Salicylates:                                          • Non-Selective (Traditional) COX Inhibitors:
-  - Aspirin (acetylsalicylic acid)                        - Ketorolac (most COX-1 selective)
-- Acetic Acid Derivatives:                                - Aspirin, Indomethacin, Naproxen,
-  - Phenylacetic acids: Diclofenac                          Ibuprofen, Diclofenac
-  - Pyrrole-acetic / Carboacetic:                       • Preferential COX-2 Inhibitors:
-    Ketorolac, Indomethacin, Etodolac                     - Meloxicam (3- to 50-fold COX-2 selective)
-- Propionic Acid Derivatives (Profens):                 • Specific / Highly Selective COX-2 Inhibitors (Coxibs):
-  - Ibuprofen, Naproxen, Ketoprofen                       - Celecoxib (COX-1:COX-2 = 1:30)
-- Enolic Acid Derivatives (Oxicams):                      - Parecoxib (prodrug; COX-1:COX-2 = 1:61)
-  - Piroxicam, Tenoxicam (ultra-long-acting),             - Etoricoxib (methylsulfone)
-    Meloxicam
-- Anthranilic Acids (Fenamates):
-  - Mefenamic acid
-- Pyrazolones:
-  - Phenylbutazone
-- Coxibs (Diaryls / Pyrazoles / Sulfones):
-  - Celecoxib, Parecoxib, Etoricoxib`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 860 390"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Systematic classification of NSAIDs by chemical family (Salicylates, Acetic Acid, Propionic Acid, Oxicams, Fenamates, Pyrazolones, Coxibs) and by COX selectivity (Non-selective, Preferential COX-2, Specific COX-2)"
+            >
+              <defs>
+                <marker id="nsaid-cls-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+                </marker>
+                <marker id="nsaid-cls-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284C7" />
+                </marker>
+              </defs>
+
+              <rect x="200" y="14" width="460" height="36" rx="8" fill="#1E3A8A" />
+              <text x="430" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+                SYSTEMATIC CLASSIFICATION OF NSAIDs
+              </text>
+
+              <line x1="430" y1="50" x2="430" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="220" y1="70" x2="640" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="220" y1="70" x2="220" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#nsaid-cls-blue)" />
+              <line x1="640" y1="70" x2="640" y2="90" stroke="#0284C7" strokeWidth="2" markerEnd="url(#nsaid-cls-cyan)" />
+
+              {/* Left: Chemical Family */}
+              <rect x="24" y="96" width="392" height="278" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+              <rect x="24" y="96" width="392" height="34" rx="8" fill="#1D4ED8" />
+              <text x="220" y="118" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">BY CHEMICAL FAMILY</text>
+              <text x="40" y="152" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Salicylates: <tspan fontWeight="400" fill="#1E293B">Aspirin (acetylsalicylic acid)</tspan></text>
+              <text x="40" y="176" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Acetic Acid Derivatives:</text>
+              <text x="52" y="194" fontSize="10.5" fill="#1E293B">- Phenylacetic: Diclofenac</text>
+              <text x="52" y="210" fontSize="10.5" fill="#1E293B">- Pyrrole/Carboacetic: Ketorolac, Indomethacin, Etodolac</text>
+              <text x="40" y="234" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Propionic Acids (Profens): <tspan fontWeight="400" fill="#1E293B">Ibuprofen, Naproxen, Ketoprofen</tspan></text>
+              <text x="40" y="258" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Enolic Acids (Oxicams):</text>
+              <text x="52" y="276" fontSize="10.5" fill="#1E293B">Piroxicam, Tenoxicam (ultra-long-acting), Meloxicam</text>
+              <text x="40" y="300" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Anthranilic Acids (Fenamates): <tspan fontWeight="400" fill="#1E293B">Mefenamic acid</tspan></text>
+              <text x="40" y="324" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Pyrazolones: <tspan fontWeight="400" fill="#1E293B">Phenylbutazone</tspan></text>
+              <text x="40" y="348" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Coxibs: <tspan fontWeight="400" fill="#1E293B">Celecoxib, Parecoxib, Etoricoxib</tspan></text>
+
+              {/* Right: COX Selectivity */}
+              <rect x="444" y="96" width="392" height="278" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+              <rect x="444" y="96" width="392" height="34" rx="8" fill="#0284C7" />
+              <text x="640" y="118" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">BY COX SELECTIVITY</text>
+              <text x="460" y="156" fontSize="11" fontWeight="700" fill="#0369A1">&bull; Non-Selective (Traditional) COX Inhibitors:</text>
+              <text x="472" y="176" fontSize="10.5" fill="#1E293B">- Ketorolac (most COX-1 selective)</text>
+              <text x="472" y="194" fontSize="10.5" fill="#1E293B">- Aspirin, Indomethacin, Naproxen, Ibuprofen, Diclofenac</text>
+
+              <text x="460" y="228" fontSize="11" fontWeight="700" fill="#B45309">&bull; Preferential COX-2 Inhibitors:</text>
+              <text x="472" y="248" fontSize="10.5" fill="#1E293B">- Meloxicam (3- to 50-fold COX-2 selective)</text>
+
+              <text x="460" y="282" fontSize="11" fontWeight="700" fill="#047857">&bull; Specific / Highly Selective COX-2 (Coxibs):</text>
+              <text x="472" y="302" fontSize="10.5" fill="#1E293B">- Celecoxib (COX-1:COX-2 = 1:30)</text>
+              <text x="472" y="320" fontSize="10.5" fill="#1E293B">- Parecoxib (prodrug; COX-1:COX-2 = 1:61)</text>
+              <text x="472" y="338" fontSize="10.5" fill="#1E293B">- Etoricoxib (methylsulfone)</text>
+            </svg>
           </div>
 
           <ol className="list-decimal pl-5 space-y-3">

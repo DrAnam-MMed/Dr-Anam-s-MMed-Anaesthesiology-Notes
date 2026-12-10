@@ -51,26 +51,96 @@ export function IntravenousFluidsContent() {
           2. Systematic Classification of Intravenous Fluids
         </h4>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                         INTRAVENOUS FLUIDS
-                                 │
-        ┌────────────────────────┴────────────────────────┐
-        ▼                                                 ▼
-   CRYSTALLOIDS                                       COLLOIDS
-(Aqueous solutions of inorganic                    (High molecular weight molecules
- ions & small organic solutes)                     dispersed in a carrier crystalloid)
-        │                                                 │
- ┌──────┴────────────────┐                         ┌──────┴────────────────┐
- ▼                       ▼                         ▼                       ▼
-ECF REPLACEMENT /       SPECIAL SOLUTIONS         NATURALLY OCCURRING     SEMISYNTHETIC
-RESUSCITATION                                     HUMAN DERIVATIVES       COLLOIDS
-- 0.9% NaCl             • 5% Glucose / Dextrose   • Human Albumin         • Gelatins:
-- Balanced Solutions:   • 0.18% NaCl + 4% Dextrose  Solution (HAS 4.5%,     - Succinylated
-  - Hartmann's (CSL)    • Hypertonic Saline         20%, 25%)               - Urea-crosslinked
-  - Lactated Ringer's     (1.8%, 3%, 5%, 7.5%)    • Fresh Frozen Plasma   • Hydroxyethyl Starches
-  - Plasma-Lyte 148     • 8.4% NaHCO₃             • Cryoprecipitate         (HES - e.g., Voluven)
-  - Sterofundin         • Mannitol (10%, 20%)                             • Dextrans (Dextran 40, 70)`}</pre>
+        {/* Intravenous Fluids Classification Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 840 355"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of intravenous fluids into crystalloids and colloids"
+          >
+            <defs>
+              <marker id="ivf-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="240" y="6" width="360" height="36" rx="8" fill="#1E3A8A" />
+            <text x="420" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              INTRAVENOUS FLUIDS CLASSIFICATION
+            </text>
+
+            <line x1="420" y1="42" x2="420" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="210" y1="56" x2="630" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="210" y1="56" x2="210" y2="70" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ivf-cls-arr)" />
+            <line x1="630" y1="56" x2="630" y2="70" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ivf-cls-arr)" />
+
+            {/* Crystalloids */}
+            <rect x="14" y="74" width="392" height="48" rx="8" fill="#1D4ED8" />
+            <text x="210" y="94" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">CRYSTALLOIDS</text>
+            <text x="210" y="111" textAnchor="middle" fill="#DBEAFE" fontSize="10">
+              Aqueous solutions of inorganic ions &amp; small organic solutes
+            </text>
+
+            <line x1="210" y1="122" x2="210" y2="136" stroke="#1D4ED8" strokeWidth="1.8" />
+            <line x1="108" y1="136" x2="312" y2="136" stroke="#1D4ED8" strokeWidth="1.8" />
+            <line x1="108" y1="136" x2="108" y2="152" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#ivf-cls-arr)" />
+            <line x1="312" y1="136" x2="312" y2="152" stroke="#1D4ED8" strokeWidth="1.8" markerEnd="url(#ivf-cls-arr)" />
+
+            <rect x="14" y="156" width="190" height="188" rx="9" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <rect x="14" y="156" width="190" height="38" rx="9" fill="#DBEAFE" />
+            <text x="109" y="172" textAnchor="middle" fill="#1E3A8A" fontSize="10.5" fontWeight="700">ECF REPLACEMENT /</text>
+            <text x="109" y="186" textAnchor="middle" fill="#1E3A8A" fontSize="10.5" fontWeight="700">RESUSCITATION</text>
+            <text x="24" y="212" fill="#1E293B" fontSize="10.5" fontWeight="600">&bull; 0.9% NaCl</text>
+            <text x="24" y="232" fill="#1E293B" fontSize="10.5" fontWeight="600">&bull; Balanced Solutions:</text>
+            <text x="34" y="250" fill="#334155" fontSize="10.5">&ndash; Hartmann&rsquo;s (CSL)</text>
+            <text x="34" y="268" fill="#334155" fontSize="10.5">&ndash; Lactated Ringer&rsquo;s</text>
+            <text x="34" y="286" fill="#334155" fontSize="10.5">&ndash; Plasma-Lyte 148</text>
+            <text x="34" y="304" fill="#334155" fontSize="10.5">&ndash; Sterofundin</text>
+
+            <rect x="216" y="156" width="190" height="188" rx="9" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.5" />
+            <rect x="216" y="156" width="190" height="38" rx="9" fill="#E0F2FE" />
+            <text x="311" y="179" textAnchor="middle" fill="#0369A1" fontSize="11" fontWeight="700">SPECIAL SOLUTIONS</text>
+            <text x="226" y="212" fill="#1E293B" fontSize="10.5">&bull; 5% Glucose / Dextrose</text>
+            <text x="226" y="232" fill="#1E293B" fontSize="10.5">&bull; 0.18% NaCl + 4% Dex.</text>
+            <text x="226" y="252" fill="#1E293B" fontSize="10.5">&bull; Hypertonic Saline</text>
+            <text x="234" y="268" fill="#475569" fontSize="10">(1.8%, 3%, 5%, 7.5%)</text>
+            <text x="226" y="290" fill="#1E293B" fontSize="10.5">&bull; 8.4% NaHCO&#x2083;</text>
+            <text x="226" y="310" fill="#1E293B" fontSize="10.5">&bull; Mannitol (10%, 20%)</text>
+
+            {/* Colloids */}
+            <rect x="434" y="74" width="392" height="48" rx="8" fill="#059669" />
+            <text x="630" y="94" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">COLLOIDS</text>
+            <text x="630" y="111" textAnchor="middle" fill="#D1FAE5" fontSize="10">
+              High MW molecules dispersed in a carrier crystalloid
+            </text>
+
+            <line x1="630" y1="122" x2="630" y2="136" stroke="#059669" strokeWidth="1.8" />
+            <line x1="528" y1="136" x2="732" y2="136" stroke="#059669" strokeWidth="1.8" />
+            <line x1="528" y1="136" x2="528" y2="152" stroke="#059669" strokeWidth="1.8" markerEnd="url(#ivf-cls-arr)" />
+            <line x1="732" y1="136" x2="732" y2="152" stroke="#059669" strokeWidth="1.8" markerEnd="url(#ivf-cls-arr)" />
+
+            <rect x="434" y="156" width="190" height="188" rx="9" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <rect x="434" y="156" width="190" height="38" rx="9" fill="#D1FAE5" />
+            <text x="529" y="172" textAnchor="middle" fill="#065F46" fontSize="10.5" fontWeight="700">NATURALLY OCCURRING</text>
+            <text x="529" y="186" textAnchor="middle" fill="#065F46" fontSize="10.5" fontWeight="700">HUMAN DERIVATIVES</text>
+            <text x="444" y="214" fill="#1E293B" fontSize="10.5" fontWeight="600">&bull; Human Albumin (HAS)</text>
+            <text x="454" y="232" fill="#475569" fontSize="10">(4.5%, 20%, 25%)</text>
+            <text x="444" y="258" fill="#1E293B" fontSize="10.5" fontWeight="600">&bull; Fresh Frozen Plasma</text>
+            <text x="444" y="284" fill="#1E293B" fontSize="10.5" fontWeight="600">&bull; Cryoprecipitate</text>
+
+            <rect x="636" y="156" width="190" height="188" rx="9" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.5" />
+            <rect x="636" y="156" width="190" height="38" rx="9" fill="#FEF3C7" />
+            <text x="731" y="172" textAnchor="middle" fill="#92400E" fontSize="10.5" fontWeight="700">SEMISYNTHETIC</text>
+            <text x="731" y="186" textAnchor="middle" fill="#92400E" fontSize="10.5" fontWeight="700">COLLOIDS</text>
+            <text x="646" y="212" fill="#1E293B" fontSize="10.5" fontWeight="600">&bull; Gelatins:</text>
+            <text x="656" y="230" fill="#334155" fontSize="10">&ndash; Succinylated</text>
+            <text x="656" y="246" fill="#334155" fontSize="10">&ndash; Urea-crosslinked</text>
+            <text x="646" y="270" fill="#1E293B" fontSize="10.5" fontWeight="600">&bull; Hydroxyethyl Starches</text>
+            <text x="656" y="286" fill="#475569" fontSize="10">(HES &ndash; e.g., Voluven)</text>
+            <text x="646" y="310" fill="#1E293B" fontSize="10.5" fontWeight="600">&bull; Dextrans (40, 70)</text>
+          </svg>
         </div>
       </section>
 

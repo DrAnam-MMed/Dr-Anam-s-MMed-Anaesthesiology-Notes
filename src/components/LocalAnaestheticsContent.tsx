@@ -57,14 +57,42 @@ export function LocalAnaestheticsContent() {
           Local anaesthetic molecules are classified based on the nature of their <strong>intermediate linkage chain</strong> into two distinct pharmacological classes: <strong>Amino-Esters</strong> and <strong>Amino-Amides</strong>.
         </p>
 
-        {/* ASCII Diagram */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                  LOCAL ANAESTHETICS
-                                          │
-                  ┌───────────────────────┴───────────────────────┐
-                  ▼                                               ▼
-                ESTER                                           AMIDE
-         (-COO- Ester link)                             (-NHCO- Amide link)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 760 225"
+            className="w-full max-w-2xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of Local Anaesthetics into Esters (-COO- ester link) and Amides (-NHCO- amide link)"
+          >
+            <defs>
+              <marker id="la-cls-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+            </defs>
+
+            <rect x="200" y="14" width="360" height="36" rx="8" fill="#1E3A8A" />
+            <text x="380" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              LOCAL ANAESTHETICS
+            </text>
+
+            <line x1="380" y1="50" x2="380" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="190" y1="70" x2="570" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="190" y1="70" x2="190" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#la-cls-blue)" />
+            <line x1="570" y1="70" x2="570" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#la-cls-blue)" />
+
+            <rect x="40" y="96" width="300" height="110" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <text x="190" y="122" textAnchor="middle" fontSize="13" fontWeight="700" fill="#B45309">AMINO-ESTERS</text>
+            <text x="190" y="144" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#92400E">(&minus;COO&minus; Ester Link)</text>
+            <text x="190" y="170" textAnchor="middle" fontSize="11" fill="#334155">Procaine, Tetracaine, Chloroprocaine,</text>
+            <text x="190" y="188" textAnchor="middle" fontSize="11" fill="#334155">Benzocaine, Cocaine</text>
+
+            <rect x="420" y="96" width="300" height="110" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <text x="570" y="122" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">AMINO-AMIDES</text>
+            <text x="570" y="144" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="#1E40AF">(&minus;NHCO&minus; Amide Link)</text>
+            <text x="570" y="170" textAnchor="middle" fontSize="11" fill="#334155">Lidocaine, Bupivacaine, Levobupivacaine,</text>
+            <text x="570" y="188" textAnchor="middle" fontSize="11" fill="#334155">Ropivacaine, Prilocaine, Mepivacaine</text>
+          </svg>
         </div>
 
         <h5 className="font-serif text-xl sm:text-2xl font-semibold text-[#D59F0F]">
@@ -148,13 +176,57 @@ export function LocalAnaestheticsContent() {
           />
         </div>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`  [ Aromatic Ring ] ────────── [ Intermediate Chain ] ────────── [ Tertiary Amine ]
-   (Lipophilic Head)           (-COO- or -NHCO- Link)            (Hydrophilic Tail)
-          │                               │                              │
-          ▼                               ▼                              ▼
- Determines Potency &           Determines Class &              Determines Ionisation,
- Membrane Penetration             Metabolic Pathway                pKa & Na⁺ Channel Block`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 840 245"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Local Anaesthetic Amphiphilic Tripartite Structure: Lipophilic Aromatic Ring governing potency and penetration, Intermediate Chain (-COO- or -NHCO-) governing class and metabolism, and Hydrophilic Tertiary Amine governing ionisation, pKa and Na+ channel block"
+          >
+            <defs>
+              <marker id="la-sar-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+            </defs>
+
+            {/* Top Tripartite Molecular Architecture */}
+            <rect x="28" y="22" width="224" height="62" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.8" />
+            <text x="140" y="48" textAnchor="middle" fontSize="13" fontWeight="700" fill="#B45309">Aromatic Ring</text>
+            <text x="140" y="68" textAnchor="middle" fontSize="11" fontWeight="600" fill="#92400E">(Lipophilic Head)</text>
+
+            <line x1="252" y1="53" x2="306" y2="53" stroke="#334155" strokeWidth="3" />
+
+            <rect x="306" y="22" width="228" height="62" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.8" />
+            <text x="420" y="48" textAnchor="middle" fontSize="13" fontWeight="700" fill="#0369A1">Intermediate Chain</text>
+            <text x="420" y="68" textAnchor="middle" fontSize="11" fontWeight="600" fill="#0369A1">(&minus;COO&minus; or &minus;NHCO&minus; Link)</text>
+
+            <line x1="534" y1="53" x2="588" y2="53" stroke="#334155" strokeWidth="3" />
+
+            <rect x="588" y="22" width="224" height="62" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.8" />
+            <text x="700" y="48" textAnchor="middle" fontSize="13" fontWeight="700" fill="#1E3A8A">Tertiary Amine</text>
+            <text x="700" y="68" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E40AF">(Hydrophilic Tail)</text>
+
+            {/* Downward Functional Arrows */}
+            <line x1="140" y1="84" x2="140" y2="122" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#la-sar-blue)" />
+            <line x1="420" y1="84" x2="420" y2="122" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#la-sar-blue)" />
+            <line x1="700" y1="84" x2="700" y2="122" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#la-sar-blue)" />
+
+            <rect x="28" y="130" width="224" height="90" rx="8" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+            <text x="140" y="160" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#92400E">Determines Potency &amp;</text>
+            <text x="140" y="180" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#92400E">Membrane Penetration</text>
+            <text x="140" y="202" textAnchor="middle" fontSize="10.5" fill="#475569">(Lipid solubility)</text>
+
+            <rect x="306" y="130" width="228" height="90" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.4" />
+            <text x="420" y="160" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0369A1">Determines Class &amp;</text>
+            <text x="420" y="180" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0369A1">Metabolic Pathway</text>
+            <text x="420" y="202" textAnchor="middle" fontSize="10.5" fill="#475569">(Esterase vs. Hepatic CYP)</text>
+
+            <rect x="588" y="130" width="224" height="90" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+            <text x="700" y="160" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">Determines Ionisation,</text>
+            <text x="700" y="180" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">pKa &amp; Na+ Channel Block</text>
+            <text x="700" y="202" textAnchor="middle" fontSize="10.5" fill="#475569">(Onset speed &amp; pore binding)</text>
+          </svg>
         </div>
 
         <ol className="list-decimal pl-5 space-y-4">
@@ -222,20 +294,68 @@ export function LocalAnaestheticsContent() {
           Local anaesthetics prevent the generation and propagation of electrical impulses along excitable membranes by blocking <strong>voltage-gated sodium channels (<MathTex tex="\text{Na}_v" />)</strong>.
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`Extracellular:       LA (Uncharged Base: B)  ⇄  (Charged Cation: BH⁺)
-                               │
-                       [Axonal Membrane] (Crossed ONLY by uncharged 'B')
-                               │
-Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
-                                                           │
-                                                           ▼
-                             [ Binds to Inner Receptor on Na⁺ Channel Pore ]
-                                                           │
-                                                           ▼
-                                  Inhibits Na⁺ influx → Slows Phase 0 Depolarisation
-                                     → Membrane threshold potential NOT reached
-                                            → NO ACTION POTENTIAL CONDUCTION`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 400"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Local anaesthetic mechanism of action: extracellular uncharged base (B) crosses the axonal lipid bilayer membrane, re-protonates intracellularly to charged cation (BH+), binds the inner Na+ channel pore, and blocks Phase 0 depolarisation"
+          >
+            <defs>
+              <marker id="la-moa-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+              <marker id="la-moa-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626" />
+              </marker>
+            </defs>
+
+            {/* EXTRACELLULAR ZONE */}
+            <rect x="24" y="16" width="772" height="72" rx="8" fill="#EFF6FF" stroke="#93C5FD" strokeWidth="1.4" />
+            <text x="44" y="40" fontSize="11.5" fontWeight="700" fill="#1E3A8A">EXTRACELLULAR FLUID (pH 7.4)</text>
+            <rect x="190" y="42" width="190" height="34" rx="6" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="285" y="63" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">LA (Uncharged Base: B)</text>
+            <text x="415" y="63" textAnchor="middle" fontSize="16" fontWeight="700" fill="#475569">&#8644;</text>
+            <rect x="450" y="42" width="215" height="34" rx="6" fill="#F1F5F9" stroke="#64748B" strokeWidth="1.4" />
+            <text x="557" y="63" textAnchor="middle" fontSize="12" fontWeight="600" fill="#475569">Charged Cation (BH+) + H+</text>
+
+            {/* LIPID BILAYER MEMBRANE */}
+            <rect x="24" y="106" width="772" height="50" rx="6" fill="#FEF3C7" stroke="#D97706" strokeWidth="1.6" />
+            <text x="460" y="136" textAnchor="middle" fontSize="12" fontWeight="700" fill="#92400E">
+              AXONAL PHOSPHOLIPID BILAYER (Crossed ONLY by uncharged lipophilic &lsquo;B&rsquo;)
+            </text>
+
+            {/* Vertical Membrane Passage of B */}
+            <line x1="210" y1="76" x2="210" y2="178" stroke="#1D4ED8" strokeWidth="2.8" markerEnd="url(#la-moa-blue)" />
+
+            {/* INTRACELLULAR ZONE */}
+            <rect x="24" y="174" width="772" height="210" rx="8" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1.4" />
+            <text x="44" y="198" fontSize="11.5" fontWeight="700" fill="#334155">INTRACELLULAR AXOPLASM (Relatively Acidic)</text>
+
+            <rect x="120" y="208" width="225" height="34" rx="6" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="232" y="229" textAnchor="middle" fontSize="12" fontWeight="700" fill="#1E3A8A">Uncharged Base (B) + H+</text>
+            <text x="382" y="229" textAnchor="middle" fontSize="16" fontWeight="700" fill="#475569">&#8644;</text>
+            <rect x="420" y="208" width="240" height="34" rx="6" fill="#FEE2E2" stroke="#DC2626" strokeWidth="1.6" />
+            <text x="540" y="229" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B91C1C">Active Charged Cation (BH+)</text>
+
+            <line x1="540" y1="242" x2="540" y2="264" stroke="#DC2626" strokeWidth="2.2" markerEnd="url(#la-moa-red)" />
+
+            <rect x="330" y="270" width="420" height="36" rx="7" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.6" />
+            <text x="540" y="293" textAnchor="middle" fontSize="12" fontWeight="700" fill="#B91C1C">
+              BH+ Binds Inner Receptor Site of Voltage-Gated Na+ Channel Pore
+            </text>
+
+            <line x1="540" y1="306" x2="540" y2="324" stroke="#DC2626" strokeWidth="2.2" markerEnd="url(#la-moa-red)" />
+
+            <rect x="70" y="330" width="680" height="42" rx="8" fill="#B91C1C" />
+            <text x="410" y="349" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">
+              Inhibits Na+ Influx &rarr; Slows Phase 0 Depolarisation &rarr; Threshold Potential NOT Reached
+            </text>
+            <text x="410" y="365" textAnchor="middle" fontSize="11" fontWeight="700" fill="#FEE2E2">
+              NO ACTION POTENTIAL CONDUCTION
+            </text>
+          </svg>
         </div>
 
         <ol className="list-decimal pl-5 space-y-3">
@@ -378,8 +498,54 @@ Intracellular:       LA (Uncharged Base: B) + H⁺  ⇄  (Charged Cation: BH⁺)
 
         <div className="space-y-3">
           <p className="font-semibold">Rate of Systemic Vascular Absorption by Anatomical Site (Highest to Lowest):</p>
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`  [ Intravascular ] > [ Intercostal ] > [ Caudal ] > [ Epidural ] > [ Brachial Plexus ] > [ Femoral / Sciatic ] > [ Subcutaneous ]`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 880 140"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Rate of systemic vascular absorption by anatomical site from highest to lowest: Intravascular > Intercostal > Caudal > Epidural > Brachial Plexus > Femoral/Sciatic > Subcutaneous"
+            >
+              <rect x="195" y="10" width="490" height="30" rx="7" fill="#1E3A8A" />
+              <text x="440" y="30" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF" letterSpacing="0.4">
+                SYSTEMIC ABSORPTION RATE BY SITE (HIGHEST TO LOWEST)
+              </text>
+
+              {/* 7 ranked gradient pills left to right */}
+              <rect x="12" y="58" width="110" height="54" rx="7" fill="#B91C1C" />
+              <text x="67" y="82" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">Intravascular</text>
+              <text x="67" y="99" textAnchor="middle" fontSize="10" fill="#FEE2E2">1st (Direct)</text>
+              <text x="128" y="90" textAnchor="middle" fontSize="14" fontWeight="700" fill="#334155">&gt;</text>
+
+              <rect x="134" y="58" width="104" height="54" rx="7" fill="#DC2626" />
+              <text x="186" y="82" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">Intercostal</text>
+              <text x="186" y="99" textAnchor="middle" fontSize="10" fill="#FEE2E2">2nd (Highest EV)</text>
+              <text x="244" y="90" textAnchor="middle" fontSize="14" fontWeight="700" fill="#334155">&gt;</text>
+
+              <rect x="250" y="58" width="90" height="54" rx="7" fill="#EA580C" />
+              <text x="295" y="82" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">Caudal</text>
+              <text x="295" y="99" textAnchor="middle" fontSize="10" fill="#FFEDD5">3rd</text>
+              <text x="346" y="90" textAnchor="middle" fontSize="14" fontWeight="700" fill="#334155">&gt;</text>
+
+              <rect x="352" y="58" width="92" height="54" rx="7" fill="#D97706" />
+              <text x="398" y="82" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">Epidural</text>
+              <text x="398" y="99" textAnchor="middle" fontSize="10" fill="#FEF3C7">4th</text>
+              <text x="450" y="90" textAnchor="middle" fontSize="14" fontWeight="700" fill="#334155">&gt;</text>
+
+              <rect x="456" y="58" width="124" height="54" rx="7" fill="#0284C7" />
+              <text x="518" y="82" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">Brachial Plexus</text>
+              <text x="518" y="99" textAnchor="middle" fontSize="10" fill="#E0F2FE">5th</text>
+              <text x="586" y="90" textAnchor="middle" fontSize="14" fontWeight="700" fill="#334155">&gt;</text>
+
+              <rect x="592" y="58" width="134" height="54" rx="7" fill="#1D4ED8" />
+              <text x="659" y="82" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">Femoral / Sciatic</text>
+              <text x="659" y="99" textAnchor="middle" fontSize="10" fill="#DBEAFE">6th</text>
+              <text x="732" y="90" textAnchor="middle" fontSize="14" fontWeight="700" fill="#334155">&gt;</text>
+
+              <rect x="738" y="58" width="128" height="54" rx="7" fill="#059669" />
+              <text x="802" y="82" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">Subcutaneous</text>
+              <text x="802" y="99" textAnchor="middle" fontSize="10" fill="#D1FAE5">7th (Lowest)</text>
+            </svg>
           </div>
           <p>
             (<strong className="text-[#D59F0F]">Mnemonic:</strong> <strong>I-I-C-E-B-S</strong> <MathTex tex="\rightarrow" /> <strong>I</strong>ntravascular, <strong>I</strong>ntercostal, <strong>C</strong>audal, <strong>E</strong>pidural, <strong>B</strong>rachial plexus, <strong>S</strong>ubcutaneous).

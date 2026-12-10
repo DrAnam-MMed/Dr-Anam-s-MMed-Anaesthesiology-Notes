@@ -55,19 +55,68 @@ export function AntiarrhythmicsContent() {
           The Vaughan-Williams classification (originally proposed by Miles Vaughan Williams and modified by Bramah Singh) categorizes antiarrhythmics into four fundamental classes based on their primary electrophysiological action on the cardiac action potential:
         </p>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     VAUGHAN-WILLIAMS CLASSIFICATION
-                                    │
-    ┌───────────────────┬───────────┴───────────┬───────────────────┐
-    ▼                   ▼                       ▼                   ▼
- CLASS I             CLASS II                CLASS III           CLASS IV
-Fast Na⁺ Channel    β-Adrenoceptor           K⁺ Channel          L-type Ca²⁺ Channel
-Blockade            Antagonism               Blockade            Antagonism
-    │               (e.g., Esmolol,          (e.g., Amiodarone,  (e.g., Verapamil,
-    ├─ Ia: Mod/Long  Metoprolol)              Sotalol)            Diltiazem)
-    ├─ Ib: Fast/Short
-    └─ Ic: Slow/Unchanged`}</pre>
+        {/* Vaughan-Williams Classification Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 270"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Vaughan-Williams classification of antiarrhythmic drugs into Classes I, II, III, and IV"
+          >
+            <defs>
+              <marker id="aa-vw-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="210" y="6" width="400" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              VAUGHAN&ndash;WILLIAMS CLASSIFICATION
+            </text>
+
+            <line x1="410" y1="42" x2="410" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="108" y1="58" x2="712" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="108" y1="58" x2="108" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#aa-vw-arr)" />
+            <line x1="309" y1="58" x2="309" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#aa-vw-arr)" />
+            <line x1="511" y1="58" x2="511" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#aa-vw-arr)" />
+            <line x1="712" y1="58" x2="712" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#aa-vw-arr)" />
+
+            {/* Class I */}
+            <rect x="14" y="78" width="188" height="180" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="14" y="78" width="188" height="44" rx="10" fill="#1D4ED8" />
+            <text x="108" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">CLASS I</text>
+            <text x="108" y="113" textAnchor="middle" fill="#DBEAFE" fontSize="10">Fast Na&plus; Channel Blockade</text>
+            <text x="26" y="148" fill="#1E293B" fontSize="11.5" fontWeight="700">&bull; Ia: Mod / Prolonged APD</text>
+            <text x="26" y="176" fill="#1E293B" fontSize="11.5" fontWeight="700">&bull; Ib: Fast / Shortened APD</text>
+            <text x="26" y="204" fill="#1E293B" fontSize="11.5" fontWeight="700">&bull; Ic: Slow / Unchanged APD</text>
+
+            {/* Class II */}
+            <rect x="215" y="78" width="188" height="180" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <rect x="215" y="78" width="188" height="44" rx="10" fill="#059669" />
+            <text x="309" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">CLASS II</text>
+            <text x="309" y="113" textAnchor="middle" fill="#D1FAE5" fontSize="10">&beta;-Adrenoceptor Antagonism</text>
+            <text x="309" y="154" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Esmolol,</text>
+            <text x="309" y="174" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Metoprolol,</text>
+            <text x="309" y="194" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Propranolol</text>
+
+            {/* Class III */}
+            <rect x="417" y="78" width="188" height="180" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <rect x="417" y="78" width="188" height="44" rx="10" fill="#D97706" />
+            <text x="511" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">CLASS III</text>
+            <text x="511" y="113" textAnchor="middle" fill="#FEF3C7" fontSize="10">K&plus; Channel Blockade</text>
+            <text x="511" y="154" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Amiodarone,</text>
+            <text x="511" y="174" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Sotalol,</text>
+            <text x="511" y="194" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Ibutilide</text>
+
+            {/* Class IV */}
+            <rect x="618" y="78" width="188" height="180" rx="10" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.6" />
+            <rect x="618" y="78" width="188" height="44" rx="10" fill="#7C3AED" />
+            <text x="712" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">CLASS IV</text>
+            <text x="712" y="113" textAnchor="middle" fill="#EDE9FE" fontSize="10">L-Type Ca&sup2;&plus; Antagonism</text>
+            <text x="712" y="154" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Verapamil,</text>
+            <text x="712" y="174" textAnchor="middle" fill="#1E293B" fontSize="11.5" fontWeight="600">Diltiazem</text>
+          </svg>
         </div>
 
         {/* Class I */}
@@ -82,16 +131,60 @@ Blockade            Antagonism               Blockade            Antagonism
             They exhibit <strong>use-dependence (state-dependence)</strong>: they bind preferentially to channels in their open or inactivated states during rapid heart rates and dissociate during diastole. Subclassification into Ia, Ib, and Ic is determined by their receptor kinetics (dissociation time constants, <MathTex tex="\tau_{\text{recovery}}" />) and their net effect on action potential duration (APD) and effective refractory period (ERP):
           </p>
 
-          {/* ASCII Spectrum Table */}
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`CLASS I SUBCLASSIFICATION SPECTRUM:
-─────────────────────────────────────────────────────────────────────────────
-Subclass   Na⁺ Channel Dissociation Kinetics   Phase 0 Slope (Vmax)   ERP / APD Effect
-─────────────────────────────────────────────────────────────────────────────
-Ia         Intermediate (τ = 1–10 s)            Moderate depression   Prolonged (↑)
-Ib         Fast (τ < 1 s)                       Mild depression       Shortened (↓)
-Ic         Slow (τ > 10 s)                      Marked depression     Unchanged (↔)
-─────────────────────────────────────────────────────────────────────────────`}</pre>
+          {/* Class I Subclassification Spectrum */}
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 820 260"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Class I antiarrhythmic subclassification spectrum comparing Ia, Ib, and Ic sodium channel dissociation kinetics, Phase 0 slope, and ERP/APD effect"
+            >
+              <rect x="0" y="0" width="820" height="36" rx="8" fill="#1E3A8A" />
+              <text x="410" y="23" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                CLASS I SUBCLASSIFICATION SPECTRUM (Na&plus; CHANNEL KINETICS)
+              </text>
+
+              {/* Header */}
+              <rect x="10" y="46" width="120" height="30" rx="6" fill="#DBEAFE" />
+              <text x="70" y="65" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">Subclass</text>
+
+              <rect x="138" y="46" width="260" height="30" rx="6" fill="#DBEAFE" />
+              <text x="268" y="65" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">Na&plus; Dissociation Kinetics</text>
+
+              <rect x="406" y="46" width="205" height="30" rx="6" fill="#DBEAFE" />
+              <text x="508" y="65" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">Phase 0 Slope (Vmax)</text>
+
+              <rect x="619" y="46" width="191" height="30" rx="6" fill="#DBEAFE" />
+              <text x="714" y="65" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">ERP / APD Effect</text>
+
+              {/* Row Ia */}
+              <rect x="10" y="84" width="800" height="52" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+              <rect x="18" y="92" width="104" height="36" rx="6" fill="#1D4ED8" />
+              <text x="70" y="115" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="700">Class Ia</text>
+              <text x="268" y="115" textAnchor="middle" fill="#1E293B" fontSize="12" fontWeight="600">Intermediate (&tau; = 1&ndash;10 s)</text>
+              <text x="508" y="115" textAnchor="middle" fill="#1E293B" fontSize="12">Moderate depression</text>
+              <rect x="640" y="94" width="148" height="32" rx="6" fill="#FEF3C7" stroke="#D97706" strokeWidth="1.2" />
+              <text x="714" y="114" textAnchor="middle" fill="#92400E" fontSize="12" fontWeight="700">Prolonged (&uarr;)</text>
+
+              {/* Row Ib */}
+              <rect x="10" y="144" width="800" height="52" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+              <rect x="18" y="152" width="104" height="36" rx="6" fill="#059669" />
+              <text x="70" y="175" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="700">Class Ib</text>
+              <text x="268" y="175" textAnchor="middle" fill="#1E293B" fontSize="12" fontWeight="600">Fast (&tau; &lt; 1 s)</text>
+              <text x="508" y="175" textAnchor="middle" fill="#1E293B" fontSize="12">Mild depression</text>
+              <rect x="640" y="154" width="148" height="32" rx="6" fill="#D1FAE5" stroke="#059669" strokeWidth="1.2" />
+              <text x="714" y="174" textAnchor="middle" fill="#065F46" fontSize="12" fontWeight="700">Shortened (&darr;)</text>
+
+              {/* Row Ic */}
+              <rect x="10" y="204" width="800" height="52" rx="8" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.5" />
+              <rect x="18" y="212" width="104" height="36" rx="6" fill="#DC2626" />
+              <text x="70" y="235" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="700">Class Ic</text>
+              <text x="268" y="235" textAnchor="middle" fill="#1E293B" fontSize="12" fontWeight="600">Slow (&tau; &gt; 10 s)</text>
+              <text x="508" y="235" textAnchor="middle" fill="#1E293B" fontSize="12" fontWeight="600">Marked depression</text>
+              <rect x="640" y="214" width="148" height="32" rx="6" fill="#E2E8F0" stroke="#475569" strokeWidth="1.2" />
+              <text x="714" y="234" textAnchor="middle" fill="#1E293B" fontSize="12" fontWeight="700">Unchanged (&harr;)</text>
+            </svg>
           </div>
 
           {/* Class Ia */}

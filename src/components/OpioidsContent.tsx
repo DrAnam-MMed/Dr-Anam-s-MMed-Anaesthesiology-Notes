@@ -58,27 +58,81 @@ export function OpioidsContent() {
           <strong>by Pharmacodynamic Action / Intrinsic Activity</strong>.
         </p>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                 OPIOID CLASSIFICATION
-                                           │
-         ┌─────────────────────────────────┼─────────────────────────────────┐
-         ▼                                 ▼                                 ▼
-     BY ORIGIN                   BY CHEMICAL STRUCTURE             BY RECEPTOR ACTION
-- Endogenous Peptides:        • Phenanthrenes:                  • Pure Full Agonists:
-  - Endorphins (μ)              - Morphine, Codeine, Thebaine     - Morphine, Fentanyl,
-  - Enkephalins (δ)             - Diamorphine, Hydromorphone        Sufentanil, Alfentanil,
-  - Dynorphins (κ)              - Oxycodone, Buprenorphine          Remifentanil, Pethidine,
-  - Nociceptin/OFQ (NOP)      • Phenylpiperidines:                 Methadone, Oxycodone
-- Naturally Occurring           - Pethidine (Meperidine)        • Partial Agonists:
-    (Opiates):                    - Fentanyl, Sufentanil,           - Buprenorphine (MOP)
-- Morphine, Codeine             Alfentanil, Remifentanil      • Mixed Agonist-Antagonists:
-- Semisynthetic:              • Diphenylheptylamines:             - Nalbuphine (κ agonist, μ antag)
-  - Diamorphine, Buprenorphine  - Methadone, Dextropropoxyphene   - Pentazocine (κ agonist, μ antag)
-  - Oxycodone, Hydromorphone  • Cyclohexanols:                  • Pure Antagonists:
-- Synthetic:                    - Tramadol                        - Naloxone, Naltrexone,
-  - Fentanyl series, Pethidine• Benzomorphans:                     Nalmefene, Methylnaltrexone
-  - Methadone, Tramadol         - Pentazocine`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 880 425"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Opioid classification across three frameworks: By Origin (endogenous peptides, opiates, semisynthetic, synthetic), By Chemical Structure (phenanthrenes, phenylpiperidines, diphenylheptylamines, cyclohexanols, benzomorphans), and By Receptor Action (full agonists, partial agonists, mixed agonist-antagonists, pure antagonists)"
+          >
+            <defs>
+              <marker id="op-cls-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+              </marker>
+            </defs>
+
+            <rect x="240" y="14" width="400" height="36" rx="8" fill="#1E3A8A" />
+            <text x="440" y="37" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              OPIOID CLASSIFICATION
+            </text>
+
+            <line x1="440" y1="50" x2="440" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="154" y1="70" x2="726" y2="70" stroke="#1D4ED8" strokeWidth="2" />
+            <line x1="154" y1="70" x2="154" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#op-cls-blue)" />
+            <line x1="440" y1="70" x2="440" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#op-cls-blue)" />
+            <line x1="726" y1="70" x2="726" y2="90" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#op-cls-blue)" />
+
+            {/* Column 1: By Origin */}
+            <rect x="20" y="96" width="268" height="312" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="20" y="96" width="268" height="34" rx="8" fill="#1D4ED8" />
+            <text x="154" y="118" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">BY ORIGIN</text>
+            <text x="34" y="150" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Endogenous Peptides:</text>
+            <text x="46" y="168" fontSize="10.5" fill="#1E293B">- Endorphins (&mu;), Enkephalins (&delta;)</text>
+            <text x="46" y="184" fontSize="10.5" fill="#1E293B">- Dynorphins (&kappa;), Nociceptin/OFQ (NOP)</text>
+            <text x="34" y="212" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Naturally Occurring (Opiates):</text>
+            <text x="46" y="230" fontSize="10.5" fill="#1E293B">- Morphine, Codeine</text>
+            <text x="34" y="258" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Semisynthetic:</text>
+            <text x="46" y="276" fontSize="10.5" fill="#1E293B">- Diamorphine, Buprenorphine</text>
+            <text x="46" y="292" fontSize="10.5" fill="#1E293B">- Oxycodone, Hydromorphone</text>
+            <text x="34" y="320" fontSize="10.8" fontWeight="700" fill="#1E3A8A">&bull; Synthetic:</text>
+            <text x="46" y="338" fontSize="10.5" fill="#1E293B">- Fentanyl series, Pethidine</text>
+            <text x="46" y="354" fontSize="10.5" fill="#1E293B">- Methadone, Tramadol</text>
+
+            {/* Column 2: By Chemical Structure */}
+            <rect x="306" y="96" width="268" height="312" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.6" />
+            <rect x="306" y="96" width="268" height="34" rx="8" fill="#0284C7" />
+            <text x="440" y="118" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">BY CHEMICAL STRUCTURE</text>
+            <text x="320" y="150" fontSize="10.8" fontWeight="700" fill="#0369A1">&bull; Phenanthrenes:</text>
+            <text x="332" y="168" fontSize="10.5" fill="#1E293B">- Morphine, Codeine, Thebaine</text>
+            <text x="332" y="184" fontSize="10.5" fill="#1E293B">- Diamorphine, Hydromorphone</text>
+            <text x="332" y="200" fontSize="10.5" fill="#1E293B">- Oxycodone, Buprenorphine</text>
+            <text x="320" y="226" fontSize="10.8" fontWeight="700" fill="#0369A1">&bull; Phenylpiperidines:</text>
+            <text x="332" y="244" fontSize="10.5" fill="#1E293B">- Pethidine (Meperidine)</text>
+            <text x="332" y="260" fontSize="10.5" fill="#1E293B">- Fentanyl, Sufentanil, Alfentanil,</text>
+            <text x="338" y="276" fontSize="10.5" fill="#1E293B">Remifentanil</text>
+            <text x="320" y="302" fontSize="10.8" fontWeight="700" fill="#0369A1">&bull; Diphenylheptylamines:</text>
+            <text x="332" y="320" fontSize="10.5" fill="#1E293B">- Methadone, Dextropropoxyphene</text>
+            <text x="320" y="346" fontSize="10.8" fontWeight="700" fill="#0369A1">&bull; Cyclohexanols: <tspan fontWeight="400" fill="#1E293B">Tramadol</tspan></text>
+            <text x="320" y="372" fontSize="10.8" fontWeight="700" fill="#0369A1">&bull; Benzomorphans: <tspan fontWeight="400" fill="#1E293B">Pentazocine</tspan></text>
+
+            {/* Column 3: By Receptor Action */}
+            <rect x="592" y="96" width="268" height="312" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <rect x="592" y="96" width="268" height="34" rx="8" fill="#059669" />
+            <text x="726" y="118" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">BY RECEPTOR ACTION</text>
+            <text x="606" y="150" fontSize="10.8" fontWeight="700" fill="#047857">&bull; Pure Full Agonists:</text>
+            <text x="618" y="168" fontSize="10.5" fill="#1E293B">- Morphine, Fentanyl, Sufentanil,</text>
+            <text x="624" y="184" fontSize="10.5" fill="#1E293B">Alfentanil, Remifentanil, Pethidine,</text>
+            <text x="624" y="200" fontSize="10.5" fill="#1E293B">Methadone, Oxycodone</text>
+            <text x="606" y="228" fontSize="10.8" fontWeight="700" fill="#047857">&bull; Partial Agonists:</text>
+            <text x="618" y="246" fontSize="10.5" fill="#1E293B">- Buprenorphine (MOP)</text>
+            <text x="606" y="274" fontSize="10.8" fontWeight="700" fill="#B45309">&bull; Mixed Agonist-Antagonists:</text>
+            <text x="618" y="292" fontSize="10.5" fill="#1E293B">- Nalbuphine (&kappa; ag, &mu; antag)</text>
+            <text x="618" y="308" fontSize="10.5" fill="#1E293B">- Pentazocine (&kappa; ag, &mu; antag)</text>
+            <text x="606" y="336" fontSize="10.8" fontWeight="700" fill="#B91C1C">&bull; Pure Antagonists:</text>
+            <text x="618" y="354" fontSize="10.5" fill="#1E293B">- Naloxone, Naltrexone,</text>
+            <text x="624" y="370" fontSize="10.5" fill="#1E293B">Nalmefene, Methylnaltrexone</text>
+          </svg>
         </div>
 
         {/* 2A */}
@@ -347,20 +401,76 @@ export function OpioidsContent() {
           <strong>morphinan nucleus</strong> alter receptor affinity, lipid solubility, and metabolic profiles:
         </p>
 
-        {/* ASCII Morphinan Diagram */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     HO (C3) ──┐
-                               │  (Phenanthrene Core: Rings A, B, C)
-                               ▼
-                           ┌──────┐
-                           │   A  │
-                        ┌──┴──┬───┴──┐
-                     (O)│  B  │   C  │─── OH (C6)
-                        └──┬──┴───┬──┘
-                           │   D  │
-                           └──┬───┘
-                              ▼
-                           (N - CH3) (C17, Piperidine Ring E)`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 330"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Morphinan pentacyclic phenanthrene core structure showing Rings A, B, C, furan oxygen bridge, and piperidine ring with key substitution hotspots at C3 phenolic OH, C6 alcoholic OH, and C17 tertiary amine N-CH3"
+          >
+            <rect x="170" y="14" width="480" height="34" rx="8" fill="#1E3A8A" />
+            <text x="410" y="36" textAnchor="middle" fontSize="13" fontWeight="700" fill="#FFFFFF" letterSpacing="0.5">
+              MORPHINAN CORE: PHENANTHRENE &amp; KEY SAR SITES
+            </text>
+
+            {/* Left Schematic Pentacyclic Morphinan Rings */}
+            <g transform="translate(80, 74)">
+              {/* Ring A (Aromatic Phenolic Hexagon) */}
+              <polygon points="80,26 124,52 124,104 80,130 36,104 36,52" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="2.2" />
+              <circle cx="80" cy="78" r="22" fill="none" stroke="#1D4ED8" strokeWidth="1.4" strokeDasharray="4 3" />
+              <text x="80" y="83" textAnchor="middle" fontSize="14" fontWeight="700" fill="#1E3A8A">A</text>
+
+              {/* Ring B (Cyclohexane) */}
+              <polygon points="124,52 168,26 212,52 212,104 168,130 124,104" fill="#F0F9FF" stroke="#0284C7" strokeWidth="2.2" />
+              <text x="168" y="83" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0369A1">B</text>
+
+              {/* Ring C (Cyclohexene) */}
+              <polygon points="124,104 168,130 168,182 124,208 80,182 80,130" fill="#EFF6FF" stroke="#0284C7" strokeWidth="2.2" />
+              <text x="124" y="161" textAnchor="middle" fontSize="14" fontWeight="700" fill="#0369A1">C</text>
+
+              {/* Dihydrofuran Bridge (Oxygen D) */}
+              <polygon points="36,104 80,130 80,182 46,162" fill="#FFFBEB" stroke="#D97706" strokeWidth="2" />
+              <text x="58" y="148" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#B45309">(O)</text>
+
+              {/* Piperidine Ring (N-CH3 bridge / E-D ring) */}
+              <polygon points="212,52 256,78 256,130 212,156 168,130 168,104" fill="#ECFDF5" stroke="#059669" strokeWidth="2.2" />
+              <text x="216" y="114" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#047857">D / E</text>
+
+              {/* C3 Substituent */}
+              <line x1="80" y1="26" x2="80" y2="2" stroke="#1D4ED8" strokeWidth="2" />
+              <rect x="26" y="-22" width="108" height="24" rx="5" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.4" />
+              <text x="80" y="-6" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">HO&ndash; (C3)</text>
+
+              {/* C6 Substituent */}
+              <line x1="124" y1="208" x2="124" y2="226" stroke="#0284C7" strokeWidth="2" />
+              <rect x="70" y="226" width="108" height="24" rx="5" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.4" />
+              <text x="124" y="242" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#0369A1">&ndash;OH (C6)</text>
+
+              {/* C17 N-CH3 Substituent */}
+              <line x1="256" y1="104" x2="280" y2="104" stroke="#059669" strokeWidth="2" />
+              <rect x="280" y="90" width="118" height="28" rx="5" fill="#D1FAE5" stroke="#059669" strokeWidth="1.5" />
+              <text x="339" y="108" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#047857">N&ndash;CH3 (C17)</text>
+            </g>
+
+            {/* Right-hand SAR Callout Cards */}
+            <g transform="translate(490, 68)">
+              <rect x="0" y="0" width="306" height="72" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+              <text x="14" y="22" fontSize="11.5" fontWeight="700" fill="#1E3A8A">C3 Phenolic &ndash;OH (Ring A)</text>
+              <text x="14" y="40" fontSize="10.5" fill="#1E293B">Essential for high &mu;-affinity (H-bond).</text>
+              <text x="14" y="56" fontSize="10.5" fill="#475569">Methyl &rarr; Codeine; Diacetyl &rarr; Diamorphine</text>
+
+              <rect x="0" y="84" width="306" height="72" rx="8" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.4" />
+              <text x="14" y="106" fontSize="11.5" fontWeight="700" fill="#0369A1">C6 Alcoholic &ndash;OH (Ring C)</text>
+              <text x="14" y="124" fontSize="10.5" fill="#1E293B">Glucuronidation &rarr; active M6G (13&ndash;20&times; potency).</text>
+              <text x="14" y="140" fontSize="10.5" fill="#475569">6-Keto oxidation &rarr; Hydromorphone/Oxycodone</text>
+
+              <rect x="0" y="168" width="306" height="76" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.4" />
+              <text x="14" y="190" fontSize="11.5" fontWeight="700" fill="#047857">C17 Tertiary Amine (Piperidine Ring)</text>
+              <text x="14" y="208" fontSize="10.5" fill="#1E293B">Cationic binding to receptor Asp147.</text>
+              <text x="14" y="224" fontSize="10.5" fill="#475569">Bulky allyl / cyclopropylmethyl &rarr; Antagonists</text>
+            </g>
+          </svg>
         </div>
 
         <ol className="list-decimal pl-5 space-y-5">
@@ -584,37 +694,109 @@ export function OpioidsContent() {
             subunits:
           </p>
 
-          {/* ASCII Signal Transduction Diagram */}
-          <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-            <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                                  OPIOID AGONIST
-                                        │
-                                        ▼
-                             7-TMD RECEPTOR (MOP)
-                                        │
-                         ┌──────────────┴──────────────┐
-                         ▼                             ▼
-                 Gαi SUBUNIT DISSOCIATION      Gβγ SUBUNIT TRANSLOCATION
-                         │                             │
-                         ▼                             ├──────────────────────────┐
-                 INHIBITION OF                         ▼                          ▼
-               ADENYLYL CYCLASE             PRESYNAPTIC CLOSURE        POSTSYNAPTIC OPENING
-                         │                  OF VOLTAGE-GATED Ca²⁺     OF INWARDLY RECTIFYING
-                         ▼                  CHANNELS (N-type)          K⁺ CHANNELS (GIRK)
-                   FALL IN cAMP                        │                          │
-                         │                             ▼                          ▼
-                         ▼                     BLUNTED Ca²⁺ INFLUX         RAPID K⁺ EFFLUX
-                   DECREASED PKA                       │                          │
-                    ACTIVATION                         ▼                          ▼
-                         │                    DECREASED EXOCYTOSIS        MEMBRANE HYPERPOLARIZATION
-                         │                    OF EXCITATORY TRANSMITTERS  (RMP shifted from -70 to -90 mV)
-                         │                    (Substance P, Glutamate)            │
-                         ▼                             │                          │
-                 ALTERED RECEPTOR                      ▼                          ▼
-                 PHOSPHORYLATION &            PRESYNAPTIC BLOCKADE       POSTSYNAPTIC INEXCITABILITY
-                 GENE TRANSCRIPTION                    └──────────────┬───────────┘
-                                                                      ▼
-                                                         ARREST OF NOCICEPTIVE
-                                                           SIGNAL PROPAGATION`}</pre>
+          <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+            <svg
+              viewBox="0 0 840 535"
+              className="w-full max-w-3xl h-auto block font-sans not-italic"
+              style={{ fontStyle: 'normal' }}
+              role="img"
+              aria-label="Opioid agonist 7-TMD MOP GPCR intracellular signaling cascade splitting into G-alpha-i inhibition of adenylyl cyclase (falling cAMP/PKA) and G-beta-gamma presynaptic N-type Ca2+ closure plus postsynaptic GIRK K+ opening, arresting nociceptive transmission"
+            >
+              <defs>
+                <marker id="op-sig-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1D4ED8" />
+                </marker>
+                <marker id="op-sig-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#0284C7" />
+                </marker>
+                <marker id="op-sig-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+                  <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669" />
+                </marker>
+              </defs>
+
+              <rect x="275" y="12" width="290" height="34" rx="8" fill="#1E3A8A" />
+              <text x="420" y="34" textAnchor="middle" fontSize="13.5" fontWeight="700" fill="#FFFFFF">OPIOID AGONIST</text>
+              <line x1="420" y1="46" x2="420" y2="62" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#op-sig-blue)" />
+
+              <rect x="255" y="68" width="330" height="34" rx="7" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.6" />
+              <text x="420" y="90" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="#1E3A8A">7-TMD GPCR (MOP / KOP / DOP)</text>
+
+              {/* Split Galpha_i vs Gbeta_gamma */}
+              <line x1="420" y1="102" x2="420" y2="120" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="150" y1="120" x2="555" y2="120" stroke="#1D4ED8" strokeWidth="2" />
+              <line x1="150" y1="120" x2="150" y2="138" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#op-sig-blue)" />
+              <line x1="555" y1="120" x2="555" y2="138" stroke="#0284C7" strokeWidth="2" markerEnd="url(#op-sig-cyan)" />
+
+              {/* Left Branch: Galpha_i */}
+              <rect x="30" y="144" width="240" height="40" rx="7" fill="#1D4ED8" />
+              <text x="150" y="169" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">G&alpha;i SUBUNIT DISSOCIATION</text>
+              <line x1="150" y1="184" x2="150" y2="202" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#op-sig-blue)" />
+
+              <rect x="30" y="208" width="240" height="44" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+              <text x="150" y="227" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">Inhibition of Adenylyl Cyclase</text>
+              <text x="150" y="244" textAnchor="middle" fontSize="10.5" fill="#475569">(&darr; ATP &rarr; cAMP conversion)</text>
+              <line x1="150" y1="252" x2="150" y2="270" stroke="#1D4ED8" strokeWidth="2" markerEnd="url(#op-sig-blue)" />
+
+              <rect x="30" y="276" width="240" height="44" rx="7" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.4" />
+              <text x="150" y="295" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#1E3A8A">&darr; cAMP &amp; &darr; PKA Activation</text>
+              <text x="150" y="312" textAnchor="middle" fontSize="10.5" fill="#475569">Altered phosphorylation &amp; transcription</text>
+
+              {/* Right Branch: Gbeta_gamma */}
+              <rect x="425" y="144" width="260" height="40" rx="7" fill="#0284C7" />
+              <text x="555" y="169" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="#FFFFFF">G&beta;&gamma; SUBUNIT TRANSLOCATION</text>
+
+              <line x1="555" y1="184" x2="555" y2="200" stroke="#0284C7" strokeWidth="2" />
+              <line x1="415" y1="200" x2="690" y2="200" stroke="#0284C7" strokeWidth="2" />
+              <line x1="415" y1="200" x2="415" y2="216" stroke="#0284C7" strokeWidth="2" markerEnd="url(#op-sig-cyan)" />
+              <line x1="690" y1="200" x2="690" y2="216" stroke="#0284C7" strokeWidth="2" markerEnd="url(#op-sig-cyan)" />
+
+              {/* Presynaptic */}
+              <rect x="295" y="222" width="240" height="48" rx="7" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.4" />
+              <text x="415" y="242" textAnchor="middle" fontSize="11" fontWeight="700" fill="#0369A1">Presynaptic Closure of</text>
+              <text x="415" y="259" textAnchor="middle" fontSize="11" fontWeight="700" fill="#0369A1">N-Type Ca2+ Channels</text>
+              <line x1="415" y1="270" x2="415" y2="286" stroke="#0284C7" strokeWidth="2" markerEnd="url(#op-sig-cyan)" />
+
+              <rect x="295" y="292" width="240" height="36" rx="7" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.4" />
+              <text x="415" y="314" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E293B">Blunted Ca2+ Influx</text>
+              <line x1="415" y1="328" x2="415" y2="344" stroke="#0284C7" strokeWidth="2" markerEnd="url(#op-sig-cyan)" />
+
+              <rect x="295" y="350" width="240" height="52" rx="7" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+              <text x="415" y="370" textAnchor="middle" fontSize="10.8" fontWeight="700" fill="#B45309">&darr; Exocytosis of Transmitters</text>
+              <text x="415" y="388" textAnchor="middle" fontSize="10.5" fill="#475569">(Substance P, Glutamate)</text>
+              <line x1="415" y1="402" x2="415" y2="418" stroke="#0284C7" strokeWidth="2" markerEnd="url(#op-sig-cyan)" />
+
+              <rect x="295" y="424" width="240" height="34" rx="7" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.4" />
+              <text x="415" y="445" textAnchor="middle" fontSize="11" fontWeight="700" fill="#1E3A8A">PRESYNAPTIC BLOCKADE</text>
+
+              {/* Postsynaptic */}
+              <rect x="560" y="222" width="256" height="48" rx="7" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.4" />
+              <text x="688" y="242" textAnchor="middle" fontSize="11" fontWeight="700" fill="#0369A1">Postsynaptic Opening of</text>
+              <text x="688" y="259" textAnchor="middle" fontSize="11" fontWeight="700" fill="#0369A1">GIRK K+ Channels</text>
+              <line x1="688" y1="270" x2="688" y2="286" stroke="#0284C7" strokeWidth="2" markerEnd="url(#op-sig-cyan)" />
+
+              <rect x="560" y="292" width="256" height="36" rx="7" fill="#F0F9FF" stroke="#0284C7" strokeWidth="1.4" />
+              <text x="688" y="314" textAnchor="middle" fontSize="11" fontWeight="600" fill="#1E293B">Rapid K+ Efflux</text>
+              <line x1="688" y1="328" x2="688" y2="344" stroke="#0284C7" strokeWidth="2" markerEnd="url(#op-sig-cyan)" />
+
+              <rect x="560" y="350" width="256" height="52" rx="7" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.4" />
+              <text x="688" y="370" textAnchor="middle" fontSize="10.8" fontWeight="700" fill="#B45309">Membrane Hyperpolarization</text>
+              <text x="688" y="388" textAnchor="middle" fontSize="10.5" fill="#475569">(RMP shifted &minus;70 &rarr; &minus;90 mV)</text>
+              <line x1="688" y1="402" x2="688" y2="418" stroke="#0284C7" strokeWidth="2" markerEnd="url(#op-sig-cyan)" />
+
+              <rect x="560" y="424" width="256" height="34" rx="7" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.4" />
+              <text x="688" y="445" textAnchor="middle" fontSize="11" fontWeight="700" fill="#1E3A8A">POSTSYNAPTIC INEXCITABILITY</text>
+
+              {/* Merge to Arrest of Nociception */}
+              <line x1="415" y1="458" x2="415" y2="472" stroke="#059669" strokeWidth="2" />
+              <line x1="688" y1="458" x2="688" y2="472" stroke="#059669" strokeWidth="2" />
+              <line x1="415" y1="472" x2="688" y2="472" stroke="#059669" strokeWidth="2" />
+              <line x1="552" y1="472" x2="552" y2="484" stroke="#059669" strokeWidth="2" markerEnd="url(#op-sig-green)" />
+
+              <rect x="362" y="490" width="380" height="36" rx="8" fill="#059669" />
+              <text x="552" y="513" textAnchor="middle" fontSize="12" fontWeight="700" fill="#FFFFFF">
+                ARREST OF NOCICEPTIVE SIGNAL PROPAGATION
+              </text>
+            </svg>
           </div>
 
           <ol className="list-decimal pl-5 space-y-2.5">

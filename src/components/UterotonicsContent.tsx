@@ -89,19 +89,73 @@ export function UterotonicsContent() {
           Uterotonic agents are classified into four distinct chemical and pharmacological groups:
         </p>
 
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                          CLASSIFICATION OF UTEROTONIC AGENTS
-                                           │
-         ┌──────────────────┬──────────────┴──────────────────┬──────────────────┐
-         ▼                  ▼                                 ▼                  ▼
-NEUROHYPOPHYSIAL HORMONES   SYNTHETIC OXYTOCIN          ERGOT ALKALOIDS     PROSTAGLANDIN
-   & PEPTIDE ANALOGUES          ANALOGUES                 DERIVATIVES          ANALOGUES
-• Oxytocin (Syntocinon)    • Carbetocin              • Ergometrine maleate • Prostaglandin F2α:
-  (Nonapeptide hormone)      (Synthetic carba-         (Ergot derivative;    - Carboprost tromethamine
-                              analogue of oxytocin)     5-HT / α agonist)  • Prostaglandin E1:
-                                                     • Fixed-dose Combo:     - Misoprostol
-                                                       - Syntometrine      • Prostaglandin E2:
-                                                         (Oxytocin + Ergo.)  - Dinoprostone`}</pre>
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 840 280"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of uterotonic agents into neurohypophysial hormones, synthetic oxytocin analogues, ergot alkaloids, and prostaglandin analogues"
+          >
+            <defs>
+              <marker id="ut-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="210" y="6" width="420" height="36" rx="8" fill="#1E3A8A" />
+            <text x="420" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              CLASSIFICATION OF UTEROTONIC AGENTS
+            </text>
+
+            <line x1="420" y1="42" x2="420" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="112" y1="58" x2="728" y2="58" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="112" y1="58" x2="112" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-cls-arr)" />
+            <line x1="317" y1="58" x2="317" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-cls-arr)" />
+            <line x1="523" y1="58" x2="523" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-cls-arr)" />
+            <line x1="728" y1="58" x2="728" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-cls-arr)" />
+
+            {/* Col 1 */}
+            <rect x="14" y="78" width="196" height="190" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="14" y="78" width="196" height="44" rx="10" fill="#1D4ED8" />
+            <text x="112" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">NEUROHYPOPHYSIAL</text>
+            <text x="112" y="112" textAnchor="middle" fill="#DBEAFE" fontSize="10" fontWeight="700">HORMONES &amp; PEPTIDES</text>
+            <text x="26" y="148" fill="#1E293B" fontSize="11.5" fontWeight="700">&bull; Oxytocin (Syntocinon)</text>
+            <text x="36" y="168" fill="#475569" fontSize="10.5">(Endogenous cyclic</text>
+            <text x="36" y="184" fill="#475569" fontSize="10.5">nonapeptide hormone)</text>
+
+            {/* Col 2 */}
+            <rect x="219" y="78" width="196" height="190" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+            <rect x="219" y="78" width="196" height="44" rx="10" fill="#059669" />
+            <text x="317" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">SYNTHETIC OXYTOCIN</text>
+            <text x="317" y="112" textAnchor="middle" fill="#D1FAE5" fontSize="10" fontWeight="700">ANALOGUES</text>
+            <text x="231" y="148" fill="#1E293B" fontSize="11.5" fontWeight="700">&bull; Carbetocin</text>
+            <text x="241" y="168" fill="#475569" fontSize="10.5">(Long-acting heat-stable</text>
+            <text x="241" y="184" fill="#475569" fontSize="10.5">carba-analogue)</text>
+
+            {/* Col 3 */}
+            <rect x="425" y="78" width="196" height="190" rx="10" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.6" />
+            <rect x="425" y="78" width="196" height="44" rx="10" fill="#DC2626" />
+            <text x="523" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">ERGOT ALKALOIDS</text>
+            <text x="523" y="112" textAnchor="middle" fill="#FEE2E2" fontSize="10" fontWeight="700">DERIVATIVES</text>
+            <text x="437" y="148" fill="#1E293B" fontSize="11" fontWeight="700">&bull; Ergometrine maleate</text>
+            <text x="447" y="166" fill="#475569" fontSize="10">(5-HT&#x2082; / &alpha;&#x2081; agonist)</text>
+            <text x="437" y="196" fill="#1E293B" fontSize="11" fontWeight="700">&bull; Fixed-Dose Combo:</text>
+            <text x="447" y="214" fill="#334155" fontSize="10.5">&ndash; Syntometrine</text>
+            <text x="453" y="230" fill="#475569" fontSize="10">(Oxytocin + Ergometrine)</text>
+
+            {/* Col 4 */}
+            <rect x="630" y="78" width="196" height="190" rx="10" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.6" />
+            <rect x="630" y="78" width="196" height="44" rx="10" fill="#D97706" />
+            <text x="728" y="96" textAnchor="middle" fill="#FFFFFF" fontSize="10.5" fontWeight="700">PROSTAGLANDIN</text>
+            <text x="728" y="112" textAnchor="middle" fill="#FEF3C7" fontSize="10" fontWeight="700">ANALOGUES</text>
+            <text x="642" y="144" fill="#92400E" fontSize="10.5" fontWeight="700">&bull; Prostaglandin F&#x2082;&alpha;:</text>
+            <text x="652" y="160" fill="#1E293B" fontSize="10.5">&ndash; Carboprost</text>
+            <text x="642" y="186" fill="#92400E" fontSize="10.5" fontWeight="700">&bull; Prostaglandin E&#x2081;:</text>
+            <text x="652" y="202" fill="#1E293B" fontSize="10.5">&ndash; Misoprostol</text>
+            <text x="642" y="228" fill="#92400E" fontSize="10.5" fontWeight="700">&bull; Prostaglandin E&#x2082;:</text>
+            <text x="652" y="244" fill="#1E293B" fontSize="10.5">&ndash; Dinoprostone</text>
+          </svg>
         </div>
       </section>
 
@@ -126,20 +180,67 @@ NEUROHYPOPHYSIAL HORMONES   SYNTHETIC OXYTOCIN          ERGOT ALKALOIDS     PROS
               1. Oxytocin (Syntocinon)
             </h6>
 
-            <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-              <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                       OXYTOCIN: RECEPTOR SIGNALING & PHARMACODYNAMICS
-                                              │
-                      Binds to myometrial Gq-protein-coupled receptors
-                                              │
-         ┌────────────────────────────────────┼────────────────────────────────────┐
-         ▼                                    ▼                                    ▼
-PHOSPHOINOSITIDE CASCADE             PARACRINE AMPLIFICATION              SYSTEMIC OFF-TARGET EFFECTS
-PLC-β activation → ↑IP3 / ↑DAG      Stimulates local release of           • Vascular V1a / Oxytocin-type:
-• Intracellular Ca2+ release         prostaglandins and leukotrienes       Direct peripheral vasodilation
-• MLCK phosphorylation               that augment contraction             → Severe hypotension & reflex tachycardia
-• Increased membrane excitability    amplitude and frequency.             • Renal V2 / Tubule Cross-talk:
-  via altered K+ permeability.                                             Antidiuresis → Water intoxication &
-                                                                          hyponatremia on prolonged infusion.`}</pre>
+            <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+              <svg
+                viewBox="0 0 840 315"
+                className="w-full max-w-3xl h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Oxytocin receptor signaling and pharmacodynamics: phosphoinositide cascade, paracrine amplification, and systemic off-target effects"
+              >
+                <defs>
+                  <marker id="ut-oxy-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+                  </marker>
+                </defs>
+
+                <rect x="175" y="6" width="490" height="36" rx="8" fill="#1E3A8A" />
+                <text x="420" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                  OXYTOCIN: RECEPTOR SIGNALING &amp; PHARMACODYNAMICS
+                </text>
+
+                <line x1="420" y1="42" x2="420" y2="54" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-oxy-arr)" />
+                <rect x="180" y="56" width="480" height="34" rx="8" fill="#DBEAFE" stroke="#1D4ED8" strokeWidth="1.5" />
+                <text x="420" y="78" textAnchor="middle" fill="#1E3A8A" fontSize="12" fontWeight="700">
+                  Binds to myometrial G&#x71;-protein-coupled oxytocin receptors
+                </text>
+
+                <line x1="420" y1="90" x2="420" y2="106" stroke="#1E3A8A" strokeWidth="2" />
+                <line x1="145" y1="106" x2="695" y2="106" stroke="#1E3A8A" strokeWidth="2" />
+                <line x1="145" y1="106" x2="145" y2="122" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-oxy-arr)" />
+                <line x1="420" y1="106" x2="420" y2="122" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-oxy-arr)" />
+                <line x1="695" y1="106" x2="695" y2="122" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-oxy-arr)" />
+
+                {/* Card 1 */}
+                <rect x="14" y="126" width="262" height="178" rx="9" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+                <rect x="14" y="126" width="262" height="36" rx="9" fill="#1D4ED8" />
+                <text x="145" y="149" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">PHOSPHOINOSITIDE CASCADE</text>
+                <text x="26" y="182" fill="#1E3A8A" fontSize="10.5" fontWeight="700">PLC-&beta; activation &rarr; &uarr;IP&#x2083; / &uarr;DAG</text>
+                <text x="26" y="206" fill="#1E293B" fontSize="10.5">&bull; Intracellular Ca&sup2;&plus; release</text>
+                <text x="26" y="226" fill="#1E293B" fontSize="10.5">&bull; MLCK phosphorylation</text>
+                <text x="26" y="246" fill="#1E293B" fontSize="10.5">&bull; &uarr; Membrane excitability via</text>
+                <text x="36" y="262" fill="#1E293B" fontSize="10.5">altered K&plus; permeability</text>
+
+                {/* Card 2 */}
+                <rect x="289" y="126" width="262" height="178" rx="9" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+                <rect x="289" y="126" width="262" height="36" rx="9" fill="#059669" />
+                <text x="420" y="149" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">PARACRINE AMPLIFICATION</text>
+                <text x="301" y="188" fill="#1E293B" fontSize="11">Stimulates local intrauterine release of</text>
+                <text x="301" y="208" fill="#065F46" fontSize="11" fontWeight="700">prostaglandins &amp; leukotrienes</text>
+                <text x="301" y="232" fill="#1E293B" fontSize="11">that augment uterine contraction</text>
+                <text x="301" y="250" fill="#1E293B" fontSize="11">amplitude and frequency.</text>
+
+                {/* Card 3 */}
+                <rect x="564" y="126" width="262" height="178" rx="9" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.5" />
+                <rect x="564" y="126" width="262" height="36" rx="9" fill="#DC2626" />
+                <text x="695" y="149" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="700">SYSTEMIC OFF-TARGET EFFECTS</text>
+                <text x="576" y="180" fill="#991B1B" fontSize="10.5" fontWeight="700">&bull; Vascular V&#x2081;&alpha; / Oxytocin Receptors:</text>
+                <text x="586" y="198" fill="#1E293B" fontSize="10.5">Direct peripheral vasodilation &rarr;</text>
+                <text x="586" y="214" fill="#DC2626" fontSize="10.5" fontWeight="600">Hypotension &amp; reflex tachycardia</text>
+                <text x="576" y="240" fill="#991B1B" fontSize="10.5" fontWeight="700">&bull; Renal V&#x2082; Tubule Cross-Talk:</text>
+                <text x="586" y="258" fill="#1E293B" fontSize="10.5">Antidiuresis &rarr; Water intoxication</text>
+                <text x="586" y="274" fill="#1E293B" fontSize="10.5">&amp; hyponatremia (prolonged infusion)</text>
+              </svg>
             </div>
 
             <ul className="list-disc pl-5 space-y-2.5">
@@ -324,19 +425,57 @@ PLC-β activation → ↑IP3 / ↑DAG      Stimulates local release of          
               3. Ergometrine Maleate (and Syntometrine)
             </h6>
 
-            <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-              <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                  ERGOMETRINE: SMOOTH MUSCLE VASOSPASM & TONICITY
-                                         │
-        Dual partial agonist / full agonist activity at myometrial & vascular
-                   5-HT2 serotonergic and α1-adrenergic receptors
-                                         │
-         ┌───────────────────────────────┴───────────────────────────────┐
-         ▼                                                               ▼
-MYOMETRIAL ACTIONS                                              VASCULAR SYSTEMIC ACTIONS
-• Induces non-physiological, sustained                          • Intense generalized arterial vasoconstriction
-  tetanic contractions (loss of uterine relaxation).              → Acute, severe elevation of SVR, BP & CVP.
-• Constricts intramyometrial sinuses to control PPH.            • Coronary artery vasospasm → Myocardial ischemia/MI.
-• Acts within 1 min (IV) or 5 min (IM); lasts 3–6 hours.        • Contraindicated in Pre-eclampsia & Hypertension.`}</pre>
+            <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+              <svg
+                viewBox="0 0 820 285"
+                className="w-full max-w-3xl h-auto block font-sans not-italic"
+                style={{ fontStyle: 'normal' }}
+                role="img"
+                aria-label="Ergometrine smooth muscle vasospasm and tonicity via 5-HT2 and alpha-1 receptors"
+              >
+                <defs>
+                  <marker id="ut-erg-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+                  </marker>
+                </defs>
+
+                <rect x="175" y="6" width="470" height="36" rx="8" fill="#1E3A8A" />
+                <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+                  ERGOMETRINE: SMOOTH MUSCLE VASOSPASM &amp; TONICITY
+                </text>
+
+                <line x1="410" y1="42" x2="410" y2="54" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-erg-arr)" />
+                <rect x="110" y="56" width="600" height="44" rx="8" fill="#FEF3C7" stroke="#D97706" strokeWidth="1.5" />
+                <text x="410" y="75" textAnchor="middle" fill="#92400E" fontSize="11.5" fontWeight="700">
+                  Dual partial / full agonist activity at myometrial &amp; vascular
+                </text>
+                <text x="410" y="92" textAnchor="middle" fill="#B45309" fontSize="11.5" fontWeight="700">
+                  5-HT&#x2082; serotonergic and &alpha;&#x2081;-adrenergic receptors
+                </text>
+
+                <line x1="410" y1="100" x2="410" y2="116" stroke="#1E3A8A" strokeWidth="2" />
+                <line x1="205" y1="116" x2="615" y2="116" stroke="#1E3A8A" strokeWidth="2" />
+                <line x1="205" y1="116" x2="205" y2="132" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-erg-arr)" />
+                <line x1="615" y1="116" x2="615" y2="132" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#ut-erg-arr)" />
+
+                {/* Myometrial */}
+                <rect x="14" y="136" width="382" height="138" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="1.6" />
+                <rect x="14" y="136" width="382" height="34" rx="10" fill="#059669" />
+                <text x="205" y="158" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">MYOMETRIAL ACTIONS</text>
+                <text x="28" y="192" fill="#1E293B" fontSize="11">&bull; Induces non-physiological, sustained tetanic contractions</text>
+                <text x="38" y="208" fill="#475569" fontSize="10.5">(loss of resting uterine relaxation).</text>
+                <text x="28" y="230" fill="#1E293B" fontSize="11">&bull; Constricts intramyometrial sinuses to control PPH.</text>
+                <text x="28" y="254" fill="#065F46" fontSize="11" fontWeight="700">&bull; Onset ~1 min (IV) / 5 min (IM); lasts 3&ndash;6 hours.</text>
+
+                {/* Vascular Systemic */}
+                <rect x="424" y="136" width="382" height="138" rx="10" fill="#FEF2F2" stroke="#DC2626" strokeWidth="1.6" />
+                <rect x="424" y="136" width="382" height="34" rx="10" fill="#DC2626" />
+                <text x="615" y="158" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">VASCULAR SYSTEMIC ACTIONS</text>
+                <text x="438" y="192" fill="#1E293B" fontSize="11">&bull; Intense generalized arterial vasoconstriction</text>
+                <text x="448" y="208" fill="#991B1B" fontSize="11" fontWeight="600">&rarr; Acute, severe elevation of SVR, BP &amp; CVP.</text>
+                <text x="438" y="230" fill="#1E293B" fontSize="11">&bull; Coronary artery vasospasm &rarr; Myocardial ischemia/MI.</text>
+                <text x="438" y="254" fill="#DC2626" fontSize="11" fontWeight="700">&bull; Contraindicated in Pre-eclampsia &amp; Hypertension.</text>
+              </svg>
             </div>
 
             <ul className="list-disc pl-5 space-y-2.5">

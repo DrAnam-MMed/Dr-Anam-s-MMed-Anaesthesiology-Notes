@@ -3902,18 +3902,17 @@ export function InhalationalAgentsContent() {
             <li>
               <strong>Genetic Defect:</strong> Over 15 causative mutations exist, most commonly on{' '}
               <strong>chromosome 19</strong> affecting the skeletal muscle{' '}
-              <strong>ryanodine receptor isoform 1 (RYR1)</strong> on the sarcoplasmic reticulum (SR) membrane (and less commonly{' '}
-              <strong>CACNA1S</strong> dihydropyridine <MathTex tex="\text{Ca}^{2+}" /> channels).
+              <strong>ryanodine receptor isoform 1 (RYR1)</strong> on the sarcoplasmic reticulum (SR) membrane.
             </li>
             <li>
-              <strong>Triggers:</strong> All volatile inhalational agents (halothane, enflurane, isoflurane, sevoflurane, desflurane) and depolarising neuromuscular blockers (suxamethonium). (<MathTex tex="\text{N}_2\text{O}" /> and xenon do not trigger MH).
+              <strong>Triggers:</strong> All volatile inhalational agents and suxamethonium.
             </li>
             <li>
               <strong>Biochemical Cascade:</strong>
               <ol className="list-decimal pl-5 mt-1.5 space-y-1.5">
                 <li>
                   Trigger exposure causes defective RYR1 channels to remain open, flooding the cytoplasm with stored SR{' '}
-                  <MathTex tex="\text{Ca}^{2+}" /> (up to a <strong>500-fold increase</strong>).
+                  <MathTex tex="\text{Ca}^{2+}" />.
                 </li>
                 <li>
                   Sustained actin&ndash;myosin interaction produces generalised muscle contraction and rigidity.

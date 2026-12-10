@@ -48,23 +48,97 @@ export function GlucoseRegulationContent() {
           Glucose-regulating agents are classified into <strong>parenteral insulin therapy</strong> and <strong>six primary non-insulin classes</strong> based on their molecular and receptor targets.
         </p>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                          GLUCOSE-REGULATING DRUGS
-                                     │
-         ┌───────────────────────────┴───────────────────────────┐
-         ▼                                                       ▼
-    PARENTERAL                                                 ORAL
- (Insulin & Analogues)                                           │
-                                                                 │
-         ┌───────────────────────────────┬───────────────────────┤
-         ▼                               ▼                       ▼
-  Insulin Secretagogues         Insulin Sensitizers     Pathway Modulators
-         │                               │                       │
-   ┌─────┴─────┐                   ┌─────┴─────┐           ┌─────┼─────┐
-   ▼           ▼                   ▼           ▼           ▼     ▼     ▼
-Sulfonyl-  Meglitinides        Biguanides    TZDs       GLP-1  DPP-4  SGLT2
- ureas                                                   RAs    Is     Is`}</pre>
+        {/* Glucose-Regulating Drugs Classification Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 295"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of glucose-regulating drugs into parenteral insulins and oral secretagogues, sensitizers, and pathway modulators"
+          >
+            <defs>
+              <marker id="gr-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="230" y="6" width="360" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              GLUCOSE-REGULATING DRUGS
+            </text>
+
+            {/* Main branch */}
+            <line x1="410" y1="42" x2="410" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="120" y1="56" x2="540" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="120" y1="56" x2="120" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#gr-cls-arr)" />
+            <line x1="540" y1="56" x2="540" y2="74" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#gr-cls-arr)" />
+
+            {/* Parenteral */}
+            <rect x="20" y="78" width="200" height="206" rx="10" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.6" />
+            <rect x="20" y="78" width="200" height="44" rx="10" fill="#1D4ED8" />
+            <text x="120" y="98" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">PARENTERAL</text>
+            <text x="120" y="113" textAnchor="middle" fill="#DBEAFE" fontSize="10">(Insulin &amp; Analogues)</text>
+            <text x="34" y="148" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Rapid-Acting (Lispro, Aspart)</text>
+            <text x="34" y="176" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Short-Acting (Regular)</text>
+            <text x="34" y="204" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Intermediate (NPH)</text>
+            <text x="34" y="232" fill="#1E293B" fontSize="11" fontWeight="600">&bull; Long-Acting (Glargine)</text>
+
+            {/* Oral Header */}
+            <rect x="255" y="78" width="545" height="36" rx="8" fill="#059669" />
+            <text x="527" y="101" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700">
+              ORAL &amp; NON-INSULIN AGENTS
+            </text>
+
+            <line x1="527" y1="114" x2="527" y2="128" stroke="#059669" strokeWidth="1.8" />
+            <line x1="335" y1="128" x2="700" y2="128" stroke="#059669" strokeWidth="1.8" />
+            <line x1="335" y1="128" x2="335" y2="142" stroke="#059669" strokeWidth="1.8" markerEnd="url(#gr-cls-arr)" />
+            <line x1="510" y1="128" x2="510" y2="142" stroke="#059669" strokeWidth="1.8" markerEnd="url(#gr-cls-arr)" />
+            <line x1="700" y1="128" x2="700" y2="142" stroke="#059669" strokeWidth="1.8" markerEnd="url(#gr-cls-arr)" />
+
+            {/* Subcategory 1: Secretagogues */}
+            <rect x="250" y="146" width="166" height="36" rx="6" fill="#FEF3C7" stroke="#D97706" strokeWidth="1.4" />
+            <text x="333" y="168" textAnchor="middle" fill="#92400E" fontSize="11" fontWeight="700">Insulin Secretagogues</text>
+            <line x1="333" y1="182" x2="333" y2="196" stroke="#D97706" strokeWidth="1.5" />
+            <line x1="290" y1="196" x2="376" y2="196" stroke="#D97706" strokeWidth="1.5" />
+            <line x1="290" y1="196" x2="290" y2="210" stroke="#D97706" strokeWidth="1.5" markerEnd="url(#gr-cls-arr)" />
+            <line x1="376" y1="196" x2="376" y2="210" stroke="#D97706" strokeWidth="1.5" markerEnd="url(#gr-cls-arr)" />
+            <rect x="248" y="214" width="84" height="70" rx="6" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.2" />
+            <text x="290" y="244" textAnchor="middle" fill="#92400E" fontSize="10.5" fontWeight="700">Sulfonyl-</text>
+            <text x="290" y="260" textAnchor="middle" fill="#92400E" fontSize="10.5" fontWeight="700">ureas</text>
+            <rect x="338" y="214" width="82" height="70" rx="6" fill="#FFFBEB" stroke="#D97706" strokeWidth="1.2" />
+            <text x="379" y="244" textAnchor="middle" fill="#92400E" fontSize="10.5" fontWeight="700">Megliti-</text>
+            <text x="379" y="260" textAnchor="middle" fill="#92400E" fontSize="10.5" fontWeight="700">nides</text>
+
+            {/* Subcategory 2: Sensitizers */}
+            <rect x="430" y="146" width="160" height="36" rx="6" fill="#D1FAE5" stroke="#059669" strokeWidth="1.4" />
+            <text x="510" y="168" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Insulin Sensitizers</text>
+            <line x1="510" y1="182" x2="510" y2="196" stroke="#059669" strokeWidth="1.5" />
+            <line x1="470" y1="196" x2="550" y2="196" stroke="#059669" strokeWidth="1.5" />
+            <line x1="470" y1="196" x2="470" y2="210" stroke="#059669" strokeWidth="1.5" markerEnd="url(#gr-cls-arr)" />
+            <line x1="550" y1="196" x2="550" y2="210" stroke="#059669" strokeWidth="1.5" markerEnd="url(#gr-cls-arr)" />
+            <rect x="430" y="214" width="76" height="70" rx="6" fill="#ECFDF5" stroke="#059669" strokeWidth="1.2" />
+            <text x="468" y="252" textAnchor="middle" fill="#065F46" fontSize="10.5" fontWeight="700">Biguanides</text>
+            <rect x="514" y="214" width="76" height="70" rx="6" fill="#ECFDF5" stroke="#059669" strokeWidth="1.2" />
+            <text x="552" y="252" textAnchor="middle" fill="#065F46" fontSize="10.5" fontWeight="700">TZDs</text>
+
+            {/* Subcategory 3: Pathway Modulators */}
+            <rect x="602" y="146" width="204" height="36" rx="6" fill="#EDE9FE" stroke="#7C3AED" strokeWidth="1.4" />
+            <text x="704" y="168" textAnchor="middle" fill="#5B21B6" fontSize="11" fontWeight="700">Pathway Modulators</text>
+            <line x1="704" y1="182" x2="704" y2="210" stroke="#7C3AED" strokeWidth="1.5" markerEnd="url(#gr-cls-arr)" />
+            <line x1="636" y1="196" x2="772" y2="196" stroke="#7C3AED" strokeWidth="1.5" />
+            <line x1="636" y1="196" x2="636" y2="210" stroke="#7C3AED" strokeWidth="1.5" markerEnd="url(#gr-cls-arr)" />
+            <line x1="772" y1="196" x2="772" y2="210" stroke="#7C3AED" strokeWidth="1.5" markerEnd="url(#gr-cls-arr)" />
+            <rect x="602" y="214" width="64" height="70" rx="6" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.2" />
+            <text x="634" y="244" textAnchor="middle" fill="#5B21B6" fontSize="10.5" fontWeight="700">GLP-1</text>
+            <text x="634" y="260" textAnchor="middle" fill="#5B21B6" fontSize="10.5" fontWeight="700">RAs</text>
+            <rect x="672" y="214" width="64" height="70" rx="6" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.2" />
+            <text x="704" y="244" textAnchor="middle" fill="#5B21B6" fontSize="10.5" fontWeight="700">DPP-4</text>
+            <text x="704" y="260" textAnchor="middle" fill="#5B21B6" fontSize="10.5" fontWeight="700">Inhib.</text>
+            <rect x="742" y="214" width="64" height="70" rx="6" fill="#F5F3FF" stroke="#7C3AED" strokeWidth="1.2" />
+            <text x="774" y="244" textAnchor="middle" fill="#5B21B6" fontSize="10.5" fontWeight="700">SGLT2</text>
+            <text x="774" y="260" textAnchor="middle" fill="#5B21B6" fontSize="10.5" fontWeight="700">Inhib.</text>
+          </svg>
         </div>
 
         {/* 2A */}

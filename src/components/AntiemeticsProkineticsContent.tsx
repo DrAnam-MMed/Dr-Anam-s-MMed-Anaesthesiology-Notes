@@ -48,21 +48,78 @@ export function AntiemeticsProkineticsContent() {
           2. Systematic Classification, Mechanisms of Action, Examples &amp; Adverse Effects
         </h4>
 
-        {/* ASCII Classification Tree */}
-        <div className="overflow-x-auto rounded-xl border border-[#D59F0F]/25 bg-[#231F20] text-[#FFFFFF] p-5">
-          <pre className="font-mono text-xs sm:text-sm leading-snug text-[#E5B83B]">{`                     EMESIS & PROKINETIC PHARMACOLOGY
-                                     │
-         ┌───────────────────────────┴───────────────────────────┐
-         ▼                                                       ▼
-    ANTIEMETICS                                             PROKINETICS
- (Receptor-Targeted DAMNS)                                       │
-         │                                                       ├──────────────────────────┐
-         ├───────────────────────┬───────────────────────┐       ▼                          ▼
-         ▼                       ▼                       ▼  D₂ Block / 5-HT₄ Agonism   Motilin Agonists
-  Dopamine (D₂)           5-HT₃ Receptor           Antihistamines/  (Metoclopramide,    (Erythromycin)
-   Antagonists             Antagonists             Antimuscarinics   Domperidone)
-(e.g., Droperidol,      (e.g., Ondansetron)       (e.g., Cyclizine,
- Metoclopramide)                                    Hyoscine)`}</pre>
+        {/* Emesis & Prokinetic Pharmacology Diagram */}
+        <div className="rounded-xl border border-[#D59F0F]/25 bg-[#FFFFFF] p-4 sm:p-6 flex flex-col items-center not-italic">
+          <svg
+            viewBox="0 0 820 295"
+            className="w-full max-w-3xl h-auto block font-sans not-italic"
+            style={{ fontStyle: 'normal' }}
+            role="img"
+            aria-label="Classification of antiemetic and prokinetic pharmacology"
+          >
+            <defs>
+              <marker id="em-cls-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M0,1 L9,5 L0,9 Z" fill="#1E3A8A" />
+              </marker>
+            </defs>
+
+            <rect x="210" y="6" width="400" height="36" rx="8" fill="#1E3A8A" />
+            <text x="410" y="29" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="700" letterSpacing="0.8">
+              EMESIS &amp; PROKINETIC PHARMACOLOGY
+            </text>
+
+            <line x1="410" y1="42" x2="410" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="255" y1="56" x2="645" y2="56" stroke="#1E3A8A" strokeWidth="2" />
+            <line x1="255" y1="56" x2="255" y2="70" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#em-cls-arr)" />
+            <line x1="645" y1="56" x2="645" y2="70" stroke="#1E3A8A" strokeWidth="2" markerEnd="url(#em-cls-arr)" />
+
+            {/* Antiemetics Branch */}
+            <rect x="16" y="74" width="478" height="44" rx="8" fill="#1D4ED8" />
+            <text x="255" y="94" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">ANTIEMETICS</text>
+            <text x="255" y="109" textAnchor="middle" fill="#DBEAFE" fontSize="10.5">(Receptor-Targeted &ldquo;DAMNS&rdquo; Classes)</text>
+
+            <line x1="255" y1="118" x2="255" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#em-cls-arr)" />
+            <line x1="92" y1="134" x2="418" y2="134" stroke="#1D4ED8" strokeWidth="1.6" />
+            <line x1="92" y1="134" x2="92" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#em-cls-arr)" />
+            <line x1="418" y1="134" x2="418" y2="148" stroke="#1D4ED8" strokeWidth="1.6" markerEnd="url(#em-cls-arr)" />
+
+            <rect x="16" y="152" width="152" height="130" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="92" y="174" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Dopamine (D&#x2082;)</text>
+            <text x="92" y="190" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Antagonists</text>
+            <text x="92" y="218" textAnchor="middle" fill="#334155" fontSize="10.5">Droperidol,</text>
+            <text x="92" y="234" textAnchor="middle" fill="#334155" fontSize="10.5">Metoclopramide</text>
+
+            <rect x="179" y="152" width="152" height="130" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="255" y="174" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">5-HT&#x2083; Receptor</text>
+            <text x="255" y="190" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Antagonists</text>
+            <text x="255" y="218" textAnchor="middle" fill="#334155" fontSize="10.5">Ondansetron,</text>
+            <text x="255" y="234" textAnchor="middle" fill="#334155" fontSize="10.5">Granisetron</text>
+
+            <rect x="342" y="152" width="152" height="130" rx="8" fill="#EFF6FF" stroke="#1D4ED8" strokeWidth="1.5" />
+            <text x="418" y="174" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Antihistamines /</text>
+            <text x="418" y="190" textAnchor="middle" fill="#1E3A8A" fontSize="11.5" fontWeight="700">Antimuscarinics</text>
+            <text x="418" y="218" textAnchor="middle" fill="#334155" fontSize="10.5">Cyclizine,</text>
+            <text x="418" y="234" textAnchor="middle" fill="#334155" fontSize="10.5">Hyoscine</text>
+
+            {/* Prokinetics Branch */}
+            <rect x="514" y="74" width="290" height="44" rx="8" fill="#059669" />
+            <text x="659" y="101" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="700">PROKINETICS</text>
+
+            <line x1="659" y1="118" x2="659" y2="134" stroke="#059669" strokeWidth="1.6" />
+            <line x1="585" y1="134" x2="733" y2="134" stroke="#059669" strokeWidth="1.6" />
+            <line x1="585" y1="134" x2="585" y2="148" stroke="#059669" strokeWidth="1.6" markerEnd="url(#em-cls-arr)" />
+            <line x1="733" y1="134" x2="733" y2="148" stroke="#059669" strokeWidth="1.6" markerEnd="url(#em-cls-arr)" />
+
+            <rect x="514" y="152" width="140" height="130" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <text x="584" y="174" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">D&#x2082; Block /</text>
+            <text x="584" y="190" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">5-HT&#x2084; Agonism</text>
+            <text x="584" y="218" textAnchor="middle" fill="#334155" fontSize="10.5">Metoclopramide,</text>
+            <text x="584" y="234" textAnchor="middle" fill="#334155" fontSize="10.5">Domperidone</text>
+
+            <rect x="664" y="152" width="140" height="130" rx="8" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <text x="734" y="182" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="700">Motilin Agonists</text>
+            <text x="734" y="218" textAnchor="middle" fill="#334155" fontSize="10.5">Erythromycin</text>
+          </svg>
         </div>
 
         {/* 2A */}
